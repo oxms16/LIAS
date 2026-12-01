@@ -1,0 +1,35 @@
+{
+  "resources": {
+    "container_id": "2cdf4626b19f96510c561ba3dd0f303da462049f6f8f05f0d94f9060227ece13",
+    "image": "sha256:3d091b24a5836b8850ce2eede07bfff70c8b3b04d212fa345e045e343b63fd00",
+    "cpuset": "0-2",
+    "memory_limit": 17179869184,
+    "cpu_quota": 0,
+    "cpu_period": 0,
+    "online_cpus": "0-19"
+  },
+  "numa": "0",
+  "CAT": "NOTE:  Mixed use of MSR and kernel interfaces to manage\n       CAT or CMT & MBM may lead to unexpected behavior.\nL3CA COS definitions for Socket 0:\n    L3CA COS0 => MASK 0xfffff\n    L3CA COS1 => MASK 0xff000\n    L3CA COS2 => MASK 0xfff\n    L3CA COS3 => MASK 0xfffff\n    L3CA COS4 => MASK 0xfffff\n    L3CA COS5 => MASK 0xfffff\n    L3CA COS6 => MASK 0xfffff\n    L3CA COS7 => MASK 0xfffff\n    L3CA COS8 => MASK 0xfffff\n    L3CA COS9 => MASK 0xfffff\n    L3CA COS10 => MASK 0xfffff\n    L3CA COS11 => MASK 0xfffff\n    L3CA COS12 => MASK 0xfffff\n    L3CA COS13 => MASK 0xfffff\n    L3CA COS14 => MASK 0xfffff\n    L3CA COS15 => MASK 0xfffff\nL3CA COS definitions for Socket 1:\n    L3CA COS0 => MASK 0xfffff\n    L3CA COS1 => MASK 0xff000\n    L3CA COS2 => MASK 0xfff\n    L3CA COS3 => MASK 0xfffff\n    L3CA COS4 => MASK 0xfffff\n    L3CA COS5 => MASK 0xfffff\n    L3CA COS6 => MASK 0xfffff\n    L3CA COS7 => MASK 0xfffff\n    L3CA COS8 => MASK 0xfffff\n    L3CA COS9 => MASK 0xfffff\n    L3CA COS10 => MASK 0xfffff\n    L3CA COS11 => MASK 0xfffff\n    L3CA COS12 => MASK 0xfffff\n    L3CA COS13 => MASK 0xfffff\n    L3CA COS14 => MASK 0xfffff\n    L3CA COS15 => MASK 0xfffff\nCore information for socket 0:\n    Core 0, L2ID 0, L3ID 0 => COS1\n    Core 1, L2ID 1, L3ID 0 => COS1\n    Core 2, L2ID 2, L3ID 0 => COS1\n    Core 3, L2ID 3, L3ID 0 => COS2\n    Core 4, L2ID 4, L3ID 0 => COS2\n    Core 5, L2ID 8, L3ID 0 => COS2\n    Core 6, L2ID 9, L3ID 0 => COS2\n    Core 7, L2ID 10, L3ID 0 => COS2\n    Core 8, L2ID 11, L3ID 0 => COS2\n    Core 9, L2ID 12, L3ID 0 => COS2\nCore information for socket 1:\n    Core 10, L2ID 16, L3ID 1 => COS0\n    Core 11, L2ID 17, L3ID 1 => COS0\n    Core 12, L2ID 18, L3ID 1 => COS0\n    Core 13, L2ID 19, L3ID 1 => COS0\n    Core 14, L2ID 20, L3ID 1 => COS0\n    Core 15, L2ID 24, L3ID 1 => COS0\n    Core 16, L2ID 25, L3ID 1 => COS0\n    Core 17, L2ID 26, L3ID 1 => COS0\n    Core 18, L2ID 27, L3ID 1 => COS0\n    Core 19, L2ID 28, L3ID 1 => COS0\nPID association information:\n    COS1 => (none)\n    COS2 => (none)\n    COS3 => (none)\n    COS4 => (none)\n    COS5 => (none)\n    COS6 => (none)\n    COS7 => (none)\n    COS8 => (none)\n    COS9 => (none)\n    COS10 => (none)\n    COS11 => (none)\n    COS12 => (none)\n    COS13 => (none)\n    COS14 => (none)\n    COS15 => (none)\n",
+  "files": {
+    "RPS_NOW": "c267474c93af2067e40091d895da371640e61d19fb8712be9550366c79854a16",
+    "latency_of_last_second.txt": "8ed80e0cf8c32e06e50aec720a0c671176b64dce6616d22dd8911ef16fe481f3",
+    "lats.bin": "698289a05b261ea9fa327d94a6c0a454510a96b5a6ca3787bf99aae9d172fe8a"
+  },
+  "original_sources": {
+    "scheduler": "8180b76f3d4fc6701cda495d6a0380c7ea4fd41db830252e9fdcb92c6db429c9",
+    "run.sh": "e01b0d129b8c39f2b2876b5c3b9fbe5f43922eee48842bc2059fc1a778dd48fd",
+    "binary": "1bc955e5cb0268133fd2efabd73bb94a8a77e05e119048e549d81a9801d8ef8e"
+  },
+  "active_benchmarks": {
+    "xapian": false,
+    "moses": false,
+    "img-dnn": false,
+    "FM": false,
+    "SC": false
+  },
+  "owned_BE": "",
+  "donor_hashes": {
+    "FM": "cca561508b84136bf2675372d25ef6c70449354af54bc9933806547b7a5ec909",
+    "SC": "0c99e7ad1d86f43a6b0c16578dbeb33082fa40d15d03a38e329297401478c98f"
+  }
+}

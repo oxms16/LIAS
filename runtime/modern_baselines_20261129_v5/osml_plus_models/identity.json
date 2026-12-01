@@ -1,0 +1,378 @@
+{
+  "upstream": "https://github.com/Sys-Inventor-Lab/AI4System-OSML",
+  "commit": "bd0eaa480a6a8bb67100f479dbd612fd5d0ce189",
+  "variant": "OSML+_on_server_with_Intel_Xeon_E5_2697_v4",
+  "TensorFlow_version": null,
+  "models": {
+    "A": {
+      "checkpoint": "models\\checkpoints\\Model_A\\Model_A.ckpt",
+      "source_sha256": {
+        "models/checkpoints/Model_A/Model_A.ckpt.data-00000-of-00001": "4bf2493da491d7a8390c455f7931a03797715110fa80fbdaf5c0ee42b7d0c68b",
+        "models/checkpoints/Model_A/Model_A.ckpt.index": "2e9dc78057b6eaf7afeb2b242d4092932fc4a56ee55df9dfb1c899e9b265f745",
+        "models/checkpoints/Model_A/Model_A.ckpt.meta": "547eef240716559a967093c919f86a5f2715c3210397ffeccd2fdcd796728dac"
+      },
+      "variables": [
+        "dense/kernel",
+        "dense/bias",
+        "dense_1/kernel",
+        "dense_1/bias",
+        "dense_2/kernel",
+        "dense_2/bias",
+        "dense_3/kernel",
+        "dense_3/bias"
+      ],
+      "layer_shapes": [
+        [
+          12,
+          32
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          4
+        ]
+      ],
+      "verification": {
+        "input_tensors": [
+          "Placeholder"
+        ],
+        "visited_operations": [
+          "BiasAdd",
+          "MatMul",
+          "Identity",
+          "Relu",
+          "BiasAdd",
+          "MatMul",
+          "Identity",
+          "Relu",
+          "BiasAdd",
+          "MatMul",
+          "Identity",
+          "Relu",
+          "BiasAdd",
+          "MatMul",
+          "Placeholder",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp"
+        ],
+        "verifier": "actual_MetaGraphDef_subgraph_evaluator_not_TensorFlow_execution"
+      },
+      "output_tensor": "dense_3/BiasAdd:0",
+      "reference_graph_max_absolute_error": 0.0,
+      "Torch_CPU_max_absolute_error": 3.0517578125e-05,
+      "verification_rows": 64,
+      "runtime": "numpy_float32",
+      "training": false,
+      "actual_weights_restored": true
+    },
+    "B": {
+      "checkpoint": "models\\checkpoints\\Model_B\\Model_B.ckpt",
+      "source_sha256": {
+        "models/checkpoints/Model_B/Model_B.ckpt.data-00000-of-00001": "ad3d0f19aa2c6b5b9bd1c0bff0256fa1b50f3c2e01c7f5b68ab8a08f67aef66b",
+        "models/checkpoints/Model_B/Model_B.ckpt.index": "0bbb9b942ae0411112d70653548b1a7471cff6dd00a133eae8b1e054c0a139a0",
+        "models/checkpoints/Model_B/Model_B.ckpt.meta": "ee795057e45415e79fe3e7d4839d8904ee28f466744518397919f7b9489af2a7"
+      },
+      "variables": [
+        "dense/kernel",
+        "dense/bias",
+        "dense_1/kernel",
+        "dense_1/bias",
+        "dense_2/kernel",
+        "dense_2/bias",
+        "dense_3/kernel",
+        "dense_3/bias"
+      ],
+      "layer_shapes": [
+        [
+          14,
+          32
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          1
+        ]
+      ],
+      "verification": {
+        "input_tensors": [
+          "Placeholder"
+        ],
+        "visited_operations": [
+          "BiasAdd",
+          "MatMul",
+          "Identity",
+          "Relu",
+          "BiasAdd",
+          "MatMul",
+          "Identity",
+          "Relu",
+          "BiasAdd",
+          "MatMul",
+          "Identity",
+          "Relu",
+          "BiasAdd",
+          "MatMul",
+          "Placeholder",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp"
+        ],
+        "verifier": "actual_MetaGraphDef_subgraph_evaluator_not_TensorFlow_execution"
+      },
+      "output_tensor": "dense_3/BiasAdd:0",
+      "reference_graph_max_absolute_error": 0.0,
+      "Torch_CPU_max_absolute_error": 7.62939453125e-06,
+      "verification_rows": 64,
+      "runtime": "numpy_float32",
+      "training": false,
+      "actual_weights_restored": true
+    },
+    "C": {
+      "checkpoint": "models\\checkpoints\\Model_C\\DDPG\\DDPG",
+      "source_sha256": {
+        "models/checkpoints/Model_C/DDPG/DDPG.data-00000-of-00001": "ac30de0834ea23e27d15f43da4d0d990fa6638707622b89126c2d05330522424",
+        "models/checkpoints/Model_C/DDPG/DDPG.index": "c0558b48d1da0d0fe491e9428dc780f3e449d07a180784102979325ba7f20dbe",
+        "models/checkpoints/Model_C/DDPG/DDPG.meta": "828fb7fbfa3dc2f96c95b739f324649caeb3476fc2977cce1ab003cdcb4295f0"
+      },
+      "variables": [
+        "Variable",
+        "Variable_1",
+        "Variable_2",
+        "Variable_3",
+        "Variable_4",
+        "Variable_5",
+        "Variable_6",
+        "Variable_7"
+      ],
+      "layer_shapes": [
+        [
+          8,
+          32
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          5
+        ]
+      ],
+      "verification": {
+        "input_tensors": [
+          "Placeholder_2"
+        ],
+        "visited_operations": [
+          "Softmax",
+          "AddV2",
+          "MatMul",
+          "AddV2",
+          "MatMul",
+          "AddV2",
+          "MatMul",
+          "AddV2",
+          "MatMul",
+          "Placeholder",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp",
+          "ReadVariableOp",
+          "VarHandleOp"
+        ],
+        "verifier": "actual_MetaGraphDef_subgraph_evaluator_not_TensorFlow_execution"
+      },
+      "output_tensor": "Softmax:0",
+      "reference_graph_max_absolute_error": 0.0,
+      "Torch_CPU_max_absolute_error": 1.1920928955078125e-07,
+      "verification_rows": 64,
+      "runtime": "numpy_float32",
+      "training": false,
+      "actual_weights_restored": true
+    }
+  },
+  "configuration": {
+    "PERF_INTERVAL": 0.1,
+    "MIN_VAL": {
+      "CPU_Utilization": 0,
+      "Frequency": 0,
+      "IPC": 0,
+      "Misses": 0,
+      "MBL": 0,
+      "Virt_Memory": 0,
+      "Res_Memory": 0,
+      "Allocated_Cache": 0,
+      "Allocated_Core": 0,
+      "MBL_N": 0,
+      "Allocated_Cache_N": 0,
+      "Allocated_Core_N": 0,
+      "Target_Cache": 0,
+      "Target_Core": 0,
+      "QoS": 0
+    },
+    "A_FEATURES": [
+      "CPU_Utilization",
+      "Frequency",
+      "IPC",
+      "Misses",
+      "MBL",
+      "Virt_Memory",
+      "Res_Memory",
+      "Allocated_Cache",
+      "Allocated_Core",
+      "MBL_N",
+      "Allocated_Cache_N",
+      "Allocated_Core_N"
+    ],
+    "ACTION_SPACE": [
+      [
+        "cores",
+        1
+      ],
+      [
+        "cores",
+        -1
+      ],
+      [
+        "ways",
+        1
+      ],
+      [
+        "ways",
+        -1
+      ],
+      [
+        null,
+        0
+      ]
+    ],
+    "LATENCY_INTERVAL": 0.5,
+    "SCHEDULING_INTERVAL": 0.1,
+    "MAX_VAL": {
+      "CPU_Utilization": 6400.0,
+      "Frequency": 3200.0,
+      "IPC": 2.75,
+      "Misses": 337291.0,
+      "MBL": 134829.4,
+      "Virt_Memory": 915163600000.0,
+      "Res_Memory": 104856600000.0,
+      "Allocated_Cache": 48,
+      "Allocated_Core": 64,
+      "MBL_N": 134829.4,
+      "Allocated_Cache_N": 35.75,
+      "Allocated_Core_N": 48,
+      "Target_Cache": 35.75,
+      "Target_Core": 48,
+      "QoS": 1
+    },
+    "B_FEATURES": [
+      "CPU_Utilization",
+      "Frequency",
+      "IPC",
+      "Misses",
+      "MBL",
+      "Virt_Memory",
+      "Res_Memory",
+      "Allocated_Cache",
+      "Allocated_Core",
+      "MBL_N",
+      "Allocated_Cache_N",
+      "Allocated_Core_N",
+      "Target_Cache",
+      "Target_Core"
+    ],
+    "C_FEATURES": {
+      "s": [
+        "CPU_Utilization",
+        "Frequency",
+        "IPC",
+        "Misses",
+        "MBL",
+        "Allocated_Cache",
+        "Allocated_Core",
+        "QoS"
+      ],
+      "a": [
+        "action_0",
+        "action_1",
+        "action_2",
+        "action_3",
+        "action_4"
+      ],
+      "r": [
+        "Reward"
+      ],
+      "s_": [
+        "CPU_Utilization_",
+        "Frequency_",
+        "IPC_",
+        "Misses_",
+        "MBL_",
+        "Allocated_Cache_",
+        "Allocated_Core_",
+        "QoS_"
+      ]
+    },
+    "HISTORY_LEN": 5
+  },
+  "export_sha256": {
+    "A.npz": "740aa7233660b81c55c8f238fecdd4a4a25268505805fb8d8f29d46aadba8b04",
+    "B.npz": "9ae056f44df5e7b7bb31b9c1cf17ce95fa9e48a787a33a1d24317cbfd717f8dd",
+    "C.npz": "21c9342f363ea2c1cf469059f88d54e672693bec8d9a62f493ed04200517d51b"
+  }
+}

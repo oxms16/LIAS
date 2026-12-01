@@ -1,0 +1,36 @@
+{
+  "contract": "Original-style descriptive request latency distributions for all six LC applications.",
+  "archetype": "Quantitative grid; application-stratified comparisons under the requested original layout.",
+  "final_size_inches": [
+    3.5,
+    1.4
+  ],
+  "application_order": [
+    "xapian",
+    "img-dnn",
+    "specjbb",
+    "masstree",
+    "moses",
+    "login"
+  ],
+  "mapping": "Off -> Alone; Full -> Co; third latency column converted from nanoseconds to milliseconds.",
+  "source_runs_all_configurations": 54,
+  "source_requests_all_configurations": 4347000,
+  "displayed_runs": 36,
+  "displayed_requests": 2898000,
+  "intermediate_configuration": "EIE+A+RF retained in source tables; the requested main figure compares Off and Full.",
+  "statistics": "Pooled requests across three runs per box; Q1--Q3 and median; Tukey 1.5 IQR whiskers. No significance tests or confidence intervals.",
+  "outlier_markers_hidden": 288837,
+  "requests_excluded_from_selected_group_statistics": 0,
+  "run_replication": "Three arrival-seed runs per application/configuration; request count is not an independent run count.",
+  "latency_scales": "Independent y-axis ranges match application latency magnitudes; common units are milliseconds.",
+  "manuscript_status": "Figure proposal for review; no manuscript or Overleaf changes.",
+  "QA": {
+    "source_preflight": "20 PASS, 1 reviewed warning, 0 FAIL. Warning concerns inferential intervals; this plot uses descriptive request IQR and median.",
+    "alignment": "PASS at final 3.50-inch width; six equal plot-area rectangles and aligned row edges.",
+    "font_audit": "PASS, minimum rendered font 5.7 pt.",
+    "collision_audit": "PASS, zero FAIL and zero WARN.",
+    "visual_inspection": "All six panels inspected at final layout: titles, tick labels, box medians and whiskers visible; Alone/Co labels fit; application scales intentionally differ.",
+    "data_integrity": "All complete measurement requests included for each selected Off/Full group; all 54 runs retained in source distribution tables."
+  }
+}

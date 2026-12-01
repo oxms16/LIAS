@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-06",
+  "role": "Retrospective offline development screening using already inspected historical data; not a new confirmatory benchmark or a blinded holdout",
+  "primary_cohorts": {
+    "old_source24": "revision准备/实验记录/20261103_来源响应/resume_20261103_x3SE6kSY/combined",
+    "fixed_resource12": "revision准备/实验记录/20261104_IIE资源响应结果/resource_20261104_l1TcwpQ0/evaluation"
+  },
+  "diagnostic_cohort": "revision准备/实验记录/20261104_仅请求增长结果/run_20261104_OF5EoDej/evaluation",
+  "feature_pool": "All22 acquired counters described individually; first candidate subset comparison stays within original EIE10. IIE and RF feature sets/model/action mapping remain unchanged.",
+  "subset_candidates": ["original10", "without_software3", "without_smc", "without_software3_and_smc"],
+  "single_feature_diagnostics": "All original10, diagnostic only, not selected final singleton detectors",
+  "conditional_expression_candidates": ["original10_per_instruction", "original10_per_cycle"],
+  "expression_rule": "Only if subset comparisons do not preserve external sensitivity while suppressing pure-load cross-response: examine original10 rescaled by initial mean denominator/current denominator before applying the same mean relative deviation. This keeps native units and floor1; refit the same20frame prefix estimator in transformed coordinates. No QPS/latency input or numerical unit tricks.",
+  "common_signal": {"baseline_frames":20,"alpha":0.3,"ucl_window":20,"L":3,"sigma_addition":0.000001,"native_floor":1,"confirmation":3},
+  "replay_rule": "Every candidate gets its own frozen prefix baseline,abs-before-mean EIE,first-raw EWMA and current-inclusive raw-window UCL/ddof0+1e-6,using the qualified core rule. Replaying that rule on old-source acquisition is a counterfactual formula analysis,not its native zero-initialized EWMA/smoothed-window result. Native original metrics are independently reconciled first.",
+  "quality_rule": "Use original signals-eligible observations; retain invalid/missing observations as unknown and break confirmation. Do not create extra counter availability for subsets. Censor current B/I/C at first actual resource-action start; insufficient15s coverage is unknown,not a successful negative.",
+  "feature_response_window": "Complete valid frames after max(actual QPS write,verified external ready)+2s and ending by+30s; same window definition for all candidate features. Normal600 uses its recorded600to600 write as a reference event.",
+  "event_evaluation": {"primary_horizon_seconds":15,"secondary_horizon_seconds":30,"minimum_time_coverage":0.8,"confirmation_requires_full_postevent_frames":true,"primary_unit":"physical run/source event,not frames"},
+  "source_labels": "Normal600/none and pure-load1800/none are distinct negative conditions for external-source detection. External-only600/cpu,cache,memory are separate positive conditions. Mixed1800/external is reported separately,including earlier QPS alarms; mixed alarms do not independently prove source discrimination. Record preexisting state and onset delay.",
+  "interpretation": "Inspect response magnitude,baseline variability,floors and raw contributions together with alarms. Do not select dead features because they never alarm; do not use IIE to disable EIE. Same UCL rule does not mean a shared numerical UCL. Known source/timing-version differences stay separate. New independent traces are needed for confirmation after screening.",
+  "secondary_IIE_work": "Use existing fixed4core data only to inspect whether safe-reference and target-relative risk states are separable; no fourth strategy added to completed main six,no extra4core acquisition,no new stoppingcontroller.",
+  "hardware": "No new workload or measurement in this offline stage. Any later benchmark needs its own frozen protocol and qualification; user executes the long command."
+}

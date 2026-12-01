@@ -1,0 +1,442 @@
+{
+  "strategy": "S4",
+  "baseline0": {
+    "int_misc.recovery_cycles_any": 78331715.35396612,
+    "cpu_clk_unhalted.one_thread_active": 66677965.248610474,
+    "topdown-fetch-bubbles": 1263038539.2676656,
+    "uops_executed_port.port_1": 310508366.0433627,
+    "br_inst_exec.all_indirect_near_return": 21669453.795252882,
+    "arith.fpu_div_active": 2489544.2717741514,
+    "resource_stalls.any": 856942688.9623859,
+    "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 18963.097820012423,
+    "cycle_activity.stalls_l1d_miss": 224200893.79953617,
+    "uops_executed.core": 2570174539.2743654
+  },
+  "baseline": {
+    "int_misc.recovery_cycles_any": 78331715.35396612,
+    "cpu_clk_unhalted.one_thread_active": 66677965.248610474,
+    "topdown-fetch-bubbles": 1263038539.2676656,
+    "uops_executed_port.port_1": 310508366.0433627,
+    "br_inst_exec.all_indirect_near_return": 21669453.795252882,
+    "arith.fpu_div_active": 2489544.2717741514,
+    "resource_stalls.any": 856942688.9623859,
+    "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 18963.097820012423,
+    "cycle_activity.stalls_l1d_miss": 224200893.79953617,
+    "uops_executed.core": 2570174539.2743654
+  },
+  "tau0": 1.2752883031965818,
+  "tau": 2.4932919669455718,
+  "beta": 0.5,
+  "epochs": [
+    {
+      "id": 1,
+      "trigger_frame_id": 78,
+      "from_cores": 3,
+      "to_cores": 5,
+      "start_seconds": 79.87969341874123,
+      "verified_seconds": 80.22388475388288,
+      "baseline_before": {
+        "int_misc.recovery_cycles_any": 78331715.35396612,
+        "cpu_clk_unhalted.one_thread_active": 66677965.248610474,
+        "topdown-fetch-bubbles": 1263038539.2676656,
+        "uops_executed_port.port_1": 310508366.0433627,
+        "br_inst_exec.all_indirect_near_return": 21669453.795252882,
+        "arith.fpu_div_active": 2489544.2717741514,
+        "resource_stalls.any": 856942688.9623859,
+        "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 18963.097820012423,
+        "cycle_activity.stalls_l1d_miss": 224200893.79953617,
+        "uops_executed.core": 2570174539.2743654
+      },
+      "tau_before": 1.2752883031965818,
+      "fit": [
+        {
+          "frame_id": 85,
+          "begin_seconds": 85.77646889997884,
+          "end_seconds": 86.77805926697883,
+          "observed_seconds": 86.89124331250787,
+          "rates": {
+            "int_misc.recovery_cycles_any": 232431145.17694035,
+            "cpu_clk_unhalted.one_thread_active": 187227689.26151383,
+            "topdown-fetch-bubbles": 3671578609.5415106,
+            "uops_executed_port.port_1": 925131723.0370367,
+            "br_inst_exec.all_indirect_near_return": 64756103.03069194,
+            "arith.fpu_div_active": 7604056.759064322,
+            "resource_stalls.any": 2082592688.3140817,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 124988.22285498385,
+            "cycle_activity.stalls_l1d_miss": 433691047.0705472,
+            "uops_executed.core": 7703070835.344871
+          }
+        },
+        {
+          "frame_id": 86,
+          "begin_seconds": 86.77805926697883,
+          "end_seconds": 87.77979610597883,
+          "observed_seconds": 87.89449954405427,
+          "rates": {
+            "int_misc.recovery_cycles_any": 237708824.04375595,
+            "cpu_clk_unhalted.one_thread_active": 195149850.12945044,
+            "topdown-fetch-bubbles": 3807024472.4223313,
+            "uops_executed_port.port_1": 981900975.0923187,
+            "br_inst_exec.all_indirect_near_return": 68387133.55933574,
+            "arith.fpu_div_active": 7977018.203680115,
+            "resource_stalls.any": 2158428149.8107047,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 146729.15508101782,
+            "cycle_activity.stalls_l1d_miss": 453475094.7698736,
+            "uops_executed.core": 8117382185.043088
+          }
+        },
+        {
+          "frame_id": 87,
+          "begin_seconds": 87.77979610597883,
+          "end_seconds": 88.78050310197884,
+          "observed_seconds": 88.89740068465471,
+          "rates": {
+            "int_misc.recovery_cycles_any": 241914244.59672582,
+            "cpu_clk_unhalted.one_thread_active": 197694744.60634127,
+            "topdown-fetch-bubbles": 3805269313.8161893,
+            "uops_executed_port.port_1": 974025343.9779038,
+            "br_inst_exec.all_indirect_near_return": 68061040.11688116,
+            "arith.fpu_div_active": 8086663.761067538,
+            "resource_stalls.any": 2266440135.8896747,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 137577.73309301346,
+            "cycle_activity.stalls_l1d_miss": 469097504.9403947,
+            "uops_executed.core": 8212082209.726009
+          }
+        },
+        {
+          "frame_id": 88,
+          "begin_seconds": 88.78050310197884,
+          "end_seconds": 89.78209069397883,
+          "observed_seconds": 89.90132564306259,
+          "rates": {
+            "int_misc.recovery_cycles_any": 229889110.88667086,
+            "cpu_clk_unhalted.one_thread_active": 187974196.66916296,
+            "topdown-fetch-bubbles": 3608246551.6406136,
+            "uops_executed_port.port_1": 899041812.4109573,
+            "br_inst_exec.all_indirect_near_return": 63439338.21416635,
+            "arith.fpu_div_active": 7487565.8004358085,
+            "resource_stalls.any": 2066202229.8694918,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 140008.72327100576,
+            "cycle_activity.stalls_l1d_miss": 445390768.17956746,
+            "uops_executed.core": 7600391348.498309
+          }
+        },
+        {
+          "frame_id": 89,
+          "begin_seconds": 89.78209069397883,
+          "end_seconds": 90.78370043297883,
+          "observed_seconds": 90.90479253605008,
+          "rates": {
+            "int_misc.recovery_cycles_any": 218484034.72841972,
+            "cpu_clk_unhalted.one_thread_active": 186209776.86000663,
+            "topdown-fetch-bubbles": 3544838475.2576675,
+            "uops_executed_port.port_1": 900676353.1479576,
+            "br_inst_exec.all_indirect_near_return": 62635921.514337264,
+            "arith.fpu_div_active": 7392155.558902747,
+            "resource_stalls.any": 2131654843.0645742,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 132038.45255342475,
+            "cycle_activity.stalls_l1d_miss": 441792112.0074081,
+            "uops_executed.core": 7670510912.434308
+          }
+        },
+        {
+          "frame_id": 90,
+          "begin_seconds": 90.78370043297883,
+          "end_seconds": 91.78446051097883,
+          "observed_seconds": 91.90764254331589,
+          "rates": {
+            "int_misc.recovery_cycles_any": 236414879.25140858,
+            "cpu_clk_unhalted.one_thread_active": 191913702.61674267,
+            "topdown-fetch-bubbles": 3706580200.934038,
+            "uops_executed_port.port_1": 953992074.611914,
+            "br_inst_exec.all_indirect_near_return": 66684480.59335963,
+            "arith.fpu_div_active": 7790218.826055137,
+            "resource_stalls.any": 2103195800.1426213,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 136118.53929289148,
+            "cycle_activity.stalls_l1d_miss": 436942843.35750693,
+            "uops_executed.core": 7951061573.0217085
+          }
+        },
+        {
+          "frame_id": 91,
+          "begin_seconds": 91.78446051097883,
+          "end_seconds": 92.78612036397884,
+          "observed_seconds": 92.91051385551691,
+          "rates": {
+            "int_misc.recovery_cycles_any": 239404197.22502184,
+            "cpu_clk_unhalted.one_thread_active": 195176143.29302534,
+            "topdown-fetch-bubbles": 3794929542.8135467,
+            "uops_executed_port.port_1": 950143232.9044275,
+            "br_inst_exec.all_indirect_near_return": 65366472.264911234,
+            "arith.fpu_div_active": 7668847.839906337,
+            "resource_stalls.any": 2246303923.693331,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 148827.96745174032,
+            "cycle_activity.stalls_l1d_miss": 460086277.4121755,
+            "uops_executed.core": 8008619679.598905
+          }
+        },
+        {
+          "frame_id": 92,
+          "begin_seconds": 92.78612036397884,
+          "end_seconds": 93.78767252297884,
+          "observed_seconds": 93.91326417401433,
+          "rates": {
+            "int_misc.recovery_cycles_any": 244317274.74315214,
+            "cpu_clk_unhalted.one_thread_active": 201838228.97635046,
+            "topdown-fetch-bubbles": 3923825712.605751,
+            "uops_executed_port.port_1": 988584570.5615426,
+            "br_inst_exec.all_indirect_near_return": 68305611.82984786,
+            "arith.fpu_div_active": 7982428.002534022,
+            "resource_stalls.any": 2295737480.4081492,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 153380.9284115378,
+            "cycle_activity.stalls_l1d_miss": 470152265.9290682,
+            "uops_executed.core": 8272567321.179333
+          }
+        },
+        {
+          "frame_id": 93,
+          "begin_seconds": 93.78767252297884,
+          "end_seconds": 94.78849353097883,
+          "observed_seconds": 94.91626401990652,
+          "rates": {
+            "int_misc.recovery_cycles_any": 236650627.94125795,
+            "cpu_clk_unhalted.one_thread_active": 195090871.83349997,
+            "topdown-fetch-bubbles": 3764759630.2255516,
+            "uops_executed_port.port_1": 942147704.197683,
+            "br_inst_exec.all_indirect_near_return": 65567277.74043764,
+            "arith.fpu_div_active": 7753108.635785241,
+            "resource_stalls.any": 2243574154.6704483,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 145782.31155595576,
+            "cycle_activity.stalls_l1d_miss": 451706450.390583,
+            "uops_executed.core": 7845618085.7867155
+          }
+        },
+        {
+          "frame_id": 94,
+          "begin_seconds": 94.78849353097883,
+          "end_seconds": 95.79002959997884,
+          "observed_seconds": 95.91925732791424,
+          "rates": {
+            "int_misc.recovery_cycles_any": 226999249.48983294,
+            "cpu_clk_unhalted.one_thread_active": 191630000.09737834,
+            "topdown-fetch-bubbles": 3707615042.4692893,
+            "uops_executed_port.port_1": 934636601.6898688,
+            "br_inst_exec.all_indirect_near_return": 64435069.28755384,
+            "arith.fpu_div_active": 7777573.1110488,
+            "resource_stalls.any": 2185054452.5920377,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 148318.17305223623,
+            "cycle_activity.stalls_l1d_miss": 460887506.98802346,
+            "uops_executed.core": 7873949323.53646
+          }
+        },
+        {
+          "frame_id": 95,
+          "begin_seconds": 95.79002959997884,
+          "end_seconds": 96.79142022097884,
+          "observed_seconds": 96.9225202538073,
+          "rates": {
+            "int_misc.recovery_cycles_any": 241874141.73914087,
+            "cpu_clk_unhalted.one_thread_active": 198525238.63412562,
+            "topdown-fetch-bubbles": 3822958022.292087,
+            "uops_executed_port.port_1": 955920307.1465567,
+            "br_inst_exec.all_indirect_near_return": 66476787.982618906,
+            "arith.fpu_div_active": 7840817.394673811,
+            "resource_stalls.any": 2281855635.634122,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 143225.82715701326,
+            "cycle_activity.stalls_l1d_miss": 469934569.11955696,
+            "uops_executed.core": 8194376400.096132
+          }
+        },
+        {
+          "frame_id": 96,
+          "begin_seconds": 96.79142022097884,
+          "end_seconds": 97.79247843797883,
+          "observed_seconds": 97.92570655420423,
+          "rates": {
+            "int_misc.recovery_cycles_any": 226564394.70592895,
+            "cpu_clk_unhalted.one_thread_active": 190060027.24814677,
+            "topdown-fetch-bubbles": 3636858492.516648,
+            "uops_executed_port.port_1": 901510864.8771082,
+            "br_inst_exec.all_indirect_near_return": 63328539.66274412,
+            "arith.fpu_div_active": 7260983.304031005,
+            "resource_stalls.any": 2220636346.866942,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 147461.95325421414,
+            "cycle_activity.stalls_l1d_miss": 459348599.50308263,
+            "uops_executed.core": 7720381602.94133
+          }
+        },
+        {
+          "frame_id": 97,
+          "begin_seconds": 97.79247843797883,
+          "end_seconds": 98.79398816797884,
+          "observed_seconds": 98.92838519439101,
+          "rates": {
+            "int_misc.recovery_cycles_any": 237020153.56355828,
+            "cpu_clk_unhalted.one_thread_active": 195357611.7528066,
+            "topdown-fetch-bubbles": 3872870315.498546,
+            "uops_executed_port.port_1": 996392463.4062124,
+            "br_inst_exec.all_indirect_near_return": 68878743.69428179,
+            "arith.fpu_div_active": 8055151.895528688,
+            "resource_stalls.any": 2226236908.3523326,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 147209.75301957238,
+            "cycle_activity.stalls_l1d_miss": 478145072.040384,
+            "uops_executed.core": 8253247325.91457
+          }
+        },
+        {
+          "frame_id": 98,
+          "begin_seconds": 98.79398816797884,
+          "end_seconds": 99.79566807897884,
+          "observed_seconds": 99.9314350746572,
+          "rates": {
+            "int_misc.recovery_cycles_any": 230303268.00674033,
+            "cpu_clk_unhalted.one_thread_active": 190204571.24851,
+            "topdown-fetch-bubbles": 3649747401.1935263,
+            "uops_executed_port.port_1": 921872890.5904984,
+            "br_inst_exec.all_indirect_near_return": 64433831.89702426,
+            "arith.fpu_div_active": 7425992.9926856905,
+            "resource_stalls.any": 2197847530.7567663,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 132148.00311593796,
+            "cycle_activity.stalls_l1d_miss": 463995734.46172625,
+            "uops_executed.core": 7846042485.92146
+          }
+        },
+        {
+          "frame_id": 99,
+          "begin_seconds": 99.79566807897884,
+          "end_seconds": 100.79648673797884,
+          "observed_seconds": 100.93475564196706,
+          "rates": {
+            "int_misc.recovery_cycles_any": 233410788.15757686,
+            "cpu_clk_unhalted.one_thread_active": 195909811.66948774,
+            "topdown-fetch-bubbles": 3830935180.4361053,
+            "uops_executed_port.port_1": 966483879.273874,
+            "br_inst_exec.all_indirect_near_return": 66735893.06052272,
+            "arith.fpu_div_active": 7667758.720313759,
+            "resource_stalls.any": 2300512954.365284,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 154217.74825243285,
+            "cycle_activity.stalls_l1d_miss": 478174123.45026857,
+            "uops_executed.core": 8279877752.558937
+          }
+        },
+        {
+          "frame_id": 100,
+          "begin_seconds": 100.79648673797884,
+          "end_seconds": 101.79785066197883,
+          "observed_seconds": 101.93764909729362,
+          "rates": {
+            "int_misc.recovery_cycles_any": 230192918.35402945,
+            "cpu_clk_unhalted.one_thread_active": 194457586.63061458,
+            "topdown-fetch-bubbles": 3735740500.8731284,
+            "uops_executed_port.port_1": 948303755.7482553,
+            "br_inst_exec.all_indirect_near_return": 65975237.789773546,
+            "arith.fpu_div_active": 7655651.273492537,
+            "resource_stalls.any": 2219903427.43766,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 139794.331156673,
+            "cycle_activity.stalls_l1d_miss": 466671630.3632336,
+            "uops_executed.core": 8002381570.718627
+          }
+        },
+        {
+          "frame_id": 101,
+          "begin_seconds": 101.79785066197883,
+          "end_seconds": 102.79925049897884,
+          "observed_seconds": 102.94077622890472,
+          "rates": {
+            "int_misc.recovery_cycles_any": 235359932.45822558,
+            "cpu_clk_unhalted.one_thread_active": 199244861.67057204,
+            "topdown-fetch-bubbles": 3822347908.97012,
+            "uops_executed_port.port_1": 965020748.250823,
+            "br_inst_exec.all_indirect_near_return": 67623174.57816747,
+            "arith.fpu_div_active": 7764176.418574689,
+            "resource_stalls.any": 2274914327.752164,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 146282.22872378878,
+            "cycle_activity.stalls_l1d_miss": 477693914.3839666,
+            "uops_executed.core": 8131231201.708228
+          }
+        },
+        {
+          "frame_id": 102,
+          "begin_seconds": 102.79925049897884,
+          "end_seconds": 103.80044541997883,
+          "observed_seconds": 103.94348671287298,
+          "rates": {
+            "int_misc.recovery_cycles_any": 230186190.68684,
+            "cpu_clk_unhalted.one_thread_active": 196817038.1879129,
+            "topdown-fetch-bubbles": 3741944986.354987,
+            "uops_executed_port.port_1": 956082387.0779575,
+            "br_inst_exec.all_indirect_near_return": 67150417.55590418,
+            "arith.fpu_div_active": 8132224.634008166,
+            "resource_stalls.any": 2158262745.521874,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 148251.85075025074,
+            "cycle_activity.stalls_l1d_miss": 477565333.1545451,
+            "uops_executed.core": 8085167495.571084
+          }
+        },
+        {
+          "frame_id": 103,
+          "begin_seconds": 103.80044541997883,
+          "end_seconds": 104.80189996597883,
+          "observed_seconds": 104.94640453904867,
+          "rates": {
+            "int_misc.recovery_cycles_any": 244485645.3824503,
+            "cpu_clk_unhalted.one_thread_active": 203059145.1326828,
+            "topdown-fetch-bubbles": 3895432615.071459,
+            "uops_executed_port.port_1": 998697501.5439143,
+            "br_inst_exec.all_indirect_near_return": 68865758.58631097,
+            "arith.fpu_div_active": 8015413.212772974,
+            "resource_stalls.any": 2249939189.951002,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 158185.91131543898,
+            "cycle_activity.stalls_l1d_miss": 476690454.80572176,
+            "uops_executed.core": 8357492402.855354
+          }
+        },
+        {
+          "frame_id": 104,
+          "begin_seconds": 104.80189996597883,
+          "end_seconds": 105.80335170197883,
+          "observed_seconds": 105.94954765960574,
+          "rates": {
+            "int_misc.recovery_cycles_any": 247187783.59579554,
+            "cpu_clk_unhalted.one_thread_active": 202381054.13799137,
+            "topdown-fetch-bubbles": 3880864593.1590137,
+            "uops_executed_port.port_1": 985423923.6148342,
+            "br_inst_exec.all_indirect_near_return": 67470884.0886172,
+            "arith.fpu_div_active": 7879693.7648925865,
+            "resource_stalls.any": 2329034437.861334,
+            "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 152803.17013699908,
+            "cycle_activity.stalls_l1d_miss": 492267234.9334302,
+            "uops_executed.core": 8304468697.830545
+          }
+        }
+      ],
+      "candidate_tau": 2.4932919669455718,
+      "fit_end": 105.80335170197883,
+      "fit_observed": 105.94954765960574,
+      "baseline_after": {
+        "int_misc.recovery_cycles_any": 78331715.35396612,
+        "cpu_clk_unhalted.one_thread_active": 66677965.248610474,
+        "topdown-fetch-bubbles": 1263038539.2676656,
+        "uops_executed_port.port_1": 310508366.0433627,
+        "br_inst_exec.all_indirect_near_return": 21669453.795252882,
+        "arith.fpu_div_active": 2489544.2717741514,
+        "resource_stalls.any": 856942688.9623859,
+        "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 18963.097820012423,
+        "cycle_activity.stalls_l1d_miss": 224200893.79953617,
+        "uops_executed.core": 2570174539.2743654
+      },
+      "tau_after": 2.4932919669455718,
+      "tau_updates": [
+        {
+          "frame_id": 104,
+          "observed_seconds": 105.94954765960574,
+          "before": 1.2752883031965818,
+          "candidate": 2.4932919669455718,
+          "after": 2.4932919669455718,
+          "kind": "fit_replace"
+        }
+      ]
+    }
+  ],
+  "pending": null
+}

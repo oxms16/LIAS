@@ -1,0 +1,54 @@
+{
+  "RF_features": [
+    "node-load-misses",
+    "dTLB-store-misses",
+    "offcore_response.all_reads.llc_miss.remote_dram",
+    "icache.misses",
+    "l1d_pend_miss.pending",
+    "L1-icache-load-misses",
+    "icache.ifdata_stall",
+    "uops_retired.stall_cycles",
+    "ref-cycles",
+    "cpu_clk_unhalted.thread_p"
+  ],
+  "EIE_features": [
+    "task-clock",
+    "cpu-clock",
+    "mem_load_uops_l3_hit_retired.xsnp_hit",
+    "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+    "mem_load_uops_l3_hit_retired.xsnp_hitm",
+    "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+    "mem_load_uops_l3_miss_retired.local_dram",
+    "mem_load_uops_retired.l3_miss",
+    "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+    "offcore_response.all_rfo.llc_hit.hitm_other_core"
+  ],
+  "model_path": "/data/yfqiao/exper/test_inter/RF/rf_models_fi_10/rf_model_login_2000_0,1,2_0xff000_iso_pid_1s.pkl",
+  "model_sha256": "4b2ec7129aee9b3f252827b53b3968889fee6e832d107d923cd080f6b084c05f",
+  "pipeline_sha256": "8180b76f3d4fc6701cda495d6a0380c7ea4fd41db830252e9fdcb92c6db429c9",
+  "application": "login",
+  "classes": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "trees": 100,
+  "eie_features": [
+    "task-clock",
+    "cpu-clock",
+    "mem_load_uops_l3_hit_retired.xsnp_hit",
+    "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+    "mem_load_uops_l3_hit_retired.xsnp_hitm",
+    "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+    "mem_load_uops_l3_miss_retired.local_dram",
+    "mem_load_uops_retired.l3_miss",
+    "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+    "offcore_response.all_rfo.llc_hit.hitm_other_core"
+  ],
+  "iie_features": null,
+  "RF_arrays_sha256": "a52144060ff3c096b5499162edd6e1a23a97ad04d8a856fd3f65b6e826f5405d",
+  "new_training": false,
+  "export_equivalence_vectors": 250,
+  "scope": "Historical fitted model; synthetic boundary-vector export check, not accuracy evaluation"
+}

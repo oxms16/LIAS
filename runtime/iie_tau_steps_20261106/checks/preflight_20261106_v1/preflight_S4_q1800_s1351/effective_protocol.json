@@ -1,0 +1,130 @@
+{
+  "version": "IIE-tau-smoothing-ratio-step-v1",
+  "role": "Physical S0/S2/S3/S4 tau-update and CPU-step development comparison",
+  "threads": 10,
+  "low_qps": 600,
+  "warmup_seconds": 15,
+  "baseline_frames": 20,
+  "ucl_window": 20,
+  "alpha": 0.3,
+  "ucl_L": 3.0,
+  "floor_native_units_per_second": 1.0,
+  "fixed_T": 0.15,
+  "consecutive": 3,
+  "initial_cores": 3,
+  "initial_ways": 8,
+  "max_cores": 6,
+  "max_ways": 8,
+  "minimum_runtime_percent": 10.0,
+  "minimum_interval_seconds": 0.8,
+  "maximum_interval_seconds": 1.5,
+  "minimum_active_monitor_coverage": 0.9,
+  "maximum_driver_start_lateness_seconds": 1.0,
+  "maximum_report_poll_gap_seconds": 0.9,
+  "minimum_calibration_high_iie_samples": 20,
+  "rf_deadline_seconds": 4.5,
+  "case_deadline_seconds": 480,
+  "be_deadline_seconds": 240,
+  "be_threads": 20,
+  "be_start_seconds": 60,
+  "qps_switch_seconds": 60,
+  "evaluation_high_seconds": 90,
+  "evaluation_seeds": [
+    1301,
+    1302,
+    1303
+  ],
+  "calibration_qps": [
+    600,
+    1200,
+    1800
+  ],
+  "calibration_seeds": [
+    601,
+    602
+  ],
+  "calibration_switch_seconds": 60,
+  "calibration_high_seconds": 40,
+  "safe_report_fraction": 0.95,
+  "reference_qos_ms": [
+    10,
+    20
+  ],
+  "tau_quantile": 0.95,
+  "phase_guard_seconds": 2,
+  "order_seed": 20261103,
+  "preflight_tau": 1.2660074623438902,
+  "eie_features": [
+    "cpu-clock",
+    "task-clock",
+    "context-switches",
+    "itlb_misses.walk_completed_2m_4m",
+    "dtlb_load_misses.walk_completed_1g",
+    "itlb_misses.stlb_hit_2m",
+    "page_walker_loads.itlb_l3",
+    "machine_clears.smc",
+    "dtlb_load_misses.walk_completed_2m_4m",
+    "page_walker_loads.dtlb_l3"
+  ],
+  "iie_features": [
+    "int_misc.recovery_cycles_any",
+    "cpu_clk_unhalted.one_thread_active",
+    "topdown-fetch-bubbles",
+    "uops_executed_port.port_1",
+    "br_inst_exec.all_indirect_near_return",
+    "arith.fpu_div_active",
+    "resource_stalls.any",
+    "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+    "cycle_activity.stalls_l1d_miss",
+    "uops_executed.core"
+  ],
+  "auxiliary_events": [
+    "cpu-cycles",
+    "instructions"
+  ],
+  "input_root": "/home/OSML_Artifact/apps/tailbench-v0.9/tailbench.inputs/xapian",
+  "metric_rule": "Original signed10PC IIE relative to initial mu0 for all4strategies;no baseline rebuilding.",
+  "action_rule": "All keep initial mu0 and tau0 before first action. k3 valid ready IIE>currenttau triggers actual action. S0 always retains tau0 and resumes after5s. S2/S3/S4 wait5s after every verified action,fit the same first20valid full frames againstmu0 and linearQ95 candidate. S2/S4 replace tau once. S3 first publishes0.5old+0.5candidate on fit completion;fitting frame is not evaluated. Each subsequent ready valid frame is tested against the previously published tau;only if no actual action is proposed,update tau again by0.5 toward the same frozen candidate for the next frame. No smoothing on invalid/missing/transition/learning frames. Each new action freezes its trigger tau and starts a fresh fit epoch. S0/S2/S3 add1core. S4 adds round-half-up(IIE_current/tau_current) cores,minimum1,no independent per-action cap,clamped only to max6-currentcores. Nonpositive tau uses explicit+1fallback without changing tau;overflow ratio saturates remaining budget and is logged. No shrink,no CPU-utilization/QPS/P99 decision input;all attempts retained.",
+  "sampling_rule": "Monitor22events continuously except explicit RF gaps. EIEk3 requests a fresh RF10-only full1s interval: stop22,collectRF10,validate10percent runtime,call unchanged historical model on raw scaled counts,stopRF,restart22. Reset consecutive streaks across gap,retain EWMA/UCL/baseline;do notzero-fill. No stale warmup RF. NoRF when EIEdisabled or both budgets capped. Record active and whole-ROI coverage separately;planned RF pauses are measured overhead,not missing data exclusions.",
+  "calibration_rule": "Reuse independent3core tau0 and its full provenance;S2 postaction Q95 is an online boundary,not independently certified safe tau.",
+  "evaluation_rule": "Three fresh paired seed blocks,alternate QPS order;four strategies cyclic offset(seed_index+2*load_index)mod4. Each strategy occupies three distinct positions per load and1or2times each position overall;not perfect per-load balance with3seeds.",
+  "quality_rule": "Preserve every attempt. Exit0,fresh3columnbinary,count within prospective9boundary,>=90percent valid fullframes and nominal slots while22collector active,>=1validfullframe per completedRFcall,independent driver eventtiming,normalBEcompletion,noOOM,source/file/resource restoration. Poor latency/BE performance is an outcome,not an exclusion criterion;timeout is retained as censored/incomplete and stops batch without automatic retry.",
+  "scope": "Xapian,noBE,noRF,initial3max6cores,fixed8ways,frozeninitialbaseline;three+1core policies and one half-up IIE/tau-step policy.",
+  "iie_cpu_step": null,
+  "closedloop_spec": {
+    "version": "IIE-tau-smoothing-ratio-step-v1",
+    "role": "Physical S0/S2/S3/S4 tau-update and CPU-step development comparison",
+    "scope": "Xapian,noBE,noRF,initial3max6cores,fixed8ways,frozeninitialbaseline;three+1core policies and one half-up IIE/tau-step policy.",
+    "strategies": [
+      "S0",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "evaluation_seeds": [
+      1301,
+      1302,
+      1303
+    ],
+    "preflight_seeds": [
+      1351
+    ],
+    "high_qps_levels": [
+      1800,
+      3000
+    ],
+    "switch_seconds": 60,
+    "high_seconds": 90,
+    "preflight_high_seconds": 90,
+    "transition_seconds": 5,
+    "fit_frames": 20,
+    "quantile": 0.95,
+    "maximum_contiguous_gap_seconds": 0.05,
+    "rules": "All keep initial mu0 and tau0 before first action. k3 valid ready IIE>currenttau triggers actual action. S0 always retains tau0 and resumes after5s. S2/S3/S4 wait5s after every verified action,fit the same first20valid full frames againstmu0 and linearQ95 candidate. S2/S4 replace tau once. S3 first publishes0.5old+0.5candidate on fit completion;fitting frame is not evaluated. Each subsequent ready valid frame is tested against the previously published tau;only if no actual action is proposed,update tau again by0.5 toward the same frozen candidate for the next frame. No smoothing on invalid/missing/transition/learning frames. Each new action freezes its trigger tau and starts a fresh fit epoch. S0/S2/S3 add1core. S4 adds round-half-up(IIE_current/tau_current) cores,minimum1,no independent per-action cap,clamped only to max6-currentcores. Nonpositive tau uses explicit+1fallback without changing tau;overflow ratio saturates remaining budget and is logged. No shrink,no CPU-utilization/QPS/P99 decision input;all attempts retained.",
+    "order": "Three fresh paired seed blocks,alternate QPS order;four strategies cyclic offset(seed_index+2*load_index)mod4. Each strategy occupies three distinct positions per load and1or2times each position overall;not perfect per-load balance with3seeds.",
+    "prior_resource": "iie_policy_20261104_v2/runs/resource_20261104_l1TcwpQ0/evaluation",
+    "prior_policy": "iie_policy_20261104_v2/runs/policy_20261104_ZVGMsmUR/evaluation",
+    "smoothing_beta": 0.5,
+    "previous_closedloop": "iie_closedloop_20261106/runs/eval_20261106_ltbR66Hy/evaluation"
+  }
+}

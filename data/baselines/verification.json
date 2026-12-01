@@ -1,0 +1,840 @@
+{
+  "passed": true,
+  "formal_runs": 45,
+  "files_verified": 4511,
+  "frozen_sources_verified": 172,
+  "requests": 17400000,
+  "measurement_requests": 13800000,
+  "raw_perf_frames": 4208,
+  "original_RF_predictions": 60,
+  "baseline_replay_steps": 15467,
+  "actions": 3669,
+  "formula_observations": 3645,
+  "tau_fits": 22,
+  "seed": 7601,
+  "runs_per_condition": 1,
+  "hardware_rerun": false,
+  "environment": {
+    "python": "3.12.2",
+    "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+    "numpy": "1.26.4",
+    "scipy": "1.12.0",
+    "sklearn": "1.3.0"
+  },
+  "input_manifest_sha256": "9543ca4d1256b44ee906d025bc71990fc9b2f686707b19f4ad3dfafbbb32e2cd",
+  "CLITE_policy_replay": "this environment",
+  "analysis": "raw-data recomputation and deterministic policy replay, descriptive summaries only",
+  "receipt_scope": "All45 formal cases; retained technical/failed attempts excluded from formal plots",
+  "cases": [
+    {
+      "case": "xapian_qps_only_Lias_s7601",
+      "passed": true,
+      "requests": 540000,
+      "measurement_requests": 468000,
+      "raw_perf_frames": 447,
+      "original_RF_predictions": 3,
+      "baseline_replay_steps": 0,
+      "lias": {
+        "formula_observations": 413,
+        "RF_sample_inputs": 3,
+        "complete_tau_fits": 1,
+        "resource_actions": 1
+      },
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_qps_only_PARTIES_s7601",
+      "passed": true,
+      "requests": 540000,
+      "measurement_requests": 468000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_qps_only_CLITE_s7601",
+      "passed": true,
+      "requests": 540002,
+      "measurement_requests": 468002,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_qps_only_OSML+_s7601",
+      "passed": true,
+      "requests": 540000,
+      "measurement_requests": 468000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 1356,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_qps_only_Orchid_s7601",
+      "passed": true,
+      "requests": 540000,
+      "measurement_requests": 468000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 285,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_external_only_Lias_s7601",
+      "passed": true,
+      "requests": 252000,
+      "measurement_requests": 180000,
+      "raw_perf_frames": 486,
+      "original_RF_predictions": 6,
+      "baseline_replay_steps": 0,
+      "lias": {
+        "formula_observations": 396,
+        "RF_sample_inputs": 6,
+        "complete_tau_fits": 4,
+        "resource_actions": 4
+      },
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_external_only_PARTIES_s7601",
+      "passed": true,
+      "requests": 252000,
+      "measurement_requests": 180000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_external_only_CLITE_s7601",
+      "passed": true,
+      "requests": 252000,
+      "measurement_requests": 180000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_external_only_OSML+_s7601",
+      "passed": true,
+      "requests": 252000,
+      "measurement_requests": 180000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 1204,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_external_only_Orchid_s7601",
+      "passed": true,
+      "requests": 252000,
+      "measurement_requests": 180000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 278,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_qps_external_Lias_s7601",
+      "passed": true,
+      "requests": 540000,
+      "measurement_requests": 468000,
+      "raw_perf_frames": 472,
+      "original_RF_predictions": 8,
+      "baseline_replay_steps": 0,
+      "lias": {
+        "formula_observations": 406,
+        "RF_sample_inputs": 8,
+        "complete_tau_fits": 3,
+        "resource_actions": 4
+      },
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_qps_external_PARTIES_s7601",
+      "passed": true,
+      "requests": 540000,
+      "measurement_requests": 468000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_qps_external_CLITE_s7601",
+      "passed": true,
+      "requests": 540000,
+      "measurement_requests": 468000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_qps_external_OSML+_s7601",
+      "passed": true,
+      "requests": 540000,
+      "measurement_requests": 468000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 1316,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "xapian_qps_external_Orchid_s7601",
+      "passed": true,
+      "requests": 540000,
+      "measurement_requests": 468000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 283,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_qps_only_Lias_s7601",
+      "passed": true,
+      "requests": 132000,
+      "measurement_requests": 108000,
+      "raw_perf_frames": 456,
+      "original_RF_predictions": 4,
+      "baseline_replay_steps": 0,
+      "lias": {
+        "formula_observations": 412,
+        "RF_sample_inputs": 4,
+        "complete_tau_fits": 2,
+        "resource_actions": 2
+      },
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_qps_only_PARTIES_s7601",
+      "passed": true,
+      "requests": 132000,
+      "measurement_requests": 108000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_qps_only_CLITE_s7601",
+      "passed": true,
+      "requests": 132000,
+      "measurement_requests": 108000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_qps_only_OSML+_s7601",
+      "passed": true,
+      "requests": 132000,
+      "measurement_requests": 108000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 1358,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_qps_only_Orchid_s7601",
+      "passed": true,
+      "requests": 132000,
+      "measurement_requests": 108000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 283,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_external_only_Lias_s7601",
+      "passed": true,
+      "requests": 84000,
+      "measurement_requests": 60000,
+      "raw_perf_frames": 476,
+      "original_RF_predictions": 9,
+      "baseline_replay_steps": 0,
+      "lias": {
+        "formula_observations": 400,
+        "RF_sample_inputs": 9,
+        "complete_tau_fits": 2,
+        "resource_actions": 3
+      },
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_external_only_PARTIES_s7601",
+      "passed": true,
+      "requests": 84000,
+      "measurement_requests": 60000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_external_only_CLITE_s7601",
+      "passed": true,
+      "requests": 84000,
+      "measurement_requests": 60000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_external_only_OSML+_s7601",
+      "passed": true,
+      "requests": 84000,
+      "measurement_requests": 60000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 1228,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_external_only_Orchid_s7601",
+      "passed": true,
+      "requests": 84000,
+      "measurement_requests": 60000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 279,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_qps_external_Lias_s7601",
+      "passed": true,
+      "requests": 132000,
+      "measurement_requests": 108000,
+      "raw_perf_frames": 473,
+      "original_RF_predictions": 6,
+      "baseline_replay_steps": 0,
+      "lias": {
+        "formula_observations": 409,
+        "RF_sample_inputs": 6,
+        "complete_tau_fits": 4,
+        "resource_actions": 4
+      },
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_qps_external_PARTIES_s7601",
+      "passed": true,
+      "requests": 132000,
+      "measurement_requests": 108000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_qps_external_CLITE_s7601",
+      "passed": true,
+      "requests": 132000,
+      "measurement_requests": 108000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_qps_external_OSML+_s7601",
+      "passed": true,
+      "requests": 132000,
+      "measurement_requests": 108000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 1417,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "moses_qps_external_Orchid_s7601",
+      "passed": true,
+      "requests": 132000,
+      "measurement_requests": 108000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 280,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_qps_only_Lias_s7601",
+      "passed": true,
+      "requests": 647999,
+      "measurement_requests": 503999,
+      "raw_perf_frames": 451,
+      "original_RF_predictions": 5,
+      "baseline_replay_steps": 0,
+      "lias": {
+        "formula_observations": 410,
+        "RF_sample_inputs": 5,
+        "complete_tau_fits": 1,
+        "resource_actions": 1
+      },
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_qps_only_PARTIES_s7601",
+      "passed": true,
+      "requests": 647999,
+      "measurement_requests": 503999,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_qps_only_CLITE_s7601",
+      "passed": true,
+      "requests": 648002,
+      "measurement_requests": 504002,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_qps_only_OSML+_s7601",
+      "passed": true,
+      "requests": 648000,
+      "measurement_requests": 504000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 1309,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_qps_only_Orchid_s7601",
+      "passed": true,
+      "requests": 648001,
+      "measurement_requests": 504001,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 283,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_external_only_Lias_s7601",
+      "passed": true,
+      "requests": 504000,
+      "measurement_requests": 360000,
+      "raw_perf_frames": 473,
+      "original_RF_predictions": 8,
+      "baseline_replay_steps": 0,
+      "lias": {
+        "formula_observations": 398,
+        "RF_sample_inputs": 8,
+        "complete_tau_fits": 2,
+        "resource_actions": 3
+      },
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_external_only_PARTIES_s7601",
+      "passed": true,
+      "requests": 504000,
+      "measurement_requests": 360000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_external_only_CLITE_s7601",
+      "passed": true,
+      "requests": 504000,
+      "measurement_requests": 360000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_external_only_OSML+_s7601",
+      "passed": true,
+      "requests": 504000,
+      "measurement_requests": 360000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 1308,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_external_only_Orchid_s7601",
+      "passed": true,
+      "requests": 504000,
+      "measurement_requests": 360000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 279,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_qps_external_Lias_s7601",
+      "passed": true,
+      "requests": 647999,
+      "measurement_requests": 503999,
+      "raw_perf_frames": 474,
+      "original_RF_predictions": 11,
+      "baseline_replay_steps": 0,
+      "lias": {
+        "formula_observations": 401,
+        "RF_sample_inputs": 11,
+        "complete_tau_fits": 3,
+        "resource_actions": 3
+      },
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_qps_external_PARTIES_s7601",
+      "passed": true,
+      "requests": 648000,
+      "measurement_requests": 504000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_qps_external_CLITE_s7601",
+      "passed": true,
+      "requests": 647999,
+      "measurement_requests": 503999,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 60,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_qps_external_OSML+_s7601",
+      "passed": true,
+      "requests": 648000,
+      "measurement_requests": 504000,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 1350,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    },
+    {
+      "case": "img-dnn_qps_external_Orchid_s7601",
+      "passed": true,
+      "requests": 647999,
+      "measurement_requests": 503999,
+      "raw_perf_frames": 0,
+      "original_RF_predictions": 0,
+      "baseline_replay_steps": 291,
+      "lias": null,
+      "policy_replay_environment": {
+        "python": "3.12.2",
+        "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+        "numpy": "1.26.4",
+        "scipy": "1.12.0",
+        "sklearn": "1.3.0"
+      }
+    }
+  ]
+}

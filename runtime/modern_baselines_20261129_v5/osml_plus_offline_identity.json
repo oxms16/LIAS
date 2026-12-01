@@ -1,0 +1,650 @@
+{
+  "passed": true,
+  "hardware_verified": false,
+  "synthetic": true,
+  "actor_calls": 5,
+  "trace": [
+    {
+      "method": "OSML+",
+      "variant": "pretrained_CPU_LLC_single_LC_evaluation",
+      "target_cores": 6,
+      "target_ways": 12,
+      "measured_allocation": [
+        3,
+        8
+      ],
+      "sample_id": "synthetic-0",
+      "provenance": "synthetic_wiring_fixture_not_hardware",
+      "branch": "author_A_initial_allocation",
+      "model_A_points": {
+        "RCliff": {
+          "ways": 12,
+          "cores": 6
+        },
+        "OAA": {
+          "ways": 12,
+          "cores": 6
+        }
+      },
+      "actor_calls": 0,
+      "actor_probabilities": null,
+      "last_author_action": null,
+      "online_training": false,
+      "hardware_verified": false
+    },
+    {
+      "method": "OSML+",
+      "variant": "pretrained_CPU_LLC_single_LC_evaluation",
+      "target_cores": 6,
+      "target_ways": 12,
+      "measured_allocation": [
+        6,
+        12
+      ],
+      "sample_id": "synthetic-1",
+      "provenance": "synthetic_wiring_fixture_not_hardware",
+      "branch": "author_C_actor_and_B_prediction",
+      "model_A_points": {
+        "RCliff": {
+          "ways": 12,
+          "cores": 6
+        },
+        "OAA": {
+          "ways": 12,
+          "cores": 6
+        }
+      },
+      "actor_calls": 1,
+      "actor_probabilities": [
+        0.29552677273750305,
+        0.3576488494873047,
+        0.006123162806034088,
+        0.030291257426142693,
+        0.3104099631309509
+      ],
+      "last_author_action": {
+        "time": 1795911382.805182,
+        "target": "LC",
+        "features": [
+          0.03125,
+          0.6875,
+          0.4,
+          0.17788793652958423,
+          0.005933424015830376,
+          0.3125,
+          0.09375,
+          0.6060606060606061
+        ],
+        "noise_action": [
+          -0.29831931588599014,
+          -0.03336943794338315,
+          0.9795113572107416,
+          -0.8577585137319599,
+          -0.46768730190289964
+        ],
+        "action": {
+          "ways": 1
+        },
+        "latency": 25.0,
+        "latency_for_all": {
+          "LC": 25.0
+        },
+        "legal": false,
+        "predicted_QoS": 2.1267306804656982,
+        "idle": {
+          "cores": 0,
+          "ways": 0
+        }
+      },
+      "online_training": false,
+      "hardware_verified": false
+    },
+    {
+      "method": "OSML+",
+      "variant": "pretrained_CPU_LLC_single_LC_evaluation",
+      "target_cores": 6,
+      "target_ways": 12,
+      "measured_allocation": [
+        6,
+        12
+      ],
+      "sample_id": "synthetic-2",
+      "provenance": "synthetic_wiring_fixture_not_hardware",
+      "branch": "author_C_actor_and_B_prediction",
+      "model_A_points": {
+        "RCliff": {
+          "ways": 12,
+          "cores": 6
+        },
+        "OAA": {
+          "ways": 12,
+          "cores": 6
+        }
+      },
+      "actor_calls": 2,
+      "actor_probabilities": [
+        0.3133189380168915,
+        0.3213539719581604,
+        0.008402636274695396,
+        0.037171557545661926,
+        0.31975290179252625
+      ],
+      "last_author_action": {
+        "time": 1795911382.8062677,
+        "target": "LC",
+        "features": [
+          0.03125,
+          0.6875,
+          0.4,
+          0.17788793652958423,
+          0.005933424015830376,
+          0.3125,
+          0.09375,
+          0.47619047619047616
+        ],
+        "noise_action": [
+          -0.2327378882219202,
+          -0.036131790113178186,
+          -0.41008105190205607,
+          0.8302433718854817,
+          -0.01662827874989614
+        ],
+        "action": {
+          "ways": 0
+        },
+        "latency": 30.0,
+        "latency_for_all": {
+          "LC": 30.0
+        },
+        "legal": true,
+        "predicted_QoS": 2.203181028366089,
+        "idle": {
+          "cores": 0,
+          "ways": 0
+        }
+      },
+      "online_training": false,
+      "hardware_verified": false
+    },
+    {
+      "method": "OSML+",
+      "variant": "pretrained_CPU_LLC_single_LC_evaluation",
+      "target_cores": 6,
+      "target_ways": 12,
+      "measured_allocation": [
+        6,
+        12
+      ],
+      "sample_id": "synthetic-3",
+      "provenance": "synthetic_wiring_fixture_not_hardware",
+      "branch": "author_C_actor_and_B_prediction",
+      "model_A_points": {
+        "RCliff": {
+          "ways": 12,
+          "cores": 6
+        },
+        "OAA": {
+          "ways": 12,
+          "cores": 6
+        }
+      },
+      "actor_calls": 3,
+      "actor_probabilities": [
+        0.322110652923584,
+        0.30294227600097656,
+        0.009888425469398499,
+        0.04125656187534332,
+        0.32380208373069763
+      ],
+      "last_author_action": {
+        "time": 1795911382.807313,
+        "target": "LC",
+        "features": [
+          0.03125,
+          0.6875,
+          0.4,
+          0.17788793652958423,
+          0.005933424015830376,
+          0.3125,
+          0.09375,
+          0.40816326530612246
+        ],
+        "noise_action": [
+          0.026289462801766528,
+          -0.33908592517379865,
+          0.2162108584407035,
+          0.1497796082109648,
+          -0.5658429148110087
+        ],
+        "action": {
+          "ways": 1
+        },
+        "latency": 35.0,
+        "latency_for_all": {
+          "LC": 35.0
+        },
+        "legal": false,
+        "predicted_QoS": 2.1267306804656982,
+        "idle": {
+          "cores": 0,
+          "ways": 0
+        }
+      },
+      "online_training": false,
+      "hardware_verified": false
+    },
+    {
+      "method": "OSML+",
+      "variant": "pretrained_CPU_LLC_single_LC_evaluation",
+      "target_cores": 6,
+      "target_ways": 12,
+      "measured_allocation": [
+        6,
+        12
+      ],
+      "sample_id": "synthetic-4",
+      "provenance": "synthetic_wiring_fixture_not_hardware",
+      "branch": "author_C_actor_and_B_prediction",
+      "model_A_points": {
+        "RCliff": {
+          "ways": 12,
+          "cores": 6
+        },
+        "OAA": {
+          "ways": 12,
+          "cores": 6
+        }
+      },
+      "actor_calls": 4,
+      "actor_probabilities": [
+        0.32779332995414734,
+        0.29079511761665344,
+        0.011022396385669708,
+        0.04420842230319977,
+        0.32618069648742676
+      ],
+      "last_author_action": {
+        "time": 1795911382.8083696,
+        "target": "LC",
+        "features": [
+          0.03125,
+          0.6875,
+          0.4,
+          0.17788793652958423,
+          0.005933424015830376,
+          0.3125,
+          0.09375,
+          0.36231884057971014
+        ],
+        "noise_action": [
+          0.2868202621228323,
+          -0.2220976926795366,
+          -0.04367388732577776,
+          1.0229275319328375,
+          -0.17836950429183185
+        ],
+        "action": {
+          "ways": 0
+        },
+        "latency": 40.0,
+        "latency_for_all": {
+          "LC": 40.0
+        },
+        "legal": true,
+        "predicted_QoS": 2.203181028366089,
+        "idle": {
+          "cores": 0,
+          "ways": 0
+        }
+      },
+      "online_training": false,
+      "hardware_verified": false
+    },
+    {
+      "method": "OSML+",
+      "variant": "pretrained_CPU_LLC_single_LC_evaluation",
+      "target_cores": 6,
+      "target_ways": 12,
+      "measured_allocation": [
+        6,
+        12
+      ],
+      "sample_id": "synthetic-5",
+      "provenance": "synthetic_wiring_fixture_not_hardware",
+      "branch": "hold",
+      "model_A_points": {
+        "RCliff": {
+          "ways": 12,
+          "cores": 6
+        },
+        "OAA": {
+          "ways": 12,
+          "cores": 6
+        }
+      },
+      "actor_calls": 4,
+      "actor_probabilities": [
+        0.32779332995414734,
+        0.29079511761665344,
+        0.011022396385669708,
+        0.04420842230319977,
+        0.32618069648742676
+      ],
+      "last_author_action": {
+        "time": 1795911382.8083696,
+        "target": "LC",
+        "features": [
+          0.03125,
+          0.6875,
+          0.4,
+          0.17788793652958423,
+          0.005933424015830376,
+          0.3125,
+          0.09375,
+          0.36231884057971014
+        ],
+        "noise_action": [
+          0.2868202621228323,
+          -0.2220976926795366,
+          -0.04367388732577776,
+          1.0229275319328375,
+          -0.17836950429183185
+        ],
+        "action": {
+          "ways": 0
+        },
+        "latency": 40.0,
+        "latency_for_all": {
+          "LC": 40.0
+        },
+        "legal": true,
+        "predicted_QoS": 2.203181028366089,
+        "idle": {
+          "cores": 0,
+          "ways": 0
+        }
+      },
+      "online_training": false,
+      "hardware_verified": false
+    },
+    {
+      "method": "OSML+",
+      "variant": "pretrained_CPU_LLC_single_LC_evaluation",
+      "target_cores": 6,
+      "target_ways": 12,
+      "measured_allocation": [
+        6,
+        12
+      ],
+      "sample_id": "synthetic-6",
+      "provenance": "synthetic_wiring_fixture_not_hardware",
+      "branch": "hold",
+      "model_A_points": {
+        "RCliff": {
+          "ways": 12,
+          "cores": 6
+        },
+        "OAA": {
+          "ways": 12,
+          "cores": 6
+        }
+      },
+      "actor_calls": 4,
+      "actor_probabilities": [
+        0.32779332995414734,
+        0.29079511761665344,
+        0.011022396385669708,
+        0.04420842230319977,
+        0.32618069648742676
+      ],
+      "last_author_action": {
+        "time": 1795911382.8083696,
+        "target": "LC",
+        "features": [
+          0.03125,
+          0.6875,
+          0.4,
+          0.17788793652958423,
+          0.005933424015830376,
+          0.3125,
+          0.09375,
+          0.36231884057971014
+        ],
+        "noise_action": [
+          0.2868202621228323,
+          -0.2220976926795366,
+          -0.04367388732577776,
+          1.0229275319328375,
+          -0.17836950429183185
+        ],
+        "action": {
+          "ways": 0
+        },
+        "latency": 40.0,
+        "latency_for_all": {
+          "LC": 40.0
+        },
+        "legal": true,
+        "predicted_QoS": 2.203181028366089,
+        "idle": {
+          "cores": 0,
+          "ways": 0
+        }
+      },
+      "online_training": false,
+      "hardware_verified": false
+    },
+    {
+      "method": "OSML+",
+      "variant": "pretrained_CPU_LLC_single_LC_evaluation",
+      "target_cores": 6,
+      "target_ways": 12,
+      "measured_allocation": [
+        6,
+        12
+      ],
+      "sample_id": "synthetic-7",
+      "provenance": "synthetic_wiring_fixture_not_hardware",
+      "branch": "hold",
+      "model_A_points": {
+        "RCliff": {
+          "ways": 12,
+          "cores": 6
+        },
+        "OAA": {
+          "ways": 12,
+          "cores": 6
+        }
+      },
+      "actor_calls": 4,
+      "actor_probabilities": [
+        0.32779332995414734,
+        0.29079511761665344,
+        0.011022396385669708,
+        0.04420842230319977,
+        0.32618069648742676
+      ],
+      "last_author_action": {
+        "time": 1795911382.8083696,
+        "target": "LC",
+        "features": [
+          0.03125,
+          0.6875,
+          0.4,
+          0.17788793652958423,
+          0.005933424015830376,
+          0.3125,
+          0.09375,
+          0.36231884057971014
+        ],
+        "noise_action": [
+          0.2868202621228323,
+          -0.2220976926795366,
+          -0.04367388732577776,
+          1.0229275319328375,
+          -0.17836950429183185
+        ],
+        "action": {
+          "ways": 0
+        },
+        "latency": 40.0,
+        "latency_for_all": {
+          "LC": 40.0
+        },
+        "legal": true,
+        "predicted_QoS": 2.203181028366089,
+        "idle": {
+          "cores": 0,
+          "ways": 0
+        }
+      },
+      "online_training": false,
+      "hardware_verified": false
+    },
+    {
+      "method": "OSML+",
+      "variant": "pretrained_CPU_LLC_single_LC_evaluation",
+      "target_cores": 6,
+      "target_ways": 12,
+      "measured_allocation": [
+        6,
+        12
+      ],
+      "sample_id": "synthetic-8",
+      "provenance": "synthetic_wiring_fixture_not_hardware",
+      "branch": "hold",
+      "model_A_points": {
+        "RCliff": {
+          "ways": 12,
+          "cores": 6
+        },
+        "OAA": {
+          "ways": 12,
+          "cores": 6
+        }
+      },
+      "actor_calls": 4,
+      "actor_probabilities": [
+        0.32779332995414734,
+        0.29079511761665344,
+        0.011022396385669708,
+        0.04420842230319977,
+        0.32618069648742676
+      ],
+      "last_author_action": {
+        "time": 1795911382.8083696,
+        "target": "LC",
+        "features": [
+          0.03125,
+          0.6875,
+          0.4,
+          0.17788793652958423,
+          0.005933424015830376,
+          0.3125,
+          0.09375,
+          0.36231884057971014
+        ],
+        "noise_action": [
+          0.2868202621228323,
+          -0.2220976926795366,
+          -0.04367388732577776,
+          1.0229275319328375,
+          -0.17836950429183185
+        ],
+        "action": {
+          "ways": 0
+        },
+        "latency": 40.0,
+        "latency_for_all": {
+          "LC": 40.0
+        },
+        "legal": true,
+        "predicted_QoS": 2.203181028366089,
+        "idle": {
+          "cores": 0,
+          "ways": 0
+        }
+      },
+      "online_training": false,
+      "hardware_verified": false
+    },
+    {
+      "method": "OSML+",
+      "variant": "pretrained_CPU_LLC_single_LC_evaluation",
+      "target_cores": 5,
+      "target_ways": 12,
+      "measured_allocation": [
+        6,
+        12
+      ],
+      "sample_id": "synthetic-9",
+      "provenance": "synthetic_wiring_fixture_not_hardware",
+      "branch": "author_C_actor_and_B_prediction",
+      "model_A_points": {
+        "RCliff": {
+          "ways": 12,
+          "cores": 6
+        },
+        "OAA": {
+          "ways": 12,
+          "cores": 6
+        }
+      },
+      "actor_calls": 5,
+      "actor_probabilities": [
+        0.030475104227662086,
+        0.9133686423301697,
+        4.236632776155602e-06,
+        0.00018321430252399296,
+        0.05596871301531792
+      ],
+      "last_author_action": {
+        "time": 1795911382.8095753,
+        "target": "LC",
+        "features": [
+          0.03125,
+          0.6875,
+          0.4,
+          0.17788793652958423,
+          0.005933424015830376,
+          0.3125,
+          0.09375,
+          3.125
+        ],
+        "noise_action": [
+          0.18814892660795146,
+          0.3538207799994846,
+          -0.12148022665854888,
+          -0.10598259387537579,
+          0.09109012377548711
+        ],
+        "action": {
+          "cores": -1
+        },
+        "latency": 2.0,
+        "latency_for_all": {
+          "LC": 2.0
+        },
+        "legal": true,
+        "predicted_QoS": 1.851667881011963,
+        "idle": {
+          "cores": 1,
+          "ways": 0
+        }
+      },
+      "online_training": false,
+      "hardware_verified": false
+    }
+  ],
+  "variant": "OSML+_on_server_with_Intel_Xeon_E5_2697_v4",
+  "graph_equivalence": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0.0
+  },
+  "source_sha256": {
+    "osml_plus_adapter.py": "b6ae0ff0c9b7aca11cf57f590c69331941bd817dd17fea76f57d8a5abf8c5e91",
+    "export_osml_plus.py": "2a456540f3e17260e3c43684f33d604f54cac565cca161851a107a70c4bfbe5b",
+    "check_osml_plus.py": "f28b3c1fcd07a427e93b3a4c4cb4375d1e7e7de2da24ab3541c83ffe2a17b68a"
+  }
+}

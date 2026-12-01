@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-28",
+  "intent": "Adapt the original ten-PC RF to the current collector/pressure conditions",
+  "applications": [
+    "masstree",
+    "specjbb",
+    "login"
+  ],
+  "parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": 1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "feature_selection": false,
+  "normalization_change": false,
+  "parameter_search": false,
+  "fit_calls_per_application": 1,
+  "training": "Prior D_technical twelve physical runs; seed7151; first30 declared steady inputs per class",
+  "training_rows_per_application": 120,
+  "development_replay": "Prior D_formal36, seeds7301/7303/7305; already inspected, not a fresh final test",
+  "new_final_evaluation_required": true,
+  "labels": {
+    "none": 0,
+    "cpu": 1,
+    "cache": 2,
+    "memory": 3
+  },
+  "no_hardware_started": true,
+  "old_models_and_outputs_preserved": true,
+  "scope": "New candidate RF artifacts and development diagnostics only; no replacement of the deployed or manuscript versions"
+}

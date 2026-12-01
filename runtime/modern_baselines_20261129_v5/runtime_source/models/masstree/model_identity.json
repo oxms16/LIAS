@@ -1,0 +1,60 @@
+{
+  "RF_features": [
+    "cpu_clk_unhalted.ref_xclk",
+    "node-load-misses",
+    "iTLB-loads",
+    "ref-cycles",
+    "cpu-migrations",
+    "l1d_pend_miss.fb_full",
+    "task-clock",
+    "bus-cycles",
+    "offcore_response.all_data_rd.llc_miss.remote_dram",
+    "offcore_requests_outstanding.demand_data_rd"
+  ],
+  "EIE_features": [
+    "cpu-clock",
+    "task-clock",
+    "context-switches",
+    "dtlb_store_misses.walk_completed_1g",
+    "dtlb_store_misses.walk_completed_2m_4m",
+    "machine_clears.memory_ordering",
+    "br_misp_exec.taken_indirect_near_call",
+    "iTLB-loads",
+    "itlb_misses.stlb_hit_4k",
+    "itlb_misses.stlb_hit"
+  ],
+  "model_path": "/data/yfqiao/exper/test_inter/RF/rf_models_fi_10/rf_model_masstree_1800_0,1_0xf0000_iso_pid.pkl",
+  "model_sha256": "5167a3f670ba4de8820c487bd22257c485ae49bf72fcf7e31359ddb09e8e8eaf",
+  "pipeline_sha256": "8180b76f3d4fc6701cda495d6a0380c7ea4fd41db830252e9fdcb92c6db429c9",
+  "application": "masstree",
+  "classes": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "trees": 100,
+  "eie_features": [
+    "cpu-migrations",
+    "context-switches",
+    "itlb_misses.stlb_hit_2m",
+    "node-store-misses",
+    "page_walker_loads.itlb_l3",
+    "page_walker_loads.itlb_l2",
+    "tlb_flush.dtlb_thread",
+    "iTLB-load-misses",
+    "mem_load_uops_l3_hit_retired.xsnp_miss",
+    "iTLB-loads"
+  ],
+  "iie_features": [
+    "fp_arith_inst_retired.double",
+    "longest_lat_cache.miss",
+    "dtlb_load_misses.stlb_hit_4k",
+    "offcore_response.all_reads.llc_hit.hitm_other_core",
+    "page_walker_loads.itlb_l1"
+  ],
+  "RF_arrays_sha256": "0446cf0c7a6c96cbd03ff1c87a06ec799425dcab1c69186e351678216f6d9fca",
+  "new_training": false,
+  "export_equivalence_vectors": 250,
+  "scope": "Historical fitted model; synthetic boundary-vector export check, not accuracy evaluation"
+}

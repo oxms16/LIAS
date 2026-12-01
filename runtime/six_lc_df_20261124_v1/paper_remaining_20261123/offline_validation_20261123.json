@@ -1,0 +1,82 @@
+{
+  "status": "LOCAL_PREPARATION_VERIFIED_HARDWARE_PENDING",
+  "date": "2026-11-23",
+  "remote_commands_this_verification": 0,
+  "hardware_runs_started": 0,
+  "stages": {
+    "B": {
+      "planned": 54,
+      "inputs_resolved": 27,
+      "blocked_by_input": 27,
+      "hardware_qualified": false,
+      "execution_started": false
+    },
+    "C": {
+      "planned": 18,
+      "inputs_resolved": 0,
+      "blocked_by_input": 18,
+      "hardware_qualified": false,
+      "execution_started": false
+    },
+    "E": {
+      "planned": 54,
+      "inputs_resolved": 54,
+      "blocked_by_input": 0,
+      "hardware_qualified": false,
+      "execution_started": false
+    },
+    "F": {
+      "planned": 27,
+      "inputs_resolved": 27,
+      "blocked_by_input": 0,
+      "hardware_qualified": false,
+      "execution_started": false
+    }
+  },
+  "formal_cases": 153,
+  "formal_stage_counts": {
+    "B": 54,
+    "C": 18,
+    "E": 54,
+    "F": 27
+  },
+  "Login": {
+    "candidate_PCs": 42,
+    "independent_training_seeds": [
+      6801,
+      6803
+    ],
+    "evaluation_seeds": [
+      6501,
+      6503,
+      6505
+    ],
+    "real_training_data_available": false,
+    "final_PCs_selected": false,
+    "fixture_results_are_not_training_data": true
+  },
+  "calibration": {
+    "existing_registry_sha256": "a2797c55e97582803050a80cbe252d8b6af012b2af3e2f79cda2798bcec959c7",
+    "matched_profile_designs": 12,
+    "samples_are_real_only_after_hardware_collection": true,
+    "baseline_and_IIE_profiles_cannot_be_pooled": true
+  },
+  "cleanup": {
+    "fixture_checked": [
+      "result_capture_failure_still_restores_original_files",
+      "startup_without_recorded_PID_discovers_owned_process",
+      "foreign_process_never_signaled",
+      "JNI_read_failure_and_creation_timeout"
+    ],
+    "remote_drain_performed": false
+  },
+  "audit": {
+    "raw_only_Login_report_causality_checked": true,
+    "existing_BIC90_raw_audit_repeated": false,
+    "frozen_snapshot_members_verified": 47,
+    "frozen_dependencies_verified": 18
+  },
+  "next_hardware_action": "Wait for user confirmation after current remote batch ends",
+  "inspection_seconds": 3600,
+  "supervisor_started": false
+}

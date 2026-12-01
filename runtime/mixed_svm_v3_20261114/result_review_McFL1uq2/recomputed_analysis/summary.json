@@ -1,0 +1,3751 @@
+{
+  "runs": [
+    {
+      "id": "evaluation_normal_none_s2801",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2801,
+      "requests": 144000,
+      "SVM_samples": 234,
+      "selected_samples": 180,
+      "confusion": [
+        [
+          180,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 1.0,
+      "P99_ms": 3.1315639300000027,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_traffic_none_s2801",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2801,
+      "requests": 288000,
+      "SVM_samples": 237,
+      "selected_samples": 181,
+      "confusion": [
+        [
+          121,
+          1,
+          59,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 0.6685082872928176,
+      "P99_ms": 12.439592040000013,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_external_cpu_s2801",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2801,
+      "requests": 144000,
+      "SVM_samples": 236,
+      "selected_samples": 172,
+      "confusion": [
+        [
+          118,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          54,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 1.0,
+      "P99_ms": 11.365112880000181,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_external_cache_s2801",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2801,
+      "requests": 144000,
+      "SVM_samples": 235,
+      "selected_samples": 170,
+      "confusion": [
+        [
+          115,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          55,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 1.0,
+      "P99_ms": 3.41931137,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_external_memory_s2801",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2801,
+      "requests": 144000,
+      "SVM_samples": 237,
+      "selected_samples": 172,
+      "confusion": [
+        [
+          117,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          55
+        ]
+      ],
+      "selected_accuracy": 1.0,
+      "P99_ms": 4.62157568000003,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2801",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2801,
+      "requests": 288000,
+      "SVM_samples": 256,
+      "selected_samples": 172,
+      "confusion": [
+        [
+          80,
+          25,
+          12,
+          0
+        ],
+        [
+          0,
+          55,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 0.7848837209302325,
+      "P99_ms": 22533.47158532,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_mixed_cache_s2801",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2801,
+      "requests": 288000,
+      "SVM_samples": 240,
+      "selected_samples": 172,
+      "confusion": [
+        [
+          105,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          32,
+          23
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 0.7965116279069767,
+      "P99_ms": 17.481867480000012,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_mixed_memory_s2801",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2801,
+      "requests": 288000,
+      "SVM_samples": 235,
+      "selected_samples": 169,
+      "confusion": [
+        [
+          90,
+          1,
+          23,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          55
+        ]
+      ],
+      "selected_accuracy": 0.8579881656804734,
+      "P99_ms": 1826.27889309,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_traffic_none_s2802",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2802,
+      "requests": 288000,
+      "SVM_samples": 237,
+      "selected_samples": 182,
+      "confusion": [
+        [
+          165,
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 0.9065934065934066,
+      "P99_ms": 12.254601590000012,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_external_cpu_s2802",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2802,
+      "requests": 144000,
+      "SVM_samples": 235,
+      "selected_samples": 168,
+      "confusion": [
+        [
+          116,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          52,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 1.0,
+      "P99_ms": 19.551796730000074,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_external_cache_s2802",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2802,
+      "requests": 144000,
+      "SVM_samples": 235,
+      "selected_samples": 171,
+      "confusion": [
+        [
+          116,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          55,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 1.0,
+      "P99_ms": 3.3472274100000177,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_external_memory_s2802",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2802,
+      "requests": 144000,
+      "SVM_samples": 239,
+      "selected_samples": 172,
+      "confusion": [
+        [
+          117,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          55
+        ]
+      ],
+      "selected_accuracy": 1.0,
+      "P99_ms": 4.763105490000008,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2802",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2802,
+      "requests": 288000,
+      "SVM_samples": 259,
+      "selected_samples": 172,
+      "confusion": [
+        [
+          89,
+          25,
+          3,
+          0
+        ],
+        [
+          0,
+          55,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 0.8372093023255814,
+      "P99_ms": 23403.54867824,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_mixed_cache_s2802",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2802,
+      "requests": 288000,
+      "SVM_samples": 237,
+      "selected_samples": 173,
+      "confusion": [
+        [
+          106,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          28,
+          27
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 0.7745664739884393,
+      "P99_ms": 18.04224278000004,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_mixed_memory_s2802",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2802,
+      "requests": 288000,
+      "SVM_samples": 234,
+      "selected_samples": 170,
+      "confusion": [
+        [
+          93,
+          0,
+          22,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          55
+        ]
+      ],
+      "selected_accuracy": 0.8705882352941177,
+      "P99_ms": 1614.25074087,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_normal_none_s2802",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2802,
+      "requests": 144000,
+      "SVM_samples": 233,
+      "selected_samples": 178,
+      "confusion": [
+        [
+          178,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 1.0,
+      "P99_ms": 3.020301320000005,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_external_cpu_s2803",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2803,
+      "requests": 144000,
+      "SVM_samples": 238,
+      "selected_samples": 171,
+      "confusion": [
+        [
+          116,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          55,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 1.0,
+      "P99_ms": 57.48148008000035,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_external_cache_s2803",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2803,
+      "requests": 144000,
+      "SVM_samples": 237,
+      "selected_samples": 171,
+      "confusion": [
+        [
+          116,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          55,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 1.0,
+      "P99_ms": 3.4393893400000066,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_external_memory_s2803",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2803,
+      "requests": 144000,
+      "SVM_samples": 236,
+      "selected_samples": 170,
+      "confusion": [
+        [
+          115,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          55
+        ]
+      ],
+      "selected_accuracy": 1.0,
+      "P99_ms": 4.618800260000003,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2803",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2803,
+      "requests": 288000,
+      "SVM_samples": 254,
+      "selected_samples": 170,
+      "confusion": [
+        [
+          87,
+          25,
+          3,
+          0
+        ],
+        [
+          0,
+          55,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 0.8352941176470589,
+      "P99_ms": 22183.732022690005,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_mixed_cache_s2803",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2803,
+      "requests": 288000,
+      "SVM_samples": 238,
+      "selected_samples": 171,
+      "confusion": [
+        [
+          113,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          53,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 0.9707602339181286,
+      "P99_ms": 19.28103028,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_mixed_memory_s2803",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2803,
+      "requests": 288000,
+      "SVM_samples": 237,
+      "selected_samples": 171,
+      "confusion": [
+        [
+          82,
+          0,
+          34,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          55
+        ]
+      ],
+      "selected_accuracy": 0.8011695906432749,
+      "P99_ms": 1667.8385726400002,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_normal_none_s2803",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2803,
+      "requests": 144000,
+      "SVM_samples": 236,
+      "selected_samples": 181,
+      "confusion": [
+        [
+          181,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 1.0,
+      "P99_ms": 3.1384162200000003,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "evaluation_traffic_none_s2803",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2803,
+      "requests": 288000,
+      "SVM_samples": 238,
+      "selected_samples": 181,
+      "confusion": [
+        [
+          120,
+          0,
+          61,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 0.6629834254143646,
+      "P99_ms": 12.203684760000005,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    }
+  ],
+  "groups": [
+    {
+      "group": "external",
+      "external": "cache",
+      "runs": 3,
+      "samples": 512,
+      "accuracy": 1.0,
+      "confusion": [
+        [
+          347,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          165,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "precision": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "recall": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F1": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "group": "external",
+      "external": "cpu",
+      "runs": 3,
+      "samples": 511,
+      "accuracy": 1.0,
+      "confusion": [
+        [
+          350,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          161,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "precision": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "F1": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "external",
+      "external": "memory",
+      "runs": 3,
+      "samples": 514,
+      "accuracy": 1.0,
+      "confusion": [
+        [
+          349,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          165
+        ]
+      ],
+      "precision": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "recall": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "F1": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "group": "mixed",
+      "external": "cache",
+      "runs": 3,
+      "samples": 516,
+      "accuracy": 0.8468992248062015,
+      "confusion": [
+        [
+          324,
+          0,
+          27,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          113,
+          52
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "precision": [
+        1.0,
+        0.0,
+        0.8071428571428572,
+        0.0
+      ],
+      "recall": [
+        0.9230769230769231,
+        0.0,
+        0.6848484848484848,
+        0.0
+      ],
+      "F1": [
+        0.96,
+        0.0,
+        0.740983606557377,
+        0.0
+      ]
+    },
+    {
+      "group": "mixed",
+      "external": "cpu",
+      "runs": 3,
+      "samples": 514,
+      "accuracy": 0.8190661478599222,
+      "confusion": [
+        [
+          256,
+          75,
+          18,
+          0
+        ],
+        [
+          0,
+          165,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "precision": [
+        1.0,
+        0.6875,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.7335243553008596,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "F1": [
+        0.8462809917355372,
+        0.8148148148148148,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "mixed",
+      "external": "memory",
+      "runs": 3,
+      "samples": 510,
+      "accuracy": 0.8431372549019608,
+      "confusion": [
+        [
+          265,
+          1,
+          79,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          165
+        ]
+      ],
+      "precision": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "recall": [
+        0.7681159420289855,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "F1": [
+        0.8688524590163934,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "group": "normal",
+      "external": "none",
+      "runs": 3,
+      "samples": 539,
+      "accuracy": 1.0,
+      "confusion": [
+        [
+          539,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "precision": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "F1": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "traffic",
+      "external": "none",
+      "runs": 3,
+      "samples": 544,
+      "accuracy": 0.7463235294117647,
+      "confusion": [
+        [
+          406,
+          1,
+          137,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "precision": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.7463235294117647,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "F1": [
+        0.8547368421052631,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "joint": [
+    {
+      "id": "evaluation_normal_none_s2801",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2801,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_traffic_none_s2801",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2801,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_external_cpu_s2801",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2801,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_external_cache_s2801",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2801,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_external_memory_s2801",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2801,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2801",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2801,
+      "mixed_samples": 55,
+      "known_joint_samples": 55,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": 0.0,
+      "correct_external_but_shadow_blocked": 52,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_mixed_cache_s2801",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2801,
+      "mixed_samples": 55,
+      "known_joint_samples": 55,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 32,
+      "both_correct_fraction_of_known": 0.5818181818181818,
+      "correct_external_but_shadow_blocked": 28,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_mixed_memory_s2801",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2801,
+      "mixed_samples": 55,
+      "known_joint_samples": 55,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 55,
+      "both_correct_fraction_of_known": 1.0,
+      "correct_external_but_shadow_blocked": 52,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_traffic_none_s2802",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2802,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_external_cpu_s2802",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2802,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_external_cache_s2802",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2802,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_external_memory_s2802",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2802,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2802",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2802,
+      "mixed_samples": 55,
+      "known_joint_samples": 55,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": 0.0,
+      "correct_external_but_shadow_blocked": 52,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_mixed_cache_s2802",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2802,
+      "mixed_samples": 55,
+      "known_joint_samples": 55,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 28,
+      "both_correct_fraction_of_known": 0.509090909090909,
+      "correct_external_but_shadow_blocked": 23,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_mixed_memory_s2802",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2802,
+      "mixed_samples": 55,
+      "known_joint_samples": 55,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 55,
+      "both_correct_fraction_of_known": 1.0,
+      "correct_external_but_shadow_blocked": 52,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_normal_none_s2802",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2802,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_external_cpu_s2803",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2803,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_external_cache_s2803",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2803,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_external_memory_s2803",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2803,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2803",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2803,
+      "mixed_samples": 55,
+      "known_joint_samples": 55,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": 0.0,
+      "correct_external_but_shadow_blocked": 51,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_mixed_cache_s2803",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2803,
+      "mixed_samples": 55,
+      "known_joint_samples": 55,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 53,
+      "both_correct_fraction_of_known": 0.9636363636363636,
+      "correct_external_but_shadow_blocked": 48,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_mixed_memory_s2803",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2803,
+      "mixed_samples": 55,
+      "known_joint_samples": 55,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 55,
+      "both_correct_fraction_of_known": 1.0,
+      "correct_external_but_shadow_blocked": 52,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_normal_none_s2803",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2803,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "evaluation_traffic_none_s2803",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2803,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    }
+  ],
+  "event_scores": [
+    {
+      "id": "evaluation_normal_none_s2801",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 12,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_normal_none_s2801",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 12,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_normal_none_s2801",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 12,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_normal_none_s2801",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 12,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_traffic_none_s2801",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 1,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 12,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_traffic_none_s2801",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 12,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_traffic_none_s2801",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        3.4351349472999573
+      ]
+    },
+    {
+      "id": "evaluation_traffic_none_s2801",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 12,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_cpu_s2801",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        4.171692073345184
+      ]
+    },
+    {
+      "id": "evaluation_external_cpu_s2801",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 1,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_cpu_s2801",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 12,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_cpu_s2801",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        4.171692073345184
+      ]
+    },
+    {
+      "id": "evaluation_external_cache_s2801",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        4.135609947144985
+      ]
+    },
+    {
+      "id": "evaluation_external_cache_s2801",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        4.135609947144985
+      ]
+    },
+    {
+      "id": "evaluation_external_cache_s2801",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 12,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_cache_s2801",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        4.135609947144985
+      ]
+    },
+    {
+      "id": "evaluation_external_memory_s2801",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        4.2523219138383865
+      ]
+    },
+    {
+      "id": "evaluation_external_memory_s2801",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        4.2523219138383865
+      ]
+    },
+    {
+      "id": "evaluation_external_memory_s2801",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 12,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_memory_s2801",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2801,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        4.2523219138383865
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2801",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 2,
+      "actual_FN": 1,
+      "strict_TP": 0,
+      "strict_FP": 2,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 2,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2801",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        4.279870253056288
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2801",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 1,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 1,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.4772897884249687
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2801",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        4.279870253056288
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cache_s2801",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 1,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 1,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        4.321299716830254
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cache_s2801",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        4.321299716830254
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cache_s2801",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.508572231978178
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cache_s2801",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        4.321299716830254
+      ]
+    },
+    {
+      "id": "evaluation_mixed_memory_s2801",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 1,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 1,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        4.226060219109058
+      ]
+    },
+    {
+      "id": "evaluation_mixed_memory_s2801",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        4.226060219109058
+      ]
+    },
+    {
+      "id": "evaluation_mixed_memory_s2801",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        3.4766368865966797
+      ]
+    },
+    {
+      "id": "evaluation_mixed_memory_s2801",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2801,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        4.226060219109058
+      ]
+    },
+    {
+      "id": "evaluation_traffic_none_s2802",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 1,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 12,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_traffic_none_s2802",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 12,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_traffic_none_s2802",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 10,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        3.982829473912716
+      ]
+    },
+    {
+      "id": "evaluation_traffic_none_s2802",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 12,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_cpu_s2802",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.8401508145034313
+      ]
+    },
+    {
+      "id": "evaluation_external_cpu_s2802",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 1,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_cpu_s2802",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_cpu_s2802",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.8401508145034313
+      ]
+    },
+    {
+      "id": "evaluation_external_cache_s2802",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.8358641415834427
+      ]
+    },
+    {
+      "id": "evaluation_external_cache_s2802",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.8358641415834427
+      ]
+    },
+    {
+      "id": "evaluation_external_cache_s2802",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_cache_s2802",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.8358641415834427
+      ]
+    },
+    {
+      "id": "evaluation_external_memory_s2802",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 1,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_memory_s2802",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.8485460840165615
+      ]
+    },
+    {
+      "id": "evaluation_external_memory_s2802",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_memory_s2802",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.8485460840165615
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2802",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 2,
+      "actual_FN": 1,
+      "strict_TP": 0,
+      "strict_FP": 2,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 2,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2802",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.826897032558918
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2802",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 1,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 1,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        4.035740703344345
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2802",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.826897032558918
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cache_s2802",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 1,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 1,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.7815920896828175
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cache_s2802",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.7815920896828175
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cache_s2802",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.964874029159546
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cache_s2802",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.7815920896828175
+      ]
+    },
+    {
+      "id": "evaluation_mixed_memory_s2802",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 2,
+      "actual_FN": 1,
+      "strict_TP": 0,
+      "strict_FP": 2,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 2,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_mixed_memory_s2802",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.804222822189331
+      ]
+    },
+    {
+      "id": "evaluation_mixed_memory_s2802",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        4.005488775670528
+      ]
+    },
+    {
+      "id": "evaluation_mixed_memory_s2802",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2802,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.804222822189331
+      ]
+    },
+    {
+      "id": "evaluation_normal_none_s2802",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_normal_none_s2802",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_normal_none_s2802",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_normal_none_s2802",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2802,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_cpu_s2803",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 1,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_cpu_s2803",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        4.374416813254356
+      ]
+    },
+    {
+      "id": "evaluation_external_cpu_s2803",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_cpu_s2803",
+      "group": "external",
+      "external": "cpu",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        4.374416813254356
+      ]
+    },
+    {
+      "id": "evaluation_external_cache_s2803",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        4.502756372094154
+      ]
+    },
+    {
+      "id": "evaluation_external_cache_s2803",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        4.502756372094154
+      ]
+    },
+    {
+      "id": "evaluation_external_cache_s2803",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_cache_s2803",
+      "group": "external",
+      "external": "cache",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        4.502756372094154
+      ]
+    },
+    {
+      "id": "evaluation_external_memory_s2803",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        4.540007285773754
+      ]
+    },
+    {
+      "id": "evaluation_external_memory_s2803",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.5471912547945976
+      ]
+    },
+    {
+      "id": "evaluation_external_memory_s2803",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_external_memory_s2803",
+      "group": "external",
+      "external": "memory",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.5471912547945976
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2803",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 2,
+      "actual_FN": 1,
+      "strict_TP": 0,
+      "strict_FP": 2,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 2,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2803",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.5079777352511883
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2803",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 1,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 1,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.67562722414732
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2803",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.5079777352511883
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cache_s2803",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 3,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 3,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        5.598519537597895
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cache_s2803",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.58341721072793
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cache_s2803",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.7574428096413612
+      ]
+    },
+    {
+      "id": "evaluation_mixed_cache_s2803",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.58341721072793
+      ]
+    },
+    {
+      "id": "evaluation_mixed_memory_s2803",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 1,
+      "actual_FN": 1,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_mixed_memory_s2803",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.5105887688696384
+      ]
+    },
+    {
+      "id": "evaluation_mixed_memory_s2803",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.7947993874549866
+      ]
+    },
+    {
+      "id": "evaluation_mixed_memory_s2803",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.5105887688696384
+      ]
+    },
+    {
+      "id": "evaluation_normal_none_s2803",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_normal_none_s2803",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_normal_none_s2803",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_normal_none_s2803",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2803,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_traffic_none_s2803",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 1,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_traffic_none_s2803",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "evaluation_traffic_none_s2803",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 11,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.6872132532298565
+      ]
+    },
+    {
+      "id": "evaluation_traffic_none_s2803",
+      "group": "traffic",
+      "external": "none",
+      "traffic": true,
+      "seed": 2803,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 13,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    }
+  ],
+  "actual_alarm_calls": 0,
+  "actions": 0,
+  "scope": "Fixed resources, frozen formulas and SVM; diagnostics and shadow permissions separate. No new training, threshold optimization or actual mitigation benefit."
+}

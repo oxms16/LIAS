@@ -1,0 +1,74 @@
+NOTE:  Mixed use of MSR and kernel interfaces to manage
+       CAT or CMT & MBM may lead to unexpected behavior.
+L3CA COS definitions for Socket 0:
+    L3CA COS0 => MASK 0xfffff
+    L3CA COS1 => MASK 0xff000
+    L3CA COS2 => MASK 0xfff
+    L3CA COS3 => MASK 0xfffff
+    L3CA COS4 => MASK 0xfffff
+    L3CA COS5 => MASK 0xfffff
+    L3CA COS6 => MASK 0xfffff
+    L3CA COS7 => MASK 0xfffff
+    L3CA COS8 => MASK 0xfffff
+    L3CA COS9 => MASK 0xfffff
+    L3CA COS10 => MASK 0xfffff
+    L3CA COS11 => MASK 0xfffff
+    L3CA COS12 => MASK 0xfffff
+    L3CA COS13 => MASK 0xfffff
+    L3CA COS14 => MASK 0xfffff
+    L3CA COS15 => MASK 0xfffff
+L3CA COS definitions for Socket 1:
+    L3CA COS0 => MASK 0xfffff
+    L3CA COS1 => MASK 0xff000
+    L3CA COS2 => MASK 0xfff
+    L3CA COS3 => MASK 0xfffff
+    L3CA COS4 => MASK 0xfffff
+    L3CA COS5 => MASK 0xfffff
+    L3CA COS6 => MASK 0xfffff
+    L3CA COS7 => MASK 0xfffff
+    L3CA COS8 => MASK 0xfffff
+    L3CA COS9 => MASK 0xfffff
+    L3CA COS10 => MASK 0xfffff
+    L3CA COS11 => MASK 0xfffff
+    L3CA COS12 => MASK 0xfffff
+    L3CA COS13 => MASK 0xfffff
+    L3CA COS14 => MASK 0xfffff
+    L3CA COS15 => MASK 0xfffff
+Core information for socket 0:
+    Core 0, L2ID 0, L3ID 0 => COS1
+    Core 1, L2ID 1, L3ID 0 => COS1
+    Core 2, L2ID 2, L3ID 0 => COS1
+    Core 3, L2ID 3, L3ID 0 => COS2
+    Core 4, L2ID 4, L3ID 0 => COS2
+    Core 5, L2ID 8, L3ID 0 => COS2
+    Core 6, L2ID 9, L3ID 0 => COS2
+    Core 7, L2ID 10, L3ID 0 => COS2
+    Core 8, L2ID 11, L3ID 0 => COS2
+    Core 9, L2ID 12, L3ID 0 => COS2
+Core information for socket 1:
+    Core 10, L2ID 16, L3ID 1 => COS0
+    Core 11, L2ID 17, L3ID 1 => COS0
+    Core 12, L2ID 18, L3ID 1 => COS0
+    Core 13, L2ID 19, L3ID 1 => COS0
+    Core 14, L2ID 20, L3ID 1 => COS0
+    Core 15, L2ID 24, L3ID 1 => COS0
+    Core 16, L2ID 25, L3ID 1 => COS0
+    Core 17, L2ID 26, L3ID 1 => COS0
+    Core 18, L2ID 27, L3ID 1 => COS0
+    Core 19, L2ID 28, L3ID 1 => COS0
+PID association information:
+    COS1 => (none)
+    COS2 => (none)
+    COS3 => (none)
+    COS4 => (none)
+    COS5 => (none)
+    COS6 => (none)
+    COS7 => (none)
+    COS8 => (none)
+    COS9 => (none)
+    COS10 => (none)
+    COS11 => (none)
+    COS12 => (none)
+    COS13 => (none)
+    COS14 => (none)
+    COS15 => (none)

@@ -1,0 +1,103 @@
+{
+  "source_identities": {
+    "new_sources": {
+      "protocol.json": "4e4386bab3fcf91279cd9836c7fc066654adf7b17a7bd4613f48393dc53abc00",
+      "design.py": "0c6cda25316cf85fb16af7b07a34bc1efa6bb27c27d1eb87295068d6dc321148",
+      "support.py": "e15a5244f2e90fbf412909911c58287d1122df6a965590d8c708fc2364f99bf3",
+      "tau_policy.py": "614de84bf8ed62545633558ba1cb9782811590d92fd8bef828a888207845549e",
+      "case_engine.py": "812326dd6f9f1762f15dd4032a98983dab8154a62ac3281d56bae1a5e6bd6608",
+      "engine_origin.json": "288e36a9302a51113c2b2308adb6c93330bfc789055298f9025cc96a3cd6a65a",
+      "run_batch.py": "410f3d53a1d866f934ccd0c697b3f9014eed030341dbf2fcf8dcd3e9720bc2bc",
+      "audit_batch.py": "0dda31c1801ede64b1108e8fa8f740b40634716a4003bbf567f8d37fa982e473",
+      "verify_ready.py": "1891ae8f80be6561365134490dd882f6e8999b81bbd1b704a1494106adf07790",
+      "analyze_tau.py": "b7a769a3fedce0381f84241890b31450c767c75213ca34010ffb281c64dc00c7",
+      "check_tau.py": "ba008c2a829eba785cbd5b10196c250bb8b71593a5fb0606979e4497a1295f4e",
+      "run_all.sh": "1e2319d263c4d2dff04176dbef40f1542adcd4d8545f54d2ea27a583b8ae3e50",
+      "status.sh": "9c4f68a16bd35ad02cfc0c909750dfff4e429bdec3a28cbe7bae2e790d97b8a8"
+    },
+    "inherited": {
+      "new_sources": {
+        "protocol.json": "ae2d205f6a3bf1422139f55ad133cf28c401def519136fb0847092abbf3fda83",
+        "design.py": "1b3ac2f8fd033bed941b9269a980d3c2fc9c6d116804a7bbb3ea03b2fd57e342",
+        "step_controller.py": "760bb28b769f5e691f856006830459b9365152cac3984156244ec2d05f3a39ba",
+        "case_engine.py": "2cd44230dfbc501fdba69bd7240ae09a9143486420210c8dc1473f2ee8faa107",
+        "engine_origin.json": "902bc6b658f3c809f1b1971210a26ac95b80bf43bdfadf9c905629bcbafbfdef",
+        "support.py": "62fee195389881564b4c95fd132d109eee3f3898dba4d02d5e08c3b684f08760",
+        "run_batch.py": "c5516faac2d77e74f5cf0199ff9692733de2bbc58c9a1686cc35ca22c6dc24db",
+        "audit_batch.py": "e96074f14d0231d3ec6bc5513a92dabc4d94518380a2eeea7230eb7ee1fd53db",
+        "analyze_batch.py": "0a89b7ed1bc58a5c9cb7c8860a67d3a571d6ba790cce3915b68be775ed9cd196",
+        "verify_ready.py": "90a45fdaed5b25cfccfd5a87ce5970511fb52636fd4cf69ff862eb3bbf59f25b",
+        "check_offline.py": "14146aee22eb22d76d2c68e552c06a8a56a9bdbc1165e54d8f42ada31bc0424f",
+        "run_resource.sh": "e4c82d9746747e069e6472aff8a5462b2b9385cbe869a2b8c876e4a1f9244084",
+        "run_policy.sh": "3cd9df47ddd3a035ae9bd39274dbc7439b5ed6f03a5936c7ba54d7f16224f303",
+        "atomic_io.py": "be1c885465a4e8ef630dbb4cf89a8555a90adb16b7a78551e4270e2813d4c688",
+        "input_driver.py": "a2fdb28608f060758ae58ad1681c736a63e9cf23065f185baa1283d2ab9af425",
+        "clock_guard.py": "1f7f3413a4e41f89f87e38e3e2a548f71a163b0ee1d8efdf5f8f27e2f99f9193"
+      },
+      "shared": {
+        "adapter": {
+          "protocol.json": "0bc80960c93dd41631516703bf9a6fda2ef6b0b90415ad48614f99b9a789a7bb",
+          "experiment.py": "ff929e651b7aa0a0edf95154af96d43b9c2a5848c076f578145b81ee17bfb314",
+          "run_batch.py": "5e1e558366e1c34f0c948e3b4c2982aaa0431579c2411687186b27b31fb69ab0",
+          "audit_batch.py": "4364491451da0a0ba8006218ab06ae9f387119ced918a35062e365eaecea5559",
+          "analyze_batch.py": "277256ce696857bf936998b083c81aced6f4bb2dfa29d7206cfd0159cf204b8a",
+          "verify_ready.py": "b5e645338d19079700f9409882263e3e9be92ccbfe83e9010c1f8063f833495c",
+          "check_workflow.py": "6f6090d4d1195f0d012abdc7af1dcd7ae4b7c14682809d4945b945d9b85fb819",
+          "run_all.sh": "124a3e29f46d057221ad72a3eb3910ab06ee250fb54aadd41bae5c02a40549d0",
+          "status.sh": "872e93908d19a103713e18559139c9b769bf3843aac90e42ebef009c109e2a9e"
+        },
+        "core": {
+          "protocol.json": "7ac55612be2e64e13dba3355289d881c5d29e1469cd29cb39ad30d4bbbf25a02",
+          "common.py": "8e72c421cec38e4d8b754f346d36bc405c4b082435ee551676ee6ceb21904349",
+          "controller.py": "6348c5234aa76188bd0ea5662bc0bbc01fb666eeb010044eeadd45bca595eb47",
+          "check_controller.py": "b1b8e19b585e95c405d98345a740a79bdf25dd3e24019500d06ddd0c6d31ba48",
+          "runtime.py": "24a495c2b169932ed644f917769d194f566c056859735f1b10d432fb7dad1ed8",
+          "run_cases.py": "a47c84f830af69bda0a3cad0956a833d6c961bf424d02faf7ab6ba7bbef42eff",
+          "freeze_tau.py": "f576eba46e44f5f402b830c9a7ae32c8e804d7890e1e9cf6058854c57a360b16",
+          "analyze.py": "7376b23f518c8991c19b65e7071376504ccea8c95212f0bb1ea967b625255106",
+          "verify_ready.py": "815a9a27dd9c6d27cb6af84aef2b29eb539262d3ebc9cf4518eaa1fe0b95b62c",
+          "run_all.sh": "37b23ab570606f8d1e37d3020d3c24988893c31232ae491014d39ca29c8a651e",
+          "status.sh": "26846d8dcf25df1f8510a2c3e67a698812ced2b9bd81a5f7d8090f77bccd9168",
+          "core_abci_20261103/mechanisms.py": "9b18edddeaa948dceae001aac30815cdcbe18f23e5ffff4bbd10f37a0c66b021",
+          "core_abci_20261103/be_readiness.py": "73b366404da17d3d4cf9ce67c3a03b810c041df9a4d1c3d6fcd38cb7b04e740e",
+          "source_response_20261103_v2/collector_base.py": "5c3445df70a3fce5accd848625f2d66546cde94b24c52491086b402867be8576",
+          "source_response_20261103_v2/perf_frames.py": "329e0a92903d95114d86459459d8e249a82c2629a79b7ea2b7d28d0c1f6df994",
+          "source_response_20261103_v2/perf_lifecycle.py": "628d700c32be69ea46c7013573697e3258acc331d64eb2add81338915ad55f38",
+          "external_rf_model": "d02d7f6768ebdef25d66617afbe199a8d03d1e40d54928311d2449310251a2a4"
+        },
+        "independent_core_auditor": "c06b1f8825f33c78e51d079ab3661b6130f7f23e2f2e8e2ab804928c6463b6fc",
+        "reference_tau_sha256": "8de275ac0611bcf23a5891b6b581a16e2b147ea120db49063498e91d5ac60a29"
+      },
+      "original_engine": "a47c84f830af69bda0a3cad0956a833d6c961bf424d02faf7ab6ba7bbef42eff"
+    },
+    "prior_qualification_sha256": "4dfa216d25b14d16961112149264f99926394811e606b9f77c5c5e55bb2ef12e"
+  },
+  "owner": "4ac5497e7df24382a0b7fc4e1cd63b01",
+  "BE_container": null,
+  "original": {
+    "container_id": "2cdf4626b19f96510c561ba3dd0f303da462049f6f8f05f0d94f9060227ece13",
+    "image": "sha256:3d091b24a5836b8850ce2eede07bfff70c8b3b04d212fa345e045e343b63fd00",
+    "cpuset": "0-2",
+    "memory_limit": 17179869184,
+    "cpu_quota": 0,
+    "cpu_period": 0,
+    "online_cpus": "0-19"
+  },
+  "original_file_sha256": {
+    "RPS_NOW": "c267474c93af2067e40091d895da371640e61d19fb8712be9550366c79854a16",
+    "latency_of_last_second.txt": "8ed80e0cf8c32e06e50aec720a0c671176b64dce6616d22dd8911ef16fe481f3",
+    "lats.bin": "698289a05b261ea9fa327d94a6c0a454510a96b5a6ca3787bf99aae9d172fe8a"
+  },
+  "RF_features_order": [
+    "cpu_clk_unhalted.ref_xclk",
+    "ref-cycles",
+    "cpu-migrations",
+    "dtlb_load_misses.walk_completed_2m_4m",
+    "page_walker_loads.dtlb_l2",
+    "task-clock",
+    "cpu_clk_unhalted.ref_tsc",
+    "bus-cycles",
+    "cpu_clk_unhalted.ref_xclk_any",
+    "cycle_activity.cycles_l1d_miss"
+  ]
+}

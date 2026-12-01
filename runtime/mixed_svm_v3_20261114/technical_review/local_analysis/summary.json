@@ -1,0 +1,773 @@
+{
+  "runs": [
+    {
+      "id": "smoke_normal_none_s2851",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2851,
+      "requests": 90000,
+      "SVM_samples": 146,
+      "selected_samples": 91,
+      "confusion": [
+        [
+          91,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 1.0,
+      "P99_ms": 3.107894049999999,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "smoke_mixed_cpu_s2851",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2851,
+      "requests": 168000,
+      "SVM_samples": 152,
+      "selected_samples": 81,
+      "confusion": [
+        [
+          42,
+          10,
+          4,
+          0
+        ],
+        [
+          0,
+          25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 0.8271604938271605,
+      "P99_ms": 10154.61702324,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "smoke_mixed_cache_s2851",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2851,
+      "requests": 168000,
+      "SVM_samples": 146,
+      "selected_samples": 80,
+      "confusion": [
+        [
+          34,
+          0,
+          21,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          18
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selected_accuracy": 0.5125,
+      "P99_ms": 17.402616590000044,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    },
+    {
+      "id": "smoke_mixed_memory_s2851",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2851,
+      "requests": 168000,
+      "SVM_samples": 148,
+      "selected_samples": 81,
+      "confusion": [
+        [
+          44,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          25
+        ]
+      ],
+      "selected_accuracy": 0.8518518518518519,
+      "P99_ms": 794.7202454100002,
+      "actual_alarm_calls": 0,
+      "actions": 0
+    }
+  ],
+  "groups": [
+    {
+      "group": "mixed",
+      "external": "cache",
+      "runs": 1,
+      "samples": 80,
+      "accuracy": 0.5125,
+      "confusion": [
+        [
+          34,
+          0,
+          21,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          18
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "precision": [
+        1.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "recall": [
+        0.6181818181818182,
+        0.0,
+        0.28,
+        0.0
+      ],
+      "F1": [
+        0.7640449438202247,
+        0.0,
+        0.2641509433962264,
+        0.0
+      ]
+    },
+    {
+      "group": "mixed",
+      "external": "cpu",
+      "runs": 1,
+      "samples": 81,
+      "accuracy": 0.8271604938271605,
+      "confusion": [
+        [
+          42,
+          10,
+          4,
+          0
+        ],
+        [
+          0,
+          25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "precision": [
+        1.0,
+        0.7142857142857143,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.75,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "F1": [
+        0.8571428571428571,
+        0.8333333333333334,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "mixed",
+      "external": "memory",
+      "runs": 1,
+      "samples": 81,
+      "accuracy": 0.8518518518518519,
+      "confusion": [
+        [
+          44,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          25
+        ]
+      ],
+      "precision": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "recall": [
+        0.7857142857142857,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "F1": [
+        0.88,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "group": "normal",
+      "external": "none",
+      "runs": 1,
+      "samples": 91,
+      "accuracy": 1.0,
+      "confusion": [
+        [
+          91,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "precision": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "F1": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "joint": [
+    {
+      "id": "smoke_normal_none_s2851",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2851,
+      "mixed_samples": 0,
+      "known_joint_samples": 0,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": null,
+      "correct_external_but_shadow_blocked": 0,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "smoke_mixed_cpu_s2851",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2851,
+      "mixed_samples": 25,
+      "known_joint_samples": 25,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 0,
+      "both_correct_fraction_of_known": 0.0,
+      "correct_external_but_shadow_blocked": 22,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "smoke_mixed_cache_s2851",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2851,
+      "mixed_samples": 25,
+      "known_joint_samples": 25,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 7,
+      "both_correct_fraction_of_known": 0.28,
+      "correct_external_but_shadow_blocked": 6,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    },
+    {
+      "id": "smoke_mixed_memory_s2851",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2851,
+      "mixed_samples": 25,
+      "known_joint_samples": 25,
+      "unknown_joint_samples": 0,
+      "both_correct_in_diagnostics": 25,
+      "both_correct_fraction_of_known": 1.0,
+      "correct_external_but_shadow_blocked": 22,
+      "scope": "Diagnostic source outputs plus shadow permission; no actual scheduling claims."
+    }
+  ],
+  "event_scores": [
+    {
+      "id": "smoke_normal_none_s2851",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2851,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 7,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "smoke_normal_none_s2851",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2851,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 7,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "smoke_normal_none_s2851",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2851,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 7,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "smoke_normal_none_s2851",
+      "group": "normal",
+      "external": "none",
+      "traffic": false,
+      "seed": 2851,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 7,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "smoke_mixed_cpu_s2851",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2851,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 2,
+      "actual_FN": 1,
+      "strict_TP": 0,
+      "strict_FP": 2,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 5,
+      "false_alarm_windows": 2,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "smoke_mixed_cpu_s2851",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2851,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 5,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        2.547049902379513
+      ]
+    },
+    {
+      "id": "smoke_mixed_cpu_s2851",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2851,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 1,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 1,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 5,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.782448675483465
+      ]
+    },
+    {
+      "id": "smoke_mixed_cpu_s2851",
+      "group": "mixed",
+      "external": "cpu",
+      "traffic": true,
+      "seed": 2851,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 4,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 1,
+      "actual_delays": [
+        2.547049902379513
+      ]
+    },
+    {
+      "id": "smoke_mixed_cache_s2851",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2851,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 1,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 2,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 5,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        2.68678305670619
+      ]
+    },
+    {
+      "id": "smoke_mixed_cache_s2851",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2851,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 5,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.7149964906275272
+      ]
+    },
+    {
+      "id": "smoke_mixed_cache_s2851",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2851,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 5,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.9057416431605816
+      ]
+    },
+    {
+      "id": "smoke_mixed_cache_s2851",
+      "group": "mixed",
+      "external": "cache",
+      "traffic": true,
+      "seed": 2851,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 5,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.7149964906275272
+      ]
+    },
+    {
+      "id": "smoke_mixed_memory_s2851",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2851,
+      "channel": "original10",
+      "target": "external_on",
+      "actual_TP": 0,
+      "actual_FP": 1,
+      "actual_FN": 1,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 5,
+      "false_alarm_windows": 1,
+      "unknown_negative_windows": 0,
+      "actual_delays": []
+    },
+    {
+      "id": "smoke_mixed_memory_s2851",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2851,
+      "channel": "stall2_per_instruction",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 5,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.723048821091652
+      ]
+    },
+    {
+      "id": "smoke_mixed_memory_s2851",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2851,
+      "channel": "IIE",
+      "target": "traffic_up",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 1,
+      "strict_FP": 0,
+      "strict_FN": 0,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 5,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.950280498713255
+      ]
+    },
+    {
+      "id": "smoke_mixed_memory_s2851",
+      "group": "mixed",
+      "external": "memory",
+      "traffic": true,
+      "seed": 2851,
+      "channel": "shadow_permission",
+      "target": "external_on",
+      "actual_TP": 1,
+      "actual_FP": 0,
+      "actual_FN": 0,
+      "strict_TP": 0,
+      "strict_FP": 1,
+      "strict_FN": 1,
+      "unknown_positive_events": 0,
+      "valid_negative_windows": 5,
+      "false_alarm_windows": 0,
+      "unknown_negative_windows": 0,
+      "actual_delays": [
+        3.723048821091652
+      ]
+    }
+  ],
+  "actual_alarm_calls": 0,
+  "actions": 0,
+  "scope": "Fixed resources, frozen formulas and SVM; diagnostics and shadow permissions separate. No new training, threshold optimization or actual mitigation benefit."
+}

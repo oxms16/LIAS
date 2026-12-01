@@ -1,0 +1,329 @@
+{
+  "class_order": [
+    "No stress",
+    "CPU",
+    "Cache",
+    "Memory"
+  ],
+  "panels": [
+    {
+      "app": "Xapian",
+      "matrix": [
+        [
+          105,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          99,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          95,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          99
+        ]
+      ],
+      "n": 402,
+      "correct": 398,
+      "runs": 12,
+      "source": "previously specified covered configuration: 1800 QPS, 4 CPU cores, 8 LLC ways",
+      "accuracy_percent": 99.0049751243781,
+      "macro_f1": 0.9898948657752373,
+      "class_support": [
+        105,
+        99,
+        99,
+        99
+      ]
+    },
+    {
+      "app": "Moses",
+      "matrix": [
+        [
+          228,
+          1,
+          1,
+          0
+        ],
+        [
+          3,
+          27,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          28,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          30
+        ]
+      ],
+      "n": 320,
+      "correct": 313,
+      "runs": 4,
+      "source": "existing independent runs",
+      "accuracy_percent": 97.8125,
+      "macro_f1": 0.9662670586586855,
+      "class_support": [
+        230,
+        30,
+        30,
+        30
+      ]
+    },
+    {
+      "app": "Img-dnn",
+      "matrix": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          23,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          24
+        ]
+      ],
+      "n": 172,
+      "correct": 171,
+      "runs": 4,
+      "source": "existing held-out runs",
+      "accuracy_percent": 99.4186046511628,
+      "macro_f1": 0.9934370699693024,
+      "class_support": [
+        100,
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "app": "Masstree",
+      "matrix": [
+        [
+          90,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          90,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          86,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          90
+        ]
+      ],
+      "n": 360,
+      "correct": 356,
+      "runs": 12,
+      "source": "fresh D36, adapted RF",
+      "macro_f1_expected": 0.9889,
+      "accuracy_percent": 98.88888888888889,
+      "macro_f1": 0.9888833992094861,
+      "class_support": [
+        90,
+        90,
+        90,
+        90
+      ]
+    },
+    {
+      "app": "Specjbb",
+      "matrix": [
+        [
+          88,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          90,
+          0,
+          0
+        ],
+        [
+          19,
+          0,
+          70,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          90
+        ]
+      ],
+      "n": 360,
+      "correct": 338,
+      "runs": 12,
+      "source": "fresh D36, adapted RF",
+      "macro_f1_expected": 0.938,
+      "accuracy_percent": 93.88888888888889,
+      "macro_f1": 0.9380184210535427,
+      "class_support": [
+        90,
+        90,
+        90,
+        90
+      ]
+    },
+    {
+      "app": "Login",
+      "matrix": [
+        [
+          68,
+          0,
+          22,
+          0
+        ],
+        [
+          0,
+          90,
+          0,
+          0
+        ],
+        [
+          40,
+          0,
+          50,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          90
+        ]
+      ],
+      "n": 360,
+      "correct": 298,
+      "runs": 12,
+      "source": "fresh D36, adapted RF",
+      "macro_f1_expected": 0.826,
+      "accuracy_percent": 82.77777777777777,
+      "macro_f1": 0.8260381593714927,
+      "class_support": [
+        90,
+        90,
+        90,
+        90
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "file": "TPDS_师兄毕设\\revision准备\\实验记录\\20261123_Fig12_RF三应用复验\\results.json",
+      "sha256": "f81a6e3feccacbbc7f6dad1a85e92f4bbc3db7599226afe74259cc3bdfbe162f"
+    },
+    {
+      "file": "正式D36结果与数据处理_20261128.md",
+      "sha256": "e4fc50fa1320bcc4bcac38246f3d7aa258780d82dfdfe35640fa3968b2f29db6"
+    }
+  ],
+  "new_matrix_provenance": "Uniquely reconstructed from the supplied report: class supports, recalls, and explicit locations of all 88 errors; macro-F1 and correct counts independently reproduced.",
+  "display_scope": "Xapian restores the previously agreed covered-configuration panel (all 402 scoring inputs in 1800/4/8). Other applications retain exactly the prior figure counts. No observations are selectively removed within a displayed configuration.",
+  "xapian_cross_configuration_reference": {
+    "n": 2813,
+    "correct": 2492,
+    "physical_runs": 84,
+    "matrix": [
+      [
+        633,
+        101,
+        0,
+        0
+      ],
+      [
+        79,
+        614,
+        0,
+        0
+      ],
+      [
+        86,
+        24,
+        570,
+        13
+      ],
+      [
+        0,
+        18,
+        0,
+        675
+      ]
+    ],
+    "accuracy_percent": 88.58869534305012,
+    "configurations": {
+      "1800/4/8": {
+        "n": 402,
+        "correct": 398,
+        "accuracy_percent": 99.0049751243781
+      },
+      "1800/5/8": {
+        "n": 402,
+        "correct": 306,
+        "accuracy_percent": 76.11940298507463
+      },
+      "1800/4/10": {
+        "n": 402,
+        "correct": 383,
+        "accuracy_percent": 95.27363184079601
+      },
+      "2400/4/8": {
+        "n": 401,
+        "correct": 201,
+        "accuracy_percent": 50.12468827930174
+      }
+    },
+    "note": "Cross-configuration results remain documented as an applicability boundary. 99.00% must not be described as accuracy across all configurations."
+  },
+  "scope": "Per-application validation from different experiment batches and configurations; not a common six-application test matrix.",
+  "uncertainty": "Descriptive confusion counts, no inferential test or independent-frame assumption.",
+  "model_scope": "The three adapted RFs are independently validated classification models. This figure does not claim that previous online control or overhead runs used these adapted weights."
+}

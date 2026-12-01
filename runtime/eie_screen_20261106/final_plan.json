@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-06",
+  "stage": "Exploratory selection after the preserved original and extension stages",
+  "primary_candidate": "stalls2_per_instruction",
+  "candidate_features": ["resource_stalls.any", "cycle_activity.stalls_l1d_miss"],
+  "representation": "R_i(t)=rate_i(t)*mean_prefix(instructions_rate)/instructions_rate(t);own20prefix mean baseline onR;mean absolute relative deviations;qualified core EWMA/raw-window UCL/k3 unchanged",
+  "reason": "Two acquired features and the per-instruction transform reduce observed pure-load confirmations while retaining cache/memory-condition confirmations in these development traces. The per-cycle variant also alarms in a5core pure-load condition; efficiency3 retains the same2/12 static pure-load confirmations and has fewer mixed-cache confirmations. All candidate results retained.",
+  "mechanism_ablation": "Add native stalls2 as a declared postselection explanation,not another selected winner. Complete2x2:original10 versusstalls2,each native versusper-instruction,under the same threshold rule.",
+  "scope": "No validated production replacement. Candidate still confirms two3core3000QPS pure-load runs and no CPU-only event in these low-load traces. Old source and newer fixed-resource cohorts remain separate; no pooledFPR or unseen-test claim. Need independent validation including CPU contention and internal saturation.",
+  "next_protocol": "Proposed24same-trajectory shadow acquisition cases:constant versusincreasing load x none/cpu/cache/memory x3new arrival seeds. Load levels and pressure intensity require independent resource/performance qualification before final freezing. Four2x2detectors share the same22events and ground-truth logs; no resource action or RFmodel change. No long command has been qualified.",
+  "hardware": false
+}

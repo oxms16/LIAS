@@ -1,0 +1,32 @@
+{
+  "parent": "classifier_unseen_20261113",
+  "unchanged_helpers": {
+    "actor.py": "2efc104c7104ffb28cc75a61983ddd03b46168ce0960abc12f1cc96cecbfc5fb",
+    "pressure.py": "bce97f4818c1a2e201921cbce490670454fae3321ca8da5829021d62a97271ac",
+    "monitoring.py": "fb9ea4eeb1567a3bbefc6992493b8f1fd266f63f8c9df580797488b6218816f5"
+  },
+  "formula_origins": {
+    "experiments\\core_abci_20261103\\mechanisms.py": "9b18edddeaa948dceae001aac30815cdcbe18f23e5ffff4bbd10f37a0c66b021",
+    "experiments\\eie_screen_20261106\\screen.py": "d4866d28231e3abe4f9c14aeb392694c0656409aa35e26934cce41a44b50c84f",
+    "experiments\\r2_1_mixed_signals_20261110\\detectors.py": "8ecb26ad5c98e86bbddbcd370b20eec18c6670c525c4fbc8bc3ca3adfc130b38",
+    "experiments\\ondemand_joint_20261111\\controller.py": "29ddef6e169add2dec288965cea22b3d03d949e18e1ca95d19abdf2f62a766c9",
+    "experiments\\iie_tau_steps_20261106\\audit_batch.py": "0dda31c1801ede64b1108e8fa8f740b40634716a4003bbf567f8d37fa982e473",
+    "experiments\\eie_validate_20261109\\audit_batch.py": "0d204bbe97403e34ffc1bfd1826a6a9363c5ed47bdd2f446c48e261cfa424493"
+  },
+  "authorization": "User20261114explicitlyapproved37planimplementation; long batch run by user.",
+  "previous_sources_changed": false,
+  "acquisition_order_revision": {
+    "reason": "First30-main-first technical attempt had main65.54percent/RF10.81percent valid coverage; no latency/model-based tuning. Preserve failed attempt and source snapshot.",
+    "prior_package": "mixed_svm_20261114",
+    "new_physical_order": "RF10-first, same30event set, no classifier input permutation",
+    "minimum_runtime_percent": 10,
+    "failed_run": "smoke_20261114_sYNzZym7"
+  },
+  "pmu_revision": {
+    "reason": "Real Xapian RF-first order still failed coverage at4ms; dedicated1ms sampling probe had78/78main and77/78RF valid frames. No classification-based selection.",
+    "temporary_mux_interval_ms": 1,
+    "observation_interval_seconds": 1,
+    "restore_original": true,
+    "no_watchdog_changes": true
+  }
+}

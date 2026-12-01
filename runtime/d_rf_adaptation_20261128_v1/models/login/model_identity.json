@@ -1,0 +1,93 @@
+{
+  "application": "login",
+  "classifier": "RandomForestClassifier",
+  "RF_features": [
+    "node-load-misses",
+    "dTLB-store-misses",
+    "offcore_response.all_reads.llc_miss.remote_dram",
+    "icache.misses",
+    "l1d_pend_miss.pending",
+    "L1-icache-load-misses",
+    "icache.ifdata_stall",
+    "uops_retired.stall_cycles",
+    "ref-cycles",
+    "cpu_clk_unhalted.thread_p"
+  ],
+  "model_sha256": "eaf201190a2b6600d430146fd2cd149001bc8e077d003aba4201ee3f1daf83d7",
+  "RF_arrays_sha256": "7bfc63347f8267589dd55e2ac9c982d351cb56425e4689d417c4a636871912bf",
+  "historical_model_sha256": "4b2ec7129aee9b3f252827b53b3968889fee6e832d107d923cd080f6b084c05f",
+  "training_rows": 120,
+  "training_physical_runs": 4,
+  "training_class_counts": [
+    30,
+    30,
+    30,
+    30
+  ],
+  "training_sources": [
+    {
+      "case": "D_technical_login_none_s7151",
+      "seed": 7151,
+      "external": "none",
+      "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_technical\\D_technical_login_none_s7151",
+      "D_result_sha256": "1d778d32ccf03e5b154dadf2dd4504ef04343cfbfaafb88320b5b0a7747ad31f",
+      "frames_sha256": "6315024206847350c1be6b3effdca4117b9f92733e9d5363db0f073d5bfe1572"
+    },
+    {
+      "case": "D_technical_login_cpu_s7151",
+      "seed": 7151,
+      "external": "cpu",
+      "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_technical\\D_technical_login_cpu_s7151",
+      "D_result_sha256": "92b8eccf2bc0f5a3ba998c9cc4676a99854a015e6dba9d1f867dd512f2a57355",
+      "frames_sha256": "7948ffa2120c634b488aaa9ec76ccfc619376dbf18597f5331b4ccc2da0fea5b"
+    },
+    {
+      "case": "D_technical_login_cache_s7151",
+      "seed": 7151,
+      "external": "cache",
+      "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_technical\\D_technical_login_cache_s7151",
+      "D_result_sha256": "6a463fcd797c06444d3715b804a841994d8af4b564e1377f3f95dc59179a1344",
+      "frames_sha256": "44c955d361862b99eff046431c369bfb3cd71ce81a2459d124daaf30a4099dbf"
+    },
+    {
+      "case": "D_technical_login_memory_s7151",
+      "seed": 7151,
+      "external": "memory",
+      "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_technical\\D_technical_login_memory_s7151",
+      "D_result_sha256": "a19c5d83ef038aa52cb01410429ce6a30cc4eecaca5d117390f41a5883fe7266",
+      "frames_sha256": "d3199585b5fbeb8abe994d6e145d9d7a72274d7774515f3609d79420d866149f"
+    }
+  ],
+  "parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": 1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "fit_seconds": 0.06751230001100339,
+  "fit_calls": 1,
+  "feature_selection": false,
+  "scaler_used": false,
+  "parameter_search": false,
+  "status": "CANDIDATE_FROZEN_BEFORE_DEVELOPMENT_REPLAY",
+  "runtime": {
+    "sklearn": "1.8.0",
+    "numpy": "2.2.6",
+    "python": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]"
+  }
+}

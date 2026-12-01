@@ -1,0 +1,64 @@
+{
+  "profiles": {
+    "xapian": {
+      "qualified": true,
+      "selected_qps": 1200,
+      "safe_qps": [
+        600,
+        1200
+      ],
+      "tau": 0.7374218031165205,
+      "sample_count": 71,
+      "feature_identity": "6d37f0c1c2fd626787ef0e846f40e08e00907875cc781e257fb371509b26cc0e",
+      "reference_qps": 600,
+      "role": "Reused independent fixed-resource source; not new measurements",
+      "C_scope": "Only reusable for evaluation with matching initial reference QPS; percentage plots may need another profile"
+    },
+    "moses": {
+      "qualified": true,
+      "selected_qps": 200,
+      "safe_qps": [
+        200
+      ],
+      "tau": 0.16017693692583387,
+      "sample_count": 183,
+      "feature_identity": "23dbc33b3736ea77e87417dfcca3ee312d0cac14de40a01d21b6020ecd30ed30",
+      "reference_qps": 200,
+      "role": "Reused independent fixed-resource source; not new measurements",
+      "C_scope": "Only reusable for evaluation with matching initial reference QPS; percentage plots may need another profile"
+    },
+    "img-dnn": {
+      "qualified": true,
+      "selected_qps": 1200,
+      "safe_qps": [
+        1200
+      ],
+      "tau": 0.06950621978275726,
+      "sample_count": 181,
+      "feature_identity": "7285112e511b2e4541cdb022304e3e92faaa3c8a04317b623c014b6e355aad73",
+      "reference_qps": 1200,
+      "role": "Reused independent fixed-resource source; not new measurements",
+      "C_scope": "Only reusable for evaluation with matching initial reference QPS; percentage plots may need another profile"
+    }
+  },
+  "evidence": [
+    {
+      "application": "xapian",
+      "source_hashes_verified": 25,
+      "protocol": "revision准备\\实验记录\\20261103_四版本结果\\run_20261103_B8Fz12EW\\calibration\\protocol.json"
+    },
+    {
+      "application": "moses",
+      "source_hashes_verified": 9,
+      "protocol": "revision准备\\实验记录\\20261115_Moses初始τ与27次BIC结果\\verified_original\\jobs\\bic27_20261115_RiStARcS\\data\\calibration\\protocol.json"
+    },
+    {
+      "application": "img-dnn",
+      "source_hashes_verified": 9,
+      "protocol": "revision准备\\实验记录\\20261116_Img-dnn分类数据与τ准备结果\\verified_original\\jobs\\prepare_20261115_eL2blp6R\\data\\calibration\\protocol.json"
+    }
+  ],
+  "replay_sha256": "0f88ca198b38a4594da50b3f55a77a50fcc5d3a918e4b4dbbf96ad7eff8a1b58",
+  "evaluation_used": false,
+  "hardware_started": false
+}

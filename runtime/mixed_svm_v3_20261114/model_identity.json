@@ -1,0 +1,51 @@
+{
+  "model_sha256": "d4d115b005e524340180f3ceaae7196ced828c8c87315d0a8199455e0d45d298",
+  "array_sha256": "c10163bd5e5e5b28d8369edc25297998e45395f38b714f92240d65bea8a5703a",
+  "fixture_sha256": "7f2db849316127f6770877edcce7f0fcffda01e1ae19600769f6a9cde869e273",
+  "feature_order": [
+    "cpu_clk_unhalted.ref_xclk",
+    "ref-cycles",
+    "cpu-migrations",
+    "dtlb_load_misses.walk_completed_2m_4m",
+    "page_walker_loads.dtlb_l2",
+    "task-clock",
+    "cpu_clk_unhalted.ref_tsc",
+    "bus-cycles",
+    "cpu_clk_unhalted.ref_xclk_any",
+    "cycle_activity.cycles_l1d_miss"
+  ],
+  "export_runtime": {
+    "sklearn": "1.8.0",
+    "numpy": "2.2.6"
+  },
+  "training_rows": 1206,
+  "training_seeds": [
+    2501,
+    2502,
+    2503
+  ],
+  "parity_historical_counts": {
+    "20261113_冻结分类模型新运行36次结果": 3542,
+    "20261113_冻结模型训练外48次结果": 4741,
+    "20261113_冻结模型训练外48次短验收": 294
+  },
+  "parity_synthetic_rows": 1000,
+  "parity_rows": 9577,
+  "maximum_decision_error": 1.4166445794216997e-13,
+  "classes": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "kernel": "rbf",
+  "gamma": 0.1,
+  "n_support": [
+    34,
+    20,
+    49,
+    20
+  ],
+  "break_ties": false,
+  "scope": "Exact frozen parameter export and prediction parity only; no training or correctness-based selection. Counter feature order/units unchanged."
+}

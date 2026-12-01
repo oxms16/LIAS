@@ -1,0 +1,1332 @@
+{
+  "status": "offline_decision_engine_passed",
+  "hardware_closed_loop_verified": false,
+  "source_commit": "1fb018442e4a962bd9cd99ea779aa53f0b79c5ec",
+  "source_sha256": {
+    "gen_MorpLinUCB.py": "5b32cd22e27b8bd7371dde4ad273be2e317df744bbfe432d4e9134a5b4c8ddec",
+    "pareto.py": "28698beffbc0999eac8c76a2a321d98f89a9497cc8774e655c58645fd660ca9a",
+    "README.md": "df2051844042b961510f98ea139864c677420efc20d10df45e3a2b600b8eae42",
+    "tools.py": "36c36b93ae905aff1ac06ab42503591622080ce0d5afe0ce6b192c797fe2480d",
+    "train.py": "3d3b56b92fdc9bfcd56d28d10e5be7b6f7bd74215e4e718aaf93aa0194df5f94"
+  },
+  "adapter_sha256": "1b248eec851ca18a5b5311b7d10f48f0cbed6b470597ddf505311bb8dadf32e5",
+  "checks": [
+    "actual_author_class",
+    "actual_author_pareto",
+    "real_update_matrix",
+    "feedback_action_pairing",
+    "deterministic_rng_isolation",
+    "legal_complementary_arms",
+    "multiversion_initialization",
+    "multiversion_replacement",
+    "explicit_JSON_replay"
+  ],
+  "trace": [
+    {
+      "round": 0,
+      "sample_id": "synthetic_0",
+      "measured": {
+        "cores": 3,
+        "ways": 8,
+        "be_cores": 7,
+        "be_ways": 12,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          7,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 0,
+      "replaced_version": null,
+      "proposals": [
+        [
+          2,
+          7,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.6,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 3,
+        "ways": 8,
+        "be_cores": 7,
+        "be_ways": 12,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          7,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 1,
+      "sample_id": "synthetic_1",
+      "measured": {
+        "cores": 3,
+        "ways": 8,
+        "be_cores": 7,
+        "be_ways": 12,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          7,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 0,
+      "replaced_version": null,
+      "proposals": [
+        [
+          2,
+          7,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.605,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 3,
+        "ways": 8,
+        "be_cores": 7,
+        "be_ways": 12,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          7,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 2,
+      "sample_id": "synthetic_2",
+      "measured": {
+        "cores": 3,
+        "ways": 8,
+        "be_cores": 7,
+        "be_ways": 12,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          7,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 0,
+      "replaced_version": null,
+      "proposals": [
+        [
+          2,
+          7,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.61,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 3,
+        "ways": 8,
+        "be_cores": 7,
+        "be_ways": 12,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          7,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 3,
+      "sample_id": "synthetic_3",
+      "measured": {
+        "cores": 3,
+        "ways": 8,
+        "be_cores": 7,
+        "be_ways": 12,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          7,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 0,
+      "replaced_version": null,
+      "proposals": [
+        [
+          2,
+          7,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.615,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 3,
+        "ways": 8,
+        "be_cores": 7,
+        "be_ways": 12,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          7,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 4,
+      "sample_id": "synthetic_4",
+      "measured": {
+        "cores": 3,
+        "ways": 8,
+        "be_cores": 7,
+        "be_ways": 12,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          7,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          2,
+          7,
+          0
+        ],
+        [
+          3,
+          10,
+          0
+        ],
+        [
+          4,
+          4,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.62,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 5,
+        "ways": 5,
+        "be_cores": 5,
+        "be_ways": 15,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          4,
+          4,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 5,
+      "sample_id": "synthetic_5",
+      "measured": {
+        "cores": 5,
+        "ways": 5,
+        "be_cores": 5,
+        "be_ways": 15,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          4,
+          4,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          4,
+          4,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          10,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.625,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 3,
+        "ways": 11,
+        "be_cores": 7,
+        "be_ways": 9,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          10,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 6,
+      "sample_id": "synthetic_6",
+      "measured": {
+        "cores": 3,
+        "ways": 11,
+        "be_cores": 7,
+        "be_ways": 9,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          10,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          2,
+          10,
+          0
+        ],
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          5,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.63,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 3,
+        "ways": 6,
+        "be_cores": 7,
+        "be_ways": 14,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          5,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 7,
+      "sample_id": "synthetic_7",
+      "measured": {
+        "cores": 3,
+        "ways": 6,
+        "be_cores": 7,
+        "be_ways": 14,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          5,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          3,
+          5,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.635,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 4,
+        "ways": 6,
+        "be_cores": 6,
+        "be_ways": 14,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          3,
+          5,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 8,
+      "sample_id": "synthetic_8",
+      "measured": {
+        "cores": 4,
+        "ways": 6,
+        "be_cores": 6,
+        "be_ways": 14,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          3,
+          5,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          3,
+          5,
+          0
+        ],
+        [
+          1,
+          11,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.64,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 5,
+        "ways": 1,
+        "be_cores": 5,
+        "be_ways": 19,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          4,
+          0,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 9,
+      "sample_id": "synthetic_9",
+      "measured": {
+        "cores": 5,
+        "ways": 1,
+        "be_cores": 5,
+        "be_ways": 19,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          4,
+          0,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          3,
+          9,
+          0
+        ],
+        [
+          5,
+          11,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.645,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 6,
+        "ways": 12,
+        "be_cores": 4,
+        "be_ways": 8,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          5,
+          11,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 10,
+      "sample_id": "synthetic_10",
+      "measured": {
+        "cores": 6,
+        "ways": 12,
+        "be_cores": 4,
+        "be_ways": 8,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          5,
+          11,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          5,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          10,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.65,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 3,
+        "ways": 11,
+        "be_cores": 7,
+        "be_ways": 9,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          10,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 11,
+      "sample_id": "synthetic_11",
+      "measured": {
+        "cores": 3,
+        "ways": 11,
+        "be_cores": 7,
+        "be_ways": 9,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          10,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          2,
+          10,
+          0
+        ],
+        [
+          1,
+          11,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.655,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 4,
+        "ways": 3,
+        "be_cores": 6,
+        "be_ways": 17,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          3,
+          2,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 12,
+      "sample_id": "synthetic_12",
+      "measured": {
+        "cores": 4,
+        "ways": 3,
+        "be_cores": 6,
+        "be_ways": 17,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          3,
+          2,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          6,
+          0
+        ],
+        [
+          3,
+          8,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.6599999999999999,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 4,
+        "ways": 9,
+        "be_cores": 6,
+        "be_ways": 11,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          3,
+          8,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 13,
+      "sample_id": "synthetic_13",
+      "measured": {
+        "cores": 4,
+        "ways": 9,
+        "be_cores": 6,
+        "be_ways": 11,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          3,
+          8,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          3,
+          8,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          6,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.665,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 3,
+        "ways": 7,
+        "be_cores": 7,
+        "be_ways": 13,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          6,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 14,
+      "sample_id": "synthetic_14",
+      "measured": {
+        "cores": 3,
+        "ways": 7,
+        "be_cores": 7,
+        "be_ways": 13,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          2,
+          6,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          2,
+          6,
+          0
+        ],
+        [
+          4,
+          8,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.6699999999999999,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 2,
+        "ways": 4,
+        "be_cores": 8,
+        "be_ways": 16,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          1,
+          3,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 15,
+      "sample_id": "synthetic_15",
+      "measured": {
+        "cores": 2,
+        "ways": 4,
+        "be_cores": 8,
+        "be_ways": 16,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          1,
+          3,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          11,
+          0
+        ],
+        [
+          5,
+          1,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.6749999999999999,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 6,
+        "ways": 2,
+        "be_cores": 4,
+        "be_ways": 18,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          5,
+          1,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 16,
+      "sample_id": "synthetic_16",
+      "measured": {
+        "cores": 6,
+        "ways": 2,
+        "be_cores": 4,
+        "be_ways": 18,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          5,
+          1,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          1,
+          8,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.6799999999999999,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 2,
+        "ways": 5,
+        "be_cores": 8,
+        "be_ways": 15,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          1,
+          4,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    },
+    {
+      "round": 17,
+      "sample_id": "synthetic_17",
+      "measured": {
+        "cores": 2,
+        "ways": 5,
+        "be_cores": 8,
+        "be_ways": 15,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          1,
+          4,
+          0
+        ]
+      },
+      "updated_version": 0,
+      "selected_version": 2,
+      "replaced_version": 2,
+      "proposals": [
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          11,
+          0
+        ]
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "speedups": [
+        0.6849999999999999,
+        0.5
+      ],
+      "rewards": [
+        0.5,
+        0.8
+      ],
+      "next_action": {
+        "cores": 4,
+        "ways": 12,
+        "be_cores": 6,
+        "be_ways": 8,
+        "mba_lc": 100,
+        "mba_be": 100,
+        "arm_indices": [
+          3,
+          11,
+          0
+        ]
+      },
+      "context_definition": "synthetic 18-feature vectors;not selected PMCs",
+      "reward_definition": "synthetic explicit rewards;not measured"
+    }
+  ]
+}

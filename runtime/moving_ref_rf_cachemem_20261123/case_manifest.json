@@ -1,0 +1,1868 @@
+{
+  "status": "PROPOSED_NOT_LAUNCHED",
+  "reason": "Original 27-run transfer matrices omitted request+cache and request+memory; current 90-run batch inherited them.",
+  "parent_batch": "evaluation_20261123_3471634e",
+  "same_frozen_strategy": true,
+  "known_post_downshift_extra_CPU_issue_preserved": true,
+  "applications": [
+    "moses",
+    "img-dnn"
+  ],
+  "inputs": [
+    "traffic_cache",
+    "traffic_memory"
+  ],
+  "modes": [
+    "B",
+    "I",
+    "C"
+  ],
+  "planned_formal_runs": 36,
+  "existing_formal_runs": 90,
+  "total_formal_runs_if_completed": 126,
+  "matched_common_four_input_runs": 108,
+  "existing_CPU_only_supplemental_runs": 18,
+  "nominal_formal_seconds": 7740,
+  "app_specs": {
+    "moses": {
+      "low_qps": 200,
+      "high_qps": 400,
+      "threads": 5,
+      "tau": 0.16017693692583387,
+      "tau_source": {
+        "origin": "Moving-reference absolute-IIE replay of two prior physical calibration runs",
+        "selected_qps": 200,
+        "sample_count": 183
+      },
+      "fixed_T": 0.2,
+      "original_assets": [
+        "run.sh",
+        "bin/moses_integrated",
+        "moses.ini.template"
+      ]
+    },
+    "img-dnn": {
+      "low_qps": 1200,
+      "high_qps": 1800,
+      "threads": 10,
+      "tau": 0.06950621978275726,
+      "tau_source": {
+        "origin": "Moving-reference absolute-IIE replay of two prior physical calibration runs",
+        "selected_qps": 1200,
+        "sample_count": 181
+      },
+      "fixed_T": 0.15,
+      "original_assets": [
+        "run.sh",
+        "img-dnn_integrated",
+        "../tailbench.inputs/img-dnn/models/model.xml",
+        "../tailbench.inputs/img-dnn/mnist/t10k-images-idx3-ubyte",
+        "../tailbench.inputs/img-dnn/mnist/t10k-labels-idx1-ubyte"
+      ]
+    }
+  },
+  "source_identity": {
+    "design.py": "6512017cd6c092e05390d1fcd9815363b2997b5d8f0526237f5157e7e321a6e0",
+    "common.py": "77ed82a25907ac1c9117d8358d42cc4769af873acf758c87193a312a1e0f228f",
+    "rf_inference.py": "e6dcbe4b67f37df21a1d6571bce3dcd1e07f36ad152e80cf8c05baa8a4de2303",
+    "run_batch.py": "a8a2e16135772e0aa44b514ed0b49607a6f645332d0941ba2ba5812f38c732e2",
+    "base.py": "d9db077d52ccdcfeb6c1da35117e0cd0bfebcb092cd3f1f2efa7ef0cc676ba1e",
+    "runtime.py": "5b2f6c5ff2276113a60ad0c0c391615e2c864a50680e0a2be2c67cc653cf5e8e",
+    "atomic_io.py": "a8e4f780c5081e54772462c0b36c9d5facc94ad17376cc740bc3ad2efcd2f220",
+    "support.py": "924ff6ca0bacecdfbd0bb8a255180c4b5b51e156037c7f643058cee573915292",
+    "controller.py": "f483c883845782d02d485ce5c39462e7182a1181c2f693fcd86a08c1c54eb492",
+    "detectors.py": "1da5cf06f3b1a5b7e310f54025509923fa4d1cb4335543f5e76f5301eeb88eb9",
+    "reference.py": "b686038e57685f8e0b00f337df91ed717bd4b1c65790a0410d706bcc50fa4d21",
+    "actor.py": "09937fd8c6cc271d8036fcb30364fb1e870bc4a444717ee71cacc60b5072a8d1",
+    "driver.py": "ad9a07c6b57430088a83bdc3a06bd176a953b75842387decd05a4c66b69c2903",
+    "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb",
+    "monitoring.py": "88423098f82c1acc0a9bc7af83328e4bfe162fc4d775aec613becca4998f0b13",
+    "case_engine.py": "4b19aee17a05d0161f248f829ccddfd2420f2162e2b957597422925771d4b467",
+    "audit.py": "1cb95584b0ad5f5b5a7d7918b7cd9d961484375df9f3ee87ff49afb62d9075be",
+    "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+    "app_specs.json": "fe10f2f5641416f570a121f80a8e85bdc485f38f682cede5e12ad30b09efd02b",
+    "integration_origin.json": "0fd7c927e5b9e9c9808e13e8c7211fbd3cf25998f05b3bb5a65f75d1434394a4",
+    "models/xapian/RF_candidate.joblib": "bde923ad92d80cceedadbf3458eacc78d77b5f930fdec04bb73485735d089db5",
+    "models/xapian/rf_arrays.npz": "0817461ebe6b4439b30ffcbd4f792cbf93856ff7bfc054fbc3addeb361fb8f7e",
+    "models/xapian/model_identity.json": "5366e5ce4e56caba6f263d391d24f34fb4609d0ce12f0b9504adb2d7a7bb4d8e",
+    "models/moses/RF_candidate.joblib": "008931f67bc76f5f50edab12fb0dcb5c45bd849c6a81243b33249136ef70655f",
+    "models/moses/rf_arrays.npz": "5a7562612ae5a452c0a7a9f01ab5ed694e99683982aa78e73fc9ea88bbf6497e",
+    "models/moses/model_identity.json": "07f37e9c0f36031f4ede4c51ebd6305c4765912536833cc449403edd45c5bed0",
+    "models/img-dnn/RF_candidate.joblib": "7022225280b5a08873ea84d9bd06543a114a13995bc805bb7786b7e231cf199d",
+    "models/img-dnn/rf_arrays.npz": "d54c9a454c7e11274efa87adeb0dc27fac22b1cb51bdaa0be1ad31ceb8f71be3",
+    "models/img-dnn/model_identity.json": "6a12d4e31d51b525d80389417aca0a179de59ff611a14393104ee4de636fac8e",
+    "run_technical.py": "6ddef83199894d04b255d9569ae55c223161bffee52cefe207e90b1bfeb5ee9f",
+    "start_technical.sh": "5e2156f1b865f2bdcebea87f64be7a24da5ff602cb0e6fe1c416bc15c8591eee",
+    "preflight.py": "3b2a312086d9c6f6f6693205175b4de1e3ffde0cb0f1a6b277ca6c962b85b321",
+    "signals_live.py": "ee114c3340f477228da6dd6c32238bb8d0a5929990ab014c1ad1e14e3fbe3f10",
+    "moving_signals.py": "c440c777f628e74f9f2df34a36311086267b416f8d7613c6f646352c16e2097e",
+    "sampling.py": "c0c1fdf764a7c0f7799e2b454909dcde15fd95215fecfccfe3323b711729ecdd"
+  },
+  "cases": [
+    {
+      "id": "supplement_cachemem_moses_traffic_cache_B_s3601",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "B",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3601,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 1,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_cache_I_s3601",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "I",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3601,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 2,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_cache_C_s3601",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "C",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3601,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 3,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_memory_I_s3601",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "I",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3601,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 4,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_memory_C_s3601",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "C",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3601,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 5,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_memory_B_s3601",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "B",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3601,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 6,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_cache_I_s3603",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "I",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3603,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 7,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_cache_C_s3603",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "C",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3603,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 8,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_cache_B_s3603",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "B",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3603,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 9,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_memory_C_s3603",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "C",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3603,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 10,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_memory_B_s3603",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "B",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3603,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 11,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_memory_I_s3603",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "I",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3603,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 12,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_cache_C_s3605",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "C",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3605,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 13,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_cache_B_s3605",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "B",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3605,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 14,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_cache_I_s3605",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "I",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3605,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 15,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_memory_B_s3605",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "B",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3605,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 16,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_memory_I_s3605",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "I",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3605,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 17,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_moses_traffic_memory_C_s3605",
+      "application": "moses",
+      "stage": "closedloop",
+      "mode": "C",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 3605,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 400,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 60000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 400
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 18,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_cache_B_s4501",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "B",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4501,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 1,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_cache_I_s4501",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "I",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4501,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 2,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_cache_C_s4501",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "C",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4501,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 3,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_memory_I_s4501",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "I",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4501,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 4,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_memory_C_s4501",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "C",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4501,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 5,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_memory_B_s4501",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "B",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4501,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 6,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_cache_I_s4503",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "I",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4503,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 7,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_cache_C_s4503",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "C",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4503,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 8,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_cache_B_s4503",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "B",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4503,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 9,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_memory_C_s4503",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "C",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4503,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 10,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_memory_B_s4503",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "B",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4503,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 11,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_memory_I_s4503",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "I",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4503,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 12,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_cache_C_s4505",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "C",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4505,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 13,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_cache_B_s4505",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "B",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4505,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 14,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_cache_I_s4505",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "I",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4505,
+      "external": "cache",
+      "traffic": true,
+      "layout": "shared8",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 15,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_memory_B_s4505",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "B",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4505,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 16,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_memory_I_s4505",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "I",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4505,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 17,
+      "planned": 18
+    },
+    {
+      "id": "supplement_cachemem_img-dnn_traffic_memory_C_s4505",
+      "application": "img-dnn",
+      "stage": "closedloop",
+      "mode": "C",
+      "observer": false,
+      "with_be": false,
+      "technical_probe": false,
+      "seed": 4505,
+      "external": "memory",
+      "traffic": true,
+      "layout": "private",
+      "cores": 3,
+      "ways": 8,
+      "switch_seconds": 60,
+      "high_qps": 1800,
+      "high_seconds": 140,
+      "nominal_roi_seconds": 200,
+      "expected_requests": 300000,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 60,
+          "role": "traffic_up",
+          "qps": 1800
+        },
+        {
+          "kind": "pressure",
+          "seconds": 90,
+          "role": "external_on",
+          "qps": null
+        },
+        {
+          "kind": "pressure_stop",
+          "seconds": 130,
+          "role": "external_off",
+          "qps": null
+        },
+        {
+          "kind": "qps",
+          "seconds": 160,
+          "role": "traffic_down",
+          "qps": 1200
+        }
+      ],
+      "diagnostic_rf_times": [],
+      "ordinal": 18,
+      "planned": 18
+    }
+  ],
+  "execution_note": "Reviewable matrix only. Existing frozen run_batch cases() has no supplement phase; a separately versioned execution adapter and bounded placement/collector qualification are needed before launch. Do not edit old source snapshots or mix corrected-strategy results into this parent."
+}

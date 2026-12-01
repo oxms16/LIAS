@@ -1,0 +1,196 @@
+{
+  "actual_entry_TP": 18,
+  "actual_entry_FP": 0,
+  "actual_entry_FN": 0,
+  "source_full_three_frame_confirmations": 18,
+  "legacy_composite_strict_TP": 0,
+  "legacy_composite_strict_FP": 18,
+  "legacy_composite_strict_FN": 18,
+  "legacy_composite_strict_applicable": false,
+  "reason": "Legacy generic strict helper requires new_alarm at permission local>=3; composite new_request_edge occurs only on its first permitted frame. This structurally rejects every new permission edge, even a long episode. Underlying detector confirmation is audited separately; frozen analysis is retained unchanged.",
+  "permission_episode_lengths": [
+    3,
+    4,
+    2,
+    3,
+    4,
+    3,
+    2,
+    5,
+    4,
+    3,
+    5,
+    3,
+    2,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "edges": [
+    {
+      "id": "evaluation_external_cpu_s2801",
+      "source": "original10",
+      "reason": "original_without_confirmed_internal",
+      "delay_seconds": 4.171692073345184,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_external_cache_s2801",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 4.135609947144985,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_external_memory_s2801",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 4.2523219138383865,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2801",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 4.279870253056288,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_mixed_cache_s2801",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 4.321299716830254,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_mixed_memory_s2801",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 4.226060219109058,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_external_cpu_s2802",
+      "source": "original10",
+      "reason": "original_without_confirmed_internal",
+      "delay_seconds": 3.8401508145034313,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_external_cache_s2802",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 3.8358641415834427,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_external_memory_s2802",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 3.8485460840165615,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2802",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 3.826897032558918,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_mixed_cache_s2802",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 3.7815920896828175,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_mixed_memory_s2802",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 3.804222822189331,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_external_cpu_s2803",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 4.374416813254356,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_external_cache_s2803",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 4.502756372094154,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_external_memory_s2803",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 3.5471912547945976,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_mixed_cpu_s2803",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 3.5079777352511883,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_mixed_cache_s2803",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 3.58341721072793,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    },
+    {
+      "id": "evaluation_mixed_memory_s2803",
+      "source": "stall2_per_instruction",
+      "reason": "aux_confirmed",
+      "delay_seconds": 3.5105887688696384,
+      "full_postevent_source_frames": 3,
+      "source_new_alarm": true,
+      "source_streak": 3
+    }
+  ],
+  "frozen_analysis_modified": false
+}

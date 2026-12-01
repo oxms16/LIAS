@@ -1,0 +1,2160 @@
+{
+  "checks": {
+    "runs": 54,
+    "all_manifest_hashes_match": true,
+    "all_audits_passed": true,
+    "all_restoration_passed": true,
+    "all_native_tasks_exit_zero": true,
+    "all_native_throughputs_recomputed": true,
+    "same_inputs_resources_tau_policy_and_BE_command_within_all_27_pairs": true
+  },
+  "definitions": {
+    "P99": "Per-run all-measurement-request P99 from completed and audited summaries; group entries are medians of three runs. No raw request payload exported.",
+    "throughput": "Verified completed work divided by monotonic native BE task execution time.",
+    "comparisons": "Same application, BE, and seed; changes computed per pair before taking medians."
+  },
+  "setups": {
+    "img-dnn": [
+      {
+        "qps_trace": [
+          [
+            0,
+            1200
+          ],
+          [
+            90,
+            1800
+          ]
+        ],
+        "end_seconds": 240,
+        "warmup_seconds": 15,
+        "events": [
+          {
+            "kind": "BE_start",
+            "seconds": 60
+          },
+          {
+            "kind": "qps",
+            "seconds": 90,
+            "qps": 1800
+          }
+        ],
+        "initial_cores": 3,
+        "initial_ways": 8,
+        "tau0": 0.06950621978275726
+      }
+    ],
+    "moses": [
+      {
+        "qps_trace": [
+          [
+            0,
+            200
+          ],
+          [
+            90,
+            400
+          ]
+        ],
+        "end_seconds": 240,
+        "warmup_seconds": 15,
+        "events": [
+          {
+            "kind": "BE_start",
+            "seconds": 60
+          },
+          {
+            "kind": "qps",
+            "seconds": 90,
+            "qps": 400
+          }
+        ],
+        "initial_cores": 3,
+        "initial_ways": 8,
+        "tau0": 0.16017693692583387
+      }
+    ],
+    "xapian": [
+      {
+        "qps_trace": [
+          [
+            0,
+            600
+          ],
+          [
+            90,
+            1800
+          ]
+        ],
+        "end_seconds": 240,
+        "warmup_seconds": 15,
+        "events": [
+          {
+            "kind": "BE_start",
+            "seconds": 60
+          },
+          {
+            "kind": "qps",
+            "seconds": 90,
+            "qps": 1800
+          }
+        ],
+        "initial_cores": 3,
+        "initial_ways": 8,
+        "tau0": 0.7374218031165205
+      }
+    ]
+  },
+  "runs": [
+    {
+      "application": "img-dnn",
+      "BE": "FA",
+      "variant": "EIE+A",
+      "seed": 6701,
+      "requests": 378000,
+      "P99_ms": 14.47814806000005,
+      "BE_throughput": 5.903440992927784,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 84.69636617,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 84.69636617228389,
+      "periodic_violation_fraction": 0.3958333333333333,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 722.1250426657498,
+      "LC_way_seconds": 2276.947111092508,
+      "RF_calls": 7,
+      "actions": 1
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FA",
+      "variant": "EIE+A",
+      "seed": 6703,
+      "requests": 378000,
+      "P99_ms": 16.016381390000017,
+      "BE_throughput": 5.8863707677537285,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 84.941982034,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 84.94198203086853,
+      "periodic_violation_fraction": 0.35,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 722.1422794237733,
+      "LC_way_seconds": 2491.473405867815,
+      "RF_calls": 6,
+      "actions": 2
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FA",
+      "variant": "EIE+A",
+      "seed": 6705,
+      "requests": 378000,
+      "P99_ms": 15.051564310000014,
+      "BE_throughput": 5.903888321577143,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 84.689948855,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 84.6899488568306,
+      "periodic_violation_fraction": 0.4583333333333333,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 721.3300027772784,
+      "LC_way_seconds": 2272.933451771736,
+      "RF_calls": 4,
+      "actions": 1
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FA",
+      "variant": "joint",
+      "seed": 6701,
+      "requests": 378000,
+      "P99_ms": 9.667868130000015,
+      "BE_throughput": 4.666634487602337,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 107.143595953,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 107.14359594881535,
+      "periodic_violation_fraction": 0.2708333333333333,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 1043.2639152556658,
+      "LC_way_seconds": 1926.073782145977,
+      "RF_calls": 2,
+      "actions": 2
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FA",
+      "variant": "joint",
+      "seed": 6703,
+      "requests": 378000,
+      "P99_ms": 6.80438345,
+      "BE_throughput": 4.717319574877783,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 105.992395059,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 105.99239505454898,
+      "periodic_violation_fraction": 0.07083333333333333,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 1043.802493672818,
+      "LC_way_seconds": 2276.587159052491,
+      "RF_calls": 4,
+      "actions": 2
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FA",
+      "variant": "joint",
+      "seed": 6705,
+      "requests": 378000,
+      "P99_ms": 9.664758550000005,
+      "BE_throughput": 4.663370296667619,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 107.218592604,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 107.21859261021018,
+      "periodic_violation_fraction": 0.25,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 1041.8989206552505,
+      "LC_way_seconds": 1923.6258890628815,
+      "RF_calls": 7,
+      "actions": 2
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FM",
+      "variant": "EIE+A",
+      "seed": 6701,
+      "requests": 378000,
+      "P99_ms": 20.866728880000025,
+      "BE_throughput": 3286.446473629319,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 76.070005097,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 76.07000510022044,
+      "periodic_violation_fraction": 0.65,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 722.1584970988333,
+      "LC_way_seconds": 1925.7559922635555,
+      "RF_calls": 5,
+      "actions": 0
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FM",
+      "variant": "EIE+A",
+      "seed": 6703,
+      "requests": 378000,
+      "P99_ms": 12.842736140000016,
+      "BE_throughput": 3281.67280484588,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 76.180659946,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 76.18065994605422,
+      "periodic_violation_fraction": 0.4125,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 722.1565199866891,
+      "LC_way_seconds": 2210.809064976871,
+      "RF_calls": 9,
+      "actions": 1
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FM",
+      "variant": "EIE+A",
+      "seed": 6705,
+      "requests": 378000,
+      "P99_ms": 15.46152101000002,
+      "BE_throughput": 3297.5293201158293,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 75.81433726,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 75.81433725729585,
+      "periodic_violation_fraction": 0.44583333333333336,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 721.2602960318327,
+      "LC_way_seconds": 2194.678327932954,
+      "RF_calls": 5,
+      "actions": 1
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FM",
+      "variant": "joint",
+      "seed": 6701,
+      "requests": 378000,
+      "P99_ms": 8.768040460000005,
+      "BE_throughput": 3053.6551403241806,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 81.869100639,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 81.86910063773394,
+      "periodic_violation_fraction": 0.10416666666666667,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 869.1072725392878,
+      "LC_way_seconds": 1925.9770240187645,
+      "RF_calls": 5,
+      "actions": 1
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FM",
+      "variant": "joint",
+      "seed": 6703,
+      "requests": 378000,
+      "P99_ms": 8.067983610000027,
+      "BE_throughput": 3060.5993487499,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 81.683347447,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 81.68334744498134,
+      "periodic_violation_fraction": 0.10833333333333334,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 869.4541096910834,
+      "LC_way_seconds": 1926.6736238598824,
+      "RF_calls": 4,
+      "actions": 1
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FM",
+      "variant": "joint",
+      "seed": 6705,
+      "requests": 378000,
+      "P99_ms": 8.9488947,
+      "BE_throughput": 3051.358456389277,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 81.930721537,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 81.93072153627872,
+      "periodic_violation_fraction": 0.1125,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 867.9970294199884,
+      "LC_way_seconds": 1923.809255093336,
+      "RF_calls": 4,
+      "actions": 1
+    },
+    {
+      "application": "img-dnn",
+      "BE": "SC",
+      "variant": "EIE+A",
+      "seed": 6701,
+      "requests": 378000,
+      "P99_ms": 13.290997000000004,
+      "BE_throughput": 5846.424962461804,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 171.044699354,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 171.0446993522346,
+      "periodic_violation_fraction": 0.6041666666666666,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 722.2151374071836,
+      "LC_way_seconds": 2616.9981710910797,
+      "RF_calls": 8,
+      "actions": 2
+    },
+    {
+      "application": "img-dnn",
+      "BE": "SC",
+      "variant": "EIE+A",
+      "seed": 6703,
+      "requests": 378000,
+      "P99_ms": 23.761818990000013,
+      "BE_throughput": 5682.978700832141,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 175.964059104,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 175.9640591032803,
+      "periodic_violation_fraction": 0.6958333333333333,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 722.4135519079864,
+      "LC_way_seconds": 2278.787533260882,
+      "RF_calls": 4,
+      "actions": 1
+    },
+    {
+      "application": "img-dnn",
+      "BE": "SC",
+      "variant": "EIE+A",
+      "seed": 6705,
+      "requests": 378000,
+      "P99_ms": 15.661060250000007,
+      "BE_throughput": 5773.712151257972,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 173.198797204,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 173.1987972073257,
+      "periodic_violation_fraction": 0.6458333333333334,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 721.3934538178146,
+      "LC_way_seconds": 2537.0588427037,
+      "RF_calls": 8,
+      "actions": 2
+    },
+    {
+      "application": "img-dnn",
+      "BE": "SC",
+      "variant": "joint",
+      "seed": 6701,
+      "requests": 378001,
+      "P99_ms": 12.340401,
+      "BE_throughput": 4614.891794859854,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 216.689804323,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 180.43403188884258,
+      "periodic_violation_fraction": 0.5458333333333333,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 1046.309403013438,
+      "LC_way_seconds": 1926.1403635442257,
+      "RF_calls": 5,
+      "actions": 2
+    },
+    {
+      "application": "img-dnn",
+      "BE": "SC",
+      "variant": "joint",
+      "seed": 6703,
+      "requests": 378000,
+      "P99_ms": 11.709914400000008,
+      "BE_throughput": 4633.351504601077,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 215.826491689,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 180.45130060613155,
+      "periodic_violation_fraction": 0.5625,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 1046.4068328104913,
+      "LC_way_seconds": 1926.2014992833138,
+      "RF_calls": 2,
+      "actions": 2
+    },
+    {
+      "application": "img-dnn",
+      "BE": "SC",
+      "variant": "joint",
+      "seed": 6705,
+      "requests": 378000,
+      "P99_ms": 8.848824519999999,
+      "BE_throughput": 4262.657705542656,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 234.595425924,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 180.12320490926504,
+      "periodic_violation_fraction": 0.09166666666666666,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 1180.394036438316,
+      "LC_way_seconds": 1923.6033628284931,
+      "RF_calls": 5,
+      "actions": 3
+    },
+    {
+      "application": "moses",
+      "BE": "FA",
+      "variant": "EIE+A",
+      "seed": 6701,
+      "requests": 78000,
+      "P99_ms": 13.944632419999976,
+      "BE_throughput": 5.93008259551612,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 84.315857654,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 84.31585765257478,
+      "periodic_violation_fraction": 0.36554621848739494,
+      "period_reports_used": 238,
+      "empty_reports": 0,
+      "LC_core_seconds": 719.1707606948912,
+      "LC_way_seconds": 2443.1030799224973,
+      "RF_calls": 6,
+      "actions": 2
+    },
+    {
+      "application": "moses",
+      "BE": "FA",
+      "variant": "EIE+A",
+      "seed": 6703,
+      "requests": 78000,
+      "P99_ms": 15.579002749999995,
+      "BE_throughput": 5.926750639370972,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 84.363259132,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 84.36325912922621,
+      "periodic_violation_fraction": 0.5041666666666667,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 723.0299232713878,
+      "LC_way_seconds": 2268.4224338680506,
+      "RF_calls": 6,
+      "actions": 1
+    },
+    {
+      "application": "moses",
+      "BE": "FA",
+      "variant": "EIE+A",
+      "seed": 6705,
+      "requests": 78000,
+      "P99_ms": 14.00779379,
+      "BE_throughput": 5.91746220564729,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 84.495681193,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 84.49568119645119,
+      "periodic_violation_fraction": 0.3723849372384937,
+      "period_reports_used": 239,
+      "empty_reports": 0,
+      "LC_core_seconds": 720.3077583387494,
+      "LC_way_seconds": 2484.59724547714,
+      "RF_calls": 4,
+      "actions": 2
+    },
+    {
+      "application": "moses",
+      "BE": "FA",
+      "variant": "joint",
+      "seed": 6701,
+      "requests": 78000,
+      "P99_ms": 16.591232109999993,
+      "BE_throughput": 5.477824889632772,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 91.277105434,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 91.27710543200374,
+      "periodic_violation_fraction": 0.48739495798319327,
+      "period_reports_used": 238,
+      "empty_reports": 0,
+      "LC_core_seconds": 867.0423836931586,
+      "LC_way_seconds": 2204.215069897473,
+      "RF_calls": 2,
+      "actions": 2
+    },
+    {
+      "application": "moses",
+      "BE": "FA",
+      "variant": "joint",
+      "seed": 6703,
+      "requests": 78000,
+      "P99_ms": 14.44049688999997,
+      "BE_throughput": 5.517937415924126,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 90.613568497,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 90.61356849968433,
+      "periodic_violation_fraction": 0.32916666666666666,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 871.1355912387371,
+      "LC_way_seconds": 2441.428869523108,
+      "RF_calls": 4,
+      "actions": 3
+    },
+    {
+      "application": "moses",
+      "BE": "FA",
+      "variant": "joint",
+      "seed": 6705,
+      "requests": 78000,
+      "P99_ms": 15.6131121799999,
+      "BE_throughput": 5.483318102083762,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 91.185663624,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 91.18566362559795,
+      "periodic_violation_fraction": 0.46443514644351463,
+      "period_reports_used": 239,
+      "empty_reports": 0,
+      "LC_core_seconds": 866.8089163154364,
+      "LC_way_seconds": 2203.976699464023,
+      "RF_calls": 4,
+      "actions": 2
+    },
+    {
+      "application": "moses",
+      "BE": "FM",
+      "variant": "EIE+A",
+      "seed": 6701,
+      "requests": 78000,
+      "P99_ms": 10.776914179999991,
+      "BE_throughput": 3127.1608176213294,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 79.944721292,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 79.94472129642963,
+      "periodic_violation_fraction": 0.3697478991596639,
+      "period_reports_used": 238,
+      "empty_reports": 0,
+      "LC_core_seconds": 855.4418418072164,
+      "LC_way_seconds": 2260.0309300869703,
+      "RF_calls": 6,
+      "actions": 2
+    },
+    {
+      "application": "moses",
+      "BE": "FM",
+      "variant": "EIE+A",
+      "seed": 6703,
+      "requests": 78000,
+      "P99_ms": 13.60034202999999,
+      "BE_throughput": 3331.898544296265,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 75.032296655,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 75.03229665756226,
+      "periodic_violation_fraction": 0.5916666666666667,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 723.2942082434893,
+      "LC_way_seconds": 1928.7845553159714,
+      "RF_calls": 5,
+      "actions": 0
+    },
+    {
+      "application": "moses",
+      "BE": "FM",
+      "variant": "EIE+A",
+      "seed": 6705,
+      "requests": 77999,
+      "P99_ms": 13.154235000000014,
+      "BE_throughput": 3339.0861130148483,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 74.87078546,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 74.87078545987606,
+      "periodic_violation_fraction": 0.5941422594142259,
+      "period_reports_used": 239,
+      "empty_reports": 0,
+      "LC_core_seconds": 720.1799462512136,
+      "LC_way_seconds": 1920.4798566699028,
+      "RF_calls": 5,
+      "actions": 0
+    },
+    {
+      "application": "moses",
+      "BE": "FM",
+      "variant": "joint",
+      "seed": 6701,
+      "requests": 78000,
+      "P99_ms": 12.77112767999999,
+      "BE_throughput": 3096.2199750628806,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 80.74361706,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 80.7436170578003,
+      "periodic_violation_fraction": 0.5546218487394958,
+      "period_reports_used": 238,
+      "empty_reports": 0,
+      "LC_core_seconds": 866.7388124614954,
+      "LC_way_seconds": 1917.802330762148,
+      "RF_calls": 4,
+      "actions": 1
+    },
+    {
+      "application": "moses",
+      "BE": "FM",
+      "variant": "joint",
+      "seed": 6703,
+      "requests": 78000,
+      "P99_ms": 10.789955959999974,
+      "BE_throughput": 3127.468021529768,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 79.936868508,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 79.93686850741506,
+      "periodic_violation_fraction": 0.32083333333333336,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 871.1220142915845,
+      "LC_way_seconds": 2202.0327298492193,
+      "RF_calls": 5,
+      "actions": 2
+    },
+    {
+      "application": "moses",
+      "BE": "FM",
+      "variant": "joint",
+      "seed": 6705,
+      "requests": 78000,
+      "P99_ms": 12.696561259999982,
+      "BE_throughput": 3099.4392917159753,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 80.659750513,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 80.65975051000714,
+      "periodic_violation_fraction": 0.5732217573221757,
+      "period_reports_used": 239,
+      "empty_reports": 0,
+      "LC_core_seconds": 867.1597970351577,
+      "LC_way_seconds": 1920.619470089674,
+      "RF_calls": 3,
+      "actions": 1
+    },
+    {
+      "application": "moses",
+      "BE": "SC",
+      "variant": "EIE+A",
+      "seed": 6701,
+      "requests": 78000,
+      "P99_ms": 18.91447890999999,
+      "BE_throughput": 5545.8117792828025,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 180.316253021,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 179.33106362819672,
+      "periodic_violation_fraction": 0.6932773109243697,
+      "period_reports_used": 238,
+      "empty_reports": 0,
+      "LC_core_seconds": 719.077690243721,
+      "LC_way_seconds": 2327.1427860111,
+      "RF_calls": 6,
+      "actions": 2
+    },
+    {
+      "application": "moses",
+      "BE": "SC",
+      "variant": "EIE+A",
+      "seed": 6703,
+      "requests": 78000,
+      "P99_ms": 16.011056329999924,
+      "BE_throughput": 5655.954796390658,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 176.804807676,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 176.80480767413974,
+      "periodic_violation_fraction": 0.6583333333333333,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 722.938428428024,
+      "LC_way_seconds": 2494.0593182444572,
+      "RF_calls": 7,
+      "actions": 2
+    },
+    {
+      "application": "moses",
+      "BE": "SC",
+      "variant": "EIE+A",
+      "seed": 6705,
+      "requests": 78000,
+      "P99_ms": 17.28590542999994,
+      "BE_throughput": 5600.901623415692,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 178.542682453,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 178.5426824502647,
+      "periodic_violation_fraction": 0.6694560669456067,
+      "period_reports_used": 239,
+      "empty_reports": 0,
+      "LC_core_seconds": 720.3025013431907,
+      "LC_way_seconds": 2441.501946605742,
+      "RF_calls": 6,
+      "actions": 2
+    },
+    {
+      "application": "moses",
+      "BE": "SC",
+      "variant": "joint",
+      "seed": 6701,
+      "requests": 78000,
+      "P99_ms": 16.689251799999962,
+      "BE_throughput": 4695.280592137594,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 212.979816728,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 179.34238606318831,
+      "periodic_violation_fraction": 0.6512605042016807,
+      "period_reports_used": 238,
+      "empty_reports": 0,
+      "LC_core_seconds": 1043.7297809571028,
+      "LC_way_seconds": 2264.6714180260897,
+      "RF_calls": 3,
+      "actions": 4
+    },
+    {
+      "application": "moses",
+      "BE": "SC",
+      "variant": "joint",
+      "seed": 6703,
+      "requests": 78000,
+      "P99_ms": 16.39603174999999,
+      "BE_throughput": 4692.888522933974,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 213.088377257,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 180.69339398294687,
+      "periodic_violation_fraction": 0.6666666666666666,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 1042.1700720079243,
+      "LC_way_seconds": 2275.776801235974,
+      "RF_calls": 3,
+      "actions": 4
+    },
+    {
+      "application": "moses",
+      "BE": "SC",
+      "variant": "joint",
+      "seed": 6705,
+      "requests": 78000,
+      "P99_ms": 17.878542249999988,
+      "BE_throughput": 5083.986714887022,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 196.696029333,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 179.69439197704196,
+      "periodic_violation_fraction": 0.6861924686192469,
+      "period_reports_used": 239,
+      "empty_reports": 0,
+      "LC_core_seconds": 866.322191555053,
+      "LC_way_seconds": 2271.9399163648486,
+      "RF_calls": 4,
+      "actions": 3
+    },
+    {
+      "application": "xapian",
+      "BE": "FA",
+      "variant": "EIE+A",
+      "seed": 6701,
+      "requests": 324000,
+      "P99_ms": 12.776798430000012,
+      "BE_throughput": 6.136111195290342,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 81.484833649,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 81.48483364656568,
+      "periodic_violation_fraction": 0.4666666666666667,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 722.5836287476122,
+      "LC_way_seconds": 2502.4965595528483,
+      "RF_calls": 10,
+      "actions": 2
+    },
+    {
+      "application": "xapian",
+      "BE": "FA",
+      "variant": "EIE+A",
+      "seed": 6703,
+      "requests": 324000,
+      "P99_ms": 13.43103735000003,
+      "BE_throughput": 6.131589017820194,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 81.544930449,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 81.54493044689298,
+      "periodic_violation_fraction": 0.5041666666666667,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 723.2214087769389,
+      "LC_way_seconds": 2502.2885811701417,
+      "RF_calls": 9,
+      "actions": 2
+    },
+    {
+      "application": "xapian",
+      "BE": "FA",
+      "variant": "EIE+A",
+      "seed": 6705,
+      "requests": 324000,
+      "P99_ms": 13.25428408,
+      "BE_throughput": 6.144197309869296,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 81.377594954,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 81.37759495154023,
+      "periodic_violation_fraction": 0.5041666666666667,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 722.6439692080021,
+      "LC_way_seconds": 2491.855009831488,
+      "RF_calls": 7,
+      "actions": 2
+    },
+    {
+      "application": "xapian",
+      "BE": "FA",
+      "variant": "joint",
+      "seed": 6701,
+      "requests": 324000,
+      "P99_ms": 8.200108890000005,
+      "BE_throughput": 5.721759373387565,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 87.385709075,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 87.38570907339454,
+      "periodic_violation_fraction": 0.1125,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 869.3151680976152,
+      "LC_way_seconds": 2200.4784617722034,
+      "RF_calls": 6,
+      "actions": 2
+    },
+    {
+      "application": "xapian",
+      "BE": "FA",
+      "variant": "joint",
+      "seed": 6703,
+      "requests": 324000,
+      "P99_ms": 8.824465170000005,
+      "BE_throughput": 5.707062020296265,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 87.610752822,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 87.61075282469392,
+      "periodic_violation_fraction": 0.20416666666666666,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 870.3542010225356,
+      "LC_way_seconds": 1929.460701406002,
+      "RF_calls": 4,
+      "actions": 1
+    },
+    {
+      "application": "xapian",
+      "BE": "FA",
+      "variant": "joint",
+      "seed": 6705,
+      "requests": 324000,
+      "P99_ms": 6.37063987000001,
+      "BE_throughput": 5.236397401019674,
+      "BE_unit": "frames/s",
+      "BE_wall_seconds": 95.48549541,
+      "BE_work_units": 500,
+      "BE_LC_overlap_seconds": 95.4854954071343,
+      "periodic_violation_fraction": 0.058333333333333334,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 1006.895042065531,
+      "LC_way_seconds": 1926.7255753576756,
+      "RF_calls": 5,
+      "actions": 2
+    },
+    {
+      "application": "xapian",
+      "BE": "FM",
+      "variant": "EIE+A",
+      "seed": 6701,
+      "requests": 324000,
+      "P99_ms": 12.276243100000006,
+      "BE_throughput": 3385.6026258035395,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 73.842097739,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 73.84209774062037,
+      "periodic_violation_fraction": 0.4791666666666667,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 722.4587808474898,
+      "LC_way_seconds": 2483.5850012674928,
+      "RF_calls": 8,
+      "actions": 2
+    },
+    {
+      "application": "xapian",
+      "BE": "FM",
+      "variant": "EIE+A",
+      "seed": 6703,
+      "requests": 324000,
+      "P99_ms": 12.316655190000013,
+      "BE_throughput": 3366.0928904219304,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 74.270083488,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 74.27008349075913,
+      "periodic_violation_fraction": 0.49166666666666664,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 723.2817456275225,
+      "LC_way_seconds": 2486.032826960087,
+      "RF_calls": 10,
+      "actions": 2
+    },
+    {
+      "application": "xapian",
+      "BE": "FM",
+      "variant": "EIE+A",
+      "seed": 6705,
+      "requests": 324000,
+      "P99_ms": 12.25881790000001,
+      "BE_throughput": 3332.8057212144736,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 75.011873152,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 75.011873152107,
+      "periodic_violation_fraction": 0.4791666666666667,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 722.6810216121376,
+      "LC_way_seconds": 2483.3210991695523,
+      "RF_calls": 9,
+      "actions": 2
+    },
+    {
+      "application": "xapian",
+      "BE": "FM",
+      "variant": "joint",
+      "seed": 6701,
+      "requests": 324000,
+      "P99_ms": 7.267459730000003,
+      "BE_throughput": 3075.201083161201,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 81.29549686,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 81.2954968586564,
+      "periodic_violation_fraction": 0.04583333333333333,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 868.9495472759008,
+      "LC_way_seconds": 1926.699642688036,
+      "RF_calls": 8,
+      "actions": 1
+    },
+    {
+      "application": "xapian",
+      "BE": "FM",
+      "variant": "joint",
+      "seed": 6703,
+      "requests": 324000,
+      "P99_ms": 7.186577030000003,
+      "BE_throughput": 3095.1283851021717,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 80.772093721,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 80.77209371700883,
+      "periodic_violation_fraction": 0.06666666666666667,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 870.3490455672145,
+      "LC_way_seconds": 1928.6611269116402,
+      "RF_calls": 6,
+      "actions": 1
+    },
+    {
+      "application": "xapian",
+      "BE": "FM",
+      "variant": "joint",
+      "seed": 6705,
+      "requests": 324000,
+      "P99_ms": 7.455802880000006,
+      "BE_throughput": 3081.1056396801146,
+      "BE_unit": "transactions/s",
+      "BE_wall_seconds": 81.139704131,
+      "BE_work_units": 250000,
+      "BE_LC_overlap_seconds": 81.13970413058996,
+      "periodic_violation_fraction": 0.07916666666666666,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 869.0733075663447,
+      "LC_way_seconds": 1927.0616800189018,
+      "RF_calls": 5,
+      "actions": 1
+    },
+    {
+      "application": "xapian",
+      "BE": "SC",
+      "variant": "EIE+A",
+      "seed": 6701,
+      "requests": 324000,
+      "P99_ms": 15.992199570000006,
+      "BE_throughput": 6048.4049663842525,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 165.332844867,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 165.33284486830235,
+      "periodic_violation_fraction": 0.606694560669456,
+      "period_reports_used": 239,
+      "empty_reports": 0,
+      "LC_core_seconds": 720.7886130809784,
+      "LC_way_seconds": 2556.0766054540873,
+      "RF_calls": 9,
+      "actions": 2
+    },
+    {
+      "application": "xapian",
+      "BE": "SC",
+      "variant": "EIE+A",
+      "seed": 6703,
+      "requests": 324000,
+      "P99_ms": 15.815114160000023,
+      "BE_throughput": 6060.255359798831,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 165.009548382,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 165.00954838469625,
+      "periodic_violation_fraction": 0.5916666666666667,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 723.3541706465185,
+      "LC_way_seconds": 2502.971857279539,
+      "RF_calls": 7,
+      "actions": 2
+    },
+    {
+      "application": "xapian",
+      "BE": "SC",
+      "variant": "EIE+A",
+      "seed": 6705,
+      "requests": 324000,
+      "P99_ms": 16.10114890000001,
+      "BE_throughput": 6082.686673043456,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 164.401037527,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 164.4010375291109,
+      "periodic_violation_fraction": 0.5916666666666667,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 722.6895080320537,
+      "LC_way_seconds": 2500.27448913455,
+      "RF_calls": 8,
+      "actions": 2
+    },
+    {
+      "application": "xapian",
+      "BE": "SC",
+      "variant": "joint",
+      "seed": 6701,
+      "requests": 324000,
+      "P99_ms": 10.482488080000001,
+      "BE_throughput": 5377.980391520898,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 185.943407599,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 180.5356495566666,
+      "periodic_violation_fraction": 0.3541666666666667,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 869.1499706469476,
+      "LC_way_seconds": 2076.7121979296207,
+      "RF_calls": 5,
+      "actions": 3
+    },
+    {
+      "application": "xapian",
+      "BE": "SC",
+      "variant": "joint",
+      "seed": 6703,
+      "requests": 324000,
+      "P99_ms": 10.900033650000008,
+      "BE_throughput": 5365.437235161889,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 186.378100455,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 180.76185436919332,
+      "periodic_violation_fraction": 0.4875,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 870.2097617685795,
+      "LC_way_seconds": 1929.0860331654549,
+      "RF_calls": 3,
+      "actions": 1
+    },
+    {
+      "application": "xapian",
+      "BE": "SC",
+      "variant": "joint",
+      "seed": 6705,
+      "requests": 324000,
+      "P99_ms": 6.927613590000001,
+      "BE_throughput": 4855.034127217202,
+      "BE_unit": "points/s",
+      "BE_wall_seconds": 205.971775645,
+      "BE_work_units": 1000000,
+      "BE_LC_overlap_seconds": 180.56257665902376,
+      "periodic_violation_fraction": 0.05,
+      "period_reports_used": 240,
+      "empty_reports": 0,
+      "LC_core_seconds": 1056.473045039922,
+      "LC_way_seconds": 1927.150444895029,
+      "RF_calls": 3,
+      "actions": 3
+    }
+  ],
+  "groups": [
+    {
+      "application": "img-dnn",
+      "BE": "FA",
+      "variant": "EIE+A",
+      "runs": 3,
+      "BE_unit": "frames/s",
+      "P99_ms_median": 15.051564310000014,
+      "P99_ms_range": [
+        14.47814806000005,
+        16.016381390000017
+      ],
+      "BE_throughput_median": 5.903440992927784,
+      "BE_throughput_range": [
+        5.8863707677537285,
+        5.903888321577143
+      ],
+      "BE_wall_seconds_median": 84.69636617,
+      "BE_wall_seconds_range": [
+        84.689948855,
+        84.941982034
+      ],
+      "LC_core_seconds_median": 722.1250426657498,
+      "LC_core_seconds_range": [
+        721.3300027772784,
+        722.1422794237733
+      ],
+      "LC_way_seconds_median": 2276.947111092508,
+      "LC_way_seconds_range": [
+        2272.933451771736,
+        2491.473405867815
+      ],
+      "periodic_violation_fraction_median": 0.3958333333333333,
+      "periodic_violation_fraction_range": [
+        0.35,
+        0.4583333333333333
+      ]
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FA",
+      "variant": "joint",
+      "runs": 3,
+      "BE_unit": "frames/s",
+      "P99_ms_median": 9.664758550000005,
+      "P99_ms_range": [
+        6.80438345,
+        9.667868130000015
+      ],
+      "BE_throughput_median": 4.666634487602337,
+      "BE_throughput_range": [
+        4.663370296667619,
+        4.717319574877783
+      ],
+      "BE_wall_seconds_median": 107.143595953,
+      "BE_wall_seconds_range": [
+        105.992395059,
+        107.218592604
+      ],
+      "LC_core_seconds_median": 1043.2639152556658,
+      "LC_core_seconds_range": [
+        1041.8989206552505,
+        1043.802493672818
+      ],
+      "LC_way_seconds_median": 1926.073782145977,
+      "LC_way_seconds_range": [
+        1923.6258890628815,
+        2276.587159052491
+      ],
+      "periodic_violation_fraction_median": 0.25,
+      "periodic_violation_fraction_range": [
+        0.07083333333333333,
+        0.2708333333333333
+      ]
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FM",
+      "variant": "EIE+A",
+      "runs": 3,
+      "BE_unit": "transactions/s",
+      "P99_ms_median": 15.46152101000002,
+      "P99_ms_range": [
+        12.842736140000016,
+        20.866728880000025
+      ],
+      "BE_throughput_median": 3286.446473629319,
+      "BE_throughput_range": [
+        3281.67280484588,
+        3297.5293201158293
+      ],
+      "BE_wall_seconds_median": 76.070005097,
+      "BE_wall_seconds_range": [
+        75.81433726,
+        76.180659946
+      ],
+      "LC_core_seconds_median": 722.1565199866891,
+      "LC_core_seconds_range": [
+        721.2602960318327,
+        722.1584970988333
+      ],
+      "LC_way_seconds_median": 2194.678327932954,
+      "LC_way_seconds_range": [
+        1925.7559922635555,
+        2210.809064976871
+      ],
+      "periodic_violation_fraction_median": 0.44583333333333336,
+      "periodic_violation_fraction_range": [
+        0.4125,
+        0.65
+      ]
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FM",
+      "variant": "joint",
+      "runs": 3,
+      "BE_unit": "transactions/s",
+      "P99_ms_median": 8.768040460000005,
+      "P99_ms_range": [
+        8.067983610000027,
+        8.9488947
+      ],
+      "BE_throughput_median": 3053.6551403241806,
+      "BE_throughput_range": [
+        3051.358456389277,
+        3060.5993487499
+      ],
+      "BE_wall_seconds_median": 81.869100639,
+      "BE_wall_seconds_range": [
+        81.683347447,
+        81.930721537
+      ],
+      "LC_core_seconds_median": 869.1072725392878,
+      "LC_core_seconds_range": [
+        867.9970294199884,
+        869.4541096910834
+      ],
+      "LC_way_seconds_median": 1925.9770240187645,
+      "LC_way_seconds_range": [
+        1923.809255093336,
+        1926.6736238598824
+      ],
+      "periodic_violation_fraction_median": 0.10833333333333334,
+      "periodic_violation_fraction_range": [
+        0.10416666666666667,
+        0.1125
+      ]
+    },
+    {
+      "application": "img-dnn",
+      "BE": "SC",
+      "variant": "EIE+A",
+      "runs": 3,
+      "BE_unit": "points/s",
+      "P99_ms_median": 15.661060250000007,
+      "P99_ms_range": [
+        13.290997000000004,
+        23.761818990000013
+      ],
+      "BE_throughput_median": 5773.712151257972,
+      "BE_throughput_range": [
+        5682.978700832141,
+        5846.424962461804
+      ],
+      "BE_wall_seconds_median": 173.198797204,
+      "BE_wall_seconds_range": [
+        171.044699354,
+        175.964059104
+      ],
+      "LC_core_seconds_median": 722.2151374071836,
+      "LC_core_seconds_range": [
+        721.3934538178146,
+        722.4135519079864
+      ],
+      "LC_way_seconds_median": 2537.0588427037,
+      "LC_way_seconds_range": [
+        2278.787533260882,
+        2616.9981710910797
+      ],
+      "periodic_violation_fraction_median": 0.6458333333333334,
+      "periodic_violation_fraction_range": [
+        0.6041666666666666,
+        0.6958333333333333
+      ]
+    },
+    {
+      "application": "img-dnn",
+      "BE": "SC",
+      "variant": "joint",
+      "runs": 3,
+      "BE_unit": "points/s",
+      "P99_ms_median": 11.709914400000008,
+      "P99_ms_range": [
+        8.848824519999999,
+        12.340401
+      ],
+      "BE_throughput_median": 4614.891794859854,
+      "BE_throughput_range": [
+        4262.657705542656,
+        4633.351504601077
+      ],
+      "BE_wall_seconds_median": 216.689804323,
+      "BE_wall_seconds_range": [
+        215.826491689,
+        234.595425924
+      ],
+      "LC_core_seconds_median": 1046.4068328104913,
+      "LC_core_seconds_range": [
+        1046.309403013438,
+        1180.394036438316
+      ],
+      "LC_way_seconds_median": 1926.1403635442257,
+      "LC_way_seconds_range": [
+        1923.6033628284931,
+        1926.2014992833138
+      ],
+      "periodic_violation_fraction_median": 0.5458333333333333,
+      "periodic_violation_fraction_range": [
+        0.09166666666666666,
+        0.5625
+      ]
+    },
+    {
+      "application": "moses",
+      "BE": "FA",
+      "variant": "EIE+A",
+      "runs": 3,
+      "BE_unit": "frames/s",
+      "P99_ms_median": 14.00779379,
+      "P99_ms_range": [
+        13.944632419999976,
+        15.579002749999995
+      ],
+      "BE_throughput_median": 5.926750639370972,
+      "BE_throughput_range": [
+        5.91746220564729,
+        5.93008259551612
+      ],
+      "BE_wall_seconds_median": 84.363259132,
+      "BE_wall_seconds_range": [
+        84.315857654,
+        84.495681193
+      ],
+      "LC_core_seconds_median": 720.3077583387494,
+      "LC_core_seconds_range": [
+        719.1707606948912,
+        723.0299232713878
+      ],
+      "LC_way_seconds_median": 2443.1030799224973,
+      "LC_way_seconds_range": [
+        2268.4224338680506,
+        2484.59724547714
+      ],
+      "periodic_violation_fraction_median": 0.3723849372384937,
+      "periodic_violation_fraction_range": [
+        0.36554621848739494,
+        0.5041666666666667
+      ]
+    },
+    {
+      "application": "moses",
+      "BE": "FA",
+      "variant": "joint",
+      "runs": 3,
+      "BE_unit": "frames/s",
+      "P99_ms_median": 15.6131121799999,
+      "P99_ms_range": [
+        14.44049688999997,
+        16.591232109999993
+      ],
+      "BE_throughput_median": 5.483318102083762,
+      "BE_throughput_range": [
+        5.477824889632772,
+        5.517937415924126
+      ],
+      "BE_wall_seconds_median": 91.185663624,
+      "BE_wall_seconds_range": [
+        90.613568497,
+        91.277105434
+      ],
+      "LC_core_seconds_median": 867.0423836931586,
+      "LC_core_seconds_range": [
+        866.8089163154364,
+        871.1355912387371
+      ],
+      "LC_way_seconds_median": 2204.215069897473,
+      "LC_way_seconds_range": [
+        2203.976699464023,
+        2441.428869523108
+      ],
+      "periodic_violation_fraction_median": 0.46443514644351463,
+      "periodic_violation_fraction_range": [
+        0.32916666666666666,
+        0.48739495798319327
+      ]
+    },
+    {
+      "application": "moses",
+      "BE": "FM",
+      "variant": "EIE+A",
+      "runs": 3,
+      "BE_unit": "transactions/s",
+      "P99_ms_median": 13.154235000000014,
+      "P99_ms_range": [
+        10.776914179999991,
+        13.60034202999999
+      ],
+      "BE_throughput_median": 3331.898544296265,
+      "BE_throughput_range": [
+        3127.1608176213294,
+        3339.0861130148483
+      ],
+      "BE_wall_seconds_median": 75.032296655,
+      "BE_wall_seconds_range": [
+        74.87078546,
+        79.944721292
+      ],
+      "LC_core_seconds_median": 723.2942082434893,
+      "LC_core_seconds_range": [
+        720.1799462512136,
+        855.4418418072164
+      ],
+      "LC_way_seconds_median": 1928.7845553159714,
+      "LC_way_seconds_range": [
+        1920.4798566699028,
+        2260.0309300869703
+      ],
+      "periodic_violation_fraction_median": 0.5916666666666667,
+      "periodic_violation_fraction_range": [
+        0.3697478991596639,
+        0.5941422594142259
+      ]
+    },
+    {
+      "application": "moses",
+      "BE": "FM",
+      "variant": "joint",
+      "runs": 3,
+      "BE_unit": "transactions/s",
+      "P99_ms_median": 12.696561259999982,
+      "P99_ms_range": [
+        10.789955959999974,
+        12.77112767999999
+      ],
+      "BE_throughput_median": 3099.4392917159753,
+      "BE_throughput_range": [
+        3096.2199750628806,
+        3127.468021529768
+      ],
+      "BE_wall_seconds_median": 80.659750513,
+      "BE_wall_seconds_range": [
+        79.936868508,
+        80.74361706
+      ],
+      "LC_core_seconds_median": 867.1597970351577,
+      "LC_core_seconds_range": [
+        866.7388124614954,
+        871.1220142915845
+      ],
+      "LC_way_seconds_median": 1920.619470089674,
+      "LC_way_seconds_range": [
+        1917.802330762148,
+        2202.0327298492193
+      ],
+      "periodic_violation_fraction_median": 0.5546218487394958,
+      "periodic_violation_fraction_range": [
+        0.32083333333333336,
+        0.5732217573221757
+      ]
+    },
+    {
+      "application": "moses",
+      "BE": "SC",
+      "variant": "EIE+A",
+      "runs": 3,
+      "BE_unit": "points/s",
+      "P99_ms_median": 17.28590542999994,
+      "P99_ms_range": [
+        16.011056329999924,
+        18.91447890999999
+      ],
+      "BE_throughput_median": 5600.901623415692,
+      "BE_throughput_range": [
+        5545.8117792828025,
+        5655.954796390658
+      ],
+      "BE_wall_seconds_median": 178.542682453,
+      "BE_wall_seconds_range": [
+        176.804807676,
+        180.316253021
+      ],
+      "LC_core_seconds_median": 720.3025013431907,
+      "LC_core_seconds_range": [
+        719.077690243721,
+        722.938428428024
+      ],
+      "LC_way_seconds_median": 2441.501946605742,
+      "LC_way_seconds_range": [
+        2327.1427860111,
+        2494.0593182444572
+      ],
+      "periodic_violation_fraction_median": 0.6694560669456067,
+      "periodic_violation_fraction_range": [
+        0.6583333333333333,
+        0.6932773109243697
+      ]
+    },
+    {
+      "application": "moses",
+      "BE": "SC",
+      "variant": "joint",
+      "runs": 3,
+      "BE_unit": "points/s",
+      "P99_ms_median": 16.689251799999962,
+      "P99_ms_range": [
+        16.39603174999999,
+        17.878542249999988
+      ],
+      "BE_throughput_median": 4695.280592137594,
+      "BE_throughput_range": [
+        4692.888522933974,
+        5083.986714887022
+      ],
+      "BE_wall_seconds_median": 212.979816728,
+      "BE_wall_seconds_range": [
+        196.696029333,
+        213.088377257
+      ],
+      "LC_core_seconds_median": 1042.1700720079243,
+      "LC_core_seconds_range": [
+        866.322191555053,
+        1043.7297809571028
+      ],
+      "LC_way_seconds_median": 2271.9399163648486,
+      "LC_way_seconds_range": [
+        2264.6714180260897,
+        2275.776801235974
+      ],
+      "periodic_violation_fraction_median": 0.6666666666666666,
+      "periodic_violation_fraction_range": [
+        0.6512605042016807,
+        0.6861924686192469
+      ]
+    },
+    {
+      "application": "xapian",
+      "BE": "FA",
+      "variant": "EIE+A",
+      "runs": 3,
+      "BE_unit": "frames/s",
+      "P99_ms_median": 13.25428408,
+      "P99_ms_range": [
+        12.776798430000012,
+        13.43103735000003
+      ],
+      "BE_throughput_median": 6.136111195290342,
+      "BE_throughput_range": [
+        6.131589017820194,
+        6.144197309869296
+      ],
+      "BE_wall_seconds_median": 81.484833649,
+      "BE_wall_seconds_range": [
+        81.377594954,
+        81.544930449
+      ],
+      "LC_core_seconds_median": 722.6439692080021,
+      "LC_core_seconds_range": [
+        722.5836287476122,
+        723.2214087769389
+      ],
+      "LC_way_seconds_median": 2502.2885811701417,
+      "LC_way_seconds_range": [
+        2491.855009831488,
+        2502.4965595528483
+      ],
+      "periodic_violation_fraction_median": 0.5041666666666667,
+      "periodic_violation_fraction_range": [
+        0.4666666666666667,
+        0.5041666666666667
+      ]
+    },
+    {
+      "application": "xapian",
+      "BE": "FA",
+      "variant": "joint",
+      "runs": 3,
+      "BE_unit": "frames/s",
+      "P99_ms_median": 8.200108890000005,
+      "P99_ms_range": [
+        6.37063987000001,
+        8.824465170000005
+      ],
+      "BE_throughput_median": 5.707062020296265,
+      "BE_throughput_range": [
+        5.236397401019674,
+        5.721759373387565
+      ],
+      "BE_wall_seconds_median": 87.610752822,
+      "BE_wall_seconds_range": [
+        87.385709075,
+        95.48549541
+      ],
+      "LC_core_seconds_median": 870.3542010225356,
+      "LC_core_seconds_range": [
+        869.3151680976152,
+        1006.895042065531
+      ],
+      "LC_way_seconds_median": 1929.460701406002,
+      "LC_way_seconds_range": [
+        1926.7255753576756,
+        2200.4784617722034
+      ],
+      "periodic_violation_fraction_median": 0.1125,
+      "periodic_violation_fraction_range": [
+        0.058333333333333334,
+        0.20416666666666666
+      ]
+    },
+    {
+      "application": "xapian",
+      "BE": "FM",
+      "variant": "EIE+A",
+      "runs": 3,
+      "BE_unit": "transactions/s",
+      "P99_ms_median": 12.276243100000006,
+      "P99_ms_range": [
+        12.25881790000001,
+        12.316655190000013
+      ],
+      "BE_throughput_median": 3366.0928904219304,
+      "BE_throughput_range": [
+        3332.8057212144736,
+        3385.6026258035395
+      ],
+      "BE_wall_seconds_median": 74.270083488,
+      "BE_wall_seconds_range": [
+        73.842097739,
+        75.011873152
+      ],
+      "LC_core_seconds_median": 722.6810216121376,
+      "LC_core_seconds_range": [
+        722.4587808474898,
+        723.2817456275225
+      ],
+      "LC_way_seconds_median": 2483.5850012674928,
+      "LC_way_seconds_range": [
+        2483.3210991695523,
+        2486.032826960087
+      ],
+      "periodic_violation_fraction_median": 0.4791666666666667,
+      "periodic_violation_fraction_range": [
+        0.4791666666666667,
+        0.49166666666666664
+      ]
+    },
+    {
+      "application": "xapian",
+      "BE": "FM",
+      "variant": "joint",
+      "runs": 3,
+      "BE_unit": "transactions/s",
+      "P99_ms_median": 7.267459730000003,
+      "P99_ms_range": [
+        7.186577030000003,
+        7.455802880000006
+      ],
+      "BE_throughput_median": 3081.1056396801146,
+      "BE_throughput_range": [
+        3075.201083161201,
+        3095.1283851021717
+      ],
+      "BE_wall_seconds_median": 81.139704131,
+      "BE_wall_seconds_range": [
+        80.772093721,
+        81.29549686
+      ],
+      "LC_core_seconds_median": 869.0733075663447,
+      "LC_core_seconds_range": [
+        868.9495472759008,
+        870.3490455672145
+      ],
+      "LC_way_seconds_median": 1927.0616800189018,
+      "LC_way_seconds_range": [
+        1926.699642688036,
+        1928.6611269116402
+      ],
+      "periodic_violation_fraction_median": 0.06666666666666667,
+      "periodic_violation_fraction_range": [
+        0.04583333333333333,
+        0.07916666666666666
+      ]
+    },
+    {
+      "application": "xapian",
+      "BE": "SC",
+      "variant": "EIE+A",
+      "runs": 3,
+      "BE_unit": "points/s",
+      "P99_ms_median": 15.992199570000006,
+      "P99_ms_range": [
+        15.815114160000023,
+        16.10114890000001
+      ],
+      "BE_throughput_median": 6060.255359798831,
+      "BE_throughput_range": [
+        6048.4049663842525,
+        6082.686673043456
+      ],
+      "BE_wall_seconds_median": 165.009548382,
+      "BE_wall_seconds_range": [
+        164.401037527,
+        165.332844867
+      ],
+      "LC_core_seconds_median": 722.6895080320537,
+      "LC_core_seconds_range": [
+        720.7886130809784,
+        723.3541706465185
+      ],
+      "LC_way_seconds_median": 2502.971857279539,
+      "LC_way_seconds_range": [
+        2500.27448913455,
+        2556.0766054540873
+      ],
+      "periodic_violation_fraction_median": 0.5916666666666667,
+      "periodic_violation_fraction_range": [
+        0.5916666666666667,
+        0.606694560669456
+      ]
+    },
+    {
+      "application": "xapian",
+      "BE": "SC",
+      "variant": "joint",
+      "runs": 3,
+      "BE_unit": "points/s",
+      "P99_ms_median": 10.482488080000001,
+      "P99_ms_range": [
+        6.927613590000001,
+        10.900033650000008
+      ],
+      "BE_throughput_median": 5365.437235161889,
+      "BE_throughput_range": [
+        4855.034127217202,
+        5377.980391520898
+      ],
+      "BE_wall_seconds_median": 186.378100455,
+      "BE_wall_seconds_range": [
+        185.943407599,
+        205.971775645
+      ],
+      "LC_core_seconds_median": 870.2097617685795,
+      "LC_core_seconds_range": [
+        869.1499706469476,
+        1056.473045039922
+      ],
+      "LC_way_seconds_median": 1929.0860331654549,
+      "LC_way_seconds_range": [
+        1927.150444895029,
+        2076.7121979296207
+      ],
+      "periodic_violation_fraction_median": 0.3541666666666667,
+      "periodic_violation_fraction_range": [
+        0.05,
+        0.4875
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "application": "img-dnn",
+      "BE": "FA",
+      "seed": 6701,
+      "P99_change_pct": -33.22441454573727,
+      "BE_throughput_change_pct": -20.950603331296424,
+      "LC_core_seconds_change_pct": 44.47136626150239,
+      "LC_way_seconds_change_pct": -15.409814625785378,
+      "periodic_violation_change_pp": -12.5
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FA",
+      "seed": 6703,
+      "P99_change_pct": -57.516100020892466,
+      "BE_throughput_change_pct": -19.86030508441896,
+      "LC_core_seconds_change_pct": 44.54249853722876,
+      "LC_way_seconds_change_pct": -8.624866165909406,
+      "periodic_violation_change_pp": -27.916666666666668
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FA",
+      "seed": 6705,
+      "P99_change_pct": -35.78900936177845,
+      "BE_throughput_change_pct": -21.011881616658634,
+      "LC_core_seconds_change_pct": 44.441367563211244,
+      "LC_way_seconds_change_pct": -15.368138580413426,
+      "periodic_violation_change_pp": -20.833333333333332
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FM",
+      "seed": 6701,
+      "P99_change_pct": -57.98076205224556,
+      "BE_throughput_change_pct": -7.083375164423722,
+      "LC_core_seconds_change_pct": 20.348548972393154,
+      "LC_way_seconds_change_pct": 0.011477661557179886,
+      "periodic_violation_change_pp": -54.58333333333334
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FM",
+      "seed": 6703,
+      "P99_change_pct": -37.1786236044244,
+      "BE_throughput_change_pct": -6.736608712773928,
+      "LC_core_seconds_change_pct": 20.396906436171115,
+      "LC_way_seconds_change_pct": -12.852102228916873,
+      "periodic_violation_change_pp": -30.416666666666664
+    },
+    {
+      "application": "img-dnn",
+      "BE": "FM",
+      "seed": 6705,
+      "P99_change_pct": -42.12151123933965,
+      "BE_throughput_change_pct": -7.46531235446014,
+      "LC_core_seconds_change_pct": 20.34449063610726,
+      "LC_way_seconds_change_pct": -12.342085370421197,
+      "periodic_violation_change_pp": -33.333333333333336
+    },
+    {
+      "application": "img-dnn",
+      "BE": "SC",
+      "seed": 6701,
+      "P99_change_pct": -7.152179780042111,
+      "BE_throughput_change_pct": -21.064722039695493,
+      "LC_core_seconds_change_pct": 44.87503083496443,
+      "LC_way_seconds_change_pct": -26.39886474428912,
+      "periodic_violation_change_pp": -5.833333333333335
+    },
+    {
+      "application": "img-dnn",
+      "BE": "SC",
+      "seed": 6703,
+      "P99_change_pct": -50.719621233845615,
+      "BE_throughput_change_pct": -18.469666199476876,
+      "LC_core_seconds_change_pct": 44.84872688874639,
+      "LC_way_seconds_change_pct": -15.472527773268418,
+      "periodic_violation_change_pp": -13.33333333333333
+    },
+    {
+      "application": "img-dnn",
+      "BE": "SC",
+      "seed": 6705,
+      "P99_change_pct": -43.49792173234251,
+      "BE_throughput_change_pct": -26.171281250764967,
+      "LC_core_seconds_change_pct": 63.62694035984704,
+      "LC_way_seconds_change_pct": -24.179789193279333,
+      "periodic_violation_change_pp": -55.41666666666667
+    },
+    {
+      "application": "moses",
+      "BE": "FA",
+      "seed": 6701,
+      "P99_change_pct": 18.979343522918192,
+      "BE_throughput_change_pct": -7.626499270436993,
+      "LC_core_seconds_change_pct": 20.561406425281813,
+      "LC_way_seconds_change_pct": -9.778056930475598,
+      "periodic_violation_change_pp": 12.184873949579833
+    },
+    {
+      "application": "moses",
+      "BE": "FA",
+      "seed": 6703,
+      "P99_change_pct": -7.307950825029708,
+      "BE_throughput_change_pct": -6.897763181246896,
+      "LC_core_seconds_change_pct": 20.484030217897107,
+      "LC_way_seconds_change_pct": 7.626729178482505,
+      "periodic_violation_change_pp": -17.5
+    },
+    {
+      "application": "moses",
+      "BE": "FA",
+      "seed": 6705,
+      "P99_change_pct": 11.460180054520208,
+      "BE_throughput_change_pct": -7.336660353304936,
+      "LC_core_seconds_change_pct": 20.338689439436774,
+      "LC_way_seconds_change_pct": -11.294407837082932,
+      "periodic_violation_change_pp": 9.205020920502093
+    },
+    {
+      "application": "moses",
+      "BE": "FM",
+      "seed": 6701,
+      "P99_change_pct": 18.50449457694392,
+      "BE_throughput_change_pct": -0.9894228139499361,
+      "LC_core_seconds_change_pct": 1.3206006653138314,
+      "LC_way_seconds_change_pct": -15.14265113671045,
+      "periodic_violation_change_pp": 18.487394957983195
+    },
+    {
+      "application": "moses",
+      "BE": "FM",
+      "seed": 6703,
+      "P99_change_pct": -20.664083769369867,
+      "BE_throughput_change_pct": -6.135556651821005,
+      "LC_core_seconds_change_pct": 20.438129375747828,
+      "LC_way_seconds_change_pct": 14.166858282857042,
+      "periodic_violation_change_pp": -27.083333333333332
+    },
+    {
+      "application": "moses",
+      "BE": "FM",
+      "seed": 6705,
+      "P99_change_pct": -3.4792881532071718,
+      "BE_throughput_change_pct": -7.17701829745555,
+      "LC_core_seconds_change_pct": 20.408767496099458,
+      "LC_way_seconds_change_pct": 0.007269715393598553,
+      "periodic_violation_change_pp": -2.092050209205021
+    },
+    {
+      "application": "moses",
+      "BE": "SC",
+      "seed": 6701,
+      "P99_change_pct": -11.764675731159379,
+      "BE_throughput_change_pct": -15.336459674352698,
+      "LC_core_seconds_change_pct": 45.14840261604356,
+      "LC_way_seconds_change_pct": -2.6844664779719363,
+      "periodic_violation_change_pp": -4.201680672268903
+    },
+    {
+      "application": "moses",
+      "BE": "SC",
+      "seed": 6703,
+      "P99_change_pct": 2.404434860920057,
+      "BE_throughput_change_pct": -17.027474725775104,
+      "LC_core_seconds_change_pct": 44.157514807180156,
+      "LC_way_seconds_change_pct": -8.752098052027502,
+      "periodic_violation_change_pp": 0.8333333333333304
+    },
+    {
+      "application": "moses",
+      "BE": "SC",
+      "seed": 6705,
+      "P99_change_pct": 3.4284395596166917,
+      "BE_throughput_change_pct": -9.229137436865587,
+      "LC_core_seconds_change_pct": 20.271995437968183,
+      "LC_way_seconds_change_pct": -6.944988533661589,
+      "periodic_violation_change_pp": 1.673640167364021
+    },
+    {
+      "application": "xapian",
+      "BE": "FA",
+      "seed": 6701,
+      "P99_change_pct": -35.820315747127296,
+      "BE_throughput_change_pct": -6.75267785598157,
+      "LC_core_seconds_change_pct": 20.30651311659515,
+      "LC_way_seconds_change_pct": -12.068671848028846,
+      "periodic_violation_change_pp": -35.41666666666667
+    },
+    {
+      "application": "xapian",
+      "BE": "FA",
+      "seed": 6703,
+      "P99_change_pct": -34.297962696083296,
+      "BE_throughput_change_pct": -6.923604897362323,
+      "LC_core_seconds_change_pct": 20.344086950414987,
+      "LC_way_seconds_change_pct": -22.89215896498512,
+      "periodic_violation_change_pp": -30.0
+    },
+    {
+      "application": "xapian",
+      "BE": "FA",
+      "seed": 6705,
+      "P99_change_pct": -51.93523971911118,
+      "BE_throughput_change_pct": -14.77491465632853,
+      "LC_core_seconds_change_pct": 39.3348709695952,
+      "LC_way_seconds_change_pct": -22.67906568576915,
+      "periodic_violation_change_pp": -44.58333333333333
+    },
+    {
+      "application": "xapian",
+      "BE": "FM",
+      "seed": 6701,
+      "P99_change_pct": -40.80062059051275,
+      "BE_throughput_change_pct": -9.168280420052778,
+      "LC_core_seconds_change_pct": 20.27669540628576,
+      "LC_way_seconds_change_pct": -22.422641395211016,
+      "periodic_violation_change_pp": -43.333333333333336
+    },
+    {
+      "application": "xapian",
+      "BE": "FM",
+      "seed": 6703,
+      "P99_change_pct": -41.651552965168335,
+      "BE_throughput_change_pct": -8.049822572953236,
+      "LC_core_seconds_change_pct": 20.333334945719628,
+      "LC_way_seconds_change_pct": -22.420126315467805,
+      "periodic_violation_change_pp": -42.5
+    },
+    {
+      "application": "xapian",
+      "BE": "FM",
+      "seed": 6705,
+      "P99_change_pct": -39.18008293442388,
+      "BE_throughput_change_pct": -7.552197835361363,
+      "LC_core_seconds_change_pct": 20.256832762487555,
+      "LC_way_seconds_change_pct": -22.399818506622815,
+      "periodic_violation_change_pp": -40.0
+    },
+    {
+      "application": "xapian",
+      "BE": "SC",
+      "seed": 6701,
+      "P99_change_pct": -34.452493328908616,
+      "BE_throughput_change_pct": -11.08432022309075,
+      "LC_core_seconds_change_pct": 20.583199411517516,
+      "LC_way_seconds_change_pct": -18.753913967273583,
+      "periodic_violation_change_pp": -25.252789400278935
+    },
+    {
+      "application": "xapian",
+      "BE": "SC",
+      "seed": 6703,
+      "P99_change_pct": -31.078375156034966,
+      "BE_throughput_change_pct": -11.465162495397008,
+      "LC_core_seconds_change_pct": 20.302031436523627,
+      "LC_way_seconds_change_pct": -22.928177256369008,
+      "periodic_violation_change_pp": -10.416666666666668
+    },
+    {
+      "application": "xapian",
+      "BE": "SC",
+      "seed": 6705,
+      "P99_change_pct": -56.974414477963144,
+      "BE_throughput_change_pct": -20.182735225649907,
+      "LC_core_seconds_change_pct": 46.18629899813958,
+      "LC_way_seconds_change_pct": -22.922444984746583,
+      "periodic_violation_change_pp": -54.166666666666664
+    }
+  ],
+  "overall": {
+    "pairs": 27,
+    "P99_lower": 22,
+    "BE_throughput_higher": 0,
+    "P99_change_pct_median": -34.452493328908616,
+    "P99_change_pct_range": [
+      -57.98076205224556,
+      18.979343522918192
+    ],
+    "BE_throughput_change_pct_median": -9.168280420052778,
+    "BE_throughput_change_pct_range": [
+      -26.171281250764967,
+      -0.9894228139499361
+    ],
+    "LC_core_seconds_change_pct_median": 20.438129375747828,
+    "LC_core_seconds_change_pct_range": [
+      1.3206006653138314,
+      63.62694035984704
+    ],
+    "LC_way_seconds_change_pct_median": -15.14265113671045,
+    "LC_way_seconds_change_pct_range": [
+      -26.39886474428912,
+      14.166858282857042
+    ],
+    "periodic_violation_change_pp_median": -25.252789400278935,
+    "periodic_violation_change_pp_range": [
+      -55.41666666666667,
+      18.487394957983195
+    ]
+  }
+}

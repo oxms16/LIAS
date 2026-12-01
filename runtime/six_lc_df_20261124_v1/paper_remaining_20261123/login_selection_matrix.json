@@ -1,0 +1,291 @@
+{
+  "rows": [
+    {
+      "case": {
+        "id": "selection_login_none_IIE_PC_training_s6801",
+        "stage": "selection",
+        "application": "login",
+        "seed": 6801,
+        "variant": "IIE_PC_training",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            600
+          ],
+          [
+            120,
+            1200
+          ],
+          [
+            180,
+            1800
+          ],
+          [
+            240,
+            2400
+          ],
+          [
+            300,
+            3000
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 576000,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 1200
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 1800
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 2400
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 3000
+          }
+        ],
+        "selection_events": [
+          "int_misc.recovery_cycles_any",
+          "cpu_clk_unhalted.one_thread_active",
+          "topdown-fetch-bubbles",
+          "uops_executed_port.port_1",
+          "br_inst_exec.all_indirect_near_return",
+          "arith.fpu_div_active",
+          "resource_stalls.any",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "cycle_activity.stalls_l1d_miss",
+          "uops_executed.core",
+          "cpu-clock",
+          "int_misc.recovery_cycles",
+          "uops_executed.core_cycles_ge_1",
+          "cache-references",
+          "fp_arith_inst_retired.scalar_double",
+          "br_inst_exec.taken_conditional",
+          "cpu_clk_unhalted.thread_p",
+          "dtlb_load_misses.stlb_hit_2m",
+          "cycle_activity.cycles_mem_any",
+          "move_elimination.int_eliminated",
+          "fp_arith_inst_retired.128b_packed_double",
+          "uops_executed_port.port_2",
+          "lsd.uops",
+          "cpu_clk_unhalted.thread",
+          "br_misp_exec.nontaken_conditional",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "cycle_activity.cycles_ldm_pending",
+          "uops_issued.slow_lea",
+          "br_misp_exec.taken_conditional",
+          "ld_blocks.no_sr",
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1",
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "offcore_requests.demand_code_rd",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "selection_role": "independent_PC_training_not_tau_or_evaluation",
+        "ordinal": 1,
+        "planned": 2
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": null,
+        "iie_feature_status": "MISSING_EXISTING_SELECTION",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": null,
+        "system_low_qps": null,
+        "system_high_qps": null,
+        "executable": "login_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "selection_login_none_IIE_PC_training_s6803",
+        "stage": "selection",
+        "application": "login",
+        "seed": 6803,
+        "variant": "IIE_PC_training",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            600
+          ],
+          [
+            120,
+            1200
+          ],
+          [
+            180,
+            1800
+          ],
+          [
+            240,
+            2400
+          ],
+          [
+            300,
+            3000
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 576000,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 1200
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 1800
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 2400
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 3000
+          }
+        ],
+        "selection_events": [
+          "int_misc.recovery_cycles_any",
+          "cpu_clk_unhalted.one_thread_active",
+          "topdown-fetch-bubbles",
+          "uops_executed_port.port_1",
+          "br_inst_exec.all_indirect_near_return",
+          "arith.fpu_div_active",
+          "resource_stalls.any",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "cycle_activity.stalls_l1d_miss",
+          "uops_executed.core",
+          "cpu-clock",
+          "int_misc.recovery_cycles",
+          "uops_executed.core_cycles_ge_1",
+          "cache-references",
+          "fp_arith_inst_retired.scalar_double",
+          "br_inst_exec.taken_conditional",
+          "cpu_clk_unhalted.thread_p",
+          "dtlb_load_misses.stlb_hit_2m",
+          "cycle_activity.cycles_mem_any",
+          "move_elimination.int_eliminated",
+          "fp_arith_inst_retired.128b_packed_double",
+          "uops_executed_port.port_2",
+          "lsd.uops",
+          "cpu_clk_unhalted.thread",
+          "br_misp_exec.nontaken_conditional",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "cycle_activity.cycles_ldm_pending",
+          "uops_issued.slow_lea",
+          "br_misp_exec.taken_conditional",
+          "ld_blocks.no_sr",
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1",
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "offcore_requests.demand_code_rd",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "selection_role": "independent_PC_training_not_tau_or_evaluation",
+        "ordinal": 2,
+        "planned": 2
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": null,
+        "iie_feature_status": "MISSING_EXISTING_SELECTION",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": null,
+        "system_low_qps": null,
+        "system_high_qps": null,
+        "executable": "login_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    }
+  ],
+  "runs": 2,
+  "role": "independent_Login_PC_selection",
+  "candidate_PC_count": 42,
+  "hardware_started": false,
+  "quality": "All declared PCs need >=10% runtime and >=90% valid physical coverage. No synthetic merge across disjoint runs."
+}

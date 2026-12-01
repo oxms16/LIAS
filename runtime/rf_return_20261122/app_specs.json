@@ -1,0 +1,51 @@
+{
+  "xapian": {
+    "low_qps": 600,
+    "high_qps": 1800,
+    "threads": 10,
+    "tau": 1.2752883031965818,
+    "tau_source": {
+      "protocol_sha256": "1689ffdb3546d19df2baac10db347d725d47f6389ad519b5acefcb8fe2b08702",
+      "origin": "Previously frozen independent application profile"
+    },
+    "fixed_T": 0.15,
+    "original_assets": [
+      "run.sh",
+      "xapian_integrated"
+    ]
+  },
+  "moses": {
+    "low_qps": 200,
+    "high_qps": 400,
+    "threads": 5,
+    "tau": 0.11925251433767846,
+    "tau_source": {
+      "initial_tau_sha256": "a7adfa538c77d397f092f298ef5e8e12f2725adfb388dad4ece82dcb0b3a272f",
+      "origin": "Independent4001/4002 calibration before Moses evaluation"
+    },
+    "fixed_T": 0.2,
+    "original_assets": [
+      "run.sh",
+      "bin/moses_integrated",
+      "moses.ini.template"
+    ]
+  },
+  "img-dnn": {
+    "low_qps": 1200,
+    "high_qps": 1800,
+    "threads": 10,
+    "tau": 0.04277052537933241,
+    "tau_source": {
+      "protocol_sha256": "9d2bde9a71522c3e85c976fe5706ebde49e257ff25a8268dca486f6d955941fa",
+      "origin": "Previously frozen independent application profile"
+    },
+    "fixed_T": 0.15,
+    "original_assets": [
+      "run.sh",
+      "img-dnn_integrated",
+      "../tailbench.inputs/img-dnn/models/model.xml",
+      "../tailbench.inputs/img-dnn/mnist/t10k-images-idx3-ubyte",
+      "../tailbench.inputs/img-dnn/mnist/t10k-labels-idx1-ubyte"
+    ]
+  }
+}

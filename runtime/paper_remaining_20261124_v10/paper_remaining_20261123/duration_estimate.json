@@ -1,0 +1,41 @@
+{
+  "formal": {
+    "B": {
+      "runs": 54,
+      "nominal_seconds_including_warmup": 7290
+    },
+    "C": {
+      "runs": 18,
+      "nominal_seconds_including_warmup": 4590
+    },
+    "E": {
+      "runs": 54,
+      "nominal_seconds_including_warmup": 13770
+    },
+    "F": {
+      "runs": 27,
+      "nominal_seconds_including_warmup": 3645
+    }
+  },
+  "formal_hours": 8.1375,
+  "technical_components": 51,
+  "technical_nominal_hours": 2.7125,
+  "engineering_planning_hours": [
+    14,
+    20
+  ],
+  "supervision_poll_seconds": 3600,
+  "alternative_supervision_poll_seconds": 1800,
+  "approximate_regular_inspections_in_20_hours": 20,
+  "excluded_from_nominal": [
+    "Login_selection",
+    "missing_profiles",
+    "asset_setup",
+    "queue_drain",
+    "BE_drain",
+    "audits",
+    "failures_and_repairs"
+  ],
+  "execution_authorized_now": false,
+  "start_condition": "User explicitly reports current experiment ended and authorizes start"
+}

@@ -1,0 +1,3977 @@
+{
+  "applications": {
+    "masstree": {
+      "old": {
+        "n": 360,
+        "correct": 223,
+        "accuracy": 0.6194444444444445,
+        "confusion": [
+          [
+            90,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            90
+          ],
+          [
+            5,
+            1,
+            44,
+            40
+          ],
+          [
+            0,
+            0,
+            1,
+            89
+          ]
+        ],
+        "recall": [
+          1.0,
+          0.0,
+          0.4888888888888889,
+          0.9888888888888889
+        ],
+        "precision": [
+          0.9473684210526315,
+          0.0,
+          0.9777777777777777,
+          0.4063926940639269
+        ],
+        "macro_F1": 0.550219151190025,
+        "balanced_accuracy": 0.6194444444444445
+      },
+      "adapted": {
+        "n": 360,
+        "correct": 360,
+        "accuracy": 1.0,
+        "confusion": [
+          [
+            90,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            90,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            90,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            90
+          ]
+        ],
+        "recall": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "precision": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "macro_F1": 1.0,
+        "balanced_accuracy": 1.0
+      },
+      "per_run": [
+        {
+          "case": "D_masstree_none_s7301",
+          "old": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                30,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                30,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_masstree_cpu_s7301",
+          "old": {
+            "n": 30,
+            "correct": 0,
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.0,
+            "balanced_accuracy": 0.0
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                30,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_masstree_cache_s7301",
+          "old": {
+            "n": 30,
+            "correct": 20,
+            "accuracy": 0.6666666666666666,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                20,
+                10
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.6666666666666666,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.2,
+            "balanced_accuracy": 0.16666666666666666
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                30,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_masstree_memory_s7301",
+          "old": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_masstree_none_s7303",
+          "old": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                30,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                30,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_masstree_cpu_s7303",
+          "old": {
+            "n": 30,
+            "correct": 0,
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.0,
+            "balanced_accuracy": 0.0
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                30,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_masstree_cache_s7303",
+          "old": {
+            "n": 30,
+            "correct": 22,
+            "accuracy": 0.7333333333333333,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                22,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.7333333333333333,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.2115384615384615,
+            "balanced_accuracy": 0.18333333333333332
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                30,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_masstree_memory_s7303",
+          "old": {
+            "n": 30,
+            "correct": 29,
+            "accuracy": 0.9666666666666667,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                29
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.9666666666666667
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.24576271186440676,
+            "balanced_accuracy": 0.24166666666666667
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_masstree_none_s7305",
+          "old": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                30,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                30,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_masstree_cpu_s7305",
+          "old": {
+            "n": 30,
+            "correct": 0,
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.0,
+            "balanced_accuracy": 0.0
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                30,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_masstree_cache_s7305",
+          "old": {
+            "n": 30,
+            "correct": 2,
+            "accuracy": 0.06666666666666667,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                2,
+                23
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.06666666666666667,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.03125,
+            "balanced_accuracy": 0.016666666666666666
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                30,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_masstree_memory_s7305",
+          "old": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        }
+      ],
+      "training_rows": 120,
+      "training_physical_runs": 4,
+      "development_physical_runs": 12,
+      "development_sources": [
+        {
+          "case": "D_masstree_none_s7301",
+          "seed": 7301,
+          "external": "none",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_masstree_none_s7301",
+          "D_result_sha256": "8fc667ee5ac7f560159efd5b64e0d83eee25bff5c4353f81e0853108eca6dd1a",
+          "frames_sha256": "48e878934f74e26ddcc83f1e577386dfe8c3bfa1adcbc4507ac7bb83471e4bb5"
+        },
+        {
+          "case": "D_masstree_cpu_s7301",
+          "seed": 7301,
+          "external": "cpu",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_masstree_cpu_s7301",
+          "D_result_sha256": "c3606f741022cb82ce8cf7acd8cffa765e5b8cd2dacbcef8011fba97b83b6a1b",
+          "frames_sha256": "ba006ee014667c543692e9751ab9e713043bee0f70fbda07a99d06c93f3cfecd"
+        },
+        {
+          "case": "D_masstree_cache_s7301",
+          "seed": 7301,
+          "external": "cache",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_masstree_cache_s7301",
+          "D_result_sha256": "88c192c85ce5033516d3d678954c7b0bdc477d9499c89e134c2b98d8f0b36d63",
+          "frames_sha256": "e4aa46099e59612b1d42986ff8c445577c32c44ec0b3b544359f47d721031b4e"
+        },
+        {
+          "case": "D_masstree_memory_s7301",
+          "seed": 7301,
+          "external": "memory",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_masstree_memory_s7301",
+          "D_result_sha256": "42f01de6a6e64e40809ffc144f948ec9732294e569d2b6c422c776dab9d7b0ef",
+          "frames_sha256": "f83a21d8c1870ab98418f6f1f76d7c4e074d21656efc11f4e7edf1a6c9ef3849"
+        },
+        {
+          "case": "D_masstree_none_s7303",
+          "seed": 7303,
+          "external": "none",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_masstree_none_s7303",
+          "D_result_sha256": "208d6b4303ad52ba511093a76b3d7d915f91a10ac0f9e94377c27c224fcd88bb",
+          "frames_sha256": "e788f45a1844df8842629e774764bb2f2fb1ea4b6640e7ee8c5d3ac5bde84548"
+        },
+        {
+          "case": "D_masstree_cpu_s7303",
+          "seed": 7303,
+          "external": "cpu",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_masstree_cpu_s7303",
+          "D_result_sha256": "c8c69ef69574a8fdb640624e3aee66aa21a09abca626b6b9e5bca0e388863000",
+          "frames_sha256": "719a74e47116e5e761be1fff066b1be53b6cb6b962e07e5a183aa2b9517a5277"
+        },
+        {
+          "case": "D_masstree_cache_s7303",
+          "seed": 7303,
+          "external": "cache",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_masstree_cache_s7303",
+          "D_result_sha256": "2d08090eae50e8ca62ad9f91738c58f2d53650b06473238b83c17c414f9f9853",
+          "frames_sha256": "2a65f079144b3f95f7ba47a99da23e7bc677691c6991db41297169d37ffdb66b"
+        },
+        {
+          "case": "D_masstree_memory_s7303",
+          "seed": 7303,
+          "external": "memory",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_masstree_memory_s7303",
+          "D_result_sha256": "d1343218c78022c705b405adc217ff41c87cd0caf413d7873fbb59faa4b88c07",
+          "frames_sha256": "9560f30751c9c9513cb8883e3fb4de6da0516c564fc4b5989c9fdcbba93c5202"
+        },
+        {
+          "case": "D_masstree_none_s7305",
+          "seed": 7305,
+          "external": "none",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_masstree_none_s7305",
+          "D_result_sha256": "bc71d4525b525ece60c604dab940ad7e0026d646ffd2445e8af0cc20c96905b0",
+          "frames_sha256": "54b344462b57c8afb8fefc6b234ba4eeaee133e1d90a9db618dec1efec98397e"
+        },
+        {
+          "case": "D_masstree_cpu_s7305",
+          "seed": 7305,
+          "external": "cpu",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_masstree_cpu_s7305",
+          "D_result_sha256": "ee695077b91904fc1749f7ebe44245cf61399e8e4483ed3d3e64f16ac11444f8",
+          "frames_sha256": "626df2ff700bc9cc2922ef2b56eab2e0c99c614e424a07b7c947738b858ce124"
+        },
+        {
+          "case": "D_masstree_cache_s7305",
+          "seed": 7305,
+          "external": "cache",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_masstree_cache_s7305",
+          "D_result_sha256": "98ead85e15fb7aee0880c54c9d227be7712f4aafba4428f92fb045959651b5ed",
+          "frames_sha256": "bcc8db0274b3b91557fd7d1ed49a1b78d79ac2194393f8744c3d4eedbf515a3d"
+        },
+        {
+          "case": "D_masstree_memory_s7305",
+          "seed": 7305,
+          "external": "memory",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_masstree_memory_s7305",
+          "D_result_sha256": "1263cec7d85fb0e6d795cc8d526852430942da849aee6d01a2727161dcd30ebf",
+          "frames_sha256": "57eeed6f41b3821c5ba76e92b5b2bc0cec6e47fa94b7619752228d1892420fa0"
+        }
+      ],
+      "feature_importance": {
+        "cpu_clk_unhalted.ref_xclk": 0.13565127918553255,
+        "node-load-misses": 0.12791277363997774,
+        "iTLB-loads": 0.04488352726026647,
+        "ref-cycles": 0.12097603834596887,
+        "cpu-migrations": 0.05811327169718877,
+        "l1d_pend_miss.fb_full": 0.056148132142502576,
+        "task-clock": 0.15887323735861048,
+        "bus-cycles": 0.11037191205017467,
+        "offcore_response.all_data_rd.llc_miss.remote_dram": 0.06745872291187692,
+        "offcore_requests_outstanding.demand_data_rd": 0.11961110540790086
+      }
+    },
+    "specjbb": {
+      "old": {
+        "n": 360,
+        "correct": 207,
+        "accuracy": 0.575,
+        "confusion": [
+          [
+            87,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            90
+          ],
+          [
+            0,
+            0,
+            87,
+            3
+          ],
+          [
+            0,
+            0,
+            57,
+            33
+          ]
+        ],
+        "recall": [
+          0.9666666666666667,
+          0.0,
+          0.9666666666666667,
+          0.36666666666666664
+        ],
+        "precision": [
+          1.0,
+          0.0,
+          0.6041666666666666,
+          0.2619047619047619
+        ],
+        "macro_F1": 0.5080490366507315,
+        "balanced_accuracy": 0.575
+      },
+      "adapted": {
+        "n": 360,
+        "correct": 333,
+        "accuracy": 0.925,
+        "confusion": [
+          [
+            84,
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            90,
+            0,
+            0
+          ],
+          [
+            20,
+            0,
+            69,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            90
+          ]
+        ],
+        "recall": [
+          0.9333333333333333,
+          1.0,
+          0.7666666666666667,
+          1.0
+        ],
+        "precision": [
+          0.8076923076923077,
+          1.0,
+          0.92,
+          0.989010989010989
+        ],
+        "macro_F1": 0.9242045389821206,
+        "balanced_accuracy": 0.925
+      },
+      "per_run": [
+        {
+          "case": "D_specjbb_none_s7301",
+          "old": {
+            "n": 30,
+            "correct": 29,
+            "accuracy": 0.9666666666666667,
+            "confusion": [
+              [
+                29,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.9666666666666667,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.24576271186440676,
+            "balanced_accuracy": 0.24166666666666667
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 29,
+            "accuracy": 0.9666666666666667,
+            "confusion": [
+              [
+                29,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.9666666666666667,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.24576271186440676,
+            "balanced_accuracy": 0.24166666666666667
+          }
+        },
+        {
+          "case": "D_specjbb_cpu_s7301",
+          "old": {
+            "n": 30,
+            "correct": 0,
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.0,
+            "balanced_accuracy": 0.0
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                30,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_specjbb_cache_s7301",
+          "old": {
+            "n": 30,
+            "correct": 29,
+            "accuracy": 0.9666666666666667,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                29,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.9666666666666667,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.24576271186440676,
+            "balanced_accuracy": 0.24166666666666667
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 28,
+            "accuracy": 0.9333333333333333,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                28,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.9333333333333333,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.2413793103448276,
+            "balanced_accuracy": 0.23333333333333334
+          }
+        },
+        {
+          "case": "D_specjbb_memory_s7301",
+          "old": {
+            "n": 30,
+            "correct": 27,
+            "accuracy": 0.9,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                27
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.9
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.2368421052631579,
+            "balanced_accuracy": 0.225
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_specjbb_none_s7303",
+          "old": {
+            "n": 30,
+            "correct": 29,
+            "accuracy": 0.9666666666666667,
+            "confusion": [
+              [
+                29,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.9666666666666667,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.24576271186440676,
+            "balanced_accuracy": 0.24166666666666667
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 26,
+            "accuracy": 0.8666666666666667,
+            "confusion": [
+              [
+                26,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.8666666666666667,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.23214285714285715,
+            "balanced_accuracy": 0.21666666666666667
+          }
+        },
+        {
+          "case": "D_specjbb_cpu_s7303",
+          "old": {
+            "n": 30,
+            "correct": 0,
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.0,
+            "balanced_accuracy": 0.0
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                30,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_specjbb_cache_s7303",
+          "old": {
+            "n": 30,
+            "correct": 29,
+            "accuracy": 0.9666666666666667,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                29,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.9666666666666667,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.24576271186440676,
+            "balanced_accuracy": 0.24166666666666667
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 29,
+            "accuracy": 0.9666666666666667,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                29,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.9666666666666667,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.24576271186440676,
+            "balanced_accuracy": 0.24166666666666667
+          }
+        },
+        {
+          "case": "D_specjbb_memory_s7303",
+          "old": {
+            "n": 30,
+            "correct": 0,
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                30,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.0,
+            "balanced_accuracy": 0.0
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_specjbb_none_s7305",
+          "old": {
+            "n": 30,
+            "correct": 29,
+            "accuracy": 0.9666666666666667,
+            "confusion": [
+              [
+                29,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.9666666666666667,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.24576271186440676,
+            "balanced_accuracy": 0.24166666666666667
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 29,
+            "accuracy": 0.9666666666666667,
+            "confusion": [
+              [
+                29,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.9666666666666667,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.24576271186440676,
+            "balanced_accuracy": 0.24166666666666667
+          }
+        },
+        {
+          "case": "D_specjbb_cpu_s7305",
+          "old": {
+            "n": 30,
+            "correct": 0,
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.0,
+            "balanced_accuracy": 0.0
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                30,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_specjbb_cache_s7305",
+          "old": {
+            "n": 30,
+            "correct": 29,
+            "accuracy": 0.9666666666666667,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                29,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.9666666666666667,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.24576271186440676,
+            "balanced_accuracy": 0.24166666666666667
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 12,
+            "accuracy": 0.4,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                17,
+                0,
+                12,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.4,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.14285714285714288,
+            "balanced_accuracy": 0.1
+          }
+        },
+        {
+          "case": "D_specjbb_memory_s7305",
+          "old": {
+            "n": 30,
+            "correct": 6,
+            "accuracy": 0.2,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                24,
+                6
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.2
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.08333333333333334,
+            "balanced_accuracy": 0.05
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        }
+      ],
+      "training_rows": 120,
+      "training_physical_runs": 4,
+      "development_physical_runs": 12,
+      "development_sources": [
+        {
+          "case": "D_specjbb_none_s7301",
+          "seed": 7301,
+          "external": "none",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_specjbb_none_s7301",
+          "D_result_sha256": "e7bb568b4d37f28924d3b8206b0a9f973a02fc8bf4d8c0e21a9f098fa058be4b",
+          "frames_sha256": "8627215df3846d54b4141b192175e71b75835f7968e6974d76684e3ede68f590"
+        },
+        {
+          "case": "D_specjbb_cpu_s7301",
+          "seed": 7301,
+          "external": "cpu",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_specjbb_cpu_s7301",
+          "D_result_sha256": "fca1a3dad9bc24f6fb7bd026ce907e355702e6332002626c69a38111dcf49d81",
+          "frames_sha256": "6215c5c5a9659eee9c366d04acc278c8d31103e6e7b433172ba725d63eb25036"
+        },
+        {
+          "case": "D_specjbb_cache_s7301",
+          "seed": 7301,
+          "external": "cache",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_specjbb_cache_s7301",
+          "D_result_sha256": "876184931d0d198d27c99862ffaf80e8a87a16dc55d94f94fcf845b7da303256",
+          "frames_sha256": "d5a863399dd714473fe1ab2972d1b531e5b17d1445fbece2d907f2d2b1c59e89"
+        },
+        {
+          "case": "D_specjbb_memory_s7301",
+          "seed": 7301,
+          "external": "memory",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_specjbb_memory_s7301",
+          "D_result_sha256": "e40f2dd82850df04cf914e8b3c835ed72d209d1b224e6285845664c5b9d0e3e0",
+          "frames_sha256": "bddd7cde094af0e57dcb49800553708383a971e1a4e0be168d2a653a31559bd8"
+        },
+        {
+          "case": "D_specjbb_none_s7303",
+          "seed": 7303,
+          "external": "none",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_specjbb_none_s7303",
+          "D_result_sha256": "363fae39ecaa19954ea1135cced082f04da5d3e8aad689cc7d006f705bf115cd",
+          "frames_sha256": "1867a27c9362f2b9f717e65577df32868610d358d435b0f607a75203bd13fb87"
+        },
+        {
+          "case": "D_specjbb_cpu_s7303",
+          "seed": 7303,
+          "external": "cpu",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_specjbb_cpu_s7303",
+          "D_result_sha256": "a4644089a92fba7af472166f3103d6fa85709792b72a9706ccb1ccec1c32cd11",
+          "frames_sha256": "dcb4f6465227e5c02cedfeed1e6609c365cfaec392942a2c17b098c1661fdedb"
+        },
+        {
+          "case": "D_specjbb_cache_s7303",
+          "seed": 7303,
+          "external": "cache",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_specjbb_cache_s7303",
+          "D_result_sha256": "c943254474afb1fb7b2ccf21efe7473180498ccce0ed4fbfda50c239f8bf5860",
+          "frames_sha256": "a460d8473081e5d402f0f9a6457dd490ab8ce46e1472b05e40676f4f224f30aa"
+        },
+        {
+          "case": "D_specjbb_memory_s7303",
+          "seed": 7303,
+          "external": "memory",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_specjbb_memory_s7303",
+          "D_result_sha256": "47ce79ff457957098c39d67676a78ae195c2e0c40639629118dc745d8db080e4",
+          "frames_sha256": "2e9173b984033a9492cb012d4b94ce38dd7454d5403a7df886d6ee5e868fb8d4"
+        },
+        {
+          "case": "D_specjbb_none_s7305",
+          "seed": 7305,
+          "external": "none",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_specjbb_none_s7305",
+          "D_result_sha256": "ea3868fea34f77e5949a45f07ab112ba89e38336b95d49e9f31d48e3678bb4bb",
+          "frames_sha256": "bf267cad628b8c0cc1d438363a836262aa11e32a01cfaf5e1b612a61f44d128e"
+        },
+        {
+          "case": "D_specjbb_cpu_s7305",
+          "seed": 7305,
+          "external": "cpu",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_specjbb_cpu_s7305",
+          "D_result_sha256": "b582e70876169adfbb59274947e734cc151ced50036cc00ef80ebabc0c8a2981",
+          "frames_sha256": "cd79e9a34f958fa4d4d10cec977d56d13c5c23c00f9b587644cfad8a88f3a8b9"
+        },
+        {
+          "case": "D_specjbb_cache_s7305",
+          "seed": 7305,
+          "external": "cache",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_specjbb_cache_s7305",
+          "D_result_sha256": "6c78dc5f5ee4197fb0da4cfe25a55696e6391985a140ce9fcd4827762a1c6df8",
+          "frames_sha256": "bc702388b58e4f4a3e55d824d977333ef630f3eddb8b62aa20545d47f07305a4"
+        },
+        {
+          "case": "D_specjbb_memory_s7305",
+          "seed": 7305,
+          "external": "memory",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_specjbb_memory_s7305",
+          "D_result_sha256": "8047547e6e6cb54bb8bfa1cd6e842498f22b009b93bc2bd9253dc555e993b04c",
+          "frames_sha256": "f38bacb0bfd65847a209416c22edddcae4e765c3ffc679ce72a71c26ec3cfc4f"
+        }
+      ],
+      "feature_importance": {
+        "icache.misses": 0.09725477039309186,
+        "page_walker_loads.dtlb_l1": 0.14212475215013293,
+        "itlb_misses.stlb_hit_4k": 0.12275262047249429,
+        "cycle_activity.stalls_total": 0.08551001832864145,
+        "topdown-total-slots": 0.05910855659062115,
+        "itlb_misses.stlb_hit": 0.11000509806706141,
+        "resource_stalls.sb": 0.09388009962541075,
+        "dtlb_store_misses.walk_completed": 0.12038676911172175,
+        "context-switches": 0.11112857742217142,
+        "idq_uops_not_delivered.cycles_le_3_uop_deliv.core": 0.05784873783865302
+      }
+    },
+    "login": {
+      "old": {
+        "n": 360,
+        "correct": 190,
+        "accuracy": 0.5277777777777778,
+        "confusion": [
+          [
+            72,
+            18,
+            0,
+            0
+          ],
+          [
+            0,
+            90,
+            0,
+            0
+          ],
+          [
+            62,
+            0,
+            28,
+            0
+          ],
+          [
+            10,
+            0,
+            80,
+            0
+          ]
+        ],
+        "recall": [
+          0.8,
+          1.0,
+          0.3111111111111111,
+          0.0
+        ],
+        "precision": [
+          0.5,
+          0.8333333333333334,
+          0.25925925925925924,
+          0.0
+        ],
+        "macro_F1": 0.45182595182595187,
+        "balanced_accuracy": 0.5277777777777778
+      },
+      "adapted": {
+        "n": 360,
+        "correct": 314,
+        "accuracy": 0.8722222222222222,
+        "confusion": [
+          [
+            75,
+            0,
+            15,
+            0
+          ],
+          [
+            0,
+            90,
+            0,
+            0
+          ],
+          [
+            31,
+            0,
+            59,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            90
+          ]
+        ],
+        "recall": [
+          0.8333333333333334,
+          1.0,
+          0.6555555555555556,
+          1.0
+        ],
+        "precision": [
+          0.7075471698113207,
+          1.0,
+          0.7972972972972973,
+          1.0
+        ],
+        "macro_F1": 0.8712045793927328,
+        "balanced_accuracy": 0.8722222222222222
+      },
+      "per_run": [
+        {
+          "case": "D_login_none_s7301",
+          "old": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                30,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                30,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_login_cpu_s7301",
+          "old": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                30,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                30,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_login_cache_s7301",
+          "old": {
+            "n": 30,
+            "correct": 26,
+            "accuracy": 0.8666666666666667,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                26,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.8666666666666667,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.23214285714285715,
+            "balanced_accuracy": 0.21666666666666667
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 0,
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                30,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.0,
+            "balanced_accuracy": 0.0
+          }
+        },
+        {
+          "case": "D_login_memory_s7301",
+          "old": {
+            "n": 30,
+            "correct": 0,
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                10,
+                0,
+                20,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.0,
+            "balanced_accuracy": 0.0
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_login_none_s7303",
+          "old": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                30,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 15,
+            "accuracy": 0.5,
+            "confusion": [
+              [
+                15,
+                0,
+                15,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.5,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.16666666666666666,
+            "balanced_accuracy": 0.125
+          }
+        },
+        {
+          "case": "D_login_cpu_s7303",
+          "old": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                30,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                30,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_login_cache_s7303",
+          "old": {
+            "n": 30,
+            "correct": 2,
+            "accuracy": 0.06666666666666667,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                28,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.06666666666666667,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.03125,
+            "balanced_accuracy": 0.016666666666666666
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                30,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_login_memory_s7303",
+          "old": {
+            "n": 30,
+            "correct": 0,
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                30,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.0,
+            "balanced_accuracy": 0.0
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_login_none_s7305",
+          "old": {
+            "n": 30,
+            "correct": 12,
+            "accuracy": 0.4,
+            "confusion": [
+              [
+                12,
+                18,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.4,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.14285714285714288,
+            "balanced_accuracy": 0.1
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                30,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_login_cpu_s7305",
+          "old": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                30,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                30,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        },
+        {
+          "case": "D_login_cache_s7305",
+          "old": {
+            "n": 30,
+            "correct": 0,
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                30,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.0,
+            "balanced_accuracy": 0.0
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 29,
+            "accuracy": 0.9666666666666667,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                29,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.9666666666666667,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "macro_F1": 0.24576271186440676,
+            "balanced_accuracy": 0.24166666666666667
+          }
+        },
+        {
+          "case": "D_login_memory_s7305",
+          "old": {
+            "n": 30,
+            "correct": 0,
+            "accuracy": 0.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                30,
+                0
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "macro_F1": 0.0,
+            "balanced_accuracy": 0.0
+          },
+          "adapted": {
+            "n": 30,
+            "correct": 30,
+            "accuracy": 1.0,
+            "confusion": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                30
+              ]
+            ],
+            "recall": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "precision": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "macro_F1": 0.25,
+            "balanced_accuracy": 0.25
+          }
+        }
+      ],
+      "training_rows": 120,
+      "training_physical_runs": 4,
+      "development_physical_runs": 12,
+      "development_sources": [
+        {
+          "case": "D_login_none_s7301",
+          "seed": 7301,
+          "external": "none",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_login_none_s7301",
+          "D_result_sha256": "05bc914cb9ed7b452d45ecd9292706073728061d91f01a003a6b95b65a20b107",
+          "frames_sha256": "059d3418928bb19fd947751bd5e00ff8914f9de41cf2738ee35639f2f912218f"
+        },
+        {
+          "case": "D_login_cpu_s7301",
+          "seed": 7301,
+          "external": "cpu",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_login_cpu_s7301",
+          "D_result_sha256": "e42eebbffb9980ce5fff76f0320a0f012fb3edd1acdff6f44ee32b1e6faeb1b3",
+          "frames_sha256": "69e3f083855af0e99a0cc66242483142af17436960cf98008a3e01053e4843db"
+        },
+        {
+          "case": "D_login_cache_s7301",
+          "seed": 7301,
+          "external": "cache",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_login_cache_s7301",
+          "D_result_sha256": "c0f7b06d2c675a31d4850517d95d1ef6c62420dfc9fc003b0c5b9f5bb0feea5e",
+          "frames_sha256": "20734ce3827723832f6cc7d4d80afa7291af6e035c2efba32dbad452a52e3ff7"
+        },
+        {
+          "case": "D_login_memory_s7301",
+          "seed": 7301,
+          "external": "memory",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_login_memory_s7301",
+          "D_result_sha256": "f45126ec775e46622076e5529a59062701204efcb9bb2f3b4f157da82991b096",
+          "frames_sha256": "03fe93ace242f6058b73ab7f525c24621ffafdde31e2381bb8dadb4195fc3cdd"
+        },
+        {
+          "case": "D_login_none_s7303",
+          "seed": 7303,
+          "external": "none",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_login_none_s7303",
+          "D_result_sha256": "0f697e524ba320dadf500ccabb2899252193af7f582b5225ce1c96a78650d9a8",
+          "frames_sha256": "a131b473fdb0061e0356fb6038a08ff653d4287a8762b630170c2cb9d9af8f96"
+        },
+        {
+          "case": "D_login_cpu_s7303",
+          "seed": 7303,
+          "external": "cpu",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_login_cpu_s7303",
+          "D_result_sha256": "0da4f74722daf90630655f0807bec7ef6210f8439a796944ab7bd0f128d0792d",
+          "frames_sha256": "a03f72adf354beb5523f1c1f6268149d608998641e392a54651295a8bbcf58eb"
+        },
+        {
+          "case": "D_login_cache_s7303",
+          "seed": 7303,
+          "external": "cache",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_login_cache_s7303",
+          "D_result_sha256": "7ebffdc023b29461e8f5541091d2eab74f366f7ff0091aad760bf1f9deb57cc5",
+          "frames_sha256": "17877c4ee9105509f72c25d3433e6133f193fbf67616e085cfa7da38e02bf847"
+        },
+        {
+          "case": "D_login_memory_s7303",
+          "seed": 7303,
+          "external": "memory",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_login_memory_s7303",
+          "D_result_sha256": "5b8ee5d219750295d00d9f2b8d5a459943a7edb8c6d70de8ddf229e58d7c216b",
+          "frames_sha256": "f1ca56dd3d82b5ae67e7c9b9fdf37db82ef948bcc6ae400b0f38f4327591706a"
+        },
+        {
+          "case": "D_login_none_s7305",
+          "seed": 7305,
+          "external": "none",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_login_none_s7305",
+          "D_result_sha256": "6c39a781149d4ea0d97e402f2f7f57b87fc0405ee8a7d676dc47bc4e46bb754e",
+          "frames_sha256": "73506ef42ab70e87cc94b0922471ae404000058696c8689080c20f4605fa8892"
+        },
+        {
+          "case": "D_login_cpu_s7305",
+          "seed": 7305,
+          "external": "cpu",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_login_cpu_s7305",
+          "D_result_sha256": "fb2dfdaa1b1cb61117a5dedf835efafa79fc3a1b68d026a80e1830e86128f64e",
+          "frames_sha256": "f0b3417aedaa9ab5415fd8acf16f4e4695e94c77b9493f5ecafcec7817cf06b9"
+        },
+        {
+          "case": "D_login_cache_s7305",
+          "seed": 7305,
+          "external": "cache",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_login_cache_s7305",
+          "D_result_sha256": "3ab7b4e91e242263a2bd57f269ca82612c5079c6e7266e5aeff2bcf173518294",
+          "frames_sha256": "2a4a141b4b5f565763f17c1f16d2d0757ac2a5d3a8d18624de5d5ba3e07520be"
+        },
+        {
+          "case": "D_login_memory_s7305",
+          "seed": 7305,
+          "external": "memory",
+          "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_formal\\D_login_memory_s7305",
+          "D_result_sha256": "ec5243551f85388ed294130c7d2beaa4967fc14e257f62d0b59f8decf145ce3f",
+          "frames_sha256": "475f9a259738510925202515f8bc28e4d0038c97816ad68941be0ed4b4cc65f8"
+        }
+      ],
+      "feature_importance": {
+        "node-load-misses": 0.14145574180847859,
+        "dTLB-store-misses": 0.1089947870889033,
+        "offcore_response.all_reads.llc_miss.remote_dram": 0.1526517554504949,
+        "icache.misses": 0.11140195864584636,
+        "l1d_pend_miss.pending": 0.07990384718614085,
+        "L1-icache-load-misses": 0.09127673557586173,
+        "icache.ifdata_stall": 0.059359439448313164,
+        "uops_retired.stall_cycles": 0.07770704563598907,
+        "ref-cycles": 0.09201466825570873,
+        "cpu_clk_unhalted.thread_p": 0.08523402090426335
+      }
+    }
+  },
+  "conclusion_scope": "Adaptation feasibility on already inspected independent runs; not fresh final accuracy",
+  "models_frozen_sha256": "710c41cfdf78532cedd6859410df3300e8d96d3ccacf228f271ff6a363f68c68",
+  "new_hardware_runs": false,
+  "next_step": "Freeze candidate before collecting newly declared complete physical evaluation runs"
+}

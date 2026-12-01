@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-23",
+  "status": "LOCAL_OFFLINE_PREPARATION_NO_NEW_HARDWARE",
+  "current_remote_job_snapshot": {
+    "name": "moving_ref_rf_cachemem_20261123",
+    "run": "supplement36_20261123_d8f2bc1e",
+    "tmux": "tpds_rf_cachemem36_1123",
+    "completed_at_observation": 22,
+    "planned": 36,
+    "Moses_completed": 18,
+    "Img_dnn_completed": 4,
+    "active_case_at_observation": "supplement_cachemem_img-dnn_traffic_memory_C_s4501",
+    "snapshot_not_live_progress": true
+  },
+  "reuse_of_existing_local_audits": {
+    "status": "EXISTING_VERIFIED_RESULTS_REUSED_NOT_REAUDITED",
+    "runs": 90,
+    "requests": 19367999,
+    "RF_calls": 289,
+    "applications": [
+      {
+        "passed": true,
+        "application": "xapian",
+        "runs": 36,
+        "requests": 10368000,
+        "actual_RF_calls": 131,
+        "original_sklearn_verified": true,
+        "audit_version": "posthoc-v2-causal-reference-admission",
+        "retroactive_qualification_count": 1,
+        "source_snapshot_verified": true
+      },
+      {
+        "passed": true,
+        "application": "moses",
+        "runs": 27,
+        "requests": 1439999,
+        "actual_RF_calls": 78,
+        "original_sklearn_verified": true,
+        "audit_version": "posthoc-v2-causal-reference-admission",
+        "retroactive_qualification_count": 1,
+        "source_snapshot_verified": true
+      },
+      {
+        "passed": true,
+        "application": "img-dnn",
+        "runs": 27,
+        "requests": 7560000,
+        "actual_RF_calls": 80,
+        "original_sklearn_verified": true,
+        "audit_version": "posthoc-v2-causal-reference-admission",
+        "retroactive_qualification_count": 0,
+        "source_snapshot_verified": true
+      }
+    ]
+  },
+  "calibration_and_PC_readiness": [
+    {
+      "application": "xapian",
+      "IIE_PC_status": "EXISTING_SOURCE",
+      "C_initial_QPS": 1200,
+      "existing_calibration_reference_QPS": 600,
+      "C_needs_matching_profile": true,
+      "B_existing_safe_QPS": [
+        600,
+        1200
+      ],
+      "Login_collection_started": null
+    },
+    {
+      "application": "moses",
+      "IIE_PC_status": "EXISTING_SOURCE",
+      "C_initial_QPS": 260,
+      "existing_calibration_reference_QPS": 200,
+      "C_needs_matching_profile": true,
+      "B_existing_safe_QPS": [
+        200
+      ],
+      "Login_collection_started": null
+    },
+    {
+      "application": "img-dnn",
+      "IIE_PC_status": "EXISTING_SOURCE",
+      "C_initial_QPS": 1400,
+      "existing_calibration_reference_QPS": 1200,
+      "C_needs_matching_profile": true,
+      "B_existing_safe_QPS": [
+        1200
+      ],
+      "Login_collection_started": null
+    },
+    {
+      "application": "masstree",
+      "IIE_PC_status": "EXISTING_SOURCE",
+      "C_initial_QPS": 1000,
+      "existing_calibration_reference_QPS": null,
+      "C_needs_matching_profile": true,
+      "B_existing_safe_QPS": [],
+      "Login_collection_started": null
+    },
+    {
+      "application": "specjbb",
+      "IIE_PC_status": "EXISTING_SOURCE",
+      "C_initial_QPS": 1600,
+      "existing_calibration_reference_QPS": null,
+      "C_needs_matching_profile": true,
+      "B_existing_safe_QPS": [],
+      "Login_collection_started": null
+    },
+    {
+      "application": "login",
+      "IIE_PC_status": "MISSING_EXISTING_SELECTION",
+      "C_initial_QPS": 600,
+      "existing_calibration_reference_QPS": null,
+      "C_needs_matching_profile": true,
+      "B_existing_safe_QPS": [],
+      "Login_collection_started": false
+    }
+  ],
+  "Login_candidate_events": 42,
+  "Login_training_data_available": false,
+  "supervision_default_seconds": 3600,
+  "approximate_checks_per_20_hours": 20,
+  "remote_operations_this_turn": "small read-only state/process/protocol reads only; no benchmark, compiler, perf or bulk transfer",
+  "new_hardware_runs": 0,
+  "remote_resource_mutations": 0,
+  "local_work_drive_type": "local_fixed_disk",
+  "pending_hardware_start": "Wait for current batch to finish and explicit user start notice"
+}

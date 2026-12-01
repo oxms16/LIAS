@@ -1,0 +1,24 @@
+"""Read-only package identity/syntax checks. Never imports acquisition scripts."""
+import hashlib,json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+
+def main():
+    expected=json.loads((ROOT/'provenance/release_manifest.json').read_text(encoding='utf-8'))
+    errors=[]
+    for r in expected['files']:
+        p=ROOT/r['path']
+        if not p.is_file():errors.append({'path':r['path'],'error':'missing'});continue
+        if hashlib.sha256(p.read_bytes()).hexdigest()!=r['sha256']:errors.append({'path':r['path'],'error':'hash mismatch'})
+    python_files=list(ROOT.rglob('*.py'))
+    for p in python_files:
+        if '.venv' in p.parts:continue
+        try:compile(p.read_text(encoding='utf-8-sig'),str(p),'exec')
+        except Exception as e:errors.append({'path':str(p.relative_to(ROOT)),'error':str(e)})
+    result={'files_checked':len(expected['files']),'python_files_parsed':len(python_files),
+            'errors':errors,'hardware_executed':False,
+            'scope':'Identity and syntax only. See docs/KNOWN_GAPS.md for deployment and data limits.'}
+    print(json.dumps(result,indent=2))
+    if errors:raise SystemExit(1)
+
+if __name__=='__main__':main()

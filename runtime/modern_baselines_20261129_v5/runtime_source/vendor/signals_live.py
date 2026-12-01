@@ -1,0 +1,61 @@
+"""Live EIE/IIE using the previously audited moving-reference formulas."""
+
+from moving_signals import EIE, MovingReference, admit_stable, average, relative_deviations
+
+
+class Signals:
+    def __init__(self, eie_features, iie_features, baseline_frames, window, alpha, scale, _floor=None):
+        self.eie = list(eie_features)
+        self.iie = list(iie_features)
+        self.features = list(dict.fromkeys(self.eie + self.iie))
+        self.reference = MovingReference(self.features, baseline_frames)
+        self.detector = EIE(window, alpha, scale, 3, absolute=True, ucl_source='smoothed')
+        self.baseline = None
+        self.last_end = None
+        self.last_action_end = None
+
+    def update(self, frame, report, qos_ms):
+        rates = frame['rates'] if frame['valid'] else None
+        if not self.reference.valid(rates):
+            self.last_end = None
+            self.detector.update({}, adjacent=False)
+            return {'state': 'invalid', 'ucl_ready': False, 'iie': None}
+        means = self.reference.means()
+        adjacent = self.last_end is not None and abs(frame['begin_seconds'] - self.last_end) <= .05
+        self.last_end = frame['end_seconds']
+        if means is None:
+            if admit_stable(frame, report, qos_ms, self.last_action_end):
+                self.reference.admit(rates)
+            self.baseline = self.reference.means()
+            return {'state': 'fitting', 'ucl_ready': False, 'iie': None}
+        eie_terms = relative_deviations(rates, means, self.eie)
+        iie_terms = relative_deviations(rates, means, self.iie)
+        eie = self.detector.update(eie_terms, adjacent=adjacent)
+        iie = average(iie_terms, absolute=True)
+        admitted = admit_stable(frame, report, qos_ms, self.last_action_end)
+        if admitted:
+            self.reference.admit(rates)
+        self.baseline = self.reference.means()
+        return {'state': 'observed' if iie is not None else 'invalid',
+                'reference': means, 'stable_admitted': admitted,
+                'eie_terms': eie_terms, 'iie_terms': iie_terms,
+                'raw_eie': eie['raw'], 'eie': eie['value'], 'ucl': eie['ucl'],
+                'ucl_ready': eie['ucl'] is not None, 'iie': iie,
+                'eie_alarm': eie['alarm'], 'eie_new_alarm': eie['new_alarm'],
+                'eie_streak': self.detector.streak, 'eie_above': eie['above']}
+
+    def intervened(self, verified_seconds):
+        self.last_action_end = verified_seconds
+        self.last_end = None
+        self.detector.streak = 0
+
+    def half_second_iie(self, frame):
+        means = self.reference.means()
+        rates = frame['rates'] if frame['valid'] else None
+        if means is None or not self.reference.valid(rates):
+            return {'state': 'invalid', 'iie': None, 'ucl_ready': False}
+        terms = relative_deviations(rates, means, self.iie)
+        value = average(terms, absolute=True)
+        return {'state': 'observed' if value is not None else 'invalid',
+                'iie': value, 'ucl_ready': self.detector.window.maxlen == len(self.detector.window),
+                'iie_terms': terms, 'reference': means}

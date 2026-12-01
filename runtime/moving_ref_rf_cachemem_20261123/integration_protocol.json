@@ -1,0 +1,128 @@
+{
+  "idle_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+  "stress_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+  "stressors": {
+    "none": null,
+    "cpu": {
+      "cpuset": "0-2",
+      "arguments": [
+        "--cpu",
+        "3",
+        "--cpu-method",
+        "int64",
+        "--cpu-load",
+        "100"
+      ]
+    },
+    "cache": {
+      "cpuset": "6-9",
+      "arguments": [
+        "--cache",
+        "1",
+        "--cache-size",
+        "16M"
+      ]
+    },
+    "memory": {
+      "cpuset": "6-9",
+      "arguments": [
+        "--vm",
+        "2",
+        "--vm-bytes",
+        "512M",
+        "--vm-keep",
+        "--vm-method",
+        "write64"
+      ]
+    }
+  },
+  "shared_pressure_mask": "0xff000",
+  "private_cache_pressure_mask": "0x000ff",
+  "candidate_features": [
+    "resource_stalls.any",
+    "cycle_activity.stalls_l1d_miss"
+  ],
+  "source_rule": "CPU3 int64 workers fixed0-2,cache1worker16MiB fixed6-9 COS3 sharedhigh8ways,memory2write64workers512MiB fixed6-9 COS2. Pressure strength/placement fixed acrossQPS; record worker work,LCimpact,IMC. No claim of single-resource pure stress.",
+  "quality_rule": "Original >=10% counter runtime,>=90% active full-frame coverage,raw clock,ownership,source identity and restoration. Poor latency and model labels remain results.",
+  "version": "moving-reference-RF-cache-memory-supplement-20261123-v1",
+  "role": "Moses/Img-dnn request+cache/request+memory supplement to frozen BIC90",
+  "scope": "Same frozen signals/controller/RF/tau and app-specific QPS/timing as parent; 36 supplemental formal runs.",
+  "technical_seed": 6051,
+  "smoke_resource_probe_seconds": 120,
+  "learning_samples": 10,
+  "learning_beta": 0.5,
+  "stopping_rule": "Retain and stop on technical/source/raw/restore failures; no performance/model-label retry. Automatically launch formal supplement after all bounded technical checks and local original-sklearn verification pass.",
+  "class_zero_rule": "No historical/random fallback; independent IIE CPU request retained",
+  "classification": "Frozen RF, same original10 rounded counts; no new scaler, PC selection or feature",
+  "technical_timing": {
+    "moses": {
+      "up": 60,
+      "on": 80,
+      "off": 110,
+      "down": 125,
+      "end": 150
+    },
+    "img-dnn": {
+      "up": 60,
+      "on": 80,
+      "off": 110,
+      "down": 125,
+      "end": 150
+    }
+  },
+  "evaluation": {
+    "moses": {
+      "seeds": [
+        3601,
+        3603,
+        3605
+      ],
+      "inputs": [
+        "traffic_cache",
+        "traffic_memory"
+      ],
+      "timing": {
+        "up": 60,
+        "on": 90,
+        "off": 130,
+        "down": 160,
+        "end": 200
+      }
+    },
+    "img-dnn": {
+      "seeds": [
+        4501,
+        4503,
+        4505
+      ],
+      "inputs": [
+        "traffic_cache",
+        "traffic_memory"
+      ],
+      "timing": {
+        "up": 60,
+        "on": 90,
+        "off": 130,
+        "down": 160,
+        "end": 200
+      }
+    }
+  },
+  "sampling": {
+    "normal_ms": 1000,
+    "post_action_learning_ms": 500,
+    "valid_learning_samples": 10,
+    "one_second_eie_pairs": true,
+    "pmu_mux_ms": 1
+  },
+  "stable_reference": {
+    "previous_valid_qos_samples": 20,
+    "qos_ms": 10,
+    "current_sample_admitted_after_evaluation": true,
+    "exclude_action_boundary_and_first_report": true
+  },
+  "technical_seeds": {
+    "traffic_cache": 6751,
+    "traffic_memory": 6753
+  }
+}

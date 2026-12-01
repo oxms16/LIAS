@@ -1,0 +1,54 @@
+{
+  "xapian": {
+    "low_qps": 600,
+    "high_qps": 1800,
+    "threads": 10,
+    "tau": 0.7374218031165205,
+    "tau_source": {
+      "origin": "Moving-reference absolute-IIE replay of two prior physical calibration runs",
+      "selected_qps": 1200,
+      "sample_count": 71
+    },
+    "fixed_T": 0.15,
+    "original_assets": [
+      "run.sh",
+      "xapian_integrated"
+    ]
+  },
+  "moses": {
+    "low_qps": 200,
+    "high_qps": 400,
+    "threads": 5,
+    "tau": 0.16017693692583387,
+    "tau_source": {
+      "origin": "Moving-reference absolute-IIE replay of two prior physical calibration runs",
+      "selected_qps": 200,
+      "sample_count": 183
+    },
+    "fixed_T": 0.2,
+    "original_assets": [
+      "run.sh",
+      "bin/moses_integrated",
+      "moses.ini.template"
+    ]
+  },
+  "img-dnn": {
+    "low_qps": 1200,
+    "high_qps": 1800,
+    "threads": 10,
+    "tau": 0.06950621978275726,
+    "tau_source": {
+      "origin": "Moving-reference absolute-IIE replay of two prior physical calibration runs",
+      "selected_qps": 1200,
+      "sample_count": 181
+    },
+    "fixed_T": 0.15,
+    "original_assets": [
+      "run.sh",
+      "img-dnn_integrated",
+      "../tailbench.inputs/img-dnn/models/model.xml",
+      "../tailbench.inputs/img-dnn/mnist/t10k-images-idx3-ubyte",
+      "../tailbench.inputs/img-dnn/mnist/t10k-labels-idx1-ubyte"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "case": "preflight_S0_q1800_s1351",
+      "strategy": "S0",
+      "requests": 198000,
+      "actions": 3,
+      "formula_frames": 128,
+      "policy_frames": 148,
+      "core_seconds": 687.4199364259839
+    },
+    {
+      "case": "preflight_S2_q1800_s1351",
+      "strategy": "S2",
+      "requests": 198000,
+      "actions": 1,
+      "formula_frames": 130,
+      "policy_frames": 150,
+      "core_seconds": 541.2234677299857
+    },
+    {
+      "case": "preflight_S3_q1800_s1351",
+      "strategy": "S3",
+      "requests": 198000,
+      "actions": 3,
+      "formula_frames": 129,
+      "policy_frames": 149,
+      "core_seconds": 610.6479184776545
+    },
+    {
+      "case": "preflight_S4_q1800_s1351",
+      "strategy": "S4",
+      "requests": 198000,
+      "actions": 1,
+      "formula_frames": 128,
+      "policy_frames": 148,
+      "core_seconds": 627.5550952479243
+    },
+    {
+      "case": "preflight_S3_q3000_s1351",
+      "strategy": "S3",
+      "requests": 306000,
+      "actions": 2,
+      "formula_frames": 129,
+      "policy_frames": 149,
+      "core_seconds": 599.271305128932
+    },
+    {
+      "case": "preflight_S4_q3000_s1351",
+      "strategy": "S4",
+      "requests": 306000,
+      "actions": 1,
+      "formula_frames": 130,
+      "policy_frames": 150,
+      "core_seconds": 715.0626130588353
+    },
+    {
+      "case": "preflight_S0_q3000_s1351",
+      "strategy": "S0",
+      "requests": 306000,
+      "actions": 3,
+      "formula_frames": 130,
+      "policy_frames": 150,
+      "core_seconds": 688.1873412132263
+    },
+    {
+      "case": "preflight_S2_q3000_s1351",
+      "strategy": "S2",
+      "requests": 306000,
+      "actions": 1,
+      "formula_frames": 129,
+      "policy_frames": 149,
+      "core_seconds": 541.3032681755722
+    }
+  ],
+  "totals": {
+    "requests": 2016000,
+    "actions": 15,
+    "formula_frames": 1033,
+    "policy_frames": 1193
+  },
+  "scope": "All independent physical trials,raw latency/common formulas/active policy replay/per-action resource readback/source and restoration;no favorable-result filtering"
+}

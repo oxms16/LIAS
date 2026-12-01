@@ -1,0 +1,1648 @@
+{
+  "rows": [
+    {
+      "case": {
+        "id": "profile_xapian_none_IIE_s6401",
+        "stage": "profile",
+        "application": "xapian",
+        "seed": 6401,
+        "variant": "IIE",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1200
+          ],
+          [
+            120,
+            2400
+          ],
+          [
+            180,
+            3600
+          ],
+          [
+            240,
+            4800
+          ],
+          [
+            300,
+            6000
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 1152000,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 2400
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 3600
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 4800
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 6000
+          }
+        ],
+        "evaluation_levels": [
+          {
+            "percent": 20,
+            "begin": 60,
+            "end": 120,
+            "qps": 1200
+          },
+          {
+            "percent": 40,
+            "begin": 120,
+            "end": 180,
+            "qps": 2400
+          },
+          {
+            "percent": 60,
+            "begin": 180,
+            "end": 240,
+            "qps": 3600
+          },
+          {
+            "percent": 80,
+            "begin": 240,
+            "end": 300,
+            "qps": 4800
+          },
+          {
+            "percent": 100,
+            "begin": 300,
+            "end": 360,
+            "qps": 6000
+          }
+        ],
+        "ordinal": 1,
+        "planned": 12
+      },
+      "application": {
+        "container": "xapian",
+        "max_qps": 6000,
+        "original_eie_qps": 1800,
+        "qos_ms": 10,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/xapian",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "itlb_misses.walk_completed_2m_4m",
+          "dtlb_load_misses.walk_completed_1g",
+          "itlb_misses.stlb_hit_2m",
+          "page_walker_loads.itlb_l3",
+          "machine_clears.smc",
+          "dtlb_load_misses.walk_completed_2m_4m",
+          "page_walker_loads.dtlb_l3"
+        ],
+        "iie_features": [
+          "int_misc.recovery_cycles_any",
+          "cpu_clk_unhalted.one_thread_active",
+          "topdown-fetch-bubbles",
+          "uops_executed_port.port_1",
+          "br_inst_exec.all_indirect_near_return",
+          "arith.fpu_div_active",
+          "resource_stalls.any",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "cycle_activity.stalls_l1d_miss",
+          "uops_executed.core"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": "bde923ad92d80cceedadbf3458eacc78d77b5f930fdec04bb73485735d089db5"
+        },
+        "initial_tau": 0.7374218031165205,
+        "system_low_qps": 600,
+        "system_high_qps": 1800,
+        "executable": "xapian_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "profile_xapian_none_IIE_s6403",
+        "stage": "profile",
+        "application": "xapian",
+        "seed": 6403,
+        "variant": "IIE",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1200
+          ],
+          [
+            120,
+            2400
+          ],
+          [
+            180,
+            3600
+          ],
+          [
+            240,
+            4800
+          ],
+          [
+            300,
+            6000
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 1152000,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 2400
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 3600
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 4800
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 6000
+          }
+        ],
+        "evaluation_levels": [
+          {
+            "percent": 20,
+            "begin": 60,
+            "end": 120,
+            "qps": 1200
+          },
+          {
+            "percent": 40,
+            "begin": 120,
+            "end": 180,
+            "qps": 2400
+          },
+          {
+            "percent": 60,
+            "begin": 180,
+            "end": 240,
+            "qps": 3600
+          },
+          {
+            "percent": 80,
+            "begin": 240,
+            "end": 300,
+            "qps": 4800
+          },
+          {
+            "percent": 100,
+            "begin": 300,
+            "end": 360,
+            "qps": 6000
+          }
+        ],
+        "ordinal": 2,
+        "planned": 12
+      },
+      "application": {
+        "container": "xapian",
+        "max_qps": 6000,
+        "original_eie_qps": 1800,
+        "qos_ms": 10,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/xapian",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "itlb_misses.walk_completed_2m_4m",
+          "dtlb_load_misses.walk_completed_1g",
+          "itlb_misses.stlb_hit_2m",
+          "page_walker_loads.itlb_l3",
+          "machine_clears.smc",
+          "dtlb_load_misses.walk_completed_2m_4m",
+          "page_walker_loads.dtlb_l3"
+        ],
+        "iie_features": [
+          "int_misc.recovery_cycles_any",
+          "cpu_clk_unhalted.one_thread_active",
+          "topdown-fetch-bubbles",
+          "uops_executed_port.port_1",
+          "br_inst_exec.all_indirect_near_return",
+          "arith.fpu_div_active",
+          "resource_stalls.any",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "cycle_activity.stalls_l1d_miss",
+          "uops_executed.core"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": "bde923ad92d80cceedadbf3458eacc78d77b5f930fdec04bb73485735d089db5"
+        },
+        "initial_tau": 0.7374218031165205,
+        "system_low_qps": 600,
+        "system_high_qps": 1800,
+        "executable": "xapian_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "profile_moses_none_IIE_s6401",
+        "stage": "profile",
+        "application": "moses",
+        "seed": 6401,
+        "variant": "IIE",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            260
+          ],
+          [
+            120,
+            520
+          ],
+          [
+            180,
+            780
+          ],
+          [
+            240,
+            1040
+          ],
+          [
+            300,
+            1300
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 249600,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 520
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 780
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 1040
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 1300
+          }
+        ],
+        "evaluation_levels": [
+          {
+            "percent": 20,
+            "begin": 60,
+            "end": 120,
+            "qps": 260
+          },
+          {
+            "percent": 40,
+            "begin": 120,
+            "end": 180,
+            "qps": 520
+          },
+          {
+            "percent": 60,
+            "begin": 180,
+            "end": 240,
+            "qps": 780
+          },
+          {
+            "percent": 80,
+            "begin": 240,
+            "end": 300,
+            "qps": 1040
+          },
+          {
+            "percent": 100,
+            "begin": 300,
+            "end": 360,
+            "qps": 1300
+          }
+        ],
+        "ordinal": 3,
+        "planned": 12
+      },
+      "application": {
+        "container": "moses",
+        "max_qps": 1300,
+        "original_eie_qps": 500,
+        "qos_ms": 10,
+        "cores": 3,
+        "ways": 8,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/moses",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "offcore_response.demand_rfo.llc_miss.remote_hitm",
+          "l2_lines_in.i",
+          "bus-cycles",
+          "icache.ifdata_stall",
+          "l2_trans.demand_data_rd",
+          "dtlb_load_misses.walk_duration",
+          "cpu_clk_unhalted.one_thread_active",
+          "cpu_clk_unhalted.ref_xclk_any"
+        ],
+        "iie_features": [
+          "cpu-clock",
+          "int_misc.recovery_cycles",
+          "uops_executed.core_cycles_ge_1",
+          "cache-references",
+          "fp_arith_inst_retired.scalar_double",
+          "br_inst_exec.taken_conditional",
+          "cpu_clk_unhalted.thread_p",
+          "dtlb_load_misses.stlb_hit_2m",
+          "cycle_activity.cycles_mem_any",
+          "move_elimination.int_eliminated"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": "008931f67bc76f5f50edab12fb0dcb5c45bd849c6a81243b33249136ef70655f"
+        },
+        "initial_tau": 0.16017693692583387,
+        "system_low_qps": 200,
+        "system_high_qps": 400,
+        "executable": "moses_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "profile_moses_none_IIE_s6403",
+        "stage": "profile",
+        "application": "moses",
+        "seed": 6403,
+        "variant": "IIE",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            260
+          ],
+          [
+            120,
+            520
+          ],
+          [
+            180,
+            780
+          ],
+          [
+            240,
+            1040
+          ],
+          [
+            300,
+            1300
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 249600,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 520
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 780
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 1040
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 1300
+          }
+        ],
+        "evaluation_levels": [
+          {
+            "percent": 20,
+            "begin": 60,
+            "end": 120,
+            "qps": 260
+          },
+          {
+            "percent": 40,
+            "begin": 120,
+            "end": 180,
+            "qps": 520
+          },
+          {
+            "percent": 60,
+            "begin": 180,
+            "end": 240,
+            "qps": 780
+          },
+          {
+            "percent": 80,
+            "begin": 240,
+            "end": 300,
+            "qps": 1040
+          },
+          {
+            "percent": 100,
+            "begin": 300,
+            "end": 360,
+            "qps": 1300
+          }
+        ],
+        "ordinal": 4,
+        "planned": 12
+      },
+      "application": {
+        "container": "moses",
+        "max_qps": 1300,
+        "original_eie_qps": 500,
+        "qos_ms": 10,
+        "cores": 3,
+        "ways": 8,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/moses",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "offcore_response.demand_rfo.llc_miss.remote_hitm",
+          "l2_lines_in.i",
+          "bus-cycles",
+          "icache.ifdata_stall",
+          "l2_trans.demand_data_rd",
+          "dtlb_load_misses.walk_duration",
+          "cpu_clk_unhalted.one_thread_active",
+          "cpu_clk_unhalted.ref_xclk_any"
+        ],
+        "iie_features": [
+          "cpu-clock",
+          "int_misc.recovery_cycles",
+          "uops_executed.core_cycles_ge_1",
+          "cache-references",
+          "fp_arith_inst_retired.scalar_double",
+          "br_inst_exec.taken_conditional",
+          "cpu_clk_unhalted.thread_p",
+          "dtlb_load_misses.stlb_hit_2m",
+          "cycle_activity.cycles_mem_any",
+          "move_elimination.int_eliminated"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": "008931f67bc76f5f50edab12fb0dcb5c45bd849c6a81243b33249136ef70655f"
+        },
+        "initial_tau": 0.16017693692583387,
+        "system_low_qps": 200,
+        "system_high_qps": 400,
+        "executable": "moses_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "profile_img-dnn_none_IIE_s6401",
+        "stage": "profile",
+        "application": "img-dnn",
+        "seed": 6401,
+        "variant": "IIE",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1400
+          ],
+          [
+            120,
+            2800
+          ],
+          [
+            180,
+            4200
+          ],
+          [
+            240,
+            5600
+          ],
+          [
+            300,
+            7000
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 1344000,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 2800
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 4200
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 5600
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 7000
+          }
+        ],
+        "evaluation_levels": [
+          {
+            "percent": 20,
+            "begin": 60,
+            "end": 120,
+            "qps": 1400
+          },
+          {
+            "percent": 40,
+            "begin": 120,
+            "end": 180,
+            "qps": 2800
+          },
+          {
+            "percent": 60,
+            "begin": 180,
+            "end": 240,
+            "qps": 4200
+          },
+          {
+            "percent": 80,
+            "begin": 240,
+            "end": 300,
+            "qps": 5600
+          },
+          {
+            "percent": 100,
+            "begin": 300,
+            "end": 360,
+            "qps": 7000
+          }
+        ],
+        "ordinal": 5,
+        "planned": 12
+      },
+      "application": {
+        "container": "img-dnn",
+        "max_qps": 7000,
+        "original_eie_qps": 1800,
+        "qos_ms": 10,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/img-dnn",
+        "eie_features": [
+          "dtlb_store_misses.walk_completed_1g",
+          "context-switches",
+          "dtlb_load_misses.walk_completed_1g",
+          "move_elimination.simd_not_eliminated",
+          "l2_lines_in.i",
+          "itlb.itlb_flush",
+          "itlb_misses.walk_completed_2m_4m",
+          "page_walker_loads.itlb_l2",
+          "dtlb_load_misses.walk_completed_2m_4m",
+          "page_walker_loads.itlb_l3"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.128b_packed_double",
+          "uops_executed_port.port_2",
+          "lsd.uops",
+          "cpu_clk_unhalted.thread",
+          "br_misp_exec.nontaken_conditional",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "cycle_activity.cycles_ldm_pending",
+          "uops_issued.slow_lea",
+          "br_misp_exec.taken_conditional",
+          "ld_blocks.no_sr"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": "7022225280b5a08873ea84d9bd06543a114a13995bc805bb7786b7e231cf199d"
+        },
+        "initial_tau": 0.06950621978275726,
+        "system_low_qps": 1200,
+        "system_high_qps": 1800,
+        "executable": "img-dnn_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "profile_img-dnn_none_IIE_s6403",
+        "stage": "profile",
+        "application": "img-dnn",
+        "seed": 6403,
+        "variant": "IIE",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1400
+          ],
+          [
+            120,
+            2800
+          ],
+          [
+            180,
+            4200
+          ],
+          [
+            240,
+            5600
+          ],
+          [
+            300,
+            7000
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 1344000,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 2800
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 4200
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 5600
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 7000
+          }
+        ],
+        "evaluation_levels": [
+          {
+            "percent": 20,
+            "begin": 60,
+            "end": 120,
+            "qps": 1400
+          },
+          {
+            "percent": 40,
+            "begin": 120,
+            "end": 180,
+            "qps": 2800
+          },
+          {
+            "percent": 60,
+            "begin": 180,
+            "end": 240,
+            "qps": 4200
+          },
+          {
+            "percent": 80,
+            "begin": 240,
+            "end": 300,
+            "qps": 5600
+          },
+          {
+            "percent": 100,
+            "begin": 300,
+            "end": 360,
+            "qps": 7000
+          }
+        ],
+        "ordinal": 6,
+        "planned": 12
+      },
+      "application": {
+        "container": "img-dnn",
+        "max_qps": 7000,
+        "original_eie_qps": 1800,
+        "qos_ms": 10,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/img-dnn",
+        "eie_features": [
+          "dtlb_store_misses.walk_completed_1g",
+          "context-switches",
+          "dtlb_load_misses.walk_completed_1g",
+          "move_elimination.simd_not_eliminated",
+          "l2_lines_in.i",
+          "itlb.itlb_flush",
+          "itlb_misses.walk_completed_2m_4m",
+          "page_walker_loads.itlb_l2",
+          "dtlb_load_misses.walk_completed_2m_4m",
+          "page_walker_loads.itlb_l3"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.128b_packed_double",
+          "uops_executed_port.port_2",
+          "lsd.uops",
+          "cpu_clk_unhalted.thread",
+          "br_misp_exec.nontaken_conditional",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "cycle_activity.cycles_ldm_pending",
+          "uops_issued.slow_lea",
+          "br_misp_exec.taken_conditional",
+          "ld_blocks.no_sr"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": "7022225280b5a08873ea84d9bd06543a114a13995bc805bb7786b7e231cf199d"
+        },
+        "initial_tau": 0.06950621978275726,
+        "system_low_qps": 1200,
+        "system_high_qps": 1800,
+        "executable": "img-dnn_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "profile_masstree_none_IIE_s6401",
+        "stage": "profile",
+        "application": "masstree",
+        "seed": 6401,
+        "variant": "IIE",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1000
+          ],
+          [
+            120,
+            2000
+          ],
+          [
+            180,
+            3000
+          ],
+          [
+            240,
+            4000
+          ],
+          [
+            300,
+            5000
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 2000
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 3000
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 4000
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 5000
+          }
+        ],
+        "evaluation_levels": [
+          {
+            "percent": 20,
+            "begin": 60,
+            "end": 120,
+            "qps": 1000
+          },
+          {
+            "percent": 40,
+            "begin": 120,
+            "end": 180,
+            "qps": 2000
+          },
+          {
+            "percent": 60,
+            "begin": 180,
+            "end": 240,
+            "qps": 3000
+          },
+          {
+            "percent": 80,
+            "begin": 240,
+            "end": 300,
+            "qps": 4000
+          },
+          {
+            "percent": 100,
+            "begin": 300,
+            "end": 360,
+            "qps": 5000
+          }
+        ],
+        "ordinal": 7,
+        "planned": 12
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": null,
+        "system_low_qps": null,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "profile_masstree_none_IIE_s6403",
+        "stage": "profile",
+        "application": "masstree",
+        "seed": 6403,
+        "variant": "IIE",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1000
+          ],
+          [
+            120,
+            2000
+          ],
+          [
+            180,
+            3000
+          ],
+          [
+            240,
+            4000
+          ],
+          [
+            300,
+            5000
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 2000
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 3000
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 4000
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 5000
+          }
+        ],
+        "evaluation_levels": [
+          {
+            "percent": 20,
+            "begin": 60,
+            "end": 120,
+            "qps": 1000
+          },
+          {
+            "percent": 40,
+            "begin": 120,
+            "end": 180,
+            "qps": 2000
+          },
+          {
+            "percent": 60,
+            "begin": 180,
+            "end": 240,
+            "qps": 3000
+          },
+          {
+            "percent": 80,
+            "begin": 240,
+            "end": 300,
+            "qps": 4000
+          },
+          {
+            "percent": 100,
+            "begin": 300,
+            "end": 360,
+            "qps": 5000
+          }
+        ],
+        "ordinal": 8,
+        "planned": 12
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": null,
+        "system_low_qps": null,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "profile_specjbb_none_IIE_s6401",
+        "stage": "profile",
+        "application": "specjbb",
+        "seed": 6401,
+        "variant": "IIE",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1600
+          ],
+          [
+            120,
+            3200
+          ],
+          [
+            180,
+            4800
+          ],
+          [
+            240,
+            6400
+          ],
+          [
+            300,
+            8000
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 1536000,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 3200
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 4800
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 6400
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 8000
+          }
+        ],
+        "evaluation_levels": [
+          {
+            "percent": 20,
+            "begin": 60,
+            "end": 120,
+            "qps": 1600
+          },
+          {
+            "percent": 40,
+            "begin": 120,
+            "end": 180,
+            "qps": 3200
+          },
+          {
+            "percent": 60,
+            "begin": 180,
+            "end": 240,
+            "qps": 4800
+          },
+          {
+            "percent": 80,
+            "begin": 240,
+            "end": 300,
+            "qps": 6400
+          },
+          {
+            "percent": 100,
+            "begin": 300,
+            "end": 360,
+            "qps": 8000
+          }
+        ],
+        "ordinal": 9,
+        "planned": 12
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": null,
+        "system_low_qps": null,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "profile_specjbb_none_IIE_s6403",
+        "stage": "profile",
+        "application": "specjbb",
+        "seed": 6403,
+        "variant": "IIE",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1600
+          ],
+          [
+            120,
+            3200
+          ],
+          [
+            180,
+            4800
+          ],
+          [
+            240,
+            6400
+          ],
+          [
+            300,
+            8000
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 1536000,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 3200
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 4800
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 6400
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 8000
+          }
+        ],
+        "evaluation_levels": [
+          {
+            "percent": 20,
+            "begin": 60,
+            "end": 120,
+            "qps": 1600
+          },
+          {
+            "percent": 40,
+            "begin": 120,
+            "end": 180,
+            "qps": 3200
+          },
+          {
+            "percent": 60,
+            "begin": 180,
+            "end": 240,
+            "qps": 4800
+          },
+          {
+            "percent": 80,
+            "begin": 240,
+            "end": 300,
+            "qps": 6400
+          },
+          {
+            "percent": 100,
+            "begin": 300,
+            "end": 360,
+            "qps": 8000
+          }
+        ],
+        "ordinal": 10,
+        "planned": 12
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": null,
+        "system_low_qps": null,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "profile_login_none_IIE_s6401",
+        "stage": "profile",
+        "application": "login",
+        "seed": 6401,
+        "variant": "IIE",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            600
+          ],
+          [
+            120,
+            1200
+          ],
+          [
+            180,
+            1800
+          ],
+          [
+            240,
+            2400
+          ],
+          [
+            300,
+            3000
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 576000,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 1200
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 1800
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 2400
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 3000
+          }
+        ],
+        "evaluation_levels": [
+          {
+            "percent": 20,
+            "begin": 60,
+            "end": 120,
+            "qps": 600
+          },
+          {
+            "percent": 40,
+            "begin": 120,
+            "end": 180,
+            "qps": 1200
+          },
+          {
+            "percent": 60,
+            "begin": 180,
+            "end": 240,
+            "qps": 1800
+          },
+          {
+            "percent": 80,
+            "begin": 240,
+            "end": 300,
+            "qps": 2400
+          },
+          {
+            "percent": 100,
+            "begin": 300,
+            "end": 360,
+            "qps": 3000
+          }
+        ],
+        "ordinal": 11,
+        "planned": 12
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": null,
+        "iie_feature_status": "MISSING_EXISTING_SELECTION",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": null,
+        "system_low_qps": null,
+        "system_high_qps": null,
+        "executable": "login_integrated"
+      },
+      "tau0": null,
+      "input_blockers": [
+        "Missing original IIE PC selection: login"
+      ]
+    },
+    {
+      "case": {
+        "id": "profile_login_none_IIE_s6403",
+        "stage": "profile",
+        "application": "login",
+        "seed": 6403,
+        "variant": "IIE",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            600
+          ],
+          [
+            120,
+            1200
+          ],
+          [
+            180,
+            1800
+          ],
+          [
+            240,
+            2400
+          ],
+          [
+            300,
+            3000
+          ]
+        ],
+        "end_seconds": 360,
+        "warmup_seconds": 15,
+        "deadline_seconds": 660,
+        "be_deadline_seconds": 600,
+        "expected_requests": 576000,
+        "events": [
+          {
+            "kind": "qps",
+            "seconds": 120,
+            "qps": 1200
+          },
+          {
+            "kind": "qps",
+            "seconds": 180,
+            "qps": 1800
+          },
+          {
+            "kind": "qps",
+            "seconds": 240,
+            "qps": 2400
+          },
+          {
+            "kind": "qps",
+            "seconds": 300,
+            "qps": 3000
+          }
+        ],
+        "evaluation_levels": [
+          {
+            "percent": 20,
+            "begin": 60,
+            "end": 120,
+            "qps": 600
+          },
+          {
+            "percent": 40,
+            "begin": 120,
+            "end": 180,
+            "qps": 1200
+          },
+          {
+            "percent": 60,
+            "begin": 180,
+            "end": 240,
+            "qps": 1800
+          },
+          {
+            "percent": 80,
+            "begin": 240,
+            "end": 300,
+            "qps": 2400
+          },
+          {
+            "percent": 100,
+            "begin": 300,
+            "end": 360,
+            "qps": 3000
+          }
+        ],
+        "ordinal": 12,
+        "planned": 12
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": null,
+        "iie_feature_status": "MISSING_EXISTING_SELECTION",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": null,
+        "system_low_qps": null,
+        "system_high_qps": null,
+        "executable": "login_integrated"
+      },
+      "tau0": null,
+      "input_blockers": [
+        "Missing original IIE PC selection: login"
+      ]
+    }
+  ],
+  "runs": 12,
+  "role": "Independent_matched_reference_calibration_not_system_evaluation",
+  "hardware_started": false,
+  "Login_dependency": "Freeze independent Login IIE selection, then regenerate this matrix before qualification"
+}

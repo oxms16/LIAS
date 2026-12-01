@@ -1,0 +1,50 @@
+{
+  "figure_contract": {
+    "question": "What is the three-seed latency response across all common inputs, and what do recorded C signals look like in a few resource-control examples?",
+    "archetype": "quantitative grid",
+    "backend": "Python/matplotlib",
+    "size_mm": [
+      183,
+      126
+    ]
+  },
+  "overview": {
+    "runs": 108,
+    "applications": 3,
+    "inputs": 4,
+    "modes": [
+      "B",
+      "I",
+      "C"
+    ],
+    "seeds_per_condition": 3,
+    "statistic": "Median within each run in one-second bins, then median and min/max across all three seeds; bins missing any seed remain gaps.",
+    "scope": "Complete measurement intervals, including request decreases."
+  },
+  "examples": [
+    {
+      "application": "xapian",
+      "input": "qps_memory",
+      "seed": 3001,
+      "case": "evaluation_xapian_traffic_memory_C_s3001"
+    },
+    {
+      "application": "moses",
+      "input": "qps_cache",
+      "seed": 3601,
+      "case": "supplement_cachemem_moses_traffic_cache_C_s3601"
+    },
+    {
+      "application": "img-dnn",
+      "input": "qps_cpu",
+      "seed": 4501,
+      "case": "evaluation_img-dnn_traffic_cpu_C_s4501"
+    }
+  ],
+  "example_rule": "One example per application; memory, cache and CPU inputs provide LLC/CPU response coverage. The lowest-numbered seed is fixed in each case.",
+  "signals": "Actual C runtime outputs, not pointwise seed aggregates. No re-estimation of UCL/tau, smoothing, interpolation or zero fill.",
+  "events": "Markers denote each verified CPU/LLC addition. They do not imply that the original EIE alone triggered the action; auxiliary A/RF can trigger actions.",
+  "interpretation": "Illustrations are not additional aggregate evidence. Overall comparisons use all 108 runs in panel (a).",
+  "untouched": "Original manuscript and prior figures remain unchanged.",
+  "reduction": "18 panels instead of 48; 126mm high instead of 210mm at the same 183mm width."
+}

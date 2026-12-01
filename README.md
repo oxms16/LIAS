@@ -1,0 +1,78 @@
+# LIAS research artifact
+
+Code, frozen models, measured source tables, and experiment snapshots for
+**Quantifying Colocation Interference via Performance Counters in Multi-tenant Clouds**.
+
+This artifact contains the experiment implementations used in the study. It is
+not a production cloud service or a general-purpose deployable scheduler.
+Different experiment families retain their actual code/model versions.
+
+## Start here
+
+Python 3.11 or later is recommended for the offline tools. The release checks
+used Python 3.13, NumPy 2.4.3, matplotlib 3.10.8 and scikit-learn 1.8.0.
+
+```bash
+python -m venv .venv
+# Activate the environment using your operating system's standard command.
+python -m pip install -r requirements.txt
+python tools/validate_release.py
+python tools/reproduce.py
+python tools/verify_models.py
+python output/BC_revision_20261124/analyze_bc.py
+```
+
+The first three analysis commands require no Docker, PMU access, SSH account,
+private server, or Codex skills. New portable figures are written to `reproduced/`.
+They reproduce measured source data; their layout differs from the paper PDFs.
+The last command independently checks recorded B/C signals and writes analysis
+tables within `output/BC_revision_20261124/`.
+
+## Contents
+
+| Directory | Contents |
+|---|---|
+| `runtime/` | Frozen experiment code, model arrays, training data and configurations |
+| `legacy/` | Original characterization, acquisition and RF notebooks/scripts; notebook outputs removed |
+| `output/` | B/C evidence, real-BE statistics, joint-control source data, RF matrices and monitoring results |
+| `data/baselines/` | The 45-run scheduling comparison tables and plot inputs |
+| `data/rf_fresh/` | Independent three-application RF validation results |
+| `paper_figures/` | The 20 figure assets referenced by the supplied manuscript snapshot |
+| `tools/` | Portable offline reproduction, model verification and package checks |
+| `provenance/` | Original file hashes and manuscript-asset identities |
+| `historical_analysis/` | Unmodified original plotting scripts retained for traceability |
+
+See [the artifact map](docs/ARTIFACT_MAP.md), [hardware reproduction guide](docs/HARDWARE.md),
+[data scope](docs/DATA.md), and [known gaps](docs/KNOWN_GAPS.md).
+
+## Version rules
+
+The reference implementation uses application-specific counter sets, moving
+reference means, EIE/IIE, auxiliary alarm A, dynamic upper control limits,
+on-demand RF classification and post-action IIE threshold learning. The actual
+configuration and model identity for each experiment are recorded with its
+source snapshot. Shared code with older directory names is a dependency, not
+evidence that a later experiment used an older classifier or reference rule.
+
+Do not interpret the filenames B/C/E/F as universal section numbers. In the
+experiment code, B/C can denote fixed-resource detection phases; in joint-control
+experiments, B/I/C denote alternative control policies. The artifact map separates
+these meanings.
+
+Historical README/status files inside snapshots describe their original stage
+of development. They are not current release status. In particular, baseline
+preparation notes predate the completed 45-run comparison. Its result evidence
+is in `data/baselines/` and `data/baselines_review/`.
+
+## Publication status
+
+This is a release candidate prepared for author review. Hardware experiments
+have not been rerun from this assembled package on a clean machine. The original
+machine-specific acquisition scripts require the documented environment and
+external benchmark assets. Some original selection/figure pipelines have gaps
+listed explicitly in `docs/KNOWN_GAPS.md`.
+
+The authors must select and add the project license before describing this as
+an open-source release. Third-party software retains its own terms; see
+[third-party dependencies](docs/THIRD_PARTY.md). No license is inferred from
+source availability.

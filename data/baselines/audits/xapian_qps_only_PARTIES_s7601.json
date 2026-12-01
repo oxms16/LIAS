@@ -1,0 +1,3024 @@
+{
+  "passed": true,
+  "requests": 540000,
+  "measurement_requests": 468000,
+  "raw_perf_frames": 0,
+  "original_RF_predictions": 0,
+  "baseline_replay_steps": 60,
+  "qos_throughput": {
+    "passed": true,
+    "application": "xapian",
+    "method": "PARTIES",
+    "seed": 7601,
+    "scenario": "qps_only",
+    "qos_ms": 10,
+    "measurement_requests": 468000,
+    "measurement_P99_ms": 2437.6018316900013,
+    "qos_periods": 299,
+    "violated_periods": 94,
+    "qos_violation_ratio": 0.31438127090301005,
+    "report_completed_requests": 465631,
+    "report_interval_seconds": 299.18004808574915,
+    "LC_completed_requests_per_second": 1556.3571266842757,
+    "BE_IPC_status": "not_applicable_no_BE_task",
+    "BE_qos_gated_IPC_sum": null,
+    "BE_by_pressure": {},
+    "periods": [
+      {
+        "report_id": 121,
+        "begin_seconds": 138.0947146937251,
+        "end_seconds": 139.07903742790222,
+        "elapsed_seconds": 0.9843227341771126,
+        "p99_ms": 2.801217,
+        "qos_met": true,
+        "completed_requests": 570,
+        "completed_requests_per_second": 579.0783654677206
+      },
+      {
+        "report_id": 122,
+        "begin_seconds": 139.07903742790222,
+        "end_seconds": 140.06619627028704,
+        "elapsed_seconds": 0.9871588423848152,
+        "p99_ms": 2.797433,
+        "qos_met": true,
+        "completed_requests": 604,
+        "completed_requests_per_second": 611.8569515528364
+      },
+      {
+        "report_id": 123,
+        "begin_seconds": 140.06619627028704,
+        "end_seconds": 141.05747525021434,
+        "elapsed_seconds": 0.9912789799273014,
+        "p99_ms": 2.784331,
+        "qos_met": true,
+        "completed_requests": 640,
+        "completed_requests_per_second": 645.6305570475594
+      },
+      {
+        "report_id": 124,
+        "begin_seconds": 141.05747525021434,
+        "end_seconds": 142.04297145083547,
+        "elapsed_seconds": 0.9854962006211281,
+        "p99_ms": 3.209837,
+        "qos_met": true,
+        "completed_requests": 591,
+        "completed_requests_per_second": 599.6978980005309
+      },
+      {
+        "report_id": 125,
+        "begin_seconds": 142.04297145083547,
+        "end_seconds": 143.0459189862013,
+        "elapsed_seconds": 1.00294753536582,
+        "p99_ms": 6.321993,
+        "qos_met": true,
+        "completed_requests": 641,
+        "completed_requests_per_second": 639.1161824493627
+      },
+      {
+        "report_id": 126,
+        "begin_seconds": 143.0459189862013,
+        "end_seconds": 144.05192801356316,
+        "elapsed_seconds": 1.0060090273618698,
+        "p99_ms": 3.581898,
+        "qos_met": true,
+        "completed_requests": 571,
+        "completed_requests_per_second": 567.589340124884
+      },
+      {
+        "report_id": 127,
+        "begin_seconds": 144.05192801356316,
+        "end_seconds": 145.0828605890274,
+        "elapsed_seconds": 1.0309325754642487,
+        "p99_ms": 3.405046,
+        "qos_met": true,
+        "completed_requests": 600,
+        "completed_requests_per_second": 581.9973238597184
+      },
+      {
+        "report_id": 128,
+        "begin_seconds": 145.0828605890274,
+        "end_seconds": 146.09435285255313,
+        "elapsed_seconds": 1.0114922635257244,
+        "p99_ms": 6.853363,
+        "qos_met": true,
+        "completed_requests": 602,
+        "completed_requests_per_second": 595.1602614355437
+      },
+      {
+        "report_id": 129,
+        "begin_seconds": 146.09435285255313,
+        "end_seconds": 147.11872275918722,
+        "elapsed_seconds": 1.0243699066340923,
+        "p99_ms": 3.94672,
+        "qos_met": true,
+        "completed_requests": 642,
+        "completed_requests_per_second": 626.7267281498969
+      },
+      {
+        "report_id": 130,
+        "begin_seconds": 147.11872275918722,
+        "end_seconds": 148.08041105046868,
+        "elapsed_seconds": 0.9616882912814617,
+        "p99_ms": 4.098737,
+        "qos_met": true,
+        "completed_requests": 608,
+        "completed_requests_per_second": 632.2214853940172
+      },
+      {
+        "report_id": 131,
+        "begin_seconds": 148.08041105046868,
+        "end_seconds": 149.1063750758767,
+        "elapsed_seconds": 1.0259640254080296,
+        "p99_ms": 4.637151,
+        "qos_met": true,
+        "completed_requests": 603,
+        "completed_requests_per_second": 587.7399061435754
+      },
+      {
+        "report_id": 132,
+        "begin_seconds": 149.1063750758767,
+        "end_seconds": 150.11288532614708,
+        "elapsed_seconds": 1.0065102502703667,
+        "p99_ms": 4.680369,
+        "qos_met": true,
+        "completed_requests": 583,
+        "completed_requests_per_second": 579.2290737659113
+      },
+      {
+        "report_id": 133,
+        "begin_seconds": 150.11288532614708,
+        "end_seconds": 151.1262020021677,
+        "elapsed_seconds": 1.0133166760206223,
+        "p99_ms": 3.504664,
+        "qos_met": true,
+        "completed_requests": 580,
+        "completed_requests_per_second": 572.3778298781261
+      },
+      {
+        "report_id": 134,
+        "begin_seconds": 151.1262020021677,
+        "end_seconds": 152.14186286181211,
+        "elapsed_seconds": 1.015660859644413,
+        "p99_ms": 4.334092,
+        "qos_met": true,
+        "completed_requests": 621,
+        "completed_requests_per_second": 611.4245656935275
+      },
+      {
+        "report_id": 135,
+        "begin_seconds": 152.14186286181211,
+        "end_seconds": 153.11058397963643,
+        "elapsed_seconds": 0.968721117824316,
+        "p99_ms": 27.289084,
+        "qos_met": false,
+        "completed_requests": 603,
+        "completed_requests_per_second": 622.4701711409971
+      },
+      {
+        "report_id": 136,
+        "begin_seconds": 153.11058397963643,
+        "end_seconds": 154.1536188237369,
+        "elapsed_seconds": 1.0430348441004753,
+        "p99_ms": 12.4485,
+        "qos_met": false,
+        "completed_requests": 597,
+        "completed_requests_per_second": 572.3682227652321
+      },
+      {
+        "report_id": 137,
+        "begin_seconds": 154.1536188237369,
+        "end_seconds": 155.1083707883954,
+        "elapsed_seconds": 0.9547519646584988,
+        "p99_ms": 11.428344,
+        "qos_met": false,
+        "completed_requests": 596,
+        "completed_requests_per_second": 624.2459005708155
+      },
+      {
+        "report_id": 138,
+        "begin_seconds": 155.1083707883954,
+        "end_seconds": 156.1366622298956,
+        "elapsed_seconds": 1.028291441500187,
+        "p99_ms": 8.724826,
+        "qos_met": true,
+        "completed_requests": 568,
+        "completed_requests_per_second": 552.3725833712452
+      },
+      {
+        "report_id": 139,
+        "begin_seconds": 156.1366622298956,
+        "end_seconds": 157.15564522519708,
+        "elapsed_seconds": 1.018982995301485,
+        "p99_ms": 8.762758,
+        "qos_met": true,
+        "completed_requests": 594,
+        "completed_requests_per_second": 582.9341635129584
+      },
+      {
+        "report_id": 140,
+        "begin_seconds": 157.15564522519708,
+        "end_seconds": 158.1488843075931,
+        "elapsed_seconds": 0.9932390823960304,
+        "p99_ms": 10.808948,
+        "qos_met": false,
+        "completed_requests": 611,
+        "completed_requests_per_second": 615.159039579937
+      },
+      {
+        "report_id": 141,
+        "begin_seconds": 158.1488843075931,
+        "end_seconds": 159.15756760910153,
+        "elapsed_seconds": 1.0086833015084267,
+        "p99_ms": 12.500494,
+        "qos_met": false,
+        "completed_requests": 607,
+        "completed_requests_per_second": 601.7746096245146
+      },
+      {
+        "report_id": 142,
+        "begin_seconds": 159.15756760910153,
+        "end_seconds": 160.15779003873467,
+        "elapsed_seconds": 1.0002224296331406,
+        "p99_ms": 12.512853,
+        "qos_met": false,
+        "completed_requests": 581,
+        "completed_requests_per_second": 580.8707971216942
+      },
+      {
+        "report_id": 143,
+        "begin_seconds": 160.15779003873467,
+        "end_seconds": 161.07524805143476,
+        "elapsed_seconds": 0.9174580127000809,
+        "p99_ms": 10.70621,
+        "qos_met": false,
+        "completed_requests": 599,
+        "completed_requests_per_second": 652.8909134894814
+      },
+      {
+        "report_id": 144,
+        "begin_seconds": 161.07524805143476,
+        "end_seconds": 162.15466916188598,
+        "elapsed_seconds": 1.0794211104512215,
+        "p99_ms": 10.695629,
+        "qos_met": false,
+        "completed_requests": 589,
+        "completed_requests_per_second": 545.6628504826863
+      },
+      {
+        "report_id": 145,
+        "begin_seconds": 162.15466916188598,
+        "end_seconds": 163.07075948268175,
+        "elapsed_seconds": 0.9160903207957745,
+        "p99_ms": 9.481903,
+        "qos_met": true,
+        "completed_requests": 603,
+        "completed_requests_per_second": 658.2320392559063
+      },
+      {
+        "report_id": 146,
+        "begin_seconds": 163.07075948268175,
+        "end_seconds": 164.11714282631874,
+        "elapsed_seconds": 1.0463833436369896,
+        "p99_ms": 14.145239,
+        "qos_met": false,
+        "completed_requests": 612,
+        "completed_requests_per_second": 584.8716951789654
+      },
+      {
+        "report_id": 147,
+        "begin_seconds": 164.11714282631874,
+        "end_seconds": 165.10050658136606,
+        "elapsed_seconds": 0.9833637550473213,
+        "p99_ms": 14.908303,
+        "qos_met": false,
+        "completed_requests": 599,
+        "completed_requests_per_second": 609.1336973988582
+      },
+      {
+        "report_id": 148,
+        "begin_seconds": 165.10050658136606,
+        "end_seconds": 166.19129921868443,
+        "elapsed_seconds": 1.0907926373183727,
+        "p99_ms": 13.196689,
+        "qos_met": false,
+        "completed_requests": 627,
+        "completed_requests_per_second": 574.8113606096846
+      },
+      {
+        "report_id": 149,
+        "begin_seconds": 166.19129921868443,
+        "end_seconds": 167.09038939327002,
+        "elapsed_seconds": 0.8990901745855808,
+        "p99_ms": 15.602642,
+        "qos_met": false,
+        "completed_requests": 581,
+        "completed_requests_per_second": 646.2088191185064
+      },
+      {
+        "report_id": 150,
+        "begin_seconds": 167.09038939327002,
+        "end_seconds": 168.0638628900051,
+        "elapsed_seconds": 0.973473496735096,
+        "p99_ms": 9.410336,
+        "qos_met": true,
+        "completed_requests": 628,
+        "completed_requests_per_second": 645.1125809857491
+      },
+      {
+        "report_id": 151,
+        "begin_seconds": 168.0638628900051,
+        "end_seconds": 169.08841153234243,
+        "elapsed_seconds": 1.0245486423373222,
+        "p99_ms": 3.710333,
+        "qos_met": true,
+        "completed_requests": 593,
+        "completed_requests_per_second": 578.7914555693304
+      },
+      {
+        "report_id": 152,
+        "begin_seconds": 169.08841153234243,
+        "end_seconds": 170.11750336363912,
+        "elapsed_seconds": 1.0290918312966824,
+        "p99_ms": 3.024426,
+        "qos_met": true,
+        "completed_requests": 590,
+        "completed_requests_per_second": 573.3210409964918
+      },
+      {
+        "report_id": 153,
+        "begin_seconds": 170.11750336363912,
+        "end_seconds": 171.14216150715947,
+        "elapsed_seconds": 1.0246581435203552,
+        "p99_ms": 3.977662,
+        "qos_met": true,
+        "completed_requests": 596,
+        "completed_requests_per_second": 581.6574081501557
+      },
+      {
+        "report_id": 154,
+        "begin_seconds": 171.14216150715947,
+        "end_seconds": 172.16074754670262,
+        "elapsed_seconds": 1.0185860395431519,
+        "p99_ms": 3.512894,
+        "qos_met": true,
+        "completed_requests": 568,
+        "completed_requests_per_second": 557.6357597191837
+      },
+      {
+        "report_id": 155,
+        "begin_seconds": 172.16074754670262,
+        "end_seconds": 173.07631332054734,
+        "elapsed_seconds": 0.9155657738447189,
+        "p99_ms": 4.1734,
+        "qos_met": true,
+        "completed_requests": 589,
+        "completed_requests_per_second": 643.3180628046229
+      },
+      {
+        "report_id": 156,
+        "begin_seconds": 173.07631332054734,
+        "end_seconds": 174.0752390474081,
+        "elapsed_seconds": 0.9989257268607616,
+        "p99_ms": 4.44804,
+        "qos_met": true,
+        "completed_requests": 587,
+        "completed_requests_per_second": 587.6312764961161
+      },
+      {
+        "report_id": 157,
+        "begin_seconds": 174.0752390474081,
+        "end_seconds": 175.07811214774847,
+        "elapsed_seconds": 1.0028731003403664,
+        "p99_ms": 3.533653,
+        "qos_met": true,
+        "completed_requests": 612,
+        "completed_requests_per_second": 610.2466999985268
+      },
+      {
+        "report_id": 158,
+        "begin_seconds": 175.07811214774847,
+        "end_seconds": 176.1036255955696,
+        "elapsed_seconds": 1.0255134478211403,
+        "p99_ms": 3.820325,
+        "qos_met": true,
+        "completed_requests": 627,
+        "completed_requests_per_second": 611.4010511828559
+      },
+      {
+        "report_id": 159,
+        "begin_seconds": 176.1036255955696,
+        "end_seconds": 177.10938662663102,
+        "elapsed_seconds": 1.005761031061411,
+        "p99_ms": 3.916593,
+        "qos_met": true,
+        "completed_requests": 597,
+        "completed_requests_per_second": 593.5803650793343
+      },
+      {
+        "report_id": 160,
+        "begin_seconds": 177.10938662663102,
+        "end_seconds": 178.22093387320638,
+        "elapsed_seconds": 1.1115472465753555,
+        "p99_ms": 10.998832,
+        "qos_met": false,
+        "completed_requests": 629,
+        "completed_requests_per_second": 565.8778805290829
+      },
+      {
+        "report_id": 161,
+        "begin_seconds": 178.22093387320638,
+        "end_seconds": 179.09381378814578,
+        "elapsed_seconds": 0.8728799149394035,
+        "p99_ms": 12.896338,
+        "qos_met": false,
+        "completed_requests": 617,
+        "completed_requests_per_second": 706.8555358417577
+      },
+      {
+        "report_id": 162,
+        "begin_seconds": 179.09381378814578,
+        "end_seconds": 180.17097763717175,
+        "elapsed_seconds": 1.0771638490259647,
+        "p99_ms": 12.953308,
+        "qos_met": false,
+        "completed_requests": 597,
+        "completed_requests_per_second": 554.2332306638797
+      },
+      {
+        "report_id": 163,
+        "begin_seconds": 180.17097763717175,
+        "end_seconds": 181.21381196379662,
+        "elapsed_seconds": 1.0428343266248703,
+        "p99_ms": 8.027734,
+        "qos_met": true,
+        "completed_requests": 590,
+        "completed_requests_per_second": 565.7658028092851
+      },
+      {
+        "report_id": 164,
+        "begin_seconds": 181.21381196379662,
+        "end_seconds": 182.14802084118128,
+        "elapsed_seconds": 0.9342088773846626,
+        "p99_ms": 10.211848,
+        "qos_met": false,
+        "completed_requests": 601,
+        "completed_requests_per_second": 643.3250791648567
+      },
+      {
+        "report_id": 165,
+        "begin_seconds": 182.14802084118128,
+        "end_seconds": 183.2074967622757,
+        "elapsed_seconds": 1.0594759210944176,
+        "p99_ms": 11.290949,
+        "qos_met": false,
+        "completed_requests": 589,
+        "completed_requests_per_second": 555.9352395584174
+      },
+      {
+        "report_id": 166,
+        "begin_seconds": 183.2074967622757,
+        "end_seconds": 184.16154772415757,
+        "elapsed_seconds": 0.954050961881876,
+        "p99_ms": 16.3853,
+        "qos_met": false,
+        "completed_requests": 623,
+        "completed_requests_per_second": 653.0049493070325
+      },
+      {
+        "report_id": 167,
+        "begin_seconds": 184.16154772415757,
+        "end_seconds": 185.1611759364605,
+        "elapsed_seconds": 0.9996282123029232,
+        "p99_ms": 11.978948,
+        "qos_met": false,
+        "completed_requests": 605,
+        "completed_requests_per_second": 605.2250152146199
+      },
+      {
+        "report_id": 168,
+        "begin_seconds": 185.1611759364605,
+        "end_seconds": 186.20197841525078,
+        "elapsed_seconds": 1.0408024787902832,
+        "p99_ms": 13.354545,
+        "qos_met": false,
+        "completed_requests": 591,
+        "completed_requests_per_second": 567.8310842292716
+      },
+      {
+        "report_id": 169,
+        "begin_seconds": 186.20197841525078,
+        "end_seconds": 187.2499825246632,
+        "elapsed_seconds": 1.0480041094124317,
+        "p99_ms": 12.564662,
+        "qos_met": false,
+        "completed_requests": 586,
+        "completed_requests_per_second": 559.1581127754772
+      },
+      {
+        "report_id": 170,
+        "begin_seconds": 187.2499825246632,
+        "end_seconds": 188.11203302070498,
+        "elapsed_seconds": 0.8620504960417747,
+        "p99_ms": 5.390582,
+        "qos_met": true,
+        "completed_requests": 606,
+        "completed_requests_per_second": 702.9750609535447
+      },
+      {
+        "report_id": 171,
+        "begin_seconds": 188.11203302070498,
+        "end_seconds": 189.14097403362393,
+        "elapsed_seconds": 1.0289410129189491,
+        "p99_ms": 4.008256,
+        "qos_met": true,
+        "completed_requests": 592,
+        "completed_requests_per_second": 575.3488223008878
+      },
+      {
+        "report_id": 172,
+        "begin_seconds": 189.14097403362393,
+        "end_seconds": 190.16860363259912,
+        "elapsed_seconds": 1.0276295989751816,
+        "p99_ms": 3.849496,
+        "qos_met": true,
+        "completed_requests": 611,
+        "completed_requests_per_second": 594.5722083222677
+      },
+      {
+        "report_id": 173,
+        "begin_seconds": 190.16860363259912,
+        "end_seconds": 191.08536298945546,
+        "elapsed_seconds": 0.9167593568563461,
+        "p99_ms": 5.296531,
+        "qos_met": true,
+        "completed_requests": 627,
+        "completed_requests_per_second": 683.9308432586299
+      },
+      {
+        "report_id": 174,
+        "begin_seconds": 191.08536298945546,
+        "end_seconds": 192.09594827517867,
+        "elapsed_seconds": 1.0105852857232094,
+        "p99_ms": 4.415736,
+        "qos_met": true,
+        "completed_requests": 586,
+        "completed_requests_per_second": 579.861995101817
+      },
+      {
+        "report_id": 175,
+        "begin_seconds": 192.09594827517867,
+        "end_seconds": 193.18019580468535,
+        "elapsed_seconds": 1.0842475295066833,
+        "p99_ms": 4.403129,
+        "qos_met": true,
+        "completed_requests": 617,
+        "completed_requests_per_second": 569.0582484248093
+      },
+      {
+        "report_id": 176,
+        "begin_seconds": 193.18019580468535,
+        "end_seconds": 194.0899637825787,
+        "elapsed_seconds": 0.9097679778933525,
+        "p99_ms": 3.093367,
+        "qos_met": true,
+        "completed_requests": 615,
+        "completed_requests_per_second": 675.996534219732
+      },
+      {
+        "report_id": 177,
+        "begin_seconds": 194.0899637825787,
+        "end_seconds": 195.0899751074612,
+        "elapsed_seconds": 1.0000113248825073,
+        "p99_ms": 3.632273,
+        "qos_met": true,
+        "completed_requests": 585,
+        "completed_requests_per_second": 584.9933750187604
+      },
+      {
+        "report_id": 178,
+        "begin_seconds": 195.0899751074612,
+        "end_seconds": 196.1108090430498,
+        "elapsed_seconds": 1.0208339355885983,
+        "p99_ms": 4.887735,
+        "qos_met": true,
+        "completed_requests": 575,
+        "completed_requests_per_second": 563.2649738161998
+      },
+      {
+        "report_id": 179,
+        "begin_seconds": 196.1108090430498,
+        "end_seconds": 197.1366554349661,
+        "elapsed_seconds": 1.025846391916275,
+        "p99_ms": 4.358533,
+        "qos_met": true,
+        "completed_requests": 574,
+        "completed_requests_per_second": 559.5379625284555
+      },
+      {
+        "report_id": 180,
+        "begin_seconds": 197.1366554349661,
+        "end_seconds": 198.26258240640163,
+        "elapsed_seconds": 1.1259269714355469,
+        "p99_ms": 8.064687,
+        "qos_met": true,
+        "completed_requests": 559,
+        "completed_requests_per_second": 496.4798021378598
+      },
+      {
+        "report_id": 181,
+        "begin_seconds": 198.26258240640163,
+        "end_seconds": 199.48659801855683,
+        "elapsed_seconds": 1.224015612155199,
+        "p99_ms": 13.027877,
+        "qos_met": false,
+        "completed_requests": 608,
+        "completed_requests_per_second": 496.72569039332535
+      },
+      {
+        "report_id": 182,
+        "begin_seconds": 199.48659801855683,
+        "end_seconds": 200.16787887364626,
+        "elapsed_seconds": 0.681280855089426,
+        "p99_ms": 367.936032,
+        "qos_met": false,
+        "completed_requests": 1162,
+        "completed_requests_per_second": 1705.6108230833436
+      },
+      {
+        "report_id": 183,
+        "begin_seconds": 200.16787887364626,
+        "end_seconds": 201.24400875344872,
+        "elapsed_seconds": 1.0761298798024654,
+        "p99_ms": 735.689128,
+        "qos_met": false,
+        "completed_requests": 1189,
+        "completed_requests_per_second": 1104.8852209347194
+      },
+      {
+        "report_id": 184,
+        "begin_seconds": 201.24400875344872,
+        "end_seconds": 202.2643948867917,
+        "elapsed_seconds": 1.0203861333429813,
+        "p99_ms": 1055.236534,
+        "qos_met": false,
+        "completed_requests": 1177,
+        "completed_requests_per_second": 1153.4849029591587
+      },
+      {
+        "report_id": 185,
+        "begin_seconds": 202.2643948867917,
+        "end_seconds": 203.38865503668785,
+        "elapsed_seconds": 1.1242601498961449,
+        "p99_ms": 1399.431743,
+        "qos_met": false,
+        "completed_requests": 1187,
+        "completed_requests_per_second": 1055.805455801
+      },
+      {
+        "report_id": 186,
+        "begin_seconds": 203.38865503668785,
+        "end_seconds": 204.09571504220366,
+        "elapsed_seconds": 0.7070600055158138,
+        "p99_ms": 1749.755821,
+        "qos_met": false,
+        "completed_requests": 1180,
+        "completed_requests_per_second": 1668.8824014860909
+      },
+      {
+        "report_id": 187,
+        "begin_seconds": 204.09571504220366,
+        "end_seconds": 205.16647605970502,
+        "elapsed_seconds": 1.0707610175013542,
+        "p99_ms": 2062.902776,
+        "qos_met": false,
+        "completed_requests": 1192,
+        "completed_requests_per_second": 1113.2269297415774
+      },
+      {
+        "report_id": 188,
+        "begin_seconds": 205.16647605970502,
+        "end_seconds": 206.3372946344316,
+        "elapsed_seconds": 1.1708185747265816,
+        "p99_ms": 2416.374412,
+        "qos_met": false,
+        "completed_requests": 1182,
+        "completed_requests_per_second": 1009.5500921447455
+      },
+      {
+        "report_id": 189,
+        "begin_seconds": 206.3372946344316,
+        "end_seconds": 207.40278267487884,
+        "elapsed_seconds": 1.065488040447235,
+        "p99_ms": 2726.174571,
+        "qos_met": false,
+        "completed_requests": 1233,
+        "completed_requests_per_second": 1157.2161799980902
+      },
+      {
+        "report_id": 190,
+        "begin_seconds": 207.40278267487884,
+        "end_seconds": 208.1276371218264,
+        "elapsed_seconds": 0.7248544469475746,
+        "p99_ms": 2856.50713,
+        "qos_met": false,
+        "completed_requests": 1914,
+        "completed_requests_per_second": 2640.5301203021118
+      },
+      {
+        "report_id": 191,
+        "begin_seconds": 208.1276371218264,
+        "end_seconds": 209.29278469458222,
+        "elapsed_seconds": 1.1651475727558136,
+        "p99_ms": 2654.719578,
+        "qos_met": false,
+        "completed_requests": 2385,
+        "completed_requests_per_second": 2046.951009269139
+      },
+      {
+        "report_id": 192,
+        "begin_seconds": 209.29278469458222,
+        "end_seconds": 210.26850866526365,
+        "elapsed_seconds": 0.9757239706814289,
+        "p99_ms": 2316.215385,
+        "qos_met": false,
+        "completed_requests": 2313,
+        "completed_requests_per_second": 2370.547480128668
+      },
+      {
+        "report_id": 193,
+        "begin_seconds": 210.26850866526365,
+        "end_seconds": 211.10990995541215,
+        "elapsed_seconds": 0.8414012901484966,
+        "p99_ms": 2019.099752,
+        "qos_met": false,
+        "completed_requests": 2289,
+        "completed_requests_per_second": 2720.461718802476
+      },
+      {
+        "report_id": 194,
+        "begin_seconds": 211.10990995541215,
+        "end_seconds": 212.19702069088817,
+        "elapsed_seconds": 1.087110735476017,
+        "p99_ms": 1741.606732,
+        "qos_met": false,
+        "completed_requests": 2377,
+        "completed_requests_per_second": 2186.529782505712
+      },
+      {
+        "report_id": 195,
+        "begin_seconds": 212.19702069088817,
+        "end_seconds": 213.1520360931754,
+        "elapsed_seconds": 0.9550154022872448,
+        "p99_ms": 1415.561188,
+        "qos_met": false,
+        "completed_requests": 2347,
+        "completed_requests_per_second": 2457.551987516617
+      },
+      {
+        "report_id": 196,
+        "begin_seconds": 213.1520360931754,
+        "end_seconds": 214.24120572209358,
+        "elapsed_seconds": 1.089169628918171,
+        "p99_ms": 1089.582218,
+        "qos_met": false,
+        "completed_requests": 2433,
+        "completed_requests_per_second": 2233.811828205862
+      },
+      {
+        "report_id": 197,
+        "begin_seconds": 214.24120572209358,
+        "end_seconds": 215.17283843830228,
+        "elapsed_seconds": 0.9316327162086964,
+        "p99_ms": 721.147684,
+        "qos_met": false,
+        "completed_requests": 2402,
+        "completed_requests_per_second": 2578.2692666429766
+      },
+      {
+        "report_id": 198,
+        "begin_seconds": 215.17283843830228,
+        "end_seconds": 216.2387132756412,
+        "elapsed_seconds": 1.0658748373389244,
+        "p99_ms": 404.373961,
+        "qos_met": false,
+        "completed_requests": 2401,
+        "completed_requests_per_second": 2252.6097022745794
+      },
+      {
+        "report_id": 199,
+        "begin_seconds": 216.2387132756412,
+        "end_seconds": 217.23430564254522,
+        "elapsed_seconds": 0.9955923669040203,
+        "p99_ms": 40.093086,
+        "qos_met": false,
+        "completed_requests": 1833,
+        "completed_requests_per_second": 1841.1149592277957
+      },
+      {
+        "report_id": 200,
+        "begin_seconds": 217.23430564254522,
+        "end_seconds": 218.10289783030748,
+        "elapsed_seconds": 0.8685921877622604,
+        "p99_ms": 16.701185,
+        "qos_met": false,
+        "completed_requests": 1775,
+        "completed_requests_per_second": 2043.536685003929
+      },
+      {
+        "report_id": 201,
+        "begin_seconds": 218.10289783030748,
+        "end_seconds": 219.19632503017783,
+        "elapsed_seconds": 1.093427199870348,
+        "p99_ms": 9.493933,
+        "qos_met": true,
+        "completed_requests": 1857,
+        "completed_requests_per_second": 1698.329802130578
+      },
+      {
+        "report_id": 202,
+        "begin_seconds": 219.19632503017783,
+        "end_seconds": 220.17337103933096,
+        "elapsed_seconds": 0.9770460091531277,
+        "p99_ms": 8.302654,
+        "qos_met": true,
+        "completed_requests": 1854,
+        "completed_requests_per_second": 1897.556494403972
+      },
+      {
+        "report_id": 203,
+        "begin_seconds": 220.17337103933096,
+        "end_seconds": 221.12833939865232,
+        "elapsed_seconds": 0.9549683593213558,
+        "p99_ms": 8.345376,
+        "qos_met": true,
+        "completed_requests": 1782,
+        "completed_requests_per_second": 1866.0304109618571
+      },
+      {
+        "report_id": 204,
+        "begin_seconds": 221.12833939865232,
+        "end_seconds": 222.20202424377203,
+        "elapsed_seconds": 1.0736848451197147,
+        "p99_ms": 7.991059,
+        "qos_met": true,
+        "completed_requests": 1725,
+        "completed_requests_per_second": 1606.6166974794771
+      },
+      {
+        "report_id": 205,
+        "begin_seconds": 222.20202424377203,
+        "end_seconds": 223.1633698605001,
+        "elapsed_seconds": 0.9613456167280674,
+        "p99_ms": 8.213669,
+        "qos_met": true,
+        "completed_requests": 1721,
+        "completed_requests_per_second": 1790.1990398181777
+      },
+      {
+        "report_id": 206,
+        "begin_seconds": 223.1633698605001,
+        "end_seconds": 224.10348197072744,
+        "elapsed_seconds": 0.9401121102273464,
+        "p99_ms": 10.18753,
+        "qos_met": false,
+        "completed_requests": 1815,
+        "completed_requests_per_second": 1930.6208060239542
+      },
+      {
+        "report_id": 207,
+        "begin_seconds": 224.10348197072744,
+        "end_seconds": 225.19786716625094,
+        "elapsed_seconds": 1.0943851955235004,
+        "p99_ms": 8.372437,
+        "qos_met": true,
+        "completed_requests": 1779,
+        "completed_requests_per_second": 1625.5702354864306
+      },
+      {
+        "report_id": 208,
+        "begin_seconds": 225.19786716625094,
+        "end_seconds": 226.16949099302292,
+        "elapsed_seconds": 0.9716238267719746,
+        "p99_ms": 9.03086,
+        "qos_met": true,
+        "completed_requests": 1778,
+        "completed_requests_per_second": 1829.9263058493004
+      },
+      {
+        "report_id": 209,
+        "begin_seconds": 226.16949099302292,
+        "end_seconds": 227.12733409181237,
+        "elapsed_seconds": 0.9578430987894535,
+        "p99_ms": 8.330109,
+        "qos_met": true,
+        "completed_requests": 1765,
+        "completed_requests_per_second": 1842.6817526071356
+      },
+      {
+        "report_id": 210,
+        "begin_seconds": 227.12733409181237,
+        "end_seconds": 228.22596580535173,
+        "elapsed_seconds": 1.098631713539362,
+        "p99_ms": 8.680252,
+        "qos_met": true,
+        "completed_requests": 1753,
+        "completed_requests_per_second": 1595.621151652831
+      },
+      {
+        "report_id": 211,
+        "begin_seconds": 228.22596580535173,
+        "end_seconds": 229.20829517766833,
+        "elapsed_seconds": 0.9823293723165989,
+        "p99_ms": 10.958703,
+        "qos_met": false,
+        "completed_requests": 1914,
+        "completed_requests_per_second": 1948.4299807571358
+      },
+      {
+        "report_id": 212,
+        "begin_seconds": 229.20829517766833,
+        "end_seconds": 230.20293878763914,
+        "elapsed_seconds": 0.994643609970808,
+        "p99_ms": 9.462623,
+        "qos_met": true,
+        "completed_requests": 1824,
+        "completed_requests_per_second": 1833.8226694620125
+      },
+      {
+        "report_id": 213,
+        "begin_seconds": 230.20293878763914,
+        "end_seconds": 231.21661944314837,
+        "elapsed_seconds": 1.0136806555092335,
+        "p99_ms": 9.495752,
+        "qos_met": true,
+        "completed_requests": 1824,
+        "completed_requests_per_second": 1799.383257524722
+      },
+      {
+        "report_id": 214,
+        "begin_seconds": 231.21661944314837,
+        "end_seconds": 232.19524481147528,
+        "elapsed_seconds": 0.9786253683269024,
+        "p99_ms": 9.289736,
+        "qos_met": true,
+        "completed_requests": 1763,
+        "completed_requests_per_second": 1801.5065387218567
+      },
+      {
+        "report_id": 215,
+        "begin_seconds": 232.19524481147528,
+        "end_seconds": 233.1879264973104,
+        "elapsed_seconds": 0.9926816858351231,
+        "p99_ms": 11.778596,
+        "qos_met": false,
+        "completed_requests": 1819,
+        "completed_requests_per_second": 1832.4101531798806
+      },
+      {
+        "report_id": 216,
+        "begin_seconds": 233.1879264973104,
+        "end_seconds": 234.14420909434557,
+        "elapsed_seconds": 0.9562825970351696,
+        "p99_ms": 8.995093,
+        "qos_met": true,
+        "completed_requests": 1815,
+        "completed_requests_per_second": 1897.9745167664585
+      },
+      {
+        "report_id": 217,
+        "begin_seconds": 234.14420909434557,
+        "end_seconds": 235.11859423667192,
+        "elapsed_seconds": 0.974385142326355,
+        "p99_ms": 10.614644,
+        "qos_met": false,
+        "completed_requests": 1734,
+        "completed_requests_per_second": 1779.583785380857
+      },
+      {
+        "report_id": 218,
+        "begin_seconds": 235.11859423667192,
+        "end_seconds": 236.10921593010426,
+        "elapsed_seconds": 0.9906216934323311,
+        "p99_ms": 11.050625,
+        "qos_met": false,
+        "completed_requests": 1815,
+        "completed_requests_per_second": 1832.1827717212027
+      },
+      {
+        "report_id": 219,
+        "begin_seconds": 236.10921593010426,
+        "end_seconds": 237.19228494167328,
+        "elapsed_seconds": 1.0830690115690231,
+        "p99_ms": 9.582615,
+        "qos_met": true,
+        "completed_requests": 1745,
+        "completed_requests_per_second": 1611.1623371737403
+      },
+      {
+        "report_id": 220,
+        "begin_seconds": 237.19228494167328,
+        "end_seconds": 238.13356643915176,
+        "elapsed_seconds": 0.9412814974784851,
+        "p99_ms": 4.790695,
+        "qos_met": true,
+        "completed_requests": 1879,
+        "completed_requests_per_second": 1996.214740259407
+      },
+      {
+        "report_id": 221,
+        "begin_seconds": 238.13356643915176,
+        "end_seconds": 239.1261796876788,
+        "elapsed_seconds": 0.99261324852705,
+        "p99_ms": 4.015753,
+        "qos_met": true,
+        "completed_requests": 1786,
+        "completed_requests_per_second": 1799.2909148152773
+      },
+      {
+        "report_id": 222,
+        "begin_seconds": 239.1261796876788,
+        "end_seconds": 240.1443180218339,
+        "elapsed_seconds": 1.0181383341550827,
+        "p99_ms": 4.706362,
+        "qos_met": true,
+        "completed_requests": 1790,
+        "completed_requests_per_second": 1758.1107988488207
+      },
+      {
+        "report_id": 223,
+        "begin_seconds": 240.1443180218339,
+        "end_seconds": 241.1677259579301,
+        "elapsed_seconds": 1.0234079360961914,
+        "p99_ms": 4.075763,
+        "qos_met": true,
+        "completed_requests": 1822,
+        "completed_requests_per_second": 1780.326237209038
+      },
+      {
+        "report_id": 224,
+        "begin_seconds": 241.1677259579301,
+        "end_seconds": 242.18112328276038,
+        "elapsed_seconds": 1.0133973248302937,
+        "p99_ms": 3.798938,
+        "qos_met": true,
+        "completed_requests": 1838,
+        "completed_requests_per_second": 1813.701255139781
+      },
+      {
+        "report_id": 225,
+        "begin_seconds": 242.18112328276038,
+        "end_seconds": 243.11188946664333,
+        "elapsed_seconds": 0.9307661838829517,
+        "p99_ms": 4.29924,
+        "qos_met": true,
+        "completed_requests": 1804,
+        "completed_requests_per_second": 1938.1881628682609
+      },
+      {
+        "report_id": 226,
+        "begin_seconds": 243.11188946664333,
+        "end_seconds": 244.14114568382502,
+        "elapsed_seconds": 1.0292562171816826,
+        "p99_ms": 4.367701,
+        "qos_met": true,
+        "completed_requests": 1796,
+        "completed_requests_per_second": 1744.9493819117472
+      },
+      {
+        "report_id": 227,
+        "begin_seconds": 244.14114568382502,
+        "end_seconds": 245.15128575637937,
+        "elapsed_seconds": 1.01014007255435,
+        "p99_ms": 4.410147,
+        "qos_met": true,
+        "completed_requests": 1766,
+        "completed_requests_per_second": 1748.272391109384
+      },
+      {
+        "report_id": 228,
+        "begin_seconds": 245.15128575637937,
+        "end_seconds": 246.15222353860736,
+        "elapsed_seconds": 1.000937782227993,
+        "p99_ms": 4.680503,
+        "qos_met": true,
+        "completed_requests": 1798,
+        "completed_requests_per_second": 1796.315447297655
+      },
+      {
+        "report_id": 229,
+        "begin_seconds": 246.15222353860736,
+        "end_seconds": 247.15583619475365,
+        "elapsed_seconds": 1.003612656146288,
+        "p99_ms": 3.937457,
+        "qos_met": true,
+        "completed_requests": 1768,
+        "completed_requests_per_second": 1761.635815543456
+      },
+      {
+        "report_id": 230,
+        "begin_seconds": 247.15583619475365,
+        "end_seconds": 248.12761259824038,
+        "elapsed_seconds": 0.9717764034867287,
+        "p99_ms": 10.836091,
+        "qos_met": false,
+        "completed_requests": 1830,
+        "completed_requests_per_second": 1883.1492444496178
+      },
+      {
+        "report_id": 231,
+        "begin_seconds": 248.12761259824038,
+        "end_seconds": 249.2361860051751,
+        "elapsed_seconds": 1.1085734069347382,
+        "p99_ms": 9.195711,
+        "qos_met": true,
+        "completed_requests": 1813,
+        "completed_requests_per_second": 1635.4352257222524
+      },
+      {
+        "report_id": 232,
+        "begin_seconds": 249.2361860051751,
+        "end_seconds": 250.1734530106187,
+        "elapsed_seconds": 0.937267005443573,
+        "p99_ms": 8.571041,
+        "qos_met": true,
+        "completed_requests": 1777,
+        "completed_requests_per_second": 1895.9378594139384
+      },
+      {
+        "report_id": 233,
+        "begin_seconds": 250.1734530106187,
+        "end_seconds": 251.1526630036533,
+        "elapsed_seconds": 0.9792099930346012,
+        "p99_ms": 8.983572,
+        "qos_met": true,
+        "completed_requests": 1743,
+        "completed_requests_per_second": 1780.0063442963756
+      },
+      {
+        "report_id": 234,
+        "begin_seconds": 251.1526630036533,
+        "end_seconds": 252.12592538446188,
+        "elapsed_seconds": 0.9732623808085918,
+        "p99_ms": 10.588175,
+        "qos_met": false,
+        "completed_requests": 1829,
+        "completed_requests_per_second": 1879.2465794069392
+      },
+      {
+        "report_id": 235,
+        "begin_seconds": 252.12592538446188,
+        "end_seconds": 253.18087580054998,
+        "elapsed_seconds": 1.0549504160881042,
+        "p99_ms": 8.858451,
+        "qos_met": true,
+        "completed_requests": 1840,
+        "completed_requests_per_second": 1744.1578030017406
+      },
+      {
+        "report_id": 236,
+        "begin_seconds": 253.18087580054998,
+        "end_seconds": 254.13922000303864,
+        "elapsed_seconds": 0.9583442024886608,
+        "p99_ms": 9.03904,
+        "qos_met": true,
+        "completed_requests": 1789,
+        "completed_requests_per_second": 1866.7614363965097
+      },
+      {
+        "report_id": 237,
+        "begin_seconds": 254.13922000303864,
+        "end_seconds": 255.23885299265385,
+        "elapsed_seconds": 1.099632989615202,
+        "p99_ms": 9.548163,
+        "qos_met": true,
+        "completed_requests": 1810,
+        "completed_requests_per_second": 1646.003727692254
+      },
+      {
+        "report_id": 238,
+        "begin_seconds": 255.23885299265385,
+        "end_seconds": 256.21156998351216,
+        "elapsed_seconds": 0.9727169908583164,
+        "p99_ms": 7.699319,
+        "qos_met": true,
+        "completed_requests": 1794,
+        "completed_requests_per_second": 1844.3185601363775
+      },
+      {
+        "report_id": 239,
+        "begin_seconds": 256.21156998351216,
+        "end_seconds": 257.2202775590122,
+        "elapsed_seconds": 1.0087075755000114,
+        "p99_ms": 8.940543,
+        "qos_met": true,
+        "completed_requests": 1826,
+        "completed_requests_per_second": 1810.237222710319
+      },
+      {
+        "report_id": 240,
+        "begin_seconds": 257.2202775590122,
+        "end_seconds": 258.20304276421666,
+        "elapsed_seconds": 0.9827652052044868,
+        "p99_ms": 11.131423,
+        "qos_met": false,
+        "completed_requests": 1835,
+        "completed_requests_per_second": 1867.1804722860393
+      },
+      {
+        "report_id": 241,
+        "begin_seconds": 258.20304276421666,
+        "end_seconds": 259.14649038761854,
+        "elapsed_seconds": 0.9434476234018803,
+        "p99_ms": 11.916749,
+        "qos_met": false,
+        "completed_requests": 1682,
+        "completed_requests_per_second": 1782.8228703730792
+      },
+      {
+        "report_id": 242,
+        "begin_seconds": 259.14649038761854,
+        "end_seconds": 260.23006585240364,
+        "elapsed_seconds": 1.083575464785099,
+        "p99_ms": 8.566696,
+        "qos_met": true,
+        "completed_requests": 1798,
+        "completed_requests_per_second": 1659.3214394685374
+      },
+      {
+        "report_id": 243,
+        "begin_seconds": 260.23006585240364,
+        "end_seconds": 261.17777824401855,
+        "elapsed_seconds": 0.9477123916149139,
+        "p99_ms": 9.838769,
+        "qos_met": true,
+        "completed_requests": 1760,
+        "completed_requests_per_second": 1857.103500568287
+      },
+      {
+        "report_id": 244,
+        "begin_seconds": 261.17777824401855,
+        "end_seconds": 262.15107871592045,
+        "elapsed_seconds": 0.9733004719018936,
+        "p99_ms": 11.576485,
+        "qos_met": false,
+        "completed_requests": 1806,
+        "completed_requests_per_second": 1855.5420983932704
+      },
+      {
+        "report_id": 245,
+        "begin_seconds": 262.15107871592045,
+        "end_seconds": 263.1329590789974,
+        "elapsed_seconds": 0.9818803630769253,
+        "p99_ms": 6.542613,
+        "qos_met": true,
+        "completed_requests": 1771,
+        "completed_requests_per_second": 1803.6820641266365
+      },
+      {
+        "report_id": 246,
+        "begin_seconds": 263.1329590789974,
+        "end_seconds": 264.1461928971112,
+        "elapsed_seconds": 1.0132338181138039,
+        "p99_ms": 3.938489,
+        "qos_met": true,
+        "completed_requests": 1802,
+        "completed_requests_per_second": 1778.464129192344
+      },
+      {
+        "report_id": 247,
+        "begin_seconds": 264.1461928971112,
+        "end_seconds": 265.1650368310511,
+        "elapsed_seconds": 1.0188439339399338,
+        "p99_ms": 4.256101,
+        "qos_met": true,
+        "completed_requests": 1812,
+        "completed_requests_per_second": 1778.4863212493024
+      },
+      {
+        "report_id": 248,
+        "begin_seconds": 265.1650368310511,
+        "end_seconds": 266.16765923425555,
+        "elapsed_seconds": 1.002622403204441,
+        "p99_ms": 4.492177,
+        "qos_met": true,
+        "completed_requests": 1785,
+        "completed_requests_per_second": 1780.331253615552
+      },
+      {
+        "report_id": 249,
+        "begin_seconds": 266.16765923425555,
+        "end_seconds": 267.174866233021,
+        "elapsed_seconds": 1.0072069987654686,
+        "p99_ms": 4.243895,
+        "qos_met": true,
+        "completed_requests": 1796,
+        "completed_requests_per_second": 1783.14884845057
+      },
+      {
+        "report_id": 250,
+        "begin_seconds": 267.174866233021,
+        "end_seconds": 268.1478476822376,
+        "elapsed_seconds": 0.9729814492166042,
+        "p99_ms": 3.61238,
+        "qos_met": true,
+        "completed_requests": 1818,
+        "completed_requests_per_second": 1868.4837223399913
+      },
+      {
+        "report_id": 251,
+        "begin_seconds": 268.1478476822376,
+        "end_seconds": 269.1814000606537,
+        "elapsed_seconds": 1.0335523784160614,
+        "p99_ms": 4.023382,
+        "qos_met": true,
+        "completed_requests": 1797,
+        "completed_requests_per_second": 1738.6636976772638
+      },
+      {
+        "report_id": 252,
+        "begin_seconds": 269.1814000606537,
+        "end_seconds": 270.185933932662,
+        "elapsed_seconds": 1.0045338720083237,
+        "p99_ms": 5.378842,
+        "qos_met": true,
+        "completed_requests": 1819,
+        "completed_requests_per_second": 1810.7901094099966
+      },
+      {
+        "report_id": 253,
+        "begin_seconds": 270.185933932662,
+        "end_seconds": 271.20150934159756,
+        "elapsed_seconds": 1.0155754089355469,
+        "p99_ms": 4.40171,
+        "qos_met": true,
+        "completed_requests": 1775,
+        "completed_requests_per_second": 1747.777648397796
+      },
+      {
+        "report_id": 254,
+        "begin_seconds": 271.20150934159756,
+        "end_seconds": 272.2120383307338,
+        "elapsed_seconds": 1.010528989136219,
+        "p99_ms": 4.757137,
+        "qos_met": true,
+        "completed_requests": 1764,
+        "completed_requests_per_second": 1745.6203819623559
+      },
+      {
+        "report_id": 255,
+        "begin_seconds": 272.2120383307338,
+        "end_seconds": 273.13036923855543,
+        "elapsed_seconds": 0.9183309078216553,
+        "p99_ms": 8.477536,
+        "qos_met": true,
+        "completed_requests": 1838,
+        "completed_requests_per_second": 2001.4571918959623
+      },
+      {
+        "report_id": 256,
+        "begin_seconds": 273.13036923855543,
+        "end_seconds": 274.20674143359065,
+        "elapsed_seconds": 1.0763721950352192,
+        "p99_ms": 9.525664,
+        "qos_met": true,
+        "completed_requests": 1806,
+        "completed_requests_per_second": 1677.8582801843068
+      },
+      {
+        "report_id": 257,
+        "begin_seconds": 274.20674143359065,
+        "end_seconds": 275.17398388683796,
+        "elapsed_seconds": 0.9672424532473087,
+        "p99_ms": 9.35751,
+        "qos_met": true,
+        "completed_requests": 1764,
+        "completed_requests_per_second": 1823.74129059136
+      },
+      {
+        "report_id": 258,
+        "begin_seconds": 275.17398388683796,
+        "end_seconds": 276.1395535543561,
+        "elapsed_seconds": 0.9655696675181389,
+        "p99_ms": 10.583481,
+        "qos_met": false,
+        "completed_requests": 1854,
+        "completed_requests_per_second": 1920.1100266182204
+      },
+      {
+        "report_id": 259,
+        "begin_seconds": 276.1395535543561,
+        "end_seconds": 277.23104516789317,
+        "elapsed_seconds": 1.0914916135370731,
+        "p99_ms": 10.816206,
+        "qos_met": false,
+        "completed_requests": 1816,
+        "completed_requests_per_second": 1663.778243897903
+      },
+      {
+        "report_id": 260,
+        "begin_seconds": 277.23104516789317,
+        "end_seconds": 278.13353357091546,
+        "elapsed_seconds": 0.9024884030222893,
+        "p99_ms": 9.979893,
+        "qos_met": true,
+        "completed_requests": 1776,
+        "completed_requests_per_second": 1967.8923231062695
+      },
+      {
+        "report_id": 261,
+        "begin_seconds": 278.13353357091546,
+        "end_seconds": 279.21059096232057,
+        "elapsed_seconds": 1.0770573914051056,
+        "p99_ms": 8.703725,
+        "qos_met": true,
+        "completed_requests": 1722,
+        "completed_requests_per_second": 1598.8005966455662
+      },
+      {
+        "report_id": 262,
+        "begin_seconds": 279.21059096232057,
+        "end_seconds": 280.17047898471355,
+        "elapsed_seconds": 0.9598880223929882,
+        "p99_ms": 9.588201,
+        "qos_met": true,
+        "completed_requests": 1794,
+        "completed_requests_per_second": 1868.9680026713759
+      },
+      {
+        "report_id": 263,
+        "begin_seconds": 280.17047898471355,
+        "end_seconds": 281.13641180470586,
+        "elapsed_seconds": 0.9659328199923038,
+        "p99_ms": 8.64934,
+        "qos_met": true,
+        "completed_requests": 1786,
+        "completed_requests_per_second": 1848.9898707595733
+      },
+      {
+        "report_id": 264,
+        "begin_seconds": 281.13641180470586,
+        "end_seconds": 282.24314880371094,
+        "elapsed_seconds": 1.1067369990050793,
+        "p99_ms": 9.740622,
+        "qos_met": true,
+        "completed_requests": 1828,
+        "completed_requests_per_second": 1651.7022577570938
+      },
+      {
+        "report_id": 265,
+        "begin_seconds": 282.24314880371094,
+        "end_seconds": 283.18375135585666,
+        "elapsed_seconds": 0.9406025521457195,
+        "p99_ms": 7.585932,
+        "qos_met": true,
+        "completed_requests": 1801,
+        "completed_requests_per_second": 1914.7300800869891
+      },
+      {
+        "report_id": 266,
+        "begin_seconds": 283.18375135585666,
+        "end_seconds": 284.19585263729095,
+        "elapsed_seconds": 1.0121012814342976,
+        "p99_ms": 3.557501,
+        "qos_met": true,
+        "completed_requests": 1774,
+        "completed_requests_per_second": 1752.7890069321709
+      },
+      {
+        "report_id": 267,
+        "begin_seconds": 284.19585263729095,
+        "end_seconds": 285.2040652446449,
+        "elapsed_seconds": 1.0082126073539257,
+        "p99_ms": 4.561283,
+        "qos_met": true,
+        "completed_requests": 1771,
+        "completed_requests_per_second": 1756.5739478779433
+      },
+      {
+        "report_id": 268,
+        "begin_seconds": 285.2040652446449,
+        "end_seconds": 286.205295920372,
+        "elapsed_seconds": 1.001230675727129,
+        "p99_ms": 3.441011,
+        "qos_met": true,
+        "completed_requests": 1809,
+        "completed_requests_per_second": 1806.776444085915
+      },
+      {
+        "report_id": 269,
+        "begin_seconds": 286.205295920372,
+        "end_seconds": 287.23651745915413,
+        "elapsed_seconds": 1.0312215387821198,
+        "p99_ms": 4.365364,
+        "qos_met": true,
+        "completed_requests": 1893,
+        "completed_requests_per_second": 1835.6870263160397
+      },
+      {
+        "report_id": 270,
+        "begin_seconds": 287.23651745915413,
+        "end_seconds": 288.1746541559696,
+        "elapsed_seconds": 0.9381366968154907,
+        "p99_ms": 4.96094,
+        "qos_met": true,
+        "completed_requests": 1794,
+        "completed_requests_per_second": 1912.301273460191
+      },
+      {
+        "report_id": 271,
+        "begin_seconds": 288.1746541559696,
+        "end_seconds": 289.2172226496041,
+        "elapsed_seconds": 1.0425684936344624,
+        "p99_ms": 4.67908,
+        "qos_met": true,
+        "completed_requests": 1879,
+        "completed_requests_per_second": 1802.2796693670286
+      },
+      {
+        "report_id": 272,
+        "begin_seconds": 289.2172226496041,
+        "end_seconds": 290.2308676019311,
+        "elapsed_seconds": 1.013644952327013,
+        "p99_ms": 5.83604,
+        "qos_met": true,
+        "completed_requests": 1819,
+        "completed_requests_per_second": 1794.5139428003292
+      },
+      {
+        "report_id": 273,
+        "begin_seconds": 290.2308676019311,
+        "end_seconds": 291.142648961395,
+        "elapsed_seconds": 0.9117813594639301,
+        "p99_ms": 5.217575,
+        "qos_met": true,
+        "completed_requests": 1806,
+        "completed_requests_per_second": 1980.738014935745
+      },
+      {
+        "report_id": 274,
+        "begin_seconds": 291.142648961395,
+        "end_seconds": 292.1632688418031,
+        "elapsed_seconds": 1.0206198804080486,
+        "p99_ms": 4.077402,
+        "qos_met": true,
+        "completed_requests": 1762,
+        "completed_requests_per_second": 1726.401801320531
+      },
+      {
+        "report_id": 275,
+        "begin_seconds": 292.1632688418031,
+        "end_seconds": 293.17823277041316,
+        "elapsed_seconds": 1.0149639286100864,
+        "p99_ms": 8.985984,
+        "qos_met": true,
+        "completed_requests": 1800,
+        "completed_requests_per_second": 1773.4620406312952
+      },
+      {
+        "report_id": 276,
+        "begin_seconds": 293.17823277041316,
+        "end_seconds": 294.1436059959233,
+        "elapsed_seconds": 0.9653732255101204,
+        "p99_ms": 9.381462,
+        "qos_met": true,
+        "completed_requests": 1805,
+        "completed_requests_per_second": 1869.7431752845703
+      },
+      {
+        "report_id": 277,
+        "begin_seconds": 294.1436059959233,
+        "end_seconds": 295.2415792122483,
+        "elapsed_seconds": 1.0979732163250446,
+        "p99_ms": 9.459426,
+        "qos_met": true,
+        "completed_requests": 1765,
+        "completed_requests_per_second": 1607.507336023658
+      },
+      {
+        "report_id": 278,
+        "begin_seconds": 295.2415792122483,
+        "end_seconds": 296.2035334035754,
+        "elapsed_seconds": 0.961954191327095,
+        "p99_ms": 9.742684,
+        "qos_met": true,
+        "completed_requests": 1777,
+        "completed_requests_per_second": 1847.2813113361274
+      },
+      {
+        "report_id": 279,
+        "begin_seconds": 296.2035334035754,
+        "end_seconds": 297.15259554609656,
+        "elapsed_seconds": 0.949062142521143,
+        "p99_ms": 8.19555,
+        "qos_met": true,
+        "completed_requests": 1735,
+        "completed_requests_per_second": 1828.120543709653
+      },
+      {
+        "report_id": 280,
+        "begin_seconds": 297.15259554609656,
+        "end_seconds": 298.24903931841254,
+        "elapsed_seconds": 1.096443772315979,
+        "p99_ms": 11.688202,
+        "qos_met": false,
+        "completed_requests": 1753,
+        "completed_requests_per_second": 1598.8051957258153
+      },
+      {
+        "report_id": 281,
+        "begin_seconds": 298.24903931841254,
+        "end_seconds": 299.2620465159416,
+        "elapsed_seconds": 1.0130071975290775,
+        "p99_ms": 12.389767,
+        "qos_met": false,
+        "completed_requests": 1907,
+        "completed_requests_per_second": 1882.513771522597
+      },
+      {
+        "report_id": 282,
+        "begin_seconds": 299.2620465159416,
+        "end_seconds": 300.2556968294084,
+        "elapsed_seconds": 0.9936503134667873,
+        "p99_ms": 14.161575,
+        "qos_met": false,
+        "completed_requests": 1857,
+        "completed_requests_per_second": 1868.8667178305782
+      },
+      {
+        "report_id": 283,
+        "begin_seconds": 300.2556968294084,
+        "end_seconds": 301.20797695592046,
+        "elapsed_seconds": 0.9522801265120506,
+        "p99_ms": 8.899582,
+        "qos_met": true,
+        "completed_requests": 1838,
+        "completed_requests_per_second": 1930.1043346689448
+      },
+      {
+        "report_id": 284,
+        "begin_seconds": 301.20797695592046,
+        "end_seconds": 302.19038945809007,
+        "elapsed_seconds": 0.9824125021696091,
+        "p99_ms": 10.391478,
+        "qos_met": false,
+        "completed_requests": 1820,
+        "completed_requests_per_second": 1852.5822869523959
+      },
+      {
+        "report_id": 285,
+        "begin_seconds": 302.19038945809007,
+        "end_seconds": 303.23303293809295,
+        "elapsed_seconds": 1.04264348000288,
+        "p99_ms": 11.438015,
+        "qos_met": false,
+        "completed_requests": 1804,
+        "completed_requests_per_second": 1730.2175044484206
+      },
+      {
+        "report_id": 286,
+        "begin_seconds": 303.23303293809295,
+        "end_seconds": 304.2066682651639,
+        "elapsed_seconds": 0.9736353270709515,
+        "p99_ms": 9.417885,
+        "qos_met": true,
+        "completed_requests": 1839,
+        "completed_requests_per_second": 1888.797529083481
+      },
+      {
+        "report_id": 287,
+        "begin_seconds": 304.2066682651639,
+        "end_seconds": 305.14485984668136,
+        "elapsed_seconds": 0.938191581517458,
+        "p99_ms": 9.730467,
+        "qos_met": true,
+        "completed_requests": 1814,
+        "completed_requests_per_second": 1933.5070104402178
+      },
+      {
+        "report_id": 288,
+        "begin_seconds": 305.14485984668136,
+        "end_seconds": 306.21963272988796,
+        "elapsed_seconds": 1.074772883206606,
+        "p99_ms": 10.485611,
+        "qos_met": false,
+        "completed_requests": 1765,
+        "completed_requests_per_second": 1642.2074166349341
+      },
+      {
+        "report_id": 289,
+        "begin_seconds": 306.21963272988796,
+        "end_seconds": 307.1976872906089,
+        "elapsed_seconds": 0.9780545607209206,
+        "p99_ms": 17.908683,
+        "qos_met": false,
+        "completed_requests": 1839,
+        "completed_requests_per_second": 1880.263201926567
+      },
+      {
+        "report_id": 290,
+        "begin_seconds": 307.1976872906089,
+        "end_seconds": 308.15198976919055,
+        "elapsed_seconds": 0.954302478581667,
+        "p99_ms": 5.300692,
+        "qos_met": true,
+        "completed_requests": 1836,
+        "completed_requests_per_second": 1923.918297612259
+      },
+      {
+        "report_id": 291,
+        "begin_seconds": 308.15198976919055,
+        "end_seconds": 309.1745303757489,
+        "elapsed_seconds": 1.022540606558323,
+        "p99_ms": 4.178305,
+        "qos_met": true,
+        "completed_requests": 1836,
+        "completed_requests_per_second": 1795.527716184912
+      },
+      {
+        "report_id": 292,
+        "begin_seconds": 309.1745303757489,
+        "end_seconds": 310.18335305154324,
+        "elapsed_seconds": 1.008822675794363,
+        "p99_ms": 4.153085,
+        "qos_met": true,
+        "completed_requests": 1783,
+        "completed_requests_per_second": 1767.406743307031
+      },
+      {
+        "report_id": 293,
+        "begin_seconds": 310.18335305154324,
+        "end_seconds": 311.2079601958394,
+        "elapsed_seconds": 1.0246071442961693,
+        "p99_ms": 4.165703,
+        "qos_met": true,
+        "completed_requests": 1766,
+        "completed_requests_per_second": 1723.5874352731687
+      },
+      {
+        "report_id": 294,
+        "begin_seconds": 311.2079601958394,
+        "end_seconds": 312.2195240110159,
+        "elapsed_seconds": 1.011563815176487,
+        "p99_ms": 5.258752,
+        "qos_met": true,
+        "completed_requests": 1795,
+        "completed_requests_per_second": 1774.4802384877985
+      },
+      {
+        "report_id": 295,
+        "begin_seconds": 312.2195240110159,
+        "end_seconds": 313.194564756006,
+        "elapsed_seconds": 0.9750407449901104,
+        "p99_ms": 4.643965,
+        "qos_met": true,
+        "completed_requests": 1863,
+        "completed_requests_per_second": 1910.6893835691922
+      },
+      {
+        "report_id": 296,
+        "begin_seconds": 313.194564756006,
+        "end_seconds": 314.2004249468446,
+        "elapsed_seconds": 1.0058601908385754,
+        "p99_ms": 4.669753,
+        "qos_met": true,
+        "completed_requests": 1821,
+        "completed_requests_per_second": 1810.390764626892
+      },
+      {
+        "report_id": 297,
+        "begin_seconds": 314.2004249468446,
+        "end_seconds": 315.21393594145775,
+        "elapsed_seconds": 1.0135109946131706,
+        "p99_ms": 4.508707,
+        "qos_met": true,
+        "completed_requests": 1802,
+        "completed_requests_per_second": 1777.9777521681194
+      },
+      {
+        "report_id": 298,
+        "begin_seconds": 315.21393594145775,
+        "end_seconds": 316.2312638871372,
+        "elapsed_seconds": 1.0173279456794262,
+        "p99_ms": 4.410694,
+        "qos_met": true,
+        "completed_requests": 1828,
+        "completed_requests_per_second": 1796.8640375637804
+      },
+      {
+        "report_id": 299,
+        "begin_seconds": 316.2312638871372,
+        "end_seconds": 317.24757381156087,
+        "elapsed_seconds": 1.0163099244236946,
+        "p99_ms": 4.341826,
+        "qos_met": true,
+        "completed_requests": 1837,
+        "completed_requests_per_second": 1807.5194936639857
+      },
+      {
+        "report_id": 300,
+        "begin_seconds": 317.24757381156087,
+        "end_seconds": 318.25077111646533,
+        "elapsed_seconds": 1.003197304904461,
+        "p99_ms": 8.844865,
+        "qos_met": true,
+        "completed_requests": 1771,
+        "completed_requests_per_second": 1765.3556198186363
+      },
+      {
+        "report_id": 301,
+        "begin_seconds": 318.25077111646533,
+        "end_seconds": 319.1696821786463,
+        "elapsed_seconds": 0.9189110621809959,
+        "p99_ms": 7.160333,
+        "qos_met": true,
+        "completed_requests": 1768,
+        "completed_requests_per_second": 1924.0164503012163
+      },
+      {
+        "report_id": 302,
+        "begin_seconds": 319.1696821786463,
+        "end_seconds": 320.24740013480186,
+        "elapsed_seconds": 1.0777179561555386,
+        "p99_ms": 7.134279,
+        "qos_met": true,
+        "completed_requests": 1796,
+        "completed_requests_per_second": 1666.4842501156188
+      },
+      {
+        "report_id": 303,
+        "begin_seconds": 320.24740013480186,
+        "end_seconds": 321.1895228996873,
+        "elapsed_seconds": 0.9421227648854256,
+        "p99_ms": 11.186897,
+        "qos_met": false,
+        "completed_requests": 1829,
+        "completed_requests_per_second": 1941.360582898589
+      },
+      {
+        "report_id": 304,
+        "begin_seconds": 321.1895228996873,
+        "end_seconds": 322.15209848061204,
+        "elapsed_seconds": 0.9625755809247494,
+        "p99_ms": 9.7247,
+        "qos_met": true,
+        "completed_requests": 1775,
+        "completed_requests_per_second": 1844.0110420157885
+      },
+      {
+        "report_id": 305,
+        "begin_seconds": 322.15209848061204,
+        "end_seconds": 323.1503644399345,
+        "elapsed_seconds": 0.9982659593224525,
+        "p99_ms": 11.144183,
+        "qos_met": false,
+        "completed_requests": 1814,
+        "completed_requests_per_second": 1817.1510137751327
+      },
+      {
+        "report_id": 306,
+        "begin_seconds": 323.1503644399345,
+        "end_seconds": 324.2257202267647,
+        "elapsed_seconds": 1.0753557868301868,
+        "p99_ms": 9.727311,
+        "qos_met": true,
+        "completed_requests": 1818,
+        "completed_requests_per_second": 1690.603261046185
+      },
+      {
+        "report_id": 307,
+        "begin_seconds": 324.2257202267647,
+        "end_seconds": 325.2664666362107,
+        "elapsed_seconds": 1.040746409446001,
+        "p99_ms": 9.437936,
+        "qos_met": true,
+        "completed_requests": 1802,
+        "completed_requests_per_second": 1731.4496438755154
+      },
+      {
+        "report_id": 308,
+        "begin_seconds": 325.2664666362107,
+        "end_seconds": 326.2376440130174,
+        "elapsed_seconds": 0.971177376806736,
+        "p99_ms": 10.974396,
+        "qos_met": false,
+        "completed_requests": 1827,
+        "completed_requests_per_second": 1881.221745513922
+      },
+      {
+        "report_id": 309,
+        "begin_seconds": 326.2376440130174,
+        "end_seconds": 327.19011674821377,
+        "elapsed_seconds": 0.952472735196352,
+        "p99_ms": 10.296966,
+        "qos_met": false,
+        "completed_requests": 1794,
+        "completed_requests_per_second": 1883.5184816394428
+      },
+      {
+        "report_id": 310,
+        "begin_seconds": 327.19011674821377,
+        "end_seconds": 328.2115446589887,
+        "elapsed_seconds": 1.0214279107749462,
+        "p99_ms": 5.1746,
+        "qos_met": true,
+        "completed_requests": 1780,
+        "completed_requests_per_second": 1742.658469797965
+      },
+      {
+        "report_id": 311,
+        "begin_seconds": 328.2115446589887,
+        "end_seconds": 329.23728799819946,
+        "elapsed_seconds": 1.0257433392107487,
+        "p99_ms": 3.761124,
+        "qos_met": true,
+        "completed_requests": 1778,
+        "completed_requests_per_second": 1733.3770857026186
+      },
+      {
+        "report_id": 312,
+        "begin_seconds": 329.23728799819946,
+        "end_seconds": 330.2507211752236,
+        "elapsed_seconds": 1.013433177024126,
+        "p99_ms": 3.926689,
+        "qos_met": true,
+        "completed_requests": 1825,
+        "completed_requests_per_second": 1800.80940842985
+      },
+      {
+        "report_id": 313,
+        "begin_seconds": 330.2507211752236,
+        "end_seconds": 331.1620876900852,
+        "elapsed_seconds": 0.9113665148615837,
+        "p99_ms": 4.341719,
+        "qos_met": true,
+        "completed_requests": 1778,
+        "completed_requests_per_second": 1950.9165313913675
+      },
+      {
+        "report_id": 314,
+        "begin_seconds": 331.1620876900852,
+        "end_seconds": 332.2032796703279,
+        "elapsed_seconds": 1.0411919802427292,
+        "p99_ms": 4.369762,
+        "qos_met": true,
+        "completed_requests": 1750,
+        "completed_requests_per_second": 1680.7659232949807
+      },
+      {
+        "report_id": 315,
+        "begin_seconds": 332.2032796703279,
+        "end_seconds": 333.18809920176864,
+        "elapsed_seconds": 0.9848195314407349,
+        "p99_ms": 3.699515,
+        "qos_met": true,
+        "completed_requests": 1836,
+        "completed_requests_per_second": 1864.300962140786
+      },
+      {
+        "report_id": 316,
+        "begin_seconds": 333.18809920176864,
+        "end_seconds": 334.1989903226495,
+        "elapsed_seconds": 1.0108911208808422,
+        "p99_ms": 4.397402,
+        "qos_met": true,
+        "completed_requests": 1798,
+        "completed_requests_per_second": 1778.6287393970863
+      },
+      {
+        "report_id": 317,
+        "begin_seconds": 334.1989903226495,
+        "end_seconds": 335.2319504469633,
+        "elapsed_seconds": 1.0329601243138313,
+        "p99_ms": 5.819375,
+        "qos_met": true,
+        "completed_requests": 1805,
+        "completed_requests_per_second": 1747.4053039549951
+      },
+      {
+        "report_id": 318,
+        "begin_seconds": 335.2319504469633,
+        "end_seconds": 336.2458865456283,
+        "elapsed_seconds": 1.013936098664999,
+        "p99_ms": 4.939442,
+        "qos_met": true,
+        "completed_requests": 1846,
+        "completed_requests_per_second": 1820.6275547645848
+      },
+      {
+        "report_id": 319,
+        "begin_seconds": 336.2458865456283,
+        "end_seconds": 337.24754774570465,
+        "elapsed_seconds": 1.0016612000763416,
+        "p99_ms": 4.593655,
+        "qos_met": true,
+        "completed_requests": 1800,
+        "completed_requests_per_second": 1797.0147988789154
+      },
+      {
+        "report_id": 320,
+        "begin_seconds": 337.24754774570465,
+        "end_seconds": 338.22717932611704,
+        "elapsed_seconds": 0.9796315804123878,
+        "p99_ms": 7.300082,
+        "qos_met": true,
+        "completed_requests": 1770,
+        "completed_requests_per_second": 1806.8016950361043
+      },
+      {
+        "report_id": 321,
+        "begin_seconds": 338.22717932611704,
+        "end_seconds": 339.223755043,
+        "elapsed_seconds": 0.9965757168829441,
+        "p99_ms": 9.550133,
+        "qos_met": true,
+        "completed_requests": 1793,
+        "completed_requests_per_second": 1799.1608360758428
+      },
+      {
+        "report_id": 322,
+        "begin_seconds": 339.223755043,
+        "end_seconds": 340.17380675300956,
+        "elapsed_seconds": 0.9500517100095749,
+        "p99_ms": 12.33945,
+        "qos_met": false,
+        "completed_requests": 1824,
+        "completed_requests_per_second": 1919.895497037332
+      },
+      {
+        "report_id": 323,
+        "begin_seconds": 340.17380675300956,
+        "end_seconds": 341.25503098219633,
+        "elapsed_seconds": 1.0812242291867733,
+        "p99_ms": 10.302025,
+        "qos_met": false,
+        "completed_requests": 1793,
+        "completed_requests_per_second": 1658.305420466371
+      },
+      {
+        "report_id": 324,
+        "begin_seconds": 341.25503098219633,
+        "end_seconds": 342.2224410325289,
+        "elapsed_seconds": 0.9674100503325462,
+        "p99_ms": 10.898338,
+        "qos_met": false,
+        "completed_requests": 1740,
+        "completed_requests_per_second": 1798.6168320267882
+      },
+      {
+        "report_id": 325,
+        "begin_seconds": 342.2224410325289,
+        "end_seconds": 343.2545118406415,
+        "elapsed_seconds": 1.0320708081126213,
+        "p99_ms": 9.826006,
+        "qos_met": true,
+        "completed_requests": 1848,
+        "completed_requests_per_second": 1790.5748185819662
+      },
+      {
+        "report_id": 326,
+        "begin_seconds": 343.2545118406415,
+        "end_seconds": 344.21325973793864,
+        "elapsed_seconds": 0.9587478972971439,
+        "p99_ms": 12.020698,
+        "qos_met": false,
+        "completed_requests": 1783,
+        "completed_requests_per_second": 1859.7172468659885
+      },
+      {
+        "report_id": 327,
+        "begin_seconds": 344.21325973793864,
+        "end_seconds": 345.1645897589624,
+        "elapsed_seconds": 0.9513300210237503,
+        "p99_ms": 7.707657,
+        "qos_met": true,
+        "completed_requests": 1820,
+        "completed_requests_per_second": 1913.1110758403818
+      },
+      {
+        "report_id": 328,
+        "begin_seconds": 345.1645897589624,
+        "end_seconds": 346.16626714915037,
+        "elapsed_seconds": 1.0016773901879787,
+        "p99_ms": 8.21008,
+        "qos_met": true,
+        "completed_requests": 1864,
+        "completed_requests_per_second": 1860.8785805280024
+      },
+      {
+        "report_id": 329,
+        "begin_seconds": 346.16626714915037,
+        "end_seconds": 347.24516627565026,
+        "elapsed_seconds": 1.0788991264998913,
+        "p99_ms": 11.865467,
+        "qos_met": false,
+        "completed_requests": 1779,
+        "completed_requests_per_second": 1648.9029940837377
+      },
+      {
+        "report_id": 330,
+        "begin_seconds": 347.24516627565026,
+        "end_seconds": 348.22890258952975,
+        "elapsed_seconds": 0.9837363138794899,
+        "p99_ms": 5.40679,
+        "qos_met": true,
+        "completed_requests": 1833,
+        "completed_requests_per_second": 1863.3041945674754
+      },
+      {
+        "report_id": 331,
+        "begin_seconds": 348.22890258952975,
+        "end_seconds": 349.2430145815015,
+        "elapsed_seconds": 1.0141119919717312,
+        "p99_ms": 4.763232,
+        "qos_met": true,
+        "completed_requests": 1778,
+        "completed_requests_per_second": 1753.2580366622492
+      },
+      {
+        "report_id": 332,
+        "begin_seconds": 349.2430145815015,
+        "end_seconds": 350.25590777769685,
+        "elapsed_seconds": 1.012893196195364,
+        "p99_ms": 4.575589,
+        "qos_met": true,
+        "completed_requests": 1857,
+        "completed_requests_per_second": 1833.3621027125816
+      },
+      {
+        "report_id": 333,
+        "begin_seconds": 350.25590777769685,
+        "end_seconds": 351.16395017132163,
+        "elapsed_seconds": 0.9080423936247826,
+        "p99_ms": 3.791674,
+        "qos_met": true,
+        "completed_requests": 1774,
+        "completed_requests_per_second": 1953.6532792466128
+      },
+      {
+        "report_id": 334,
+        "begin_seconds": 351.16395017132163,
+        "end_seconds": 352.1753970682621,
+        "elapsed_seconds": 1.0114468969404697,
+        "p99_ms": 3.914931,
+        "qos_met": true,
+        "completed_requests": 1777,
+        "completed_requests_per_second": 1756.8890718585972
+      },
+      {
+        "report_id": 335,
+        "begin_seconds": 352.1753970682621,
+        "end_seconds": 353.18322060257196,
+        "elapsed_seconds": 1.007823534309864,
+        "p99_ms": 4.597969,
+        "qos_met": true,
+        "completed_requests": 1832,
+        "completed_requests_per_second": 1817.7785471684924
+      },
+      {
+        "report_id": 336,
+        "begin_seconds": 353.18322060257196,
+        "end_seconds": 354.2054373063147,
+        "elapsed_seconds": 1.0222167037427425,
+        "p99_ms": 4.099013,
+        "qos_met": true,
+        "completed_requests": 1824,
+        "completed_requests_per_second": 1784.3574589630648
+      },
+      {
+        "report_id": 337,
+        "begin_seconds": 354.2054373063147,
+        "end_seconds": 355.2135703973472,
+        "elapsed_seconds": 1.008133091032505,
+        "p99_ms": 4.861386,
+        "qos_met": true,
+        "completed_requests": 1809,
+        "completed_requests_per_second": 1794.4059331960493
+      },
+      {
+        "report_id": 338,
+        "begin_seconds": 355.2135703973472,
+        "end_seconds": 356.22067472338676,
+        "elapsed_seconds": 1.0071043260395527,
+        "p99_ms": 4.764407,
+        "qos_met": true,
+        "completed_requests": 1777,
+        "completed_requests_per_second": 1764.4646677152796
+      },
+      {
+        "report_id": 339,
+        "begin_seconds": 356.22067472338676,
+        "end_seconds": 357.2424493134022,
+        "elapsed_seconds": 1.0217745900154114,
+        "p99_ms": 4.275445,
+        "qos_met": true,
+        "completed_requests": 1799,
+        "completed_requests_per_second": 1760.6623002563274
+      },
+      {
+        "report_id": 340,
+        "begin_seconds": 357.2424493134022,
+        "end_seconds": 358.2694483883679,
+        "elapsed_seconds": 1.0269990749657154,
+        "p99_ms": 8.38223,
+        "qos_met": true,
+        "completed_requests": 1823,
+        "completed_requests_per_second": 1775.0746270738925
+      },
+      {
+        "report_id": 341,
+        "begin_seconds": 358.2694483883679,
+        "end_seconds": 359.2445786818862,
+        "elapsed_seconds": 0.9751302935183048,
+        "p99_ms": 12.914886,
+        "qos_met": false,
+        "completed_requests": 1842,
+        "completed_requests_per_second": 1888.9783367861523
+      },
+      {
+        "report_id": 342,
+        "begin_seconds": 359.2445786818862,
+        "end_seconds": 360.21337723359466,
+        "elapsed_seconds": 0.9687985517084599,
+        "p99_ms": 10.569705,
+        "qos_met": false,
+        "completed_requests": 1861,
+        "completed_requests_per_second": 1920.9359848011313
+      },
+      {
+        "report_id": 343,
+        "begin_seconds": 360.21337723359466,
+        "end_seconds": 361.19220942258835,
+        "elapsed_seconds": 0.9788321889936924,
+        "p99_ms": 10.427451,
+        "qos_met": false,
+        "completed_requests": 1878,
+        "completed_requests_per_second": 1918.6128338614556
+      },
+      {
+        "report_id": 344,
+        "begin_seconds": 361.19220942258835,
+        "end_seconds": 362.26955154165626,
+        "elapsed_seconds": 1.0773421190679073,
+        "p99_ms": 10.978084,
+        "qos_met": false,
+        "completed_requests": 1765,
+        "completed_requests_per_second": 1638.2910950581224
+      },
+      {
+        "report_id": 345,
+        "begin_seconds": 362.26955154165626,
+        "end_seconds": 363.24532141163945,
+        "elapsed_seconds": 0.9757698699831963,
+        "p99_ms": 11.65844,
+        "qos_met": false,
+        "completed_requests": 1831,
+        "completed_requests_per_second": 1876.467040360174
+      },
+      {
+        "report_id": 346,
+        "begin_seconds": 363.24532141163945,
+        "end_seconds": 364.18870889022946,
+        "elapsed_seconds": 0.9433874785900116,
+        "p99_ms": 11.019222,
+        "qos_met": false,
+        "completed_requests": 1791,
+        "completed_requests_per_second": 1898.4776040030035
+      },
+      {
+        "report_id": 347,
+        "begin_seconds": 364.18870889022946,
+        "end_seconds": 365.27761958539486,
+        "elapsed_seconds": 1.0889106951653957,
+        "p99_ms": 12.245338,
+        "qos_met": false,
+        "completed_requests": 1745,
+        "completed_requests_per_second": 1602.5189280879918
+      },
+      {
+        "report_id": 348,
+        "begin_seconds": 365.27761958539486,
+        "end_seconds": 366.26123635843396,
+        "elapsed_seconds": 0.9836167730391026,
+        "p99_ms": 8.999142,
+        "qos_met": true,
+        "completed_requests": 1818,
+        "completed_requests_per_second": 1848.2808038977264
+      },
+      {
+        "report_id": 349,
+        "begin_seconds": 366.26123635843396,
+        "end_seconds": 367.23037300631404,
+        "elapsed_seconds": 0.9691366478800774,
+        "p99_ms": 8.344883,
+        "qos_met": true,
+        "completed_requests": 1829,
+        "completed_requests_per_second": 1887.2467613321787
+      },
+      {
+        "report_id": 350,
+        "begin_seconds": 367.23037300631404,
+        "end_seconds": 368.1729343943298,
+        "elapsed_seconds": 0.9425613880157471,
+        "p99_ms": 7.437757,
+        "qos_met": true,
+        "completed_requests": 1720,
+        "completed_requests_per_second": 1824.8148310221939
+      },
+      {
+        "report_id": 351,
+        "begin_seconds": 368.1729343943298,
+        "end_seconds": 369.23594399914145,
+        "elapsed_seconds": 1.0630096048116684,
+        "p99_ms": 7.91928,
+        "qos_met": true,
+        "completed_requests": 1814,
+        "completed_requests_per_second": 1706.4756440478102
+      },
+      {
+        "report_id": 352,
+        "begin_seconds": 369.23594399914145,
+        "end_seconds": 370.23118171468377,
+        "elapsed_seconds": 0.9952377155423164,
+        "p99_ms": 9.638969,
+        "qos_met": true,
+        "completed_requests": 1776,
+        "completed_requests_per_second": 1784.4982884639146
+      },
+      {
+        "report_id": 353,
+        "begin_seconds": 370.23118171468377,
+        "end_seconds": 371.289868298918,
+        "elapsed_seconds": 1.0586865842342377,
+        "p99_ms": 9.602708,
+        "qos_met": true,
+        "completed_requests": 1751,
+        "completed_requests_per_second": 1653.936137545865
+      },
+      {
+        "report_id": 354,
+        "begin_seconds": 371.289868298918,
+        "end_seconds": 372.25189096853137,
+        "elapsed_seconds": 0.9620226696133614,
+        "p99_ms": 9.511788,
+        "qos_met": true,
+        "completed_requests": 1765,
+        "completed_requests_per_second": 1834.676100418046
+      },
+      {
+        "report_id": 355,
+        "begin_seconds": 372.25189096853137,
+        "end_seconds": 373.2246757633984,
+        "elapsed_seconds": 0.9727847948670387,
+        "p99_ms": 5.9913,
+        "qos_met": true,
+        "completed_requests": 1754,
+        "completed_requests_per_second": 1803.0709456552913
+      },
+      {
+        "report_id": 356,
+        "begin_seconds": 373.2246757633984,
+        "end_seconds": 374.2332708761096,
+        "elapsed_seconds": 1.0085951127111912,
+        "p99_ms": 6.31354,
+        "qos_met": true,
+        "completed_requests": 1775,
+        "completed_requests_per_second": 1759.8736873001951
+      },
+      {
+        "report_id": 357,
+        "begin_seconds": 374.2332708761096,
+        "end_seconds": 375.2593131400645,
+        "elapsed_seconds": 1.0260422639548779,
+        "p99_ms": 3.974717,
+        "qos_met": true,
+        "completed_requests": 1808,
+        "completed_requests_per_second": 1762.110649351877
+      },
+      {
+        "report_id": 358,
+        "begin_seconds": 375.2593131400645,
+        "end_seconds": 376.17789736762643,
+        "elapsed_seconds": 0.9185842275619507,
+        "p99_ms": 4.610937,
+        "qos_met": true,
+        "completed_requests": 1787,
+        "completed_requests_per_second": 1945.3850244554542
+      },
+      {
+        "report_id": 359,
+        "begin_seconds": 376.17789736762643,
+        "end_seconds": 377.20146429911256,
+        "elapsed_seconds": 1.0235669314861298,
+        "p99_ms": 3.990079,
+        "qos_met": true,
+        "completed_requests": 1814,
+        "completed_requests_per_second": 1772.2338854443358
+      },
+      {
+        "report_id": 360,
+        "begin_seconds": 377.20146429911256,
+        "end_seconds": 378.27639593183994,
+        "elapsed_seconds": 1.0749316327273846,
+        "p99_ms": 4.963567,
+        "qos_met": true,
+        "completed_requests": 1799,
+        "completed_requests_per_second": 1673.5948084767617
+      },
+      {
+        "report_id": 361,
+        "begin_seconds": 378.27639593183994,
+        "end_seconds": 379.1925799883902,
+        "elapsed_seconds": 0.9161840565502644,
+        "p99_ms": 4.882626,
+        "qos_met": true,
+        "completed_requests": 1849,
+        "completed_requests_per_second": 2018.1534341059107
+      },
+      {
+        "report_id": 362,
+        "begin_seconds": 379.1925799883902,
+        "end_seconds": 380.1918207630515,
+        "elapsed_seconds": 0.9992407746613026,
+        "p99_ms": 4.039921,
+        "qos_met": true,
+        "completed_requests": 1828,
+        "completed_requests_per_second": 1829.3889184211976
+      },
+      {
+        "report_id": 363,
+        "begin_seconds": 380.1918207630515,
+        "end_seconds": 381.1851534470916,
+        "elapsed_seconds": 0.9933326840400696,
+        "p99_ms": 4.087598,
+        "qos_met": true,
+        "completed_requests": 1821,
+        "completed_requests_per_second": 1833.2226747977857
+      },
+      {
+        "report_id": 364,
+        "begin_seconds": 381.1851534470916,
+        "end_seconds": 382.19088155403733,
+        "elapsed_seconds": 1.005728106945753,
+        "p99_ms": 4.583795,
+        "qos_met": true,
+        "completed_requests": 1797,
+        "completed_requests_per_second": 1786.7652177458003
+      },
+      {
+        "report_id": 365,
+        "begin_seconds": 382.19088155403733,
+        "end_seconds": 383.2088628895581,
+        "elapsed_seconds": 1.0179813355207443,
+        "p99_ms": 10.455765,
+        "qos_met": false,
+        "completed_requests": 1838,
+        "completed_requests_per_second": 1805.5340858089294
+      },
+      {
+        "report_id": 366,
+        "begin_seconds": 383.2088628895581,
+        "end_seconds": 384.285738427192,
+        "elapsed_seconds": 1.0768755376338959,
+        "p99_ms": 10.995549,
+        "qos_met": false,
+        "completed_requests": 1751,
+        "completed_requests_per_second": 1626.000348979313
+      },
+      {
+        "report_id": 367,
+        "begin_seconds": 384.285738427192,
+        "end_seconds": 385.25508343055844,
+        "elapsed_seconds": 0.9693450033664703,
+        "p99_ms": 8.977186,
+        "qos_met": true,
+        "completed_requests": 1832,
+        "completed_requests_per_second": 1889.9359811394154
+      },
+      {
+        "report_id": 368,
+        "begin_seconds": 385.25508343055844,
+        "end_seconds": 386.21959621086717,
+        "elapsed_seconds": 0.9645127803087234,
+        "p99_ms": 9.670792,
+        "qos_met": true,
+        "completed_requests": 1786,
+        "completed_requests_per_second": 1851.7121146163902
+      },
+      {
+        "report_id": 369,
+        "begin_seconds": 386.21959621086717,
+        "end_seconds": 387.21024364605546,
+        "elapsed_seconds": 0.9906474351882935,
+        "p99_ms": 10.487826,
+        "qos_met": false,
+        "completed_requests": 1783,
+        "completed_requests_per_second": 1799.8330552999446
+      },
+      {
+        "report_id": 370,
+        "begin_seconds": 387.21024364605546,
+        "end_seconds": 388.2523355036974,
+        "elapsed_seconds": 1.0420918576419353,
+        "p99_ms": 7.287816,
+        "qos_met": true,
+        "completed_requests": 1818,
+        "completed_requests_per_second": 1744.5678964556962
+      },
+      {
+        "report_id": 371,
+        "begin_seconds": 388.2523355036974,
+        "end_seconds": 389.211198348552,
+        "elapsed_seconds": 0.9588628448545933,
+        "p99_ms": 9.823722,
+        "qos_met": true,
+        "completed_requests": 1768,
+        "completed_requests_per_second": 1843.8507754131492
+      },
+      {
+        "report_id": 372,
+        "begin_seconds": 389.211198348552,
+        "end_seconds": 390.2870473638177,
+        "elapsed_seconds": 1.0758490152657032,
+        "p99_ms": 11.571076,
+        "qos_met": false,
+        "completed_requests": 1839,
+        "completed_requests_per_second": 1709.3476630136813
+      },
+      {
+        "report_id": 373,
+        "begin_seconds": 390.2870473638177,
+        "end_seconds": 391.25150675326586,
+        "elapsed_seconds": 0.9644593894481659,
+        "p99_ms": 10.890787,
+        "qos_met": false,
+        "completed_requests": 1833,
+        "completed_requests_per_second": 1900.5465860504364
+      },
+      {
+        "report_id": 374,
+        "begin_seconds": 391.25150675326586,
+        "end_seconds": 392.21799125894904,
+        "elapsed_seconds": 0.9664845056831837,
+        "p99_ms": 9.873,
+        "qos_met": true,
+        "completed_requests": 1780,
+        "completed_requests_per_second": 1841.726369676007
+      },
+      {
+        "report_id": 375,
+        "begin_seconds": 392.21799125894904,
+        "end_seconds": 393.2414312250912,
+        "elapsed_seconds": 1.0234399661421776,
+        "p99_ms": 4.656013,
+        "qos_met": true,
+        "completed_requests": 1803,
+        "completed_requests_per_second": 1761.7056785424822
+      },
+      {
+        "report_id": 376,
+        "begin_seconds": 393.2414312250912,
+        "end_seconds": 394.24374374747276,
+        "elapsed_seconds": 1.0023125223815441,
+        "p99_ms": 3.295634,
+        "qos_met": true,
+        "completed_requests": 1772,
+        "completed_requests_per_second": 1767.9116647067726
+      },
+      {
+        "report_id": 377,
+        "begin_seconds": 394.24374374747276,
+        "end_seconds": 395.25746162980795,
+        "elapsed_seconds": 1.013717882335186,
+        "p99_ms": 4.319494,
+        "qos_met": true,
+        "completed_requests": 1834,
+        "completed_requests_per_second": 1809.181856174051
+      },
+      {
+        "report_id": 378,
+        "begin_seconds": 395.25746162980795,
+        "end_seconds": 396.26898216828704,
+        "elapsed_seconds": 1.0115205384790897,
+        "p99_ms": 4.560504,
+        "qos_met": true,
+        "completed_requests": 1794,
+        "completed_requests_per_second": 1773.5675468314632
+      },
+      {
+        "report_id": 379,
+        "begin_seconds": 396.26898216828704,
+        "end_seconds": 397.2643766142428,
+        "elapsed_seconds": 0.9953944459557533,
+        "p99_ms": 4.032793,
+        "qos_met": true,
+        "completed_requests": 1767,
+        "completed_requests_per_second": 1775.175667474586
+      },
+      {
+        "report_id": 380,
+        "begin_seconds": 397.2643766142428,
+        "end_seconds": 398.2284297719598,
+        "elapsed_seconds": 0.9640531577169895,
+        "p99_ms": 4.139099,
+        "qos_met": true,
+        "completed_requests": 1822,
+        "completed_requests_per_second": 1889.9372772293455
+      },
+      {
+        "report_id": 381,
+        "begin_seconds": 398.2284297719598,
+        "end_seconds": 399.23658709973097,
+        "elapsed_seconds": 1.0081573277711868,
+        "p99_ms": 4.773865,
+        "qos_met": true,
+        "completed_requests": 1839,
+        "completed_requests_per_second": 1824.1200548188474
+      },
+      {
+        "report_id": 382,
+        "begin_seconds": 399.23658709973097,
+        "end_seconds": 400.25307028368115,
+        "elapsed_seconds": 1.0164831839501858,
+        "p99_ms": 4.644723,
+        "qos_met": true,
+        "completed_requests": 1880,
+        "completed_requests_per_second": 1849.5141185652237
+      },
+      {
+        "report_id": 383,
+        "begin_seconds": 400.25307028368115,
+        "end_seconds": 401.2645233683288,
+        "elapsed_seconds": 1.0114530846476555,
+        "p99_ms": 4.065877,
+        "qos_met": true,
+        "completed_requests": 1750,
+        "completed_requests_per_second": 1730.1840555556967
+      },
+      {
+        "report_id": 384,
+        "begin_seconds": 401.2645233683288,
+        "end_seconds": 402.26466535404325,
+        "elapsed_seconds": 1.0001419857144356,
+        "p99_ms": 4.998704,
+        "qos_met": true,
+        "completed_requests": 1804,
+        "completed_requests_per_second": 1803.7438941345324
+      },
+      {
+        "report_id": 385,
+        "begin_seconds": 402.26466535404325,
+        "end_seconds": 403.26478151232004,
+        "elapsed_seconds": 1.0001161582767963,
+        "p99_ms": 11.894211,
+        "qos_met": false,
+        "completed_requests": 1810,
+        "completed_requests_per_second": 1809.7897779380312
+      },
+      {
+        "report_id": 386,
+        "begin_seconds": 403.26478151232004,
+        "end_seconds": 404.2379307337105,
+        "elapsed_seconds": 0.9731492213904858,
+        "p99_ms": 8.62973,
+        "qos_met": true,
+        "completed_requests": 1779,
+        "completed_requests_per_second": 1828.0855195651013
+      },
+      {
+        "report_id": 387,
+        "begin_seconds": 404.2379307337105,
+        "end_seconds": 405.20353004336357,
+        "elapsed_seconds": 0.9655993096530437,
+        "p99_ms": 9.014225,
+        "qos_met": true,
+        "completed_requests": 1880,
+        "completed_requests_per_second": 1946.9773654617834
+      },
+      {
+        "report_id": 388,
+        "begin_seconds": 405.20353004336357,
+        "end_seconds": 406.20434391498566,
+        "elapsed_seconds": 1.0008138716220856,
+        "p99_ms": 7.865486,
+        "qos_met": true,
+        "completed_requests": 1875,
+        "completed_requests_per_second": 1873.4752316742602
+      },
+      {
+        "report_id": 389,
+        "begin_seconds": 406.20434391498566,
+        "end_seconds": 407.3061768040061,
+        "elapsed_seconds": 1.101832889020443,
+        "p99_ms": 9.104519,
+        "qos_met": true,
+        "completed_requests": 1795,
+        "completed_requests_per_second": 1629.103667068606
+      },
+      {
+        "report_id": 390,
+        "begin_seconds": 407.3061768040061,
+        "end_seconds": 408.2745498344302,
+        "elapsed_seconds": 0.968373030424118,
+        "p99_ms": 11.835589,
+        "qos_met": false,
+        "completed_requests": 1867,
+        "completed_requests_per_second": 1927.9760395457427
+      },
+      {
+        "report_id": 391,
+        "begin_seconds": 408.2745498344302,
+        "end_seconds": 409.27927224338055,
+        "elapsed_seconds": 1.0047224089503288,
+        "p99_ms": 12.25059,
+        "qos_met": false,
+        "completed_requests": 1861,
+        "completed_requests_per_second": 1852.2529043064308
+      },
+      {
+        "report_id": 392,
+        "begin_seconds": 409.27927224338055,
+        "end_seconds": 410.2357058003545,
+        "elapsed_seconds": 0.9564335569739342,
+        "p99_ms": 9.942796,
+        "qos_met": true,
+        "completed_requests": 1792,
+        "completed_requests_per_second": 1873.6272759706585
+      },
+      {
+        "report_id": 393,
+        "begin_seconds": 410.2357058003545,
+        "end_seconds": 411.20432348921895,
+        "elapsed_seconds": 0.9686176888644695,
+        "p99_ms": 10.259036,
+        "qos_met": false,
+        "completed_requests": 1766,
+        "completed_requests_per_second": 1823.2167554882444
+      },
+      {
+        "report_id": 394,
+        "begin_seconds": 411.20432348921895,
+        "end_seconds": 412.2654995955527,
+        "elapsed_seconds": 1.0611761063337326,
+        "p99_ms": 9.817452,
+        "qos_met": true,
+        "completed_requests": 1736,
+        "completed_requests_per_second": 1635.9207389221408
+      },
+      {
+        "report_id": 395,
+        "begin_seconds": 412.2654995955527,
+        "end_seconds": 413.2792807891965,
+        "elapsed_seconds": 1.0137811936438084,
+        "p99_ms": 12.47413,
+        "qos_met": false,
+        "completed_requests": 1733,
+        "completed_requests_per_second": 1709.4418508308697
+      },
+      {
+        "report_id": 396,
+        "begin_seconds": 413.2792807891965,
+        "end_seconds": 414.2333399988711,
+        "elapsed_seconds": 0.9540592096745968,
+        "p99_ms": 11.226103,
+        "qos_met": false,
+        "completed_requests": 1831,
+        "completed_requests_per_second": 1919.168099246695
+      },
+      {
+        "report_id": 397,
+        "begin_seconds": 414.2333399988711,
+        "end_seconds": 415.2150431163609,
+        "elapsed_seconds": 0.9817031174898148,
+        "p99_ms": 8.700774,
+        "qos_met": true,
+        "completed_requests": 1856,
+        "completed_requests_per_second": 1890.5919385748066
+      },
+      {
+        "report_id": 398,
+        "begin_seconds": 415.2150431163609,
+        "end_seconds": 416.2233619056642,
+        "elapsed_seconds": 1.0083187893033028,
+        "p99_ms": 9.560833,
+        "qos_met": true,
+        "completed_requests": 1812,
+        "completed_requests_per_second": 1797.0507137450054
+      },
+      {
+        "report_id": 399,
+        "begin_seconds": 416.2233619056642,
+        "end_seconds": 417.3129637427628,
+        "elapsed_seconds": 1.0896018370985985,
+        "p99_ms": 13.359366,
+        "qos_met": false,
+        "completed_requests": 1771,
+        "completed_requests_per_second": 1625.3643667817546
+      },
+      {
+        "report_id": 400,
+        "begin_seconds": 417.3129637427628,
+        "end_seconds": 418.2387240305543,
+        "elapsed_seconds": 0.9257602877914906,
+        "p99_ms": 4.634653,
+        "qos_met": true,
+        "completed_requests": 1801,
+        "completed_requests_per_second": 1945.4280160326343
+      },
+      {
+        "report_id": 401,
+        "begin_seconds": 418.2387240305543,
+        "end_seconds": 419.24895545095205,
+        "elapsed_seconds": 1.0102314203977585,
+        "p99_ms": 3.598566,
+        "qos_met": true,
+        "completed_requests": 1815,
+        "completed_requests_per_second": 1796.6180454824696
+      },
+      {
+        "report_id": 402,
+        "begin_seconds": 419.24895545095205,
+        "end_seconds": 420.2466735653579,
+        "elapsed_seconds": 0.9977181144058704,
+        "p99_ms": 4.910979,
+        "qos_met": true,
+        "completed_requests": 1870,
+        "completed_requests_per_second": 1874.2768854242597
+      },
+      {
+        "report_id": 403,
+        "begin_seconds": 420.2466735653579,
+        "end_seconds": 421.2759551666677,
+        "elapsed_seconds": 1.0292816013097763,
+        "p99_ms": 3.881948,
+        "qos_met": true,
+        "completed_requests": 1739,
+        "completed_requests_per_second": 1689.5279171288948
+      },
+      {
+        "report_id": 404,
+        "begin_seconds": 421.2759551666677,
+        "end_seconds": 422.3001211620867,
+        "elapsed_seconds": 1.0241659954190254,
+        "p99_ms": 4.555355,
+        "qos_met": true,
+        "completed_requests": 1859,
+        "completed_requests_per_second": 1815.1354451476511
+      },
+      {
+        "report_id": 405,
+        "begin_seconds": 422.3001211620867,
+        "end_seconds": 423.2713426426053,
+        "elapsed_seconds": 0.9712214805185795,
+        "p99_ms": 4.160491,
+        "qos_met": true,
+        "completed_requests": 1800,
+        "completed_requests_per_second": 1853.3362740689156
+      },
+      {
+        "report_id": 406,
+        "begin_seconds": 423.2713426426053,
+        "end_seconds": 424.29008715227246,
+        "elapsed_seconds": 1.0187445096671581,
+        "p99_ms": 5.022455,
+        "qos_met": true,
+        "completed_requests": 1808,
+        "completed_requests_per_second": 1774.7334909227689
+      },
+      {
+        "report_id": 407,
+        "begin_seconds": 424.29008715227246,
+        "end_seconds": 425.19860664382577,
+        "elapsed_seconds": 0.9085194915533066,
+        "p99_ms": 4.035106,
+        "qos_met": true,
+        "completed_requests": 1824,
+        "completed_requests_per_second": 2007.6619345628849
+      },
+      {
+        "report_id": 408,
+        "begin_seconds": 425.19860664382577,
+        "end_seconds": 426.21071857586503,
+        "elapsed_seconds": 1.0121119320392609,
+        "p99_ms": 5.35446,
+        "qos_met": true,
+        "completed_requests": 1927,
+        "completed_requests_per_second": 1903.939612802875
+      },
+      {
+        "report_id": 409,
+        "begin_seconds": 426.21071857586503,
+        "end_seconds": 427.2161495350301,
+        "elapsed_seconds": 1.0054309591650963,
+        "p99_ms": 4.208984,
+        "qos_met": true,
+        "completed_requests": 1761,
+        "completed_requests_per_second": 1751.4877415972187
+      },
+      {
+        "report_id": 410,
+        "begin_seconds": 427.2161495350301,
+        "end_seconds": 428.2157782651484,
+        "elapsed_seconds": 0.9996287301182747,
+        "p99_ms": 8.683119,
+        "qos_met": true,
+        "completed_requests": 1805,
+        "completed_requests_per_second": 1805.6703910325136
+      },
+      {
+        "report_id": 411,
+        "begin_seconds": 428.2157782651484,
+        "end_seconds": 429.19946786016226,
+        "elapsed_seconds": 0.9836895950138569,
+        "p99_ms": 10.926938,
+        "qos_met": false,
+        "completed_requests": 1773,
+        "completed_requests_per_second": 1802.3978386952688
+      },
+      {
+        "report_id": 412,
+        "begin_seconds": 429.19946786016226,
+        "end_seconds": 430.2590259499848,
+        "elapsed_seconds": 1.0595580898225307,
+        "p99_ms": 12.335374,
+        "qos_met": false,
+        "completed_requests": 1813,
+        "completed_requests_per_second": 1711.0907060354434
+      },
+      {
+        "report_id": 413,
+        "begin_seconds": 430.2590259499848,
+        "end_seconds": 431.2560833543539,
+        "elapsed_seconds": 0.9970574043691158,
+        "p99_ms": 10.049846,
+        "qos_met": false,
+        "completed_requests": 1769,
+        "completed_requests_per_second": 1774.2208144167264
+      },
+      {
+        "report_id": 414,
+        "begin_seconds": 431.2560833543539,
+        "end_seconds": 432.2369799911976,
+        "elapsed_seconds": 0.9808966368436813,
+        "p99_ms": 9.482519,
+        "qos_met": true,
+        "completed_requests": 1845,
+        "completed_requests_per_second": 1880.9321295430486
+      },
+      {
+        "report_id": 415,
+        "begin_seconds": 432.2369799911976,
+        "end_seconds": 433.30872125178576,
+        "elapsed_seconds": 1.071741260588169,
+        "p99_ms": 12.285647,
+        "qos_met": false,
+        "completed_requests": 1842,
+        "completed_requests_per_second": 1718.6984095294742
+      },
+      {
+        "report_id": 416,
+        "begin_seconds": 433.30872125178576,
+        "end_seconds": 434.2844912596047,
+        "elapsed_seconds": 0.9757700078189373,
+        "p99_ms": 7.284384,
+        "qos_met": true,
+        "completed_requests": 1783,
+        "completed_requests_per_second": 1827.2748554604593
+      },
+      {
+        "report_id": 417,
+        "begin_seconds": 434.2844912596047,
+        "end_seconds": 435.2605671584606,
+        "elapsed_seconds": 0.9760758988559246,
+        "p99_ms": 10.488623,
+        "qos_met": false,
+        "completed_requests": 1869,
+        "completed_requests_per_second": 1914.8101107615578
+      },
+      {
+        "report_id": 418,
+        "begin_seconds": 435.2605671584606,
+        "end_seconds": 436.204883441329,
+        "elapsed_seconds": 0.9443162828683853,
+        "p99_ms": 11.599271,
+        "qos_met": false,
+        "completed_requests": 1832,
+        "completed_requests_per_second": 1940.027968632768
+      },
+      {
+        "report_id": 419,
+        "begin_seconds": 436.204883441329,
+        "end_seconds": 437.27476277947426,
+        "elapsed_seconds": 1.069879338145256,
+        "p99_ms": 9.770762,
+        "qos_met": true,
+        "completed_requests": 1793,
+        "completed_requests_per_second": 1675.889921482498
+      }
+    ],
+    "BE_worker_samples": [],
+    "definition": "Sum instructions/cycles per valid worker interval whose causal LC P99 report is <= QoS; no fill for missing data",
+    "normalization": "At complete plot-group stage divide all methods/applications by the same group maximum; retain raw sums",
+    "QoS_alignment": "Most recent LC period report observed by the counter interval end, age<=1.5s",
+    "warmup_and_precondition_excluded": true
+  }
+}

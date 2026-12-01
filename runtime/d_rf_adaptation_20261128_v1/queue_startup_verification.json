@@ -1,0 +1,32 @@
+{
+  "queued": true,
+  "queue_status": {
+    "phase": "waiting_for_Login_B9",
+    "state": "running",
+    "inspection_seconds": 3600,
+    "observed_utc": "2026-11-28T08:45:29.747990+00:00",
+    "prerequisite": "/home/zhaoanbang/lias_revision/login_B_20261128_v1/runs/Login_B9_20261128",
+    "prerequisite_pid": 3391374,
+    "prerequisite_process_start_ticks": "3041900970"
+  },
+  "source_directory": "/home/zhaoanbang/lias_revision/d_rf_adaptation_20261128_v1",
+  "session": "tpds_D_adapted_1128",
+  "planned_formal": 36,
+  "planned_technical": 12,
+  "new_hardware_started": false,
+  "prerequisite": "/home/zhaoanbang/lias_revision/login_B_20261128_v1/runs/Login_B9_20261128",
+  "queue_source_identity": {
+    "files": {
+      "run_after_prerequisite.py": "a7bd5ea69c4e220d96d1f904a56f26246ef92fd91f6420fcbf750696fdb632f0",
+      "prepare_native_models.py": "3a952b9631c33960f4f0e4b69b4ae3408160fba552fadb236e744e7adeb66dc2",
+      "start_fresh_D.py": "7a0c0e1a5277b0af63e0a8b87008fa2ded9019c01390ccd312fae8b26406cca6",
+      "d_recognition_retest.py": "7efddcbe509ca29c1339b72e198386f8cf5f5f9ff4e82644a8710d5e54f66968"
+    },
+    "scope": "D48 starts only after exact Login B9 completion + idle/PMU checks; no source/parameter changes to B9",
+    "formal_planned": 36,
+    "technical_planned": 12,
+    "inspection_seconds": 3600
+  },
+  "local_development_replay_is_not_final_result": true,
+  "B9_not_interrupted_or_modified": true
+}

@@ -1,0 +1,93 @@
+{
+  "application": "masstree",
+  "classifier": "RandomForestClassifier",
+  "RF_features": [
+    "cpu_clk_unhalted.ref_xclk",
+    "node-load-misses",
+    "iTLB-loads",
+    "ref-cycles",
+    "cpu-migrations",
+    "l1d_pend_miss.fb_full",
+    "task-clock",
+    "bus-cycles",
+    "offcore_response.all_data_rd.llc_miss.remote_dram",
+    "offcore_requests_outstanding.demand_data_rd"
+  ],
+  "model_sha256": "d4fd6ac384a11dd2a31a01035e754d13b2d3cfdab8475c7cc996e94d216d6b6c",
+  "RF_arrays_sha256": "2e1d17d8a498426d30925d75cc6e38a4bbe498717e34e60dacbab35b63e8de2c",
+  "historical_model_sha256": "5167a3f670ba4de8820c487bd22257c485ae49bf72fcf7e31359ddb09e8e8eaf",
+  "training_rows": 120,
+  "training_physical_runs": 4,
+  "training_class_counts": [
+    30,
+    30,
+    30,
+    30
+  ],
+  "training_sources": [
+    {
+      "case": "D_technical_masstree_none_s7151",
+      "seed": 7151,
+      "external": "none",
+      "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_technical\\D_technical_masstree_none_s7151",
+      "D_result_sha256": "23d57aa4169094f7ebea740526493497e6e0bd53426fa8d0b5eac83bbc941ebf",
+      "frames_sha256": "ec080d304ff27f636f52c63ce1c23b9697946baedc102903dffc6e8c01577d48"
+    },
+    {
+      "case": "D_technical_masstree_cpu_s7151",
+      "seed": 7151,
+      "external": "cpu",
+      "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_technical\\D_technical_masstree_cpu_s7151",
+      "D_result_sha256": "c0e92a191a62a9c8335bade74205a165545147d323c2ae7b6525c3d46819e4bf",
+      "frames_sha256": "577760e3721efbee1d90c0540bcf1da63483b1009aa6bd6cfd4f2a8b9a83bf92"
+    },
+    {
+      "case": "D_technical_masstree_cache_s7151",
+      "seed": 7151,
+      "external": "cache",
+      "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_technical\\D_technical_masstree_cache_s7151",
+      "D_result_sha256": "03801af3e3f18359a12a46b446bb24953b3ed8a808e1d344ec3aa60c34a315bf",
+      "frames_sha256": "e3038e9449af4aeeea33a716613364d4b03016ec744bf8319fa1fe88135ad920"
+    },
+    {
+      "case": "D_technical_masstree_memory_s7151",
+      "seed": 7151,
+      "external": "memory",
+      "folder": "H:\\TPDS_师兄毕设\\experiments\\six_lc_df_20261124\\completed_raw_20261125\\runs\\DF63_20261124_v2\\D_technical\\D_technical_masstree_memory_s7151",
+      "D_result_sha256": "b5fe5324b34d5963a086177aa807ab40f11dac31a3f86fc97fe6c2456a6416d7",
+      "frames_sha256": "13db3f0084d2026251863965982ae716d64b62e951e31471bc1f0941d093927e"
+    }
+  ],
+  "parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": 1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "fit_seconds": 0.07286510002450086,
+  "fit_calls": 1,
+  "feature_selection": false,
+  "scaler_used": false,
+  "parameter_search": false,
+  "status": "CANDIDATE_FROZEN_BEFORE_DEVELOPMENT_REPLAY",
+  "runtime": {
+    "sklearn": "1.8.0",
+    "numpy": "2.2.6",
+    "python": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]"
+  }
+}

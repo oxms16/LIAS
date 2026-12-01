@@ -1,0 +1,19 @@
+{
+  "user_decision": "Rebuild Login IIE PCs using the original PC-selection workflow",
+  "candidate_pool": "Existing five-LC IIE PC union; explicit reusable pool, not a claim of full-platform optimality",
+  "candidate_count": 42,
+  "window_and_rank_settings": "Explicit operational defaults; original paper does not specify their numeric values",
+  "method": "MI regression to latency; RF importance on window QoS labels; rank intersection; d=1-abs(corr) agglomerative clusters; max-importance representative",
+  "training_seeds": [
+    6801,
+    6803
+  ],
+  "evaluation_seeds": [
+    6501,
+    6503,
+    6505
+  ],
+  "hardware_started": false,
+  "PCs_selected": false,
+  "PMU_gate": "Listed existence is not qualification. All candidates must pass actual runtime/coverage; never zero-fill or synthesize cross-run vectors."
+}

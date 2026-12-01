@@ -1,0 +1,74 @@
+{
+  "scope": "Fresh confirmation of three adapted RF models, with historical RF scored on the same inputs",
+  "training_seeds": [
+    7151
+  ],
+  "previously_inspected_development_seeds": [
+    7301,
+    7303,
+    7305
+  ],
+  "new_technical_seed": 7451,
+  "new_final_seeds": [
+    7401,
+    7403,
+    7405
+  ],
+  "new_technical_runs": 12,
+  "new_formal_runs": 36,
+  "formal_inputs_per_application": 360,
+  "duration_per_run_seconds": 120,
+  "warmup_seconds": 15,
+  "pressure_and_score_protocol": {
+    "duration_seconds": 120,
+    "warmup_seconds": 15,
+    "pressure_start": 30,
+    "pressure_stop": 90,
+    "guard_seconds": 10,
+    "scoring_window_seconds": 35,
+    "scored_inputs": 30,
+    "maximum_interval_error_seconds": 0.05,
+    "minimum_event_runtime_percent": 10,
+    "minimum_monitor_coverage": 0.9,
+    "cache_pressure_COS": 3,
+    "cache_pressure_mask": "0xff000",
+    "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+    "pressure_origin": {
+      "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+      "files": {
+        "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+        "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+      }
+    },
+    "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+    "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+    "accuracy_failure_is_result": true
+  },
+  "model_parameters_unchanged": true,
+  "feature_order_unchanged": true,
+  "only_execution_source_changes": [
+    "models/login/RF_candidate.joblib",
+    "models/login/model_identity.json",
+    "models/login/rf_arrays.npz",
+    "models/masstree/RF_candidate.joblib",
+    "models/masstree/model_identity.json",
+    "models/masstree/rf_arrays.npz",
+    "models/specjbb/RF_candidate.joblib",
+    "models/specjbb/model_identity.json",
+    "models/specjbb/rf_arrays.npz"
+  ],
+  "old_and_new_models_paired_on_identical_fresh_inputs": true,
+  "accuracy_is_not_a_quality_gate": true,
+  "failed_accuracy_does_not_trigger_retry": true,
+  "new_hardware_started": false,
+  "F_identity": "Existing F uses historical weights; new weights are D-only candidates until explicitly adopted online",
+  "nominal_minutes_technical_and_formal": 108.0,
+  "model_runtime": {
+    "sklearn": "1.3.0",
+    "numpy": "1.26.4"
+  },
+  "unsupported_inactive_parameter": {
+    "monotonic_cst": null
+  },
+  "old_local_candidate_preserved": true
+}

@@ -1,0 +1,4504 @@
+{
+  "rows": [
+    {
+      "case": {
+        "id": "D_login_none_s7401",
+        "stage": "selection",
+        "application": "login",
+        "seed": 7401,
+        "variant": "D_none",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            2000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 240000,
+        "events": [],
+        "selection_events": [
+          "node-load-misses",
+          "dTLB-store-misses",
+          "offcore_response.all_reads.llc_miss.remote_dram",
+          "icache.misses",
+          "l1d_pend_miss.pending",
+          "L1-icache-load-misses",
+          "icache.ifdata_stall",
+          "uops_retired.stall_cycles",
+          "ref-cycles",
+          "cpu_clk_unhalted.thread_p"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "none",
+        "ground_truth": 0,
+        "pressure_spec": null,
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "cad5dcce1a04ad2c08ffab1a4dc477e027305c29c188e8d2316001a098e18c48",
+        "ordinal": 1,
+        "planned": 36
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": [
+          "br_inst_exec.all_indirect_near_return",
+          "uops_executed.core_cycles_ge_1",
+          "l2_lines_out.demand_clean",
+          "br_inst_exec.taken_conditional",
+          "uops_executed.core",
+          "dtlb_load_misses.stlb_hit_2m",
+          "topdown-fetch-bubbles",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "dtlb_load_misses.stlb_hit_4k",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "FROZEN_BY_TWO_STAGE_ORIGINAL_WORKFLOW",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.3300472528954826,
+        "system_low_qps": 300,
+        "system_high_qps": null,
+        "executable": "login_integrated",
+        "iie_selection_sha256": "182f133b1078151969af60b7280100739100f9f34f1d7bfeca205a37bc8a1f8f",
+        "iie_selection_path": "/home/zhaoanbang/lias_revision/login_repair_20261124_v2/runs/Login_repair_v2_20261124/Login_IIE_selection.json"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_login_cpu_s7401",
+        "stage": "selection",
+        "application": "login",
+        "seed": 7401,
+        "variant": "D_cpu",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            2000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 240000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "node-load-misses",
+          "dTLB-store-misses",
+          "offcore_response.all_reads.llc_miss.remote_dram",
+          "icache.misses",
+          "l1d_pend_miss.pending",
+          "L1-icache-load-misses",
+          "icache.ifdata_stall",
+          "uops_retired.stall_cycles",
+          "ref-cycles",
+          "cpu_clk_unhalted.thread_p"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cpu",
+        "ground_truth": 1,
+        "pressure_spec": {
+          "cpuset": "0-2",
+          "arguments": [
+            "--cpu",
+            "3",
+            "--cpu-method",
+            "int64",
+            "--cpu-load",
+            "100"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "cad5dcce1a04ad2c08ffab1a4dc477e027305c29c188e8d2316001a098e18c48",
+        "ordinal": 2,
+        "planned": 36
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": [
+          "br_inst_exec.all_indirect_near_return",
+          "uops_executed.core_cycles_ge_1",
+          "l2_lines_out.demand_clean",
+          "br_inst_exec.taken_conditional",
+          "uops_executed.core",
+          "dtlb_load_misses.stlb_hit_2m",
+          "topdown-fetch-bubbles",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "dtlb_load_misses.stlb_hit_4k",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "FROZEN_BY_TWO_STAGE_ORIGINAL_WORKFLOW",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.3300472528954826,
+        "system_low_qps": 300,
+        "system_high_qps": null,
+        "executable": "login_integrated",
+        "iie_selection_sha256": "182f133b1078151969af60b7280100739100f9f34f1d7bfeca205a37bc8a1f8f",
+        "iie_selection_path": "/home/zhaoanbang/lias_revision/login_repair_20261124_v2/runs/Login_repair_v2_20261124/Login_IIE_selection.json"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_login_cache_s7401",
+        "stage": "selection",
+        "application": "login",
+        "seed": 7401,
+        "variant": "D_cache",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            2000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 240000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "node-load-misses",
+          "dTLB-store-misses",
+          "offcore_response.all_reads.llc_miss.remote_dram",
+          "icache.misses",
+          "l1d_pend_miss.pending",
+          "L1-icache-load-misses",
+          "icache.ifdata_stall",
+          "uops_retired.stall_cycles",
+          "ref-cycles",
+          "cpu_clk_unhalted.thread_p"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cache",
+        "ground_truth": 2,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--cache",
+            "1",
+            "--cache-size",
+            "16M"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "cad5dcce1a04ad2c08ffab1a4dc477e027305c29c188e8d2316001a098e18c48",
+        "ordinal": 3,
+        "planned": 36
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": [
+          "br_inst_exec.all_indirect_near_return",
+          "uops_executed.core_cycles_ge_1",
+          "l2_lines_out.demand_clean",
+          "br_inst_exec.taken_conditional",
+          "uops_executed.core",
+          "dtlb_load_misses.stlb_hit_2m",
+          "topdown-fetch-bubbles",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "dtlb_load_misses.stlb_hit_4k",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "FROZEN_BY_TWO_STAGE_ORIGINAL_WORKFLOW",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.3300472528954826,
+        "system_low_qps": 300,
+        "system_high_qps": null,
+        "executable": "login_integrated",
+        "iie_selection_sha256": "182f133b1078151969af60b7280100739100f9f34f1d7bfeca205a37bc8a1f8f",
+        "iie_selection_path": "/home/zhaoanbang/lias_revision/login_repair_20261124_v2/runs/Login_repair_v2_20261124/Login_IIE_selection.json"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_login_memory_s7401",
+        "stage": "selection",
+        "application": "login",
+        "seed": 7401,
+        "variant": "D_memory",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            2000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 240000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "node-load-misses",
+          "dTLB-store-misses",
+          "offcore_response.all_reads.llc_miss.remote_dram",
+          "icache.misses",
+          "l1d_pend_miss.pending",
+          "L1-icache-load-misses",
+          "icache.ifdata_stall",
+          "uops_retired.stall_cycles",
+          "ref-cycles",
+          "cpu_clk_unhalted.thread_p"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "memory",
+        "ground_truth": 3,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--vm",
+            "2",
+            "--vm-bytes",
+            "512M",
+            "--vm-keep",
+            "--vm-method",
+            "write64"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "cad5dcce1a04ad2c08ffab1a4dc477e027305c29c188e8d2316001a098e18c48",
+        "ordinal": 4,
+        "planned": 36
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": [
+          "br_inst_exec.all_indirect_near_return",
+          "uops_executed.core_cycles_ge_1",
+          "l2_lines_out.demand_clean",
+          "br_inst_exec.taken_conditional",
+          "uops_executed.core",
+          "dtlb_load_misses.stlb_hit_2m",
+          "topdown-fetch-bubbles",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "dtlb_load_misses.stlb_hit_4k",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "FROZEN_BY_TWO_STAGE_ORIGINAL_WORKFLOW",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.3300472528954826,
+        "system_low_qps": 300,
+        "system_high_qps": null,
+        "executable": "login_integrated",
+        "iie_selection_sha256": "182f133b1078151969af60b7280100739100f9f34f1d7bfeca205a37bc8a1f8f",
+        "iie_selection_path": "/home/zhaoanbang/lias_revision/login_repair_20261124_v2/runs/Login_repair_v2_20261124/Login_IIE_selection.json"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_login_none_s7403",
+        "stage": "selection",
+        "application": "login",
+        "seed": 7403,
+        "variant": "D_none",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            2000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 240000,
+        "events": [],
+        "selection_events": [
+          "node-load-misses",
+          "dTLB-store-misses",
+          "offcore_response.all_reads.llc_miss.remote_dram",
+          "icache.misses",
+          "l1d_pend_miss.pending",
+          "L1-icache-load-misses",
+          "icache.ifdata_stall",
+          "uops_retired.stall_cycles",
+          "ref-cycles",
+          "cpu_clk_unhalted.thread_p"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "none",
+        "ground_truth": 0,
+        "pressure_spec": null,
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "cad5dcce1a04ad2c08ffab1a4dc477e027305c29c188e8d2316001a098e18c48",
+        "ordinal": 5,
+        "planned": 36
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": [
+          "br_inst_exec.all_indirect_near_return",
+          "uops_executed.core_cycles_ge_1",
+          "l2_lines_out.demand_clean",
+          "br_inst_exec.taken_conditional",
+          "uops_executed.core",
+          "dtlb_load_misses.stlb_hit_2m",
+          "topdown-fetch-bubbles",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "dtlb_load_misses.stlb_hit_4k",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "FROZEN_BY_TWO_STAGE_ORIGINAL_WORKFLOW",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.3300472528954826,
+        "system_low_qps": 300,
+        "system_high_qps": null,
+        "executable": "login_integrated",
+        "iie_selection_sha256": "182f133b1078151969af60b7280100739100f9f34f1d7bfeca205a37bc8a1f8f",
+        "iie_selection_path": "/home/zhaoanbang/lias_revision/login_repair_20261124_v2/runs/Login_repair_v2_20261124/Login_IIE_selection.json"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_login_cpu_s7403",
+        "stage": "selection",
+        "application": "login",
+        "seed": 7403,
+        "variant": "D_cpu",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            2000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 240000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "node-load-misses",
+          "dTLB-store-misses",
+          "offcore_response.all_reads.llc_miss.remote_dram",
+          "icache.misses",
+          "l1d_pend_miss.pending",
+          "L1-icache-load-misses",
+          "icache.ifdata_stall",
+          "uops_retired.stall_cycles",
+          "ref-cycles",
+          "cpu_clk_unhalted.thread_p"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cpu",
+        "ground_truth": 1,
+        "pressure_spec": {
+          "cpuset": "0-2",
+          "arguments": [
+            "--cpu",
+            "3",
+            "--cpu-method",
+            "int64",
+            "--cpu-load",
+            "100"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "cad5dcce1a04ad2c08ffab1a4dc477e027305c29c188e8d2316001a098e18c48",
+        "ordinal": 6,
+        "planned": 36
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": [
+          "br_inst_exec.all_indirect_near_return",
+          "uops_executed.core_cycles_ge_1",
+          "l2_lines_out.demand_clean",
+          "br_inst_exec.taken_conditional",
+          "uops_executed.core",
+          "dtlb_load_misses.stlb_hit_2m",
+          "topdown-fetch-bubbles",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "dtlb_load_misses.stlb_hit_4k",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "FROZEN_BY_TWO_STAGE_ORIGINAL_WORKFLOW",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.3300472528954826,
+        "system_low_qps": 300,
+        "system_high_qps": null,
+        "executable": "login_integrated",
+        "iie_selection_sha256": "182f133b1078151969af60b7280100739100f9f34f1d7bfeca205a37bc8a1f8f",
+        "iie_selection_path": "/home/zhaoanbang/lias_revision/login_repair_20261124_v2/runs/Login_repair_v2_20261124/Login_IIE_selection.json"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_login_cache_s7403",
+        "stage": "selection",
+        "application": "login",
+        "seed": 7403,
+        "variant": "D_cache",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            2000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 240000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "node-load-misses",
+          "dTLB-store-misses",
+          "offcore_response.all_reads.llc_miss.remote_dram",
+          "icache.misses",
+          "l1d_pend_miss.pending",
+          "L1-icache-load-misses",
+          "icache.ifdata_stall",
+          "uops_retired.stall_cycles",
+          "ref-cycles",
+          "cpu_clk_unhalted.thread_p"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cache",
+        "ground_truth": 2,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--cache",
+            "1",
+            "--cache-size",
+            "16M"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "cad5dcce1a04ad2c08ffab1a4dc477e027305c29c188e8d2316001a098e18c48",
+        "ordinal": 7,
+        "planned": 36
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": [
+          "br_inst_exec.all_indirect_near_return",
+          "uops_executed.core_cycles_ge_1",
+          "l2_lines_out.demand_clean",
+          "br_inst_exec.taken_conditional",
+          "uops_executed.core",
+          "dtlb_load_misses.stlb_hit_2m",
+          "topdown-fetch-bubbles",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "dtlb_load_misses.stlb_hit_4k",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "FROZEN_BY_TWO_STAGE_ORIGINAL_WORKFLOW",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.3300472528954826,
+        "system_low_qps": 300,
+        "system_high_qps": null,
+        "executable": "login_integrated",
+        "iie_selection_sha256": "182f133b1078151969af60b7280100739100f9f34f1d7bfeca205a37bc8a1f8f",
+        "iie_selection_path": "/home/zhaoanbang/lias_revision/login_repair_20261124_v2/runs/Login_repair_v2_20261124/Login_IIE_selection.json"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_login_memory_s7403",
+        "stage": "selection",
+        "application": "login",
+        "seed": 7403,
+        "variant": "D_memory",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            2000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 240000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "node-load-misses",
+          "dTLB-store-misses",
+          "offcore_response.all_reads.llc_miss.remote_dram",
+          "icache.misses",
+          "l1d_pend_miss.pending",
+          "L1-icache-load-misses",
+          "icache.ifdata_stall",
+          "uops_retired.stall_cycles",
+          "ref-cycles",
+          "cpu_clk_unhalted.thread_p"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "memory",
+        "ground_truth": 3,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--vm",
+            "2",
+            "--vm-bytes",
+            "512M",
+            "--vm-keep",
+            "--vm-method",
+            "write64"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "cad5dcce1a04ad2c08ffab1a4dc477e027305c29c188e8d2316001a098e18c48",
+        "ordinal": 8,
+        "planned": 36
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": [
+          "br_inst_exec.all_indirect_near_return",
+          "uops_executed.core_cycles_ge_1",
+          "l2_lines_out.demand_clean",
+          "br_inst_exec.taken_conditional",
+          "uops_executed.core",
+          "dtlb_load_misses.stlb_hit_2m",
+          "topdown-fetch-bubbles",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "dtlb_load_misses.stlb_hit_4k",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "FROZEN_BY_TWO_STAGE_ORIGINAL_WORKFLOW",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.3300472528954826,
+        "system_low_qps": 300,
+        "system_high_qps": null,
+        "executable": "login_integrated",
+        "iie_selection_sha256": "182f133b1078151969af60b7280100739100f9f34f1d7bfeca205a37bc8a1f8f",
+        "iie_selection_path": "/home/zhaoanbang/lias_revision/login_repair_20261124_v2/runs/Login_repair_v2_20261124/Login_IIE_selection.json"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_login_none_s7405",
+        "stage": "selection",
+        "application": "login",
+        "seed": 7405,
+        "variant": "D_none",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            2000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 240000,
+        "events": [],
+        "selection_events": [
+          "node-load-misses",
+          "dTLB-store-misses",
+          "offcore_response.all_reads.llc_miss.remote_dram",
+          "icache.misses",
+          "l1d_pend_miss.pending",
+          "L1-icache-load-misses",
+          "icache.ifdata_stall",
+          "uops_retired.stall_cycles",
+          "ref-cycles",
+          "cpu_clk_unhalted.thread_p"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "none",
+        "ground_truth": 0,
+        "pressure_spec": null,
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "cad5dcce1a04ad2c08ffab1a4dc477e027305c29c188e8d2316001a098e18c48",
+        "ordinal": 9,
+        "planned": 36
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": [
+          "br_inst_exec.all_indirect_near_return",
+          "uops_executed.core_cycles_ge_1",
+          "l2_lines_out.demand_clean",
+          "br_inst_exec.taken_conditional",
+          "uops_executed.core",
+          "dtlb_load_misses.stlb_hit_2m",
+          "topdown-fetch-bubbles",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "dtlb_load_misses.stlb_hit_4k",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "FROZEN_BY_TWO_STAGE_ORIGINAL_WORKFLOW",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.3300472528954826,
+        "system_low_qps": 300,
+        "system_high_qps": null,
+        "executable": "login_integrated",
+        "iie_selection_sha256": "182f133b1078151969af60b7280100739100f9f34f1d7bfeca205a37bc8a1f8f",
+        "iie_selection_path": "/home/zhaoanbang/lias_revision/login_repair_20261124_v2/runs/Login_repair_v2_20261124/Login_IIE_selection.json"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_login_cpu_s7405",
+        "stage": "selection",
+        "application": "login",
+        "seed": 7405,
+        "variant": "D_cpu",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            2000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 240000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "node-load-misses",
+          "dTLB-store-misses",
+          "offcore_response.all_reads.llc_miss.remote_dram",
+          "icache.misses",
+          "l1d_pend_miss.pending",
+          "L1-icache-load-misses",
+          "icache.ifdata_stall",
+          "uops_retired.stall_cycles",
+          "ref-cycles",
+          "cpu_clk_unhalted.thread_p"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cpu",
+        "ground_truth": 1,
+        "pressure_spec": {
+          "cpuset": "0-2",
+          "arguments": [
+            "--cpu",
+            "3",
+            "--cpu-method",
+            "int64",
+            "--cpu-load",
+            "100"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "cad5dcce1a04ad2c08ffab1a4dc477e027305c29c188e8d2316001a098e18c48",
+        "ordinal": 10,
+        "planned": 36
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": [
+          "br_inst_exec.all_indirect_near_return",
+          "uops_executed.core_cycles_ge_1",
+          "l2_lines_out.demand_clean",
+          "br_inst_exec.taken_conditional",
+          "uops_executed.core",
+          "dtlb_load_misses.stlb_hit_2m",
+          "topdown-fetch-bubbles",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "dtlb_load_misses.stlb_hit_4k",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "FROZEN_BY_TWO_STAGE_ORIGINAL_WORKFLOW",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.3300472528954826,
+        "system_low_qps": 300,
+        "system_high_qps": null,
+        "executable": "login_integrated",
+        "iie_selection_sha256": "182f133b1078151969af60b7280100739100f9f34f1d7bfeca205a37bc8a1f8f",
+        "iie_selection_path": "/home/zhaoanbang/lias_revision/login_repair_20261124_v2/runs/Login_repair_v2_20261124/Login_IIE_selection.json"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_login_cache_s7405",
+        "stage": "selection",
+        "application": "login",
+        "seed": 7405,
+        "variant": "D_cache",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            2000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 240000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "node-load-misses",
+          "dTLB-store-misses",
+          "offcore_response.all_reads.llc_miss.remote_dram",
+          "icache.misses",
+          "l1d_pend_miss.pending",
+          "L1-icache-load-misses",
+          "icache.ifdata_stall",
+          "uops_retired.stall_cycles",
+          "ref-cycles",
+          "cpu_clk_unhalted.thread_p"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cache",
+        "ground_truth": 2,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--cache",
+            "1",
+            "--cache-size",
+            "16M"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "cad5dcce1a04ad2c08ffab1a4dc477e027305c29c188e8d2316001a098e18c48",
+        "ordinal": 11,
+        "planned": 36
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": [
+          "br_inst_exec.all_indirect_near_return",
+          "uops_executed.core_cycles_ge_1",
+          "l2_lines_out.demand_clean",
+          "br_inst_exec.taken_conditional",
+          "uops_executed.core",
+          "dtlb_load_misses.stlb_hit_2m",
+          "topdown-fetch-bubbles",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "dtlb_load_misses.stlb_hit_4k",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "FROZEN_BY_TWO_STAGE_ORIGINAL_WORKFLOW",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.3300472528954826,
+        "system_low_qps": 300,
+        "system_high_qps": null,
+        "executable": "login_integrated",
+        "iie_selection_sha256": "182f133b1078151969af60b7280100739100f9f34f1d7bfeca205a37bc8a1f8f",
+        "iie_selection_path": "/home/zhaoanbang/lias_revision/login_repair_20261124_v2/runs/Login_repair_v2_20261124/Login_IIE_selection.json"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_login_memory_s7405",
+        "stage": "selection",
+        "application": "login",
+        "seed": 7405,
+        "variant": "D_memory",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            2000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 240000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "node-load-misses",
+          "dTLB-store-misses",
+          "offcore_response.all_reads.llc_miss.remote_dram",
+          "icache.misses",
+          "l1d_pend_miss.pending",
+          "L1-icache-load-misses",
+          "icache.ifdata_stall",
+          "uops_retired.stall_cycles",
+          "ref-cycles",
+          "cpu_clk_unhalted.thread_p"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "memory",
+        "ground_truth": 3,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--vm",
+            "2",
+            "--vm-bytes",
+            "512M",
+            "--vm-keep",
+            "--vm-method",
+            "write64"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "cad5dcce1a04ad2c08ffab1a4dc477e027305c29c188e8d2316001a098e18c48",
+        "ordinal": 12,
+        "planned": 36
+      },
+      "application": {
+        "container": "login",
+        "max_qps": 3000,
+        "original_eie_qps": 2000,
+        "qos_ms": 15,
+        "cores": 3,
+        "ways": 8,
+        "threads": 10,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/login",
+        "eie_features": [
+          "task-clock",
+          "cpu-clock",
+          "mem_load_uops_l3_hit_retired.xsnp_hit",
+          "offcore_response.all_data_rd.llc_hit.hitm_other_core",
+          "mem_load_uops_l3_hit_retired.xsnp_hitm",
+          "offcore_response.all_data_rd.llc_hit.hit_other_core_no_fwd",
+          "mem_load_uops_l3_miss_retired.local_dram",
+          "mem_load_uops_retired.l3_miss",
+          "offcore_response.demand_rfo.llc_hit.hitm_other_core",
+          "offcore_response.all_rfo.llc_hit.hitm_other_core"
+        ],
+        "iie_features": [
+          "br_inst_exec.all_indirect_near_return",
+          "uops_executed.core_cycles_ge_1",
+          "l2_lines_out.demand_clean",
+          "br_inst_exec.taken_conditional",
+          "uops_executed.core",
+          "dtlb_load_misses.stlb_hit_2m",
+          "topdown-fetch-bubbles",
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+          "dtlb_load_misses.stlb_hit_4k",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "FROZEN_BY_TWO_STAGE_ORIGINAL_WORKFLOW",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.3300472528954826,
+        "system_low_qps": 300,
+        "system_high_qps": null,
+        "executable": "login_integrated",
+        "iie_selection_sha256": "182f133b1078151969af60b7280100739100f9f34f1d7bfeca205a37bc8a1f8f",
+        "iie_selection_path": "/home/zhaoanbang/lias_revision/login_repair_20261124_v2/runs/Login_repair_v2_20261124/Login_IIE_selection.json"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_masstree_none_s7401",
+        "stage": "selection",
+        "application": "masstree",
+        "seed": 7401,
+        "variant": "D_none",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1800
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 216000,
+        "events": [],
+        "selection_events": [
+          "cpu_clk_unhalted.ref_xclk",
+          "node-load-misses",
+          "iTLB-loads",
+          "ref-cycles",
+          "cpu-migrations",
+          "l1d_pend_miss.fb_full",
+          "task-clock",
+          "bus-cycles",
+          "offcore_response.all_data_rd.llc_miss.remote_dram",
+          "offcore_requests_outstanding.demand_data_rd"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "none",
+        "ground_truth": 0,
+        "pressure_spec": null,
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "31413e410447306fc132b5f30e5d88c57220240676436abed3885c185f59f93b",
+        "ordinal": 13,
+        "planned": 36
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.7599379580133293,
+        "system_low_qps": 125,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_masstree_cpu_s7401",
+        "stage": "selection",
+        "application": "masstree",
+        "seed": 7401,
+        "variant": "D_cpu",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1800
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 216000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "cpu_clk_unhalted.ref_xclk",
+          "node-load-misses",
+          "iTLB-loads",
+          "ref-cycles",
+          "cpu-migrations",
+          "l1d_pend_miss.fb_full",
+          "task-clock",
+          "bus-cycles",
+          "offcore_response.all_data_rd.llc_miss.remote_dram",
+          "offcore_requests_outstanding.demand_data_rd"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cpu",
+        "ground_truth": 1,
+        "pressure_spec": {
+          "cpuset": "0-2",
+          "arguments": [
+            "--cpu",
+            "3",
+            "--cpu-method",
+            "int64",
+            "--cpu-load",
+            "100"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "31413e410447306fc132b5f30e5d88c57220240676436abed3885c185f59f93b",
+        "ordinal": 14,
+        "planned": 36
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.7599379580133293,
+        "system_low_qps": 125,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_masstree_cache_s7401",
+        "stage": "selection",
+        "application": "masstree",
+        "seed": 7401,
+        "variant": "D_cache",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1800
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 216000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "cpu_clk_unhalted.ref_xclk",
+          "node-load-misses",
+          "iTLB-loads",
+          "ref-cycles",
+          "cpu-migrations",
+          "l1d_pend_miss.fb_full",
+          "task-clock",
+          "bus-cycles",
+          "offcore_response.all_data_rd.llc_miss.remote_dram",
+          "offcore_requests_outstanding.demand_data_rd"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cache",
+        "ground_truth": 2,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--cache",
+            "1",
+            "--cache-size",
+            "16M"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "31413e410447306fc132b5f30e5d88c57220240676436abed3885c185f59f93b",
+        "ordinal": 15,
+        "planned": 36
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.7599379580133293,
+        "system_low_qps": 125,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_masstree_memory_s7401",
+        "stage": "selection",
+        "application": "masstree",
+        "seed": 7401,
+        "variant": "D_memory",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1800
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 216000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "cpu_clk_unhalted.ref_xclk",
+          "node-load-misses",
+          "iTLB-loads",
+          "ref-cycles",
+          "cpu-migrations",
+          "l1d_pend_miss.fb_full",
+          "task-clock",
+          "bus-cycles",
+          "offcore_response.all_data_rd.llc_miss.remote_dram",
+          "offcore_requests_outstanding.demand_data_rd"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "memory",
+        "ground_truth": 3,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--vm",
+            "2",
+            "--vm-bytes",
+            "512M",
+            "--vm-keep",
+            "--vm-method",
+            "write64"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "31413e410447306fc132b5f30e5d88c57220240676436abed3885c185f59f93b",
+        "ordinal": 16,
+        "planned": 36
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.7599379580133293,
+        "system_low_qps": 125,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_masstree_none_s7403",
+        "stage": "selection",
+        "application": "masstree",
+        "seed": 7403,
+        "variant": "D_none",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1800
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 216000,
+        "events": [],
+        "selection_events": [
+          "cpu_clk_unhalted.ref_xclk",
+          "node-load-misses",
+          "iTLB-loads",
+          "ref-cycles",
+          "cpu-migrations",
+          "l1d_pend_miss.fb_full",
+          "task-clock",
+          "bus-cycles",
+          "offcore_response.all_data_rd.llc_miss.remote_dram",
+          "offcore_requests_outstanding.demand_data_rd"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "none",
+        "ground_truth": 0,
+        "pressure_spec": null,
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "31413e410447306fc132b5f30e5d88c57220240676436abed3885c185f59f93b",
+        "ordinal": 17,
+        "planned": 36
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.7599379580133293,
+        "system_low_qps": 125,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_masstree_cpu_s7403",
+        "stage": "selection",
+        "application": "masstree",
+        "seed": 7403,
+        "variant": "D_cpu",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1800
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 216000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "cpu_clk_unhalted.ref_xclk",
+          "node-load-misses",
+          "iTLB-loads",
+          "ref-cycles",
+          "cpu-migrations",
+          "l1d_pend_miss.fb_full",
+          "task-clock",
+          "bus-cycles",
+          "offcore_response.all_data_rd.llc_miss.remote_dram",
+          "offcore_requests_outstanding.demand_data_rd"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cpu",
+        "ground_truth": 1,
+        "pressure_spec": {
+          "cpuset": "0-2",
+          "arguments": [
+            "--cpu",
+            "3",
+            "--cpu-method",
+            "int64",
+            "--cpu-load",
+            "100"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "31413e410447306fc132b5f30e5d88c57220240676436abed3885c185f59f93b",
+        "ordinal": 18,
+        "planned": 36
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.7599379580133293,
+        "system_low_qps": 125,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_masstree_cache_s7403",
+        "stage": "selection",
+        "application": "masstree",
+        "seed": 7403,
+        "variant": "D_cache",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1800
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 216000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "cpu_clk_unhalted.ref_xclk",
+          "node-load-misses",
+          "iTLB-loads",
+          "ref-cycles",
+          "cpu-migrations",
+          "l1d_pend_miss.fb_full",
+          "task-clock",
+          "bus-cycles",
+          "offcore_response.all_data_rd.llc_miss.remote_dram",
+          "offcore_requests_outstanding.demand_data_rd"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cache",
+        "ground_truth": 2,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--cache",
+            "1",
+            "--cache-size",
+            "16M"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "31413e410447306fc132b5f30e5d88c57220240676436abed3885c185f59f93b",
+        "ordinal": 19,
+        "planned": 36
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.7599379580133293,
+        "system_low_qps": 125,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_masstree_memory_s7403",
+        "stage": "selection",
+        "application": "masstree",
+        "seed": 7403,
+        "variant": "D_memory",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1800
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 216000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "cpu_clk_unhalted.ref_xclk",
+          "node-load-misses",
+          "iTLB-loads",
+          "ref-cycles",
+          "cpu-migrations",
+          "l1d_pend_miss.fb_full",
+          "task-clock",
+          "bus-cycles",
+          "offcore_response.all_data_rd.llc_miss.remote_dram",
+          "offcore_requests_outstanding.demand_data_rd"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "memory",
+        "ground_truth": 3,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--vm",
+            "2",
+            "--vm-bytes",
+            "512M",
+            "--vm-keep",
+            "--vm-method",
+            "write64"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "31413e410447306fc132b5f30e5d88c57220240676436abed3885c185f59f93b",
+        "ordinal": 20,
+        "planned": 36
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.7599379580133293,
+        "system_low_qps": 125,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_masstree_none_s7405",
+        "stage": "selection",
+        "application": "masstree",
+        "seed": 7405,
+        "variant": "D_none",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1800
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 216000,
+        "events": [],
+        "selection_events": [
+          "cpu_clk_unhalted.ref_xclk",
+          "node-load-misses",
+          "iTLB-loads",
+          "ref-cycles",
+          "cpu-migrations",
+          "l1d_pend_miss.fb_full",
+          "task-clock",
+          "bus-cycles",
+          "offcore_response.all_data_rd.llc_miss.remote_dram",
+          "offcore_requests_outstanding.demand_data_rd"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "none",
+        "ground_truth": 0,
+        "pressure_spec": null,
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "31413e410447306fc132b5f30e5d88c57220240676436abed3885c185f59f93b",
+        "ordinal": 21,
+        "planned": 36
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.7599379580133293,
+        "system_low_qps": 125,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_masstree_cpu_s7405",
+        "stage": "selection",
+        "application": "masstree",
+        "seed": 7405,
+        "variant": "D_cpu",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1800
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 216000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "cpu_clk_unhalted.ref_xclk",
+          "node-load-misses",
+          "iTLB-loads",
+          "ref-cycles",
+          "cpu-migrations",
+          "l1d_pend_miss.fb_full",
+          "task-clock",
+          "bus-cycles",
+          "offcore_response.all_data_rd.llc_miss.remote_dram",
+          "offcore_requests_outstanding.demand_data_rd"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cpu",
+        "ground_truth": 1,
+        "pressure_spec": {
+          "cpuset": "0-2",
+          "arguments": [
+            "--cpu",
+            "3",
+            "--cpu-method",
+            "int64",
+            "--cpu-load",
+            "100"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "31413e410447306fc132b5f30e5d88c57220240676436abed3885c185f59f93b",
+        "ordinal": 22,
+        "planned": 36
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.7599379580133293,
+        "system_low_qps": 125,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_masstree_cache_s7405",
+        "stage": "selection",
+        "application": "masstree",
+        "seed": 7405,
+        "variant": "D_cache",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1800
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 216000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "cpu_clk_unhalted.ref_xclk",
+          "node-load-misses",
+          "iTLB-loads",
+          "ref-cycles",
+          "cpu-migrations",
+          "l1d_pend_miss.fb_full",
+          "task-clock",
+          "bus-cycles",
+          "offcore_response.all_data_rd.llc_miss.remote_dram",
+          "offcore_requests_outstanding.demand_data_rd"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cache",
+        "ground_truth": 2,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--cache",
+            "1",
+            "--cache-size",
+            "16M"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "31413e410447306fc132b5f30e5d88c57220240676436abed3885c185f59f93b",
+        "ordinal": 23,
+        "planned": 36
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.7599379580133293,
+        "system_low_qps": 125,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_masstree_memory_s7405",
+        "stage": "selection",
+        "application": "masstree",
+        "seed": 7405,
+        "variant": "D_memory",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            1800
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 216000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "cpu_clk_unhalted.ref_xclk",
+          "node-load-misses",
+          "iTLB-loads",
+          "ref-cycles",
+          "cpu-migrations",
+          "l1d_pend_miss.fb_full",
+          "task-clock",
+          "bus-cycles",
+          "offcore_response.all_data_rd.llc_miss.remote_dram",
+          "offcore_requests_outstanding.demand_data_rd"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "memory",
+        "ground_truth": 3,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--vm",
+            "2",
+            "--vm-bytes",
+            "512M",
+            "--vm-keep",
+            "--vm-method",
+            "write64"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "31413e410447306fc132b5f30e5d88c57220240676436abed3885c185f59f93b",
+        "ordinal": 24,
+        "planned": 36
+      },
+      "application": {
+        "container": "masstree",
+        "max_qps": 5000,
+        "original_eie_qps": 1800,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 4,
+        "threads": 4,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/masstree",
+        "eie_features": [
+          "cpu-migrations",
+          "context-switches",
+          "itlb_misses.stlb_hit_2m",
+          "node-store-misses",
+          "page_walker_loads.itlb_l3",
+          "page_walker_loads.itlb_l2",
+          "tlb_flush.dtlb_thread",
+          "iTLB-load-misses",
+          "mem_load_uops_l3_hit_retired.xsnp_miss",
+          "iTLB-loads"
+        ],
+        "iie_features": [
+          "fp_arith_inst_retired.double",
+          "longest_lat_cache.miss",
+          "dtlb_load_misses.stlb_hit_4k",
+          "offcore_response.all_reads.llc_hit.hitm_other_core",
+          "page_walker_loads.itlb_l1"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.7599379580133293,
+        "system_low_qps": 125,
+        "system_high_qps": null,
+        "executable": "mttest_integrated"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_specjbb_none_s7401",
+        "stage": "selection",
+        "application": "specjbb",
+        "seed": 7401,
+        "variant": "D_none",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            8000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [],
+        "selection_events": [
+          "icache.misses",
+          "page_walker_loads.dtlb_l1",
+          "itlb_misses.stlb_hit_4k",
+          "cycle_activity.stalls_total",
+          "topdown-total-slots",
+          "itlb_misses.stlb_hit",
+          "resource_stalls.sb",
+          "dtlb_store_misses.walk_completed",
+          "context-switches",
+          "idq_uops_not_delivered.cycles_le_3_uop_deliv.core"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "none",
+        "ground_truth": 0,
+        "pressure_spec": null,
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "735b0fd882d0fab9dbfa7e9774119ce65716c85010c9b04787df358b8d5a6f49",
+        "ordinal": 25,
+        "planned": 36
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.4013668212005372,
+        "system_low_qps": 1600,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_specjbb_cpu_s7401",
+        "stage": "selection",
+        "application": "specjbb",
+        "seed": 7401,
+        "variant": "D_cpu",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            8000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "icache.misses",
+          "page_walker_loads.dtlb_l1",
+          "itlb_misses.stlb_hit_4k",
+          "cycle_activity.stalls_total",
+          "topdown-total-slots",
+          "itlb_misses.stlb_hit",
+          "resource_stalls.sb",
+          "dtlb_store_misses.walk_completed",
+          "context-switches",
+          "idq_uops_not_delivered.cycles_le_3_uop_deliv.core"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cpu",
+        "ground_truth": 1,
+        "pressure_spec": {
+          "cpuset": "0-2",
+          "arguments": [
+            "--cpu",
+            "3",
+            "--cpu-method",
+            "int64",
+            "--cpu-load",
+            "100"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "735b0fd882d0fab9dbfa7e9774119ce65716c85010c9b04787df358b8d5a6f49",
+        "ordinal": 26,
+        "planned": 36
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.4013668212005372,
+        "system_low_qps": 1600,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_specjbb_cache_s7401",
+        "stage": "selection",
+        "application": "specjbb",
+        "seed": 7401,
+        "variant": "D_cache",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            8000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "icache.misses",
+          "page_walker_loads.dtlb_l1",
+          "itlb_misses.stlb_hit_4k",
+          "cycle_activity.stalls_total",
+          "topdown-total-slots",
+          "itlb_misses.stlb_hit",
+          "resource_stalls.sb",
+          "dtlb_store_misses.walk_completed",
+          "context-switches",
+          "idq_uops_not_delivered.cycles_le_3_uop_deliv.core"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cache",
+        "ground_truth": 2,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--cache",
+            "1",
+            "--cache-size",
+            "16M"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "735b0fd882d0fab9dbfa7e9774119ce65716c85010c9b04787df358b8d5a6f49",
+        "ordinal": 27,
+        "planned": 36
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.4013668212005372,
+        "system_low_qps": 1600,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_specjbb_memory_s7401",
+        "stage": "selection",
+        "application": "specjbb",
+        "seed": 7401,
+        "variant": "D_memory",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            8000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "icache.misses",
+          "page_walker_loads.dtlb_l1",
+          "itlb_misses.stlb_hit_4k",
+          "cycle_activity.stalls_total",
+          "topdown-total-slots",
+          "itlb_misses.stlb_hit",
+          "resource_stalls.sb",
+          "dtlb_store_misses.walk_completed",
+          "context-switches",
+          "idq_uops_not_delivered.cycles_le_3_uop_deliv.core"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "memory",
+        "ground_truth": 3,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--vm",
+            "2",
+            "--vm-bytes",
+            "512M",
+            "--vm-keep",
+            "--vm-method",
+            "write64"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "735b0fd882d0fab9dbfa7e9774119ce65716c85010c9b04787df358b8d5a6f49",
+        "ordinal": 28,
+        "planned": 36
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.4013668212005372,
+        "system_low_qps": 1600,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_specjbb_none_s7403",
+        "stage": "selection",
+        "application": "specjbb",
+        "seed": 7403,
+        "variant": "D_none",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            8000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [],
+        "selection_events": [
+          "icache.misses",
+          "page_walker_loads.dtlb_l1",
+          "itlb_misses.stlb_hit_4k",
+          "cycle_activity.stalls_total",
+          "topdown-total-slots",
+          "itlb_misses.stlb_hit",
+          "resource_stalls.sb",
+          "dtlb_store_misses.walk_completed",
+          "context-switches",
+          "idq_uops_not_delivered.cycles_le_3_uop_deliv.core"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "none",
+        "ground_truth": 0,
+        "pressure_spec": null,
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "735b0fd882d0fab9dbfa7e9774119ce65716c85010c9b04787df358b8d5a6f49",
+        "ordinal": 29,
+        "planned": 36
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.4013668212005372,
+        "system_low_qps": 1600,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_specjbb_cpu_s7403",
+        "stage": "selection",
+        "application": "specjbb",
+        "seed": 7403,
+        "variant": "D_cpu",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            8000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "icache.misses",
+          "page_walker_loads.dtlb_l1",
+          "itlb_misses.stlb_hit_4k",
+          "cycle_activity.stalls_total",
+          "topdown-total-slots",
+          "itlb_misses.stlb_hit",
+          "resource_stalls.sb",
+          "dtlb_store_misses.walk_completed",
+          "context-switches",
+          "idq_uops_not_delivered.cycles_le_3_uop_deliv.core"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cpu",
+        "ground_truth": 1,
+        "pressure_spec": {
+          "cpuset": "0-2",
+          "arguments": [
+            "--cpu",
+            "3",
+            "--cpu-method",
+            "int64",
+            "--cpu-load",
+            "100"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "735b0fd882d0fab9dbfa7e9774119ce65716c85010c9b04787df358b8d5a6f49",
+        "ordinal": 30,
+        "planned": 36
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.4013668212005372,
+        "system_low_qps": 1600,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_specjbb_cache_s7403",
+        "stage": "selection",
+        "application": "specjbb",
+        "seed": 7403,
+        "variant": "D_cache",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            8000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "icache.misses",
+          "page_walker_loads.dtlb_l1",
+          "itlb_misses.stlb_hit_4k",
+          "cycle_activity.stalls_total",
+          "topdown-total-slots",
+          "itlb_misses.stlb_hit",
+          "resource_stalls.sb",
+          "dtlb_store_misses.walk_completed",
+          "context-switches",
+          "idq_uops_not_delivered.cycles_le_3_uop_deliv.core"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cache",
+        "ground_truth": 2,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--cache",
+            "1",
+            "--cache-size",
+            "16M"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "735b0fd882d0fab9dbfa7e9774119ce65716c85010c9b04787df358b8d5a6f49",
+        "ordinal": 31,
+        "planned": 36
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.4013668212005372,
+        "system_low_qps": 1600,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_specjbb_memory_s7403",
+        "stage": "selection",
+        "application": "specjbb",
+        "seed": 7403,
+        "variant": "D_memory",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            8000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "icache.misses",
+          "page_walker_loads.dtlb_l1",
+          "itlb_misses.stlb_hit_4k",
+          "cycle_activity.stalls_total",
+          "topdown-total-slots",
+          "itlb_misses.stlb_hit",
+          "resource_stalls.sb",
+          "dtlb_store_misses.walk_completed",
+          "context-switches",
+          "idq_uops_not_delivered.cycles_le_3_uop_deliv.core"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "memory",
+        "ground_truth": 3,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--vm",
+            "2",
+            "--vm-bytes",
+            "512M",
+            "--vm-keep",
+            "--vm-method",
+            "write64"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "735b0fd882d0fab9dbfa7e9774119ce65716c85010c9b04787df358b8d5a6f49",
+        "ordinal": 32,
+        "planned": 36
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.4013668212005372,
+        "system_low_qps": 1600,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_specjbb_none_s7405",
+        "stage": "selection",
+        "application": "specjbb",
+        "seed": 7405,
+        "variant": "D_none",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            8000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [],
+        "selection_events": [
+          "icache.misses",
+          "page_walker_loads.dtlb_l1",
+          "itlb_misses.stlb_hit_4k",
+          "cycle_activity.stalls_total",
+          "topdown-total-slots",
+          "itlb_misses.stlb_hit",
+          "resource_stalls.sb",
+          "dtlb_store_misses.walk_completed",
+          "context-switches",
+          "idq_uops_not_delivered.cycles_le_3_uop_deliv.core"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "none",
+        "ground_truth": 0,
+        "pressure_spec": null,
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "735b0fd882d0fab9dbfa7e9774119ce65716c85010c9b04787df358b8d5a6f49",
+        "ordinal": 33,
+        "planned": 36
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.4013668212005372,
+        "system_low_qps": 1600,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_specjbb_cpu_s7405",
+        "stage": "selection",
+        "application": "specjbb",
+        "seed": 7405,
+        "variant": "D_cpu",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            8000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "icache.misses",
+          "page_walker_loads.dtlb_l1",
+          "itlb_misses.stlb_hit_4k",
+          "cycle_activity.stalls_total",
+          "topdown-total-slots",
+          "itlb_misses.stlb_hit",
+          "resource_stalls.sb",
+          "dtlb_store_misses.walk_completed",
+          "context-switches",
+          "idq_uops_not_delivered.cycles_le_3_uop_deliv.core"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cpu",
+        "ground_truth": 1,
+        "pressure_spec": {
+          "cpuset": "0-2",
+          "arguments": [
+            "--cpu",
+            "3",
+            "--cpu-method",
+            "int64",
+            "--cpu-load",
+            "100"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "735b0fd882d0fab9dbfa7e9774119ce65716c85010c9b04787df358b8d5a6f49",
+        "ordinal": 34,
+        "planned": 36
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.4013668212005372,
+        "system_low_qps": 1600,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_specjbb_cache_s7405",
+        "stage": "selection",
+        "application": "specjbb",
+        "seed": 7405,
+        "variant": "D_cache",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            8000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "icache.misses",
+          "page_walker_loads.dtlb_l1",
+          "itlb_misses.stlb_hit_4k",
+          "cycle_activity.stalls_total",
+          "topdown-total-slots",
+          "itlb_misses.stlb_hit",
+          "resource_stalls.sb",
+          "dtlb_store_misses.walk_completed",
+          "context-switches",
+          "idq_uops_not_delivered.cycles_le_3_uop_deliv.core"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "cache",
+        "ground_truth": 2,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--cache",
+            "1",
+            "--cache-size",
+            "16M"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "735b0fd882d0fab9dbfa7e9774119ce65716c85010c9b04787df358b8d5a6f49",
+        "ordinal": 35,
+        "planned": 36
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.4013668212005372,
+        "system_low_qps": 1600,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    },
+    {
+      "case": {
+        "id": "D_specjbb_memory_s7405",
+        "stage": "selection",
+        "application": "specjbb",
+        "seed": 7405,
+        "variant": "D_memory",
+        "BE": null,
+        "qps_trace": [
+          [
+            0,
+            8000
+          ]
+        ],
+        "end_seconds": 120,
+        "warmup_seconds": 15,
+        "deadline_seconds": 600,
+        "be_deadline_seconds": 600,
+        "expected_requests": 960000,
+        "events": [
+          {
+            "kind": "pressure_start",
+            "seconds": 30
+          },
+          {
+            "kind": "pressure_stop",
+            "seconds": 90
+          }
+        ],
+        "selection_events": [
+          "icache.misses",
+          "page_walker_loads.dtlb_l1",
+          "itlb_misses.stlb_hit_4k",
+          "cycle_activity.stalls_total",
+          "topdown-total-slots",
+          "itlb_misses.stlb_hit",
+          "resource_stalls.sb",
+          "dtlb_store_misses.walk_completed",
+          "context-switches",
+          "idq_uops_not_delivered.cycles_le_3_uop_deliv.core"
+        ],
+        "selection_role": "Independent_frozen_RF_evaluation_not_PC_selection_or_tau",
+        "external": "memory",
+        "ground_truth": 3,
+        "pressure_spec": {
+          "cpuset": "6-9",
+          "arguments": [
+            "--vm",
+            "2",
+            "--vm-bytes",
+            "512M",
+            "--vm-keep",
+            "--vm-method",
+            "write64"
+          ]
+        },
+        "D_protocol": {
+          "duration_seconds": 120,
+          "warmup_seconds": 15,
+          "pressure_start": 30,
+          "pressure_stop": 90,
+          "guard_seconds": 10,
+          "scoring_window_seconds": 35,
+          "scored_inputs": 30,
+          "maximum_interval_error_seconds": 0.05,
+          "minimum_event_runtime_percent": 10,
+          "minimum_monitor_coverage": 0.9,
+          "cache_pressure_COS": 3,
+          "cache_pressure_mask": "0xff000",
+          "pressure_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+          "pressure_origin": {
+            "root": "/home/zhaoanbang/lias_revision/moving_ref_rf_bic_20261123",
+            "files": {
+              "integration_protocol.json": "19d109eaab3d8a9d2f483f486c0ca1313f30d394bab7603e8e5bbf571fb79b36",
+              "pressure.py": "542de8360227443fc436ffcc3bd2bb86ff3c7a183a837b7223600574cb8f71bb"
+            }
+          },
+          "label_semantics": "Declared external pressure, irrespective of LC self-overload",
+          "input_scope": "Original ten RF features; simultaneous physical 1s raw counts; no alarm gate",
+          "accuracy_failure_is_result": true
+        },
+        "RF_model_sha256": "735b0fd882d0fab9dbfa7e9774119ce65716c85010c9b04787df358b8d5a6f49",
+        "ordinal": 36,
+        "planned": 36
+      },
+      "application": {
+        "container": "specjbb",
+        "max_qps": 8000,
+        "original_eie_qps": 8000,
+        "qos_ms": 2,
+        "cores": 2,
+        "ways": 6,
+        "threads": 5,
+        "root": "/home/OSML_Artifact/apps/tailbench-v0.9/specjbb",
+        "eie_features": [
+          "cpu-clock",
+          "task-clock",
+          "context-switches",
+          "dtlb_store_misses.walk_completed_1g",
+          "dtlb_store_misses.walk_completed_2m_4m",
+          "machine_clears.memory_ordering",
+          "br_misp_exec.taken_indirect_near_call",
+          "iTLB-loads",
+          "itlb_misses.stlb_hit_4k",
+          "itlb_misses.stlb_hit"
+        ],
+        "iie_features": [
+          "cpu-migrations",
+          "l2_lines_out.demand_clean",
+          "l2_rqsts.all_demand_data_rd",
+          "topdown-total-slots",
+          "page-faults",
+          "br_inst_exec.all_indirect_near_return",
+          "offcore_requests.demand_code_rd",
+          "longest_lat_cache.miss",
+          "lsd.uops",
+          "dtlb_load_misses.stlb_hit"
+        ],
+        "iie_feature_status": "EXISTING_SOURCE",
+        "feature_source": {
+          "IIE": "revision准备\\server_readonly_20261031\\Fig11_plot_final_paper.ipynb",
+          "EIE": "revision准备\\server_readonly_20261031\\Fig10_quantify_BE_paper.ipynb",
+          "deployed_model_identity": null
+        },
+        "initial_tau": 0.4013668212005372,
+        "system_low_qps": 1600,
+        "system_high_qps": null,
+        "executable": "java"
+      },
+      "tau0": null,
+      "input_blockers": []
+    }
+  ]
+}

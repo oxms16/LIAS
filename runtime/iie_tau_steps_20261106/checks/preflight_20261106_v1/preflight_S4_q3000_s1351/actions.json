@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "trigger_frame_id": 78,
+    "strategy": "S4",
+    "from_cores": 3,
+    "to_cores": 6,
+    "from_ways": 8,
+    "to_ways": 8,
+    "changes_resources": true,
+    "eie_branch": false,
+    "iie_branch": true,
+    "needs_rf": false,
+    "value": 3.97799650920971,
+    "threshold": 1.2752883031965818,
+    "trigger_end_seconds": 79.74313297126369,
+    "ratio": 3.1192919273537116,
+    "ratio_status": "positive_ratio_half_up",
+    "requested_cpu_step": 3,
+    "remaining_budget": 3,
+    "iie_cpu_step": 3,
+    "resolved_seconds": 79.85963518172503,
+    "RF": null,
+    "observer_only": false,
+    "start_seconds": 79.85968866199255,
+    "verified_seconds": 80.17034255340695,
+    "verified": true,
+    "partition": {
+      "cores": 6,
+      "ways": 8,
+      "lc_cpus": "0,1,2,3,4,5",
+      "be_cpus": "6,7,8,9",
+      "lc_mask": "0xff000",
+      "be_mask": "0xfff"
+    },
+    "BE_running_at_action": false,
+    "BE_status_at_action": null
+  }
+]

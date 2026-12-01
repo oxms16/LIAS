@@ -1,0 +1,49 @@
+{
+  "started": true,
+  "DF_job": "/home/zhaoanbang/lias_revision/six_lc_df_20261124_v1/runs/DF63_20261124_v2",
+  "DF_session": "tpds_six_lc_df_v2_1124",
+  "preparation_job": "/home/zhaoanbang/lias_revision/six_lc_df_20261124_v1/runs/Login300_qualification_20261124",
+  "preparation_session": "tpds_login300_df_1124",
+  "manager_status": {
+    "phase": "waiting_for_Login300_preparation",
+    "state": "running",
+    "completed_stages": [],
+    "inspection_seconds": 3600,
+    "planned_formal": {
+      "F": 27,
+      "D": 36
+    },
+    "observed_utc": "2026-11-24T15:31:28.046213+00:00",
+    "prep_pid": 163945,
+    "preparation": "/home/zhaoanbang/lias_revision/six_lc_df_20261124_v1/runs/Login300_qualification_20261124"
+  },
+  "Login_status": {
+    "phase": "Login_independent_profiles300",
+    "state": "running",
+    "completed_stages": [
+      "Login_joint24",
+      "Login_profile300"
+    ],
+    "inspection_seconds": 3600,
+    "observed_utc": "2026-11-24T15:26:45.919413+00:00"
+  },
+  "D_readonly_asset_checks": true,
+  "D_formal_rows": 36,
+  "D_technical_rows": 12,
+  "driver_SHA256": {
+    "prepare_login_df.py": "5766eb3300ca277b03700575649db5acd6f49959ea918ca486e2b232c717765c",
+    "run_df.py": "db6eb3791b9576f13bb7473c9beb8d5fe6e27c27cd64da4e54b36914de000dde",
+    "d_recognition.py": "82fbccb9321a31380624867b6c1b3b6ce8bab8c6375ed75c455b2da1ff38e952"
+  },
+  "inspection_seconds": 3600,
+  "local_tests_passed": 15,
+  "manager_wait_compatibility_repair": {
+    "old_job": "/home/zhaoanbang/lias_revision/six_lc_df_20261124_v1/runs/DF63_20261124",
+    "old_driver_preserved": "/home/zhaoanbang/lias_revision/six_lc_df_20261124_v1/run_df_v1_pidfd_unsupported.py",
+    "failure": "Conda Python omits os.pidfd_open; system Python has it",
+    "Login_preparation_unaffected": true,
+    "formal_or_technical_F_D_started": false,
+    "fix": "Process-exit waiter fallback with same qualification/source gates; no parameter change"
+  },
+  "observed_utc": "2026-11-24T15:31:55.985773+00:00"
+}

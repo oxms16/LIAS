@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "observed_utc": "2026-11-28T11:08:39.801765+00:00",
+  "formal_runs": 36,
+  "technical_runs": 12,
+  "formal_requests": 16992008,
+  "technical_requests": 5664002,
+  "native_original_sklearn_inputs_checked": 1440,
+  "historical_original_sklearn_fresh_inputs_checked": 1080,
+  "raw_audits_and_fixed_windows_recomputed": 48,
+  "original_records_unchanged": true,
+  "final_resource_and_file_checks": {
+    "login": {
+      "CPU_NUMA_memory_quota_match": true,
+      "CAT_match": true,
+      "files": {
+        "RPS_NOW": "e3c03ec6a39d37263bb67b96e36c5c2c2630234320489343071d0f0ffd9282fc",
+        "latency_of_last_second.txt": "a44888869f255c79faf90ec33469d0497089ee43973c31a89af96d54a8643079",
+        "lats.bin": "8e4a1c993dc1929f04479163043e7fa3813113fcef8dcc8572a8f5530e578771"
+      }
+    },
+    "masstree": {
+      "CPU_NUMA_memory_quota_match": true,
+      "CAT_match": true,
+      "files": {
+        "RPS_NOW": "c267474c93af2067e40091d895da371640e61d19fb8712be9550366c79854a16",
+        "latency_of_last_second.txt": "1f7afc5001708df4835fe1e0c6d9cd2abbc2725070b7fa7668b9d1ff7b0fa8c0",
+        "lats.bin": "8c3427ba8a0a002b3aad454aff2c887f98034bb3d8e49a82fda9bb6515567dd0"
+      }
+    },
+    "specjbb": {
+      "CPU_NUMA_memory_quota_match": true,
+      "CAT_match": true,
+      "files": {
+        "RPS_NOW": "06516f7a6e849dd3bbe5e3cd905cbaf7dab8f059572d2586adde4eb88ceabdd3",
+        "latency_of_last_second.txt": "bc27fc74b9af33aa1fafd73ace83ab0b21fad02b86bfdba1c1c122fbab298560",
+        "lats.bin": "6927bdc60d8bcc01158385886fe4d57ba5771431789868dc526174c4e1150011"
+      }
+    }
+  },
+  "PMU_restored_ms": 4,
+  "failed_attempts": 0,
+  "no_training_or_benchmark_rerun": true,
+  "train_and_fresh_physical_runs_disjoint": true,
+  "source_and_model_identity_unchanged": true
+}

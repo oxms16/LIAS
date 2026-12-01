@@ -1,0 +1,47 @@
+{
+  "hardware_started": false,
+  "server_modified": false,
+  "previous_VIIE_pause_preserved": true,
+  "candidates": [
+    {
+      "name": "OSML+",
+      "offline_passed": true,
+      "hardware_verified": false,
+      "implementation": "actual_author_E5v4_A_B_C_pretrained_CPU_LLC_single_LC_evaluation",
+      "remaining": [
+        "real_telemetry_mapping_and_units",
+        "sampling_timing",
+        "hardware_closed_loop_qualification"
+      ]
+    },
+    {
+      "name": "Orchid",
+      "offline_passed": true,
+      "hardware_verified": false,
+      "replaces_after_qualification": "OLPart",
+      "implementation": "actual_author_CMAB_Pareto_multiversion_CPU_LLC_MBA_fixed100",
+      "remaining": [
+        "18_PMC_context_and_reward_specification",
+        "real_telemetry",
+        "hardware_closed_loop_qualification"
+      ]
+    }
+  ],
+  "proposed_comparison_methods": [
+    "Lias",
+    "PARTIES",
+    "CLITE",
+    "OSML+",
+    "Orchid"
+  ],
+  "upstream": {
+    "AI4System-OSML": {
+      "commit": "bd0eaa480a6a8bb67100f479dbd612fd5d0ce189",
+      "pristine": true
+    },
+    "Orchid": {
+      "commit": "1fb018442e4a962bd9cd99ea779aa53f0b79c5ec",
+      "pristine": true
+    }
+  }
+}
