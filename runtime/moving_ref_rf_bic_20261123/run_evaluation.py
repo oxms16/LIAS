@@ -24,7 +24,7 @@ def main():
         for app in ['xapian','moses','img-dnn']:
             env=dict(os.environ,LIAS_APPLICATION=app)
             root=parent/app
-            print('【正式 B/I/C】'+app,flush=True)
+            print('[B/I/C evaluation] '+app,flush=True)
             subprocess.run([sys.executable,str(HERE/'run_batch.py'),'--phase','evaluation',
                             '--out',str(root),'--execute'],cwd=HERE,env=env,check=True)
             subprocess.run([sys.executable,str(HERE/'audit.py'),str(root),'--out',
@@ -35,7 +35,7 @@ def main():
                                                                 for name in completed),planned=90))
         save(parent/'complete.json',dict(passed=True,applications=completed,planned=90,
                                         completed=90,completed_unix=time.time()))
-        print('【正式 B/I/C 完成】90/90；各应用独立原始审计通过。',flush=True)
+        print('[B/I/C evaluation complete] 90/90; independent raw-data audits passed for every application.',flush=True)
     finally:
         save(parent/'exit.json',dict(completed_applications=completed,
                                      completed_unix=time.time(),complete=(parent/'complete.json').exists()))

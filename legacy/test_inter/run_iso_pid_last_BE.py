@@ -71,9 +71,9 @@ def getLatPct(latsFile,file_path):
         
 
 def clear_cache():
-    # 清除页面缓存、目录条目和inode
+
     os.system('sync; echo 3 | sudo tee /proc/sys/vm/drop_caches')
-    # 清除交换空间
+
     os.system('sudo swapoff -a && sudo swapon -a')
 
 def clear_page_cache():
@@ -82,7 +82,7 @@ def clear_page_cache():
 
 def run_pcm(pcm_interval, pcm_csv_path):
     # start_event.wait()
-    # 运行 pcm
+
     pcm_command = f"sudo modprobe msr && sudo /data/lizz_lab/lizz/hjc/coloactedOF/pcm/pcm/build/bin/pcm {pcm_interval} -csv='{pcm_csv_path}'"
     # sudo /data/lizz_lab/lizz/hjc/coloactedOF/pcm/pcm/build/bin/pcm 1 -csv=test.csv -i=10
     print(pcm_command)
@@ -96,17 +96,17 @@ def run_pcm(pcm_interval, pcm_csv_path):
 
 def kill_pcm_pid():
     try:
-        # 使用 `ps -ef | grep pcm` 命令查找所有与 pcm 相关的进程
+
         result = subprocess.run("ps -ef | grep pcm | grep -v grep", shell=True, stdout=subprocess.PIPE, text=True)
         
-        # 提取出所有相关进程的 PID
+
         pids = [line.split()[1] for line in result.stdout.splitlines()]
         
         if not pids:
             print("No PCM process found.")
             return
         
-        # 打印找到的 PID 并逐一杀死这些进程
+
         for pid in pids:
             print(f"Killing PCM process with PID: {pid}")
             subprocess.run(f"sudo kill -9 {pid}", shell=True)
@@ -133,29 +133,29 @@ def run_parsec(parsec_container_name, core_config):
         cmd = f"docker exec {parsec_container_name} /bin/bash -c 'cd /PARSEC/parsec-3.0 && source env.sh && parsecmgmt -a run -p freqmine -i native -n 20'"
     else:
         raise ValueError(f"ERROR: Unsupported docker container: {parsec_container_name}")
-    # 启动进程并忽略输出
+
     process = subprocess.Popen(cmd, shell=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     print(cmd)
     return process.pid
 
 def monitor_file(filepath, logpath, perf_op_path, f_name, pid, monitor_events_str, core_config, be_app):
-    # 获取文件的初始修改时间
+
     last_mod_time = os.path.getmtime(filepath)
     
-    no_change_count = 0  # 初始化无变化计数器
+    no_change_count = 0
     Modif_count = 0
-    exit_mechanism_enabled = False  # 开始时禁用退出机制
+    exit_mechanism_enabled = False
 
     with open(filepath, 'r') as f:
-        # 读取文件的初始内容，并移动到文件末尾
+
         f.seek(0, os.SEEK_END)
 
         while True:
-            # 获取当前的修改时间
+
             current_mod_time = os.path.getmtime(filepath)
             if current_mod_time != last_mod_time:
 
-                # 首次检测到latency报告时，启动perf
+
                 if Modif_count == 0:
                     subprocess.Popen(f"sudo perf stat -I 1000 -e {monitor_events_str} -p {pid} -o {perf_op_path}/{f_name} sleep 62", shell=True)
                     
@@ -194,28 +194,28 @@ def monitor_file(filepath, logpath, perf_op_path, f_name, pid, monitor_events_st
                 Modif_count += 1
                 print(f"Modification detected ({Modif_count}): {current_mod_time}")
                 last_mod_time = current_mod_time
-                no_change_count = 0  # 重置无变化计数器
+                no_change_count = 0
 
-                # 启用退出机制，因为文件已经发生变化
+
                 exit_mechanism_enabled = True
 
-                # 读取新增加的内容
+
                 with open(filepath, 'r') as new_f:
                     lines = new_f.readlines()
 
-                # 记录变化
+
                 with open(logpath, 'a') as log_f:
                     log_f.write(f"=== {time.ctime()} ===\n")
-                    log_f.writelines(lines[-10:])  # 记录最后10行
+                    log_f.writelines(lines[-10:])
                     log_f.write("\n")
             else:
                 if exit_mechanism_enabled:
-                    no_change_count += 1  # 增加无变化计数器
-                    if no_change_count >= 4:  # 如果连续4次无变化，退出函数
+                    no_change_count += 1
+                    if no_change_count >= 4:
                         print("No changes detected for 2 seconds. Exiting.")
                         break
 
-            # 每0.5秒检查一次文件变化
+
             time.sleep(0.5)
 
         
@@ -366,7 +366,7 @@ for be_app in BE_apps:
     f_name = f"{be_app}_events.txt"
     monitor_file(file_to_watch, output_log, perf_op_path, f_name, pid, monitor_events_str, core_config, be_app)
 
-    # 连续2s无变化，退出monitor_file，并记录详细lats
+
     latsFile = f"/data/docker/volumes/{LC_APP_CONTAINER[lc_app]}/_data/tailbench-v0.9/{lc_app}/lats.bin"
     lat_filename = f'{file_name}.txt'
     output_file_path = f"/data/yfqiao/exper/test_inter/data_last_BE/{folder_name}/{lat_filename}"

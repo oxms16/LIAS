@@ -48,7 +48,7 @@ def main():
     manifest['be_metrics.c'] = {'origin': wrapper.relative_to(ROOT).as_posix(), 'sha256': digest(wrapper)}
     save(HERE / 'vendor_identity.json', manifest)
 
-    notebook = ROOT / 'revision准备/server_readonly_20261031/Fig11_plot_final_paper.ipynb'
+    notebook = ROOT / 'revision\u51c6\u5907/server_readonly_20261031/Fig11_plot_final_paper.ipynb'
     top = None
     for cell in read(notebook)['cells']:
         if cell['cell_type'] != 'code':
@@ -61,7 +61,7 @@ def main():
             if isinstance(node, ast.Assign) and isinstance(node.targets[0], ast.Name) and node.targets[0].id == 'top10':
                 top = ast.literal_eval(node.value)
     assert top is not None
-    notebook_b = ROOT / 'revision准备/server_readonly_20261031/Fig10_quantify_BE_paper.ipynb'
+    notebook_b = ROOT / 'revision\u51c6\u5907/server_readonly_20261031/Fig10_quantify_BE_paper.ipynb'
     assignments = []
     for cell in read(notebook_b)['cells']:
         if cell['cell_type'] != 'code':

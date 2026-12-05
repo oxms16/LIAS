@@ -1,4 +1,4 @@
-"""Adapters around byte-identical frozen formulas/controller; no alternate algorithm."""
+"""Adapters for the shared counter-only signals and joint controller."""
 from common import HERE, read
 from signals_live import Signals
 from controller import Joint, S3
@@ -49,7 +49,7 @@ class Monitor:
         self.observer = S3(tau) if case['stage'] == 'C' else None
         self.forest = FrozenRF(HERE / 'models' / case['application'] / 'rf_arrays.npz') if self.system else None
 
-    def observe(self, f, report, cores, ways, half=False, combined=None):
+    def observe(self, f, cores, ways, half=False, combined=None):
         result = {}
         if self.off or self.raw_only:
             return result
@@ -59,11 +59,11 @@ class Monitor:
             result['half_policy'] = policy
             if combined is None:
                 return result
-            obs = self.signals.update(combined, report, self.app['qos_ms'])
+            obs = self.signals.update(combined)
             result['signals'] = obs
             channels, _, joint = self.control.observe(combined, obs, self.signals.baseline, cores, ways, policy_override=policy)
         else:
-            obs = self.signals.update(f, report, self.app['qos_ms'])
+            obs = self.signals.update(f)
             if not self.signals.iie and obs.get('eie') is not None:
                 # EIE-only observation is valid even though IIE was intentionally
                 # not sampled. Keep S3 unknown via iie=None; preserve EIE growth.

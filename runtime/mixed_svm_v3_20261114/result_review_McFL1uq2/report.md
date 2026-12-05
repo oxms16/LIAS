@@ -1,93 +1,93 @@
-# IIE与冻结SVM：24次混合来源识别结果
+# IIE and frozen SVM: 24 mixed-source recognition runs
 
-**请求增加与外压加入这两类变化都被找到：12次请求上升全部由IIE确认，18次外压加入全部出现联合外压判断入口；但重叠期间的持续判断与具体类别并非全部正确。**
+**All 12 request increases were confirmed by IIE, and all 18 external-stress onsets enabled the joint external-pressure path. Persistent states and exact class labels during overlap were not always correct.**
 
-24/24完成，作业`mixed_svm_20261114_McFL1uq2`，约106.8分钟。测量5184000请求，与计划完全一致；5733份SVM诊断输入、5287个公式帧、13091个原始perf区间。33份源/模型身份、原始计数、公式/路由、请求时钟和CPU/CAT/PID/PMU恢复均通过。全部5733个输入又经原sklearn1.8模型验证，分类一致，决策值最大差约1.89e-13。没有训练或替换模型。
+24/24 completed, job `mixed_svm_20261114_McFL1uq2`, approximately 106.8 minutes. All 5,184,000 planned requests completed: 5733 SVM diagnostic inputs, 5287 formula frames and 13091 raw perf intervals. The 33 source/model identities, raw counts, formulas/routing, request clocks and CPU/CAT/PID/PMU restoration passed verification. All 5733 inputs also match the original sklearn 1.8 model; maximum decision-value error is approximately 1.89e-13. No models were trained or replaced.
 
-## 两种不同的问题分开回答
+## Onset detection and persistent-state accuracy
 
-第一种是“两个变化发生时有没有发现”。60秒请求上升、90秒外压加入，IIE先发现前者，原EIE/A/IIE联合规则随后允许判断外压。这里按实际新确认边沿，在预先固定15秒内一对一匹配：请求12/12、外压入口18/18，正窗未知数均0。IIE延迟3.44—4.04秒，中位3.72；外压影子入口3.51—4.50秒，中位3.84。
+First, detect the two input changes: request growth at 60 s and external stress at 90 s. IIE detects growth, then the joint EIE/A/IIE rules enable the external path. One-to-one matching of new confirmation edges within the predeclared 15 s windows gives request 12/12 and external-path 18/18, with no unknown positive windows. IIE delays are 3.44-4.04 s (median 3.72); external shadow-path delays are 3.51-4.50 s (median 3.84).
 
-第二种是“两个条件持续存在时，是否每秒都同时输出正确状态和外压类型”。这一步CPU混合、缓存混合、内存混合表现不同，不能用前面的进入事件检出率代替。
+Second, assess whether both states and the external-stress type remain correct during overlap. CPU, cache and memory mixtures behave differently; onset-detection rates cannot substitute for this assessment.
 
-| 重叠时段 | SVM外压类型正确 | IIE仍确认请求侧压力 | 两项且外压类型同时正确 |
+| Overlap intervals | Correct SVM external type | IIE request-pressure confirmation | Both states and type correct |
 |---|---:|---:|---:|
-| 请求增长＋CPU | 165/165（100.00%） | 0/165（0.00%） | 0/165（0.00%） |
-| 请求增长＋缓存 | 113/165（68.48%） | 165/165（100.00%） | 113/165（68.48%） |
-| 请求增长＋内存 | 165/165（100.00%） | 165/165（100.00%） | 165/165（100.00%） |
+| Request growth + CPU | 165/165（100.00%） | 0/165（0.00%） | 0/165（0.00%） |
+| Request growth + Cache | 113/165（68.48%） | 165/165（100.00%） | 113/165（68.48%） |
+| Request growth + Memory | 165/165（100.00%） | 165/165（100.00%） | 165/165（100.00%） |
 
-![重叠评分结果](H:/TPDS_师兄毕设/revision准备/实验记录/20261114_IIE_SVM联合识别24次结果/review/01_混合期间两项输出.png)
+![Overlap scoring results](H:/TPDS_%E5%B8%88%E5%85%84%E6%AF%95%E8%AE%BE/revision%E5%87%86%E5%A4%87/%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95/20261114_IIE_SVM%E8%81%94%E5%90%88%E8%AF%86%E5%88%AB24%E6%AC%A1%E7%BB%93%E6%9E%9C/review/01_mixed_overlap_outputs.png)
 
-每组为三个新种子，各55个完整有效重叠评分区间，合计165个；这不是165场独立实验。三组联合状态未知均为0。CPU混合的0不是没看见60秒的请求上升：三次此前都已经确认；是90秒CPU竞争出现后，IIE被压到τ以下，不能持续代表高请求状态。
+Each group has three new seeds with 55 valid overlap intervals each, totaling 165 correlated observations rather than 165 independent experiments. Joint unknown counts are zero. CPU mixtures did detect the request increase at 60 s in all runs; CPU contention at 90 s subsequently lowers IIE below tau, preventing persistent high-load confirmation.
 
-缓存混合时，IIE一直保持请求侧确认，SVM也165/165都输出某种外压类别；其中52个把缓存判成内存，所以“同时发现两类存在”为165/165，而“同时发现且类别准确”为113/165。内存混合这两种口径均165/165。
+In cache mixtures, IIE remains confirmed and SVM assigns an external class in 165/165 observations, but 52 cache inputs are classified as memory. Both-source presence is 165/165, while both-source and exact-type correctness is 113/165. Both measures are 165/165 for memory mixtures.
 
-按种子看，缓存混合类别正确数为2801:32/55、2802:28/55、2803:53/55；CPU和内存混合的SVM类型三个种子均55/55，CPU的同期IIE三个种子均0/55。
+Cache-mixture type correctness by seed is 2801:32/55, 2802:28/55 and 2803:53/55. CPU and memory type correctness is 55/55 for every seed; concurrent IIE confirmation under CPU stress is 0/55 for every seed.
 
-![三个固定示例](H:/TPDS_师兄毕设/revision准备/实验记录/20261114_IIE_SVM联合识别24次结果/review/02_三个混合轨迹示例.png)
+![Three predetermined examples](H:/TPDS_%E5%B8%88%E5%85%84%E6%AF%95%E8%AE%BE/revision%E5%87%86%E5%A4%87/%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95/20261114_IIE_SVM%E8%81%94%E5%90%88%E8%AF%86%E5%88%AB24%E6%AC%A1%E7%BB%93%E6%9E%9C/review/02_mixed_trace_examples.png)
 
-图按固定中间种子2802展示，不按效果挑例。第一行是延迟，第二行是IIE与τ，第三行是SVM和真实外压类型，第四行是联合规则是否允许外压判断。橙色是外压存活。CPU列能看到：IIE先随请求升高越线，CPU竞争加入后回落，撤压且QPS仍高时又升回去。
+The figure uses the predetermined middle seed 2802. Rows show latency, IIE/tau, SVM/true external type, and external-path eligibility. Orange marks active stress. Under CPU stress, IIE first rises with requests, then falls during contention, and rises again after stress removal while QPS stays high.
 
-## 单外压与混合外压的分类
+## External-only and mixed-stress classification
 
-| 外压类型 | 只有外压时，施压区间判对 | 同时有请求增长时，重叠区间判对 |
+| External type | Correct during external-only stress | Correct during request/stress overlap |
 |---|---:|---:|
 | CPU | 161/161（100%） | 165/165（100.00%） |
-| 缓存 | 165/165（100%） | 113/165（68.48%） |
-| 内存 | 165/165（100%） | 165/165（100.00%） |
+| Cache | 165/165（100%） | 113/165（68.48%） |
+| Memory | 165/165（100%） | 165/165（100.00%） |
 
-单独CPU、缓存、内存三组的外压区间均判对。混合缓存出现52个“缓存→内存”错误，没有把这52个判成无外压。按来源类别它们仍是错分；原资源映射中缓存和内存都请求LLC，不能把52个类别错误直接当作52次错误资源方向，本批也没有执行动作。
+All CPU/cache/memory external-only intervals have correct type predictions. Cache mixtures have 52 cache-to-memory errors, rather than no-stress predictions. These remain class errors, but both classes request LLC under the resource mapping; the errors do not establish 52 wrong resource directions. This batch executes no actions.
 
-八类输入全部预选窗口的SVM分类正确率如下；它同时包含加压前、施压中和撤压后的样本，因此与上表只看外压存活的分母不同。
+The following SVM scores cover all preselected windows in eight input groups, including before, during and after stress, so denominators differ from active-stress-only scores.
 
-| 输入 | 分类正确／样本 | 正确率 |
+| Input | Correct/inputs | Accuracy |
 |---|---:|---:|
-| 只有缓存 | 512/512 | 100.00% |
-| 只有CPU | 511/511 | 100.00% |
-| 只有内存 | 514/514 | 100.00% |
-| 请求＋缓存 | 437/516 | 84.69% |
-| 请求＋CPU | 421/514 | 81.91% |
-| 请求＋内存 | 430/510 | 84.31% |
-| 正常 | 539/539 | 100.00% |
-| 只有请求变化 | 406/544 | 74.63% |
+| Only Cache | 512/512 | 100.00% |
+| Only CPU | 511/511 | 100.00% |
+| Only Memory | 514/514 | 100.00% |
+| Requests + Cache | 437/516 | 84.69% |
+| Requests + CPU | 421/514 | 81.91% |
+| Requests + Memory | 430/510 | 84.31% |
+| Normal | 539/539 | 100.00% |
+| Request changes only | 406/544 | 74.63% |
 
-## 入口有没有被挡住，误报有没有传下去
+## Joint-path gating and diagnostic false positives
 
-原联合入口的18次外压进入均出现新放行边沿，15秒匹配下没有额外边沿。单独CPU时，原EIE检出2/3、A检出另1/3；混合CPU时原EIE0/3、A3/3。混合内存时原EIE1/3、A3/3。保留两条外压信号、再结合IIE的规则在本批发挥了作用。
+All 18 external onsets have new joint-path edges, without additional edges under 15 s matching. For CPU-only stress EIE detects 2/3 and A the other 1/3; for CPU mixtures EIE detects 0/3 and A 3/3; for memory mixtures EIE detects 1/3 and A 3/3. Both external signals and the IIE routing rules contribute.
 
-入口只需短暂确认即可提供一次分类机会，不需要在60秒外压期一直打开。原分析中的“类别正确但入口关闭”的逐秒计数不能直接当作漏检率；这里以进入事件实际边沿检验是否漏掉。
+A short confirmed edge can provide a classification opportunity; the path need not stay enabled for the full 60 s stress period. Per-second correct-type/closed-path counts are not onset miss rates; actual event edges are scored here.
 
-计分核对：18次入口分别持续2—5帧；逐个回查，在第一次放行前，对应原EIE或A都已在外压加入后的三个完整连续区间中越线，并在放行帧完成第3次确认，因此按实际规则及源信号三帧确认核验均为18/18。
+The 18 path activations last 2-5 frames. Each follows three complete consecutive post-onset threshold exceedances by EIE or A, with the third confirmation on the activation frame: all 18/18 pass source-signal confirmation checks.
 
-原通用“严格”计分列对影子入口给出0/18，同时产生18个FP和18个FN。原因是它要求新放行边沿出现在连续放行第3帧或以后，而新边沿按定义只在第1帧出现；将已确认检测器组合出的入口再次套用此函数会结构性拒绝所有边沿，与入口持续多久无关。该列对组合入口不适用，不把它解释成18次实际漏放行。原文件保持不动，单独保存逐边沿核对；IIE、原EIE、A的严格计分仍正常，分别为TP/FP/FN=12/3/0、11/18/7、16/0/2。
+The generic strict scorer reports 0/18 shadow-path detections plus 18 FP and 18 FN because it requires a new edge on or after the third active frame, whereas a new edge exists only on the first frame. Applying this additional confirmation to an already-confirmed composite path structurally rejects all edges. That score does not describe 18 actual missed activations. Original files are retained with a separate edge audit. Strict IIE/EIE/A scores remain TP/FP/FN=12/3/0, 11/18/7 and 16/0/2.
 
-| 无受控外压时的样本 | SVM诊断输出压力类 | 影子路由允许外压判断 |
+| Observations without controlled external stress | SVM stress predictions | Shadow external-path eligibility |
 |---|---:|---:|
-| 纯请求组的高QPS时段 | 138/344（40.12%） | 0/344 |
-| 三种混合组撤压后、QPS仍高 | 135/224（60.27%） | 0/224 |
+| High-QPS request-only intervals | 138/344（40.12%） | 0/344 |
+| Post-stress mixed intervals with high QPS | 135/224（60.27%） | 0/224 |
 
-因此不能只靠SVM判别压力来源。按受控程序来源标签，上述分类输出计为外压误报；原联合规则在对应时段没有放行外压判断，显示了过滤误调用的作用。这是影子结果，不是实测零误动作。纯正常组539个评分样本均正常，IIE和影子外压入口均无确认。
+SVM outputs alone do not identify pressure sources reliably. Under controlled source labels these diagnostic outputs are external false positives, but the joint rules keep the external path closed. These are shadow results, not measured zero false actions. All 539 pure-normal inputs are classified normal, without IIE or external-path confirmations.
 
-IIE还在三次混合CPU撤压后各出现一次重新确认：QPS此时仍为1800，IIE先前被CPU压低，外压撤回后又升高。它们没有对应新的请求增长，按输入进入事件匹配是3个未匹配边沿；这不等于在没有高请求时误报。事件来源与当时资源需求分开保留，未删除这些边沿。
+Each of three CPU-mixture runs has one IIE reconfirmation after stress removal while QPS remains 1800. CPU contention had lowered IIE, which then rises again. These three unmatched edges have no new request-growth event, but do not represent alarms under low request load. They are retained.
 
-## 与此前48次为何不同
+## Differences from the earlier 48 runs
 
-此前重点是固定QPS/资源配置的分类。这次QPS动态改变，资源一直固定3核/8路；1800/3核不是模型原训练的1800/4核，且采集由独立RF十项变为30项联合、CPU PMU轮换由4ms临时改为1ms。模型、十项输入表达和阈值保持，但运行与采集条件不同，不能把跨批分数变化全部归为一个因素。
+Earlier classification used fixed QPS/resource configurations. Here QPS changes while allocation stays at 3 cores/8 ways; 1800 QPS/3 cores differs from the training configuration of 1800/4 cores. Collection changes from ten RF events to 30 joint events, and PMU multiplexing temporarily changes from 4 ms to 1 ms. Models, ten-feature representation and thresholds are retained, but cross-batch score differences cannot be attributed to one factor.
 
-同一批内，只有外压与混合外压采用同一采集和资源安排，混合缓存的类型变化有明确对照。所有高延迟、错分、纯请求压力类输出都保留；没有按模型成绩或延迟排除运行。完整15秒/30秒、实际边沿/严格三个完整事件后帧原始统计均保留，组合入口的通用严格计分问题及独立源确认核验另列。
+External-only and mixed groups share collection/resource settings within this batch, enabling comparison of cache-type changes. All high-latency runs, misclassifications and request-only stress predictions are retained. The complete 15/30 s and actual-edge/strict-three-frame scores are preserved; the composite-path scoring issue and source confirmations are documented separately.
 
-## 接下来更值得验证什么
+## Follow-up validation
 
-这批已为接入真实闭环提供依据：请求增长和外压进入都有相应入口。下一步可先用纯请求及三种混合做少量真实按需SVM接入验收，再确定新版本B/I/C对照。重点核验R10衔接、SVM0不会经回退造成非预期动作、CPU竞争下的处理，以及缓存/内存错分类是否改变实际资源方向。
+The request-growth and external-onset paths support proceeding to small real on-demand SVM integration checks on request-only and three mixed inputs before defining a new B/I/C comparison. Check R10 transitions, class-zero handling, CPU contention and whether cache/memory confusion changes actual resource direction.
 
-若目标是连续输出两种来源存在状态，CPU竞争下如何保留先前已确认的请求信息值得单独处理；不能为了让图上IIE一直越线而把真实升载事件检出结果抹掉。是否需要这样的状态保留取决于最终控制规则，本轮未改。
+If continuous source-presence states are required, retention of previously confirmed request information under CPU contention needs separate treatment. The actual request-onset detections remain valid. No state-retention rule is changed here.
 
-本批固定资源，实际报警后的新分类调用为0、资源动作为0。即使影子入口正确，也没有证明真实新采样、动作或延迟收益已经实现；不把同帧诊断当作报警后新采样，不把本批固定资源P99当成新调度器收益。
+This fixed-resource batch has zero new post-alarm classification calls and zero resource actions. Correct shadow routing does not establish fresh post-alarm sampling, actuation or latency benefits; same-frame diagnostic inputs are not new on-demand samples.
 
-## 完整记录
+## Complete records
 
-- [原分析精确复算](H:/TPDS_师兄毕设/revision准备/实验记录/20261114_IIE_SVM联合识别24次结果/recomputed_analysis/summary.json)；[原版SVM逐样本核验](H:/TPDS_师兄毕设/revision准备/实验记录/20261114_IIE_SVM联合识别24次结果/official_model_verified.json)。
-- [混合状态统计](H:/TPDS_师兄毕设/revision准备/实验记录/20261114_IIE_SVM联合识别24次结果/review/mixed_states.csv)；[分阶段误报和入口](H:/TPDS_师兄毕设/revision准备/实验记录/20261114_IIE_SVM联合识别24次结果/review/by_context.csv)；[事件统计](H:/TPDS_师兄毕设/revision准备/实验记录/20261114_IIE_SVM联合识别24次结果/review/event_summary.csv)。
-- [组合入口计分核对](H:/TPDS_师兄毕设/revision准备/实验记录/20261114_IIE_SVM联合识别24次结果/review/gate_scoring_audit.json)。
-- [原始数据](H:/TPDS_师兄毕设/revision准备/实验记录/20261114_IIE_SVM联合识别24次结果/original/original_job/data)；[完整复核资料](H:/TPDS_师兄毕设/revision准备/实验记录/20261114_IIE_SVM联合识别24次结果/review/review.json)。
-原始归档SHA256：`369d86de0b260bd28fa8d7dc947548bf037a45795deb4a267b6cba464870d2f0`。
+- [Independent analysis recomputation](H:/TPDS_%E5%B8%88%E5%85%84%E6%AF%95%E8%AE%BE/revision%E5%87%86%E5%A4%87/%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95/20261114_IIE_SVM%E8%81%94%E5%90%88%E8%AF%86%E5%88%AB24%E6%AC%A1%E7%BB%93%E6%9E%9C/recomputed_analysis/summary.json); [Original SVM per-input verification](H:/TPDS_%E5%B8%88%E5%85%84%E6%AF%95%E8%AE%BE/revision%E5%87%86%E5%A4%87/%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95/20261114_IIE_SVM%E8%81%94%E5%90%88%E8%AF%86%E5%88%AB24%E6%AC%A1%E7%BB%93%E6%9E%9C/official_model_verified.json).
+- [Mixed-state statistics](H:/TPDS_%E5%B8%88%E5%85%84%E6%AF%95%E8%AE%BE/revision%E5%87%86%E5%A4%87/%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95/20261114_IIE_SVM%E8%81%94%E5%90%88%E8%AF%86%E5%88%AB24%E6%AC%A1%E7%BB%93%E6%9E%9C/review/mixed_states.csv); [False positives and routing by phase](H:/TPDS_%E5%B8%88%E5%85%84%E6%AF%95%E8%AE%BE/revision%E5%87%86%E5%A4%87/%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95/20261114_IIE_SVM%E8%81%94%E5%90%88%E8%AF%86%E5%88%AB24%E6%AC%A1%E7%BB%93%E6%9E%9C/review/by_context.csv); [Event statistics](H:/TPDS_%E5%B8%88%E5%85%84%E6%AF%95%E8%AE%BE/revision%E5%87%86%E5%A4%87/%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95/20261114_IIE_SVM%E8%81%94%E5%90%88%E8%AF%86%E5%88%AB24%E6%AC%A1%E7%BB%93%E6%9E%9C/review/event_summary.csv).
+- [Composite-path scoring audit](H:/TPDS_%E5%B8%88%E5%85%84%E6%AF%95%E8%AE%BE/revision%E5%87%86%E5%A4%87/%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95/20261114_IIE_SVM%E8%81%94%E5%90%88%E8%AF%86%E5%88%AB24%E6%AC%A1%E7%BB%93%E6%9E%9C/review/gate_scoring_audit.json).
+- [Raw data](H:/TPDS_%E5%B8%88%E5%85%84%E6%AF%95%E8%AE%BE/revision%E5%87%86%E5%A4%87/%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95/20261114_IIE_SVM%E8%81%94%E5%90%88%E8%AF%86%E5%88%AB24%E6%AC%A1%E7%BB%93%E6%9E%9C/original/original_job/data); [Full review files](H:/TPDS_%E5%B8%88%E5%85%84%E6%AF%95%E8%AE%BE/revision%E5%87%86%E5%A4%87/%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95/20261114_IIE_SVM%E8%81%94%E5%90%88%E8%AF%86%E5%88%AB24%E6%AC%A1%E7%BB%93%E6%9E%9C/review/review.json).
+Original archive SHA256: `369d86de0b260bd28fa8d7dc947548bf037a45795deb4a267b6cba464870d2f0`.

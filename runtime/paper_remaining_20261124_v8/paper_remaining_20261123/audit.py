@@ -77,7 +77,9 @@ def formulas(folder, frames, spec):
         if not f['eligible_roi'] or f['suppress_detector'] or f['kind'] != 'main':
             continue
         means = {p: sum(r[p] for r in reference) / 20 for p in features} if len(reference) == 20 else None
-        if 'half_iie' in f and means and f['valid']:
+        prior_actions = [a['verified_seconds'] for a in actions if a['verified_seconds'] <= f['reference_read_seconds']]
+        last_action = max(prior_actions) if prior_actions else None
+        if 'half_iie' in f and means and f['valid'] and f.get('full_interval', False) and (last_action is None or f['begin_seconds'] >= last_action):
             terms = [(f['rates'][p] - means[p]) / means[p] for p in iie_features if means[p] > 0]
             close(f['half_iie']['iie'], sum(map(abs, terms)) / len(terms) if terms else None)
         if f.get('reference_report_id') is not None:
@@ -94,6 +96,13 @@ def formulas(folder, frames, spec):
             rates = {p: (first['events'][p]['count'] + f['events'][p]['count']) / seconds for p in events} if f['valid'] and first['valid'] else None
             physical = {**f, 'begin_seconds': first['begin_seconds'], 'rates': rates}
         rates = physical['rates'] if physical['valid'] else None
+        pc_valid = bool(rates is not None and physical.get('full_interval', False)
+            and math.isfinite(physical['begin_seconds']) and math.isfinite(physical['end_seconds'])
+            and 0 <= physical['begin_seconds'] < physical['end_seconds'] <= f['reference_read_seconds']
+            and all(p in rates and math.isfinite(rates[p]) and rates[p] >= 0 for p in features)
+            and (last_action is None or physical['begin_seconds'] >= last_action))
+        if not pc_valid:
+            rates = None
         if means is not None and rates is not None:
             for p in features:
                 close(signal['reference'][p], means[p])
@@ -114,12 +123,14 @@ def formulas(folder, frames, spec):
             assert report['observed_seconds'] <= physical['end_seconds']
         prior_actions = [a['verified_seconds'] for a in actions if a['verified_seconds'] <= f['reference_read_seconds']]
         last_action = max(prior_actions) if prior_actions else None
-        admitted = bool(rates is not None and report and report['completed_since_last_report'] > 0
-            and physical['begin_seconds'] < report['observed_seconds'] <= physical['end_seconds']
-            and report['p99_ms'] <= spec['qos_ms'] and (last_action is None or
-            physical['begin_seconds'] >= last_action and report['observed_seconds'] >= last_action + 1))
-        if 'stable_admitted' in signal:
-            assert signal['stable_admitted'] == admitted
+        admitted = bool(rates is not None and physical.get('valid', False)
+            and physical.get('full_interval', False)
+            and math.isfinite(physical['begin_seconds']) and math.isfinite(physical['end_seconds'])
+            and 0 <= physical['begin_seconds'] < physical['end_seconds'] <= f['reference_read_seconds']
+            and all(p in rates and math.isfinite(rates[p]) and rates[p] >= 0 for p in features)
+            and (last_action is None or physical['begin_seconds'] >= last_action))
+        if 'reference_admitted' in signal:
+            assert signal['reference_admitted'] == admitted
         if admitted:
             reference = (reference + [rates])[-20:]
         count += 1

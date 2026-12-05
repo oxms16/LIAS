@@ -19,6 +19,7 @@ python -m pip install -r requirements.txt
 python tools/validate_release.py
 python tools/reproduce.py
 python tools/verify_models.py
+python tools/check_counter_only.py
 python output/BC_revision_20261124/analyze_bc.py
 ```
 
@@ -32,7 +33,7 @@ tables within `output/BC_revision_20261124/`.
 
 | Directory | Contents |
 |---|---|
-| `runtime/` | Frozen experiment code, model arrays, training data and configurations |
+| `runtime/` | Experiment entry points, model arrays, training data and configurations |
 | `legacy/` | Original characterization, acquisition and RF notebooks/scripts; notebook outputs removed |
 | `output/` | B/C evidence, real-BE statistics, joint-control source data, RF matrices and monitoring results |
 | `data/baselines/` | The 45-run scheduling comparison tables and plot inputs |
@@ -53,6 +54,17 @@ on-demand RF classification and post-action IIE threshold learning. The actual
 configuration and model identity for each experiment are recorded with its
 source snapshot. Shared code with older directory names is a dependency, not
 evidence that a later experiment used an older classifier or reference rule.
+For recorded measurements, use the exact source revision identified by their
+records. Updating runtime sources does not regenerate those measurements.
+
+Online reference admission uses complete valid PC intervals and resource-action
+timestamps. The current observation is evaluated against the preceding 20
+accepted intervals before entering the moving window. Intervals spanning a
+resource action are excluded. Application latency, completed-request reports,
+and QoS targets are not inputs to the online detector or joint policy. Offline
+load calibration and experimental latency/QoS evaluation remain separate.
+See [the online monitoring contract](docs/ONLINE_MONITORING.md) for the API,
+checks and hardware-validation scope.
 
 Do not interpret the filenames B/C/E/F as universal section numbers. In the
 experiment code, B/C can denote fixed-resource detection phases; in joint-control

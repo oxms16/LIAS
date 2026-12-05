@@ -32,7 +32,7 @@ def main():
             env=dict(os.environ,LIAS_APPLICATION=app)
             root=parent/app
             assert not root.exists()
-            print('【继续正式 B/I/C】'+app,flush=True)
+            print('[Continue B/I/C evaluation] '+app,flush=True)
             subprocess.run([sys.executable,str(HERE/'run_batch.py'),'--phase','evaluation',
                             '--out',str(root),'--execute'],cwd=HERE,env=env,check=True)
             subprocess.run([sys.executable,str(HERE/'audit_posthoc_v2.py'),str(root),'--out',
@@ -45,7 +45,7 @@ def main():
         save(parent/'complete.json',dict(passed=True,applications=completed,planned=90,
             completed=90,completed_unix=time.time(),audit_v2_sha256=audit_hash,
             original_audit_interruption_retained=True))
-        print('【正式 B/I/C 完成】90/90；三应用独立原始审计通过。',flush=True)
+        print('[B/I/C evaluation complete] 90/90; independent raw-data audits passed for three applications.',flush=True)
     finally:
         save(parent/'continuation_exit.json',dict(completed_applications=completed,
             completed_unix=time.time(),complete=(parent/'complete.json').exists()))

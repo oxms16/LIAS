@@ -11,10 +11,10 @@ import matplotlib.font_manager as fm
 from sklearn.metrics import confusion_matrix,precision_recall_fscore_support
 
 PROJECT=Path(__file__).resolve().parents[2]
-RECORDS=PROJECT/'revision准备/实验记录'
-BASE=RECORDS/'20261114_IIE_SVM联合识别24次结果'
+RECORDS=PROJECT/'revision\u51c6\u5907/\u5b9e\u9a8c\u8bb0\u5f55'
+BASE=RECORDS/'20261114_IIE_SVM\u8054\u5408\u8bc6\u522b24\u6b21\u7ed3\u679c'
 COLLECTOR=PROJECT/'experiments/mixed_svm_v3_20261114'
-TYPES={'none':'无外压','cpu':'CPU','cache':'缓存','memory':'内存'}
+TYPES={'none':'No external stress','cpu':'CPU','cache':'Cache','memory':'Memory'}
 read=lambda p:json.loads(p.read_text(encoding='utf-8'))
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 
@@ -147,90 +147,90 @@ def main():
         for ext in ['png','pdf']:fig.savefig(review/f'{name}.{ext}',dpi=180,bbox_inches='tight')
         plt.close(fig)
     fig,ax=plt.subplots(figsize=(11.5,5.1));fig.subplots_adjust(top=.79,bottom=.23,left=.08,right=.98)
-    measures=[('mixed_type_correct','SVM外压类型正确','#397db0'),('internal_confirmed','IIE仍确认请求侧压力','#d8903b'),('both_sources_and_type_correct','两项和外压类型同时正确','#458c67')]
+    measures=[('mixed_type_correct','Correct SVM external type','#397db0'),('internal_confirmed','IIE request-pressure confirmation','#d8903b'),('both_sources_and_type_correct','Both states and type correct','#458c67')]
     for j,(key,title,color) in enumerate(measures):
         values=[r[key]/r['mixed_samples']*100 for r in mixed_stats];bars=ax.bar(np.arange(3)+(j-1)*.24,values,width=.22,label=title,color=color)
         for bar,value,r in zip(bars,values,mixed_stats):ax.text(bar.get_x()+bar.get_width()/2,value+1.5,f'{r[key]}/165\n{value:.1f}%',ha='center',va='bottom',fontsize=9)
-    ax.set_xticks(range(3),['请求增长＋CPU竞争','请求增长＋缓存竞争','请求增长＋内存竞争']);ax.set_ylabel('占重叠时段有效评分样本（%）');ax.set_ylim(0,119);ax.grid(axis='y',alpha=.17)
-    fig.suptitle('进入事件都检出了，持续重叠时的表现仍有区别',fontsize=17,weight='bold',y=.99)
-    fig.text(.5,.88,'各组3个新种子，共165个重叠评分样本；固定3核／8路，无资源动作。',ha='center',color='#46596b')
+    ax.set_xticks(range(3),['Request growth + CPU contention','Request growth + cache contention','Request growth + memory contention']);ax.set_ylabel('Valid overlap observations (%)');ax.set_ylim(0,119);ax.grid(axis='y',alpha=.17)
+    fig.suptitle('All onsets detected; persistent overlap states differ',fontsize=17,weight='bold',y=.99)
+    fig.text(.5,.88,'Three seeds per group, 165 overlap observations; fixed 3 cores/8 ways, no resource actions.',ha='center',color='#46596b')
     handles,labels=ax.get_legend_handles_labels();fig.legend(handles,labels,ncol=3,loc='lower center',bbox_to_anchor=(.5,.02),frameon=False,fontsize=9)
-    export(fig,'01_混合期间两项输出')
+    export(fig,'01_mixed_overlap_outputs')
     fig,axes=plt.subplots(4,3,figsize=(13.3,10.0),sharex='col');fig.subplots_adjust(top=.88,bottom=.07,left=.085,right=.985,hspace=.28,wspace=.25)
     for col,ext in enumerate(['cpu','cache','memory']):
         c=next(c for c in cases if c['group']=='mixed' and c['external']==ext and c['seed']==2802);d=root/c['id'];r=read(d/'summary.json')
         roi=r['roi_seconds'];fs=[f for f in lines(d/'frames.jsonl') if 'signals' in f];ps=read(d/'predictions.json');reports=read(d/'reports.json');events=read(d/'driver_events.json')
         axes[0,col].plot([q['observed_seconds']-roi for q in reports],[q['p99_ms'] for q in reports],color='#374b60',lw=1.2)
-        axes[0,col].set_yscale('log');axes[0,col].set_title('请求增长＋'+TYPES[ext]+'竞争',pad=12)
+        axes[0,col].set_yscale('log');axes[0,col].set_title('Request growth + '+TYPES[ext]+' contention',pad=12)
         axes[1,col].plot([f['end_seconds']-roi for f in fs],[f['signals'].get('iie',np.nan) for f in fs],color='#278a72',lw=1.4)
         axes[1,col].axhline(r['tau'],ls='--',color='#b84f4b',lw=1,label='τ')
         axes[2,col].step([q['end_seconds']-roi for q in ps],[q['prediction'] for q in ps],where='post',color='#397db0',lw=1.25)
         truthtype={'cpu':1,'cache':2,'memory':3}[ext]
-        axes[2,col].step([0,r['pressure_ready_seconds']-roi,r['pressure_stop_seconds']-roi,240],[0,truthtype,0,0],where='post',ls='--',color='#777777',lw=1,label='实际外压')
-        axes[2,col].set_yticks([0,1,2,3],['正常','CPU','缓存','内存']);axes[2,col].set_ylim(-.2,3.3)
+        axes[2,col].step([0,r['pressure_ready_seconds']-roi,r['pressure_stop_seconds']-roi,240],[0,truthtype,0,0],where='post',ls='--',color='#777777',lw=1,label='Actual external stress')
+        axes[2,col].set_yticks([0,1,2,3],['Normal','CPU','Cache','Memory']);axes[2,col].set_ylim(-.2,3.3)
         axes[3,col].step([f['observed_seconds']-roi for f in fs],[int(f['shadow']['would_request_classifier']) for f in fs],where='post',color='#458c67',lw=1.4)
-        axes[3,col].set_yticks([0,1],['关闭','允许']);axes[3,col].set_ylim(-.15,1.2)
+        axes[3,col].set_yticks([0,1],['Disabled','Enabled']);axes[3,col].set_ylim(-.15,1.2)
         for row in range(4):
             a=axes[row,col];a.axvspan(r['pressure_ready_seconds']-roi,r['pressure_stop_seconds']-roi,color='#f1b35d',alpha=.17)
             for event in events:
                 if event['role'] in ['traffic_up','traffic_down']:a.axvline(event['observed_seconds']-roi,color='#397db0',ls='--',lw=.9,alpha=.8)
             a.set_xlim(40,240);a.grid(alpha=.16)
-        axes[3,col].set_xlabel('测量开始后的秒数')
-    for row,label in enumerate(['周期P99（ms）\n对数坐标','IIE与τ','SVM诊断类别\n灰虚线为真实类别','外压判断入口\n仅影子路由']):axes[row,0].set_ylabel(label)
-    fig.suptitle('同一条轨迹上，分类、IIE和入口分别发生了什么',fontsize=17,weight='bold',y=.985)
-    fig.text(.5,.933,'固定展示2802：蓝虚线为QPS升高／降低，橙色区间为外压存活；无真实资源动作。',ha='center',color='#46596b',fontsize=11)
-    axes[1,0].legend(loc='upper right',frameon=False);export(fig,'02_三个混合轨迹示例')
+        axes[3,col].set_xlabel('Seconds since measurement start')
+    for row,label in enumerate(['Periodic P99 (ms)\nlog scale','IIE and tau','SVM diagnostic class\ngray dashed: true class','External path\nshadow routing only']):axes[row,0].set_ylabel(label)
+    fig.suptitle('Classification, IIE and routing on the same trace',fontsize=17,weight='bold',y=.985)
+    fig.text(.5,.933,'Predetermined seed 2802: blue dashed lines mark QPS changes; orange marks active stress; no resource actions.',ha='center',color='#46596b',fontsize=11)
+    axes[1,0].legend(loc='upper right',frameon=False);export(fig,'02_mixed_trace_examples')
 
-    lines_out=['# IIE与冻结SVM：24次混合来源识别结果','',
-        '**请求增加与外压加入这两类变化都被找到：12次请求上升全部由IIE确认，18次外压加入全部出现联合外压判断入口；但重叠期间的持续判断与具体类别并非全部正确。**','',
-        f"24/24完成，作业`{remote['job']}`，约{remote['duration_minutes']:.1f}分钟。测量5184000请求，与计划完全一致；5733份SVM诊断输入、5287个公式帧、13091个原始perf区间。33份源/模型身份、原始计数、公式/路由、请求时钟和CPU/CAT/PID/PMU恢复均通过。全部5733个输入又经原sklearn1.8模型验证，分类一致，决策值最大差约{official['maximum_decision_error']:.2e}。没有训练或替换模型。",'',
-        '## 两种不同的问题分开回答','',
-        '第一种是“两个变化发生时有没有发现”。60秒请求上升、90秒外压加入，IIE先发现前者，原EIE/A/IIE联合规则随后允许判断外压。这里按实际新确认边沿，在预先固定15秒内一对一匹配：请求12/12、外压入口18/18，正窗未知数均0。IIE延迟3.44—4.04秒，中位3.72；外压影子入口3.51—4.50秒，中位3.84。','',
-        '第二种是“两个条件持续存在时，是否每秒都同时输出正确状态和外压类型”。这一步CPU混合、缓存混合、内存混合表现不同，不能用前面的进入事件检出率代替。','',
-        '| 重叠时段 | SVM外压类型正确 | IIE仍确认请求侧压力 | 两项且外压类型同时正确 |','|---|---:|---:|---:|']
-    for r in mixed_stats:lines_out.append('| 请求增长＋'+TYPES[r['external']]+' | '+' | '.join(f"{r[k]}/165（{r[k]/165*100:.2f}%）" for k in ['mixed_type_correct','internal_confirmed','both_sources_and_type_correct'])+' |')
-    lines_out+=['',f'![重叠评分结果]({(review/"01_混合期间两项输出.png").as_posix()})','',
-        '每组为三个新种子，各55个完整有效重叠评分区间，合计165个；这不是165场独立实验。三组联合状态未知均为0。CPU混合的0不是没看见60秒的请求上升：三次此前都已经确认；是90秒CPU竞争出现后，IIE被压到τ以下，不能持续代表高请求状态。','',
-        '缓存混合时，IIE一直保持请求侧确认，SVM也165/165都输出某种外压类别；其中52个把缓存判成内存，所以“同时发现两类存在”为165/165，而“同时发现且类别准确”为113/165。内存混合这两种口径均165/165。','',
-        '按种子看，缓存混合类别正确数为2801:32/55、2802:28/55、2803:53/55；CPU和内存混合的SVM类型三个种子均55/55，CPU的同期IIE三个种子均0/55。','',
-        f'![三个固定示例]({(review/"02_三个混合轨迹示例.png").as_posix()})','',
-        '图按固定中间种子2802展示，不按效果挑例。第一行是延迟，第二行是IIE与τ，第三行是SVM和真实外压类型，第四行是联合规则是否允许外压判断。橙色是外压存活。CPU列能看到：IIE先随请求升高越线，CPU竞争加入后回落，撤压且QPS仍高时又升回去。','',
-        '## 单外压与混合外压的分类','',
-        '| 外压类型 | 只有外压时，施压区间判对 | 同时有请求增长时，重叠区间判对 |','|---|---:|---:|']
+    lines_out=['# IIE and frozen SVM: 24 mixed-source recognition runs','',
+        '**All 12 request increases were confirmed by IIE, and all 18 external-stress onsets enabled the joint external-pressure path. Persistent states and exact class labels during overlap were not always correct.**','',
+        f"24/24 completed, job `{remote['job']}`, approximately {remote['duration_minutes']:.1f} minutes. All 5,184,000 planned requests completed: 5733 SVM diagnostic inputs, 5287 formula frames and 13091 raw perf intervals. The 33 source/model identities, raw counts, formulas/routing, request clocks and CPU/CAT/PID/PMU restoration passed verification. All 5733 inputs also match the original sklearn 1.8 model; maximum decision-value error is approximately {official['maximum_decision_error']:.2e}. No models were trained or replaced.",'',
+        '## Onset detection and persistent-state accuracy','',
+        'First, detect the two input changes: request growth at 60 s and external stress at 90 s. IIE detects growth, then the joint EIE/A/IIE rules enable the external path. One-to-one matching of new confirmation edges within the predeclared 15 s windows gives request 12/12 and external-path 18/18, with no unknown positive windows. IIE delays are 3.44-4.04 s (median 3.72); external shadow-path delays are 3.51-4.50 s (median 3.84).','',
+        'Second, assess whether both states and the external-stress type remain correct during overlap. CPU, cache and memory mixtures behave differently; onset-detection rates cannot substitute for this assessment.','',
+        '| Overlap intervals | Correct SVM external type | IIE request-pressure confirmation | Both states and type correct |','|---|---:|---:|---:|']
+    for r in mixed_stats:lines_out.append('| Request growth + '+TYPES[r['external']]+' | '+' | '.join(f"{r[k]}/165（{r[k]/165*100:.2f}%）" for k in ['mixed_type_correct','internal_confirmed','both_sources_and_type_correct'])+' |')
+    lines_out+=['',f'![Overlap scoring results]({(review/"01_mixed_overlap_outputs.png").as_posix()})','',
+        'Each group has three new seeds with 55 valid overlap intervals each, totaling 165 correlated observations rather than 165 independent experiments. Joint unknown counts are zero. CPU mixtures did detect the request increase at 60 s in all runs; CPU contention at 90 s subsequently lowers IIE below tau, preventing persistent high-load confirmation.','',
+        'In cache mixtures, IIE remains confirmed and SVM assigns an external class in 165/165 observations, but 52 cache inputs are classified as memory. Both-source presence is 165/165, while both-source and exact-type correctness is 113/165. Both measures are 165/165 for memory mixtures.','',
+        'Cache-mixture type correctness by seed is 2801:32/55, 2802:28/55 and 2803:53/55. CPU and memory type correctness is 55/55 for every seed; concurrent IIE confirmation under CPU stress is 0/55 for every seed.','',
+        f'![Three predetermined examples]({(review/"02_mixed_trace_examples.png").as_posix()})','',
+        'The figure uses the predetermined middle seed 2802. Rows show latency, IIE/tau, SVM/true external type, and external-path eligibility. Orange marks active stress. Under CPU stress, IIE first rises with requests, then falls during contention, and rises again after stress removal while QPS stays high.','',
+        '## External-only and mixed-stress classification','',
+        '| External type | Correct during external-only stress | Correct during request/stress overlap |','|---|---:|---:|']
     for r in mixed_stats:lines_out.append(f"| {TYPES[r['external']]} | {r['pure_type_correct']}/{r['pure_samples']}（100%） | {r['mixed_type_correct']}/165（{r['mixed_type_correct']/165*100:.2f}%） |")
     lines_out+=['',
-        '单独CPU、缓存、内存三组的外压区间均判对。混合缓存出现52个“缓存→内存”错误，没有把这52个判成无外压。按来源类别它们仍是错分；原资源映射中缓存和内存都请求LLC，不能把52个类别错误直接当作52次错误资源方向，本批也没有执行动作。','',
-        '八类输入全部预选窗口的SVM分类正确率如下；它同时包含加压前、施压中和撤压后的样本，因此与上表只看外压存活的分母不同。','',
-        '| 输入 | 分类正确／样本 | 正确率 |','|---|---:|---:|']
-    group_labels={('normal','none'):'正常',('traffic','none'):'只有请求变化'}
+        'All CPU/cache/memory external-only intervals have correct type predictions. Cache mixtures have 52 cache-to-memory errors, rather than no-stress predictions. These remain class errors, but both classes request LLC under the resource mapping; the errors do not establish 52 wrong resource directions. This batch executes no actions.','',
+        'The following SVM scores cover all preselected windows in eight input groups, including before, during and after stress, so denominators differ from active-stress-only scores.','',
+        '| Input | Correct/inputs | Accuracy |','|---|---:|---:|']
+    group_labels={('normal','none'):'Normal',('traffic','none'):'Request changes only'}
     for g in s['groups']:
-        label=group_labels.get((g['group'],g['external']),('请求＋' if g['group']=='mixed' else '只有')+TYPES[g['external']])
+        label=group_labels.get((g['group'],g['external']),('Requests + ' if g['group']=='mixed' else 'Only ')+TYPES[g['external']])
         n=sum(g['confusion'][i][i] for i in range(4));lines_out.append(f"| {label} | {n}/{g['samples']} | {g['accuracy']*100:.2f}% |")
     lines_out+=['',
-        '## 入口有没有被挡住，误报有没有传下去','',
-        '原联合入口的18次外压进入均出现新放行边沿，15秒匹配下没有额外边沿。单独CPU时，原EIE检出2/3、A检出另1/3；混合CPU时原EIE0/3、A3/3。混合内存时原EIE1/3、A3/3。保留两条外压信号、再结合IIE的规则在本批发挥了作用。','',
-        '入口只需短暂确认即可提供一次分类机会，不需要在60秒外压期一直打开。原分析中的“类别正确但入口关闭”的逐秒计数不能直接当作漏检率；这里以进入事件实际边沿检验是否漏掉。','',
-        '计分核对：18次入口分别持续2—5帧；逐个回查，在第一次放行前，对应原EIE或A都已在外压加入后的三个完整连续区间中越线，并在放行帧完成第3次确认，因此按实际规则及源信号三帧确认核验均为18/18。','',
-        '原通用“严格”计分列对影子入口给出0/18，同时产生18个FP和18个FN。原因是它要求新放行边沿出现在连续放行第3帧或以后，而新边沿按定义只在第1帧出现；将已确认检测器组合出的入口再次套用此函数会结构性拒绝所有边沿，与入口持续多久无关。该列对组合入口不适用，不把它解释成18次实际漏放行。原文件保持不动，单独保存逐边沿核对；IIE、原EIE、A的严格计分仍正常，分别为TP/FP/FN=12/3/0、11/18/7、16/0/2。','',
-        '| 无受控外压时的样本 | SVM诊断输出压力类 | 影子路由允许外压判断 |','|---|---:|---:|',
-        '| 纯请求组的高QPS时段 | 138/344（40.12%） | 0/344 |',
-        '| 三种混合组撤压后、QPS仍高 | 135/224（60.27%） | 0/224 |','',
-        '因此不能只靠SVM判别压力来源。按受控程序来源标签，上述分类输出计为外压误报；原联合规则在对应时段没有放行外压判断，显示了过滤误调用的作用。这是影子结果，不是实测零误动作。纯正常组539个评分样本均正常，IIE和影子外压入口均无确认。','',
-        'IIE还在三次混合CPU撤压后各出现一次重新确认：QPS此时仍为1800，IIE先前被CPU压低，外压撤回后又升高。它们没有对应新的请求增长，按输入进入事件匹配是3个未匹配边沿；这不等于在没有高请求时误报。事件来源与当时资源需求分开保留，未删除这些边沿。','',
-        '## 与此前48次为何不同','',
-        '此前重点是固定QPS/资源配置的分类。这次QPS动态改变，资源一直固定3核/8路；1800/3核不是模型原训练的1800/4核，且采集由独立RF十项变为30项联合、CPU PMU轮换由4ms临时改为1ms。模型、十项输入表达和阈值保持，但运行与采集条件不同，不能把跨批分数变化全部归为一个因素。','',
-        '同一批内，只有外压与混合外压采用同一采集和资源安排，混合缓存的类型变化有明确对照。所有高延迟、错分、纯请求压力类输出都保留；没有按模型成绩或延迟排除运行。完整15秒/30秒、实际边沿/严格三个完整事件后帧原始统计均保留，组合入口的通用严格计分问题及独立源确认核验另列。','',
-        '## 接下来更值得验证什么','',
-        '这批已为接入真实闭环提供依据：请求增长和外压进入都有相应入口。下一步可先用纯请求及三种混合做少量真实按需SVM接入验收，再确定新版本B/I/C对照。重点核验R10衔接、SVM0不会经回退造成非预期动作、CPU竞争下的处理，以及缓存/内存错分类是否改变实际资源方向。','',
-        '若目标是连续输出两种来源存在状态，CPU竞争下如何保留先前已确认的请求信息值得单独处理；不能为了让图上IIE一直越线而把真实升载事件检出结果抹掉。是否需要这样的状态保留取决于最终控制规则，本轮未改。','',
-        '本批固定资源，实际报警后的新分类调用为0、资源动作为0。即使影子入口正确，也没有证明真实新采样、动作或延迟收益已经实现；不把同帧诊断当作报警后新采样，不把本批固定资源P99当成新调度器收益。','',
-        '## 完整记录','',
-        f'- [原分析精确复算]({(BASE/"recomputed_analysis/summary.json").as_posix()})；[原版SVM逐样本核验]({(BASE/"official_model_verified.json").as_posix()})。',
-        f'- [混合状态统计]({(review/"mixed_states.csv").as_posix()})；[分阶段误报和入口]({(review/"by_context.csv").as_posix()})；[事件统计]({(review/"event_summary.csv").as_posix()})。',
-        f'- [组合入口计分核对]({(review/"gate_scoring_audit.json").as_posix()})。',
-        f'- [原始数据]({root.as_posix()})；[完整复核资料]({(review/"review.json").as_posix()})。',
-        '原始归档SHA256：`369d86de0b260bd28fa8d7dc947548bf037a45795deb4a267b6cba464870d2f0`。']
-    report=RECORDS/'20261114_IIE_SVM联合识别24次结果解释.md';report.write_text('\n'.join(lines_out)+'\n',encoding='utf-8',newline='\n')
+        '## Joint-path gating and diagnostic false positives','',
+        'All 18 external onsets have new joint-path edges, without additional edges under 15 s matching. For CPU-only stress EIE detects 2/3 and A the other 1/3; for CPU mixtures EIE detects 0/3 and A 3/3; for memory mixtures EIE detects 1/3 and A 3/3. Both external signals and the IIE routing rules contribute.','',
+        'A short confirmed edge can provide a classification opportunity; the path need not stay enabled for the full 60 s stress period. Per-second correct-type/closed-path counts are not onset miss rates; actual event edges are scored here.','',
+        'The 18 path activations last 2-5 frames. Each follows three complete consecutive post-onset threshold exceedances by EIE or A, with the third confirmation on the activation frame: all 18/18 pass source-signal confirmation checks.','',
+        'The generic strict scorer reports 0/18 shadow-path detections plus 18 FP and 18 FN because it requires a new edge on or after the third active frame, whereas a new edge exists only on the first frame. Applying this additional confirmation to an already-confirmed composite path structurally rejects all edges. That score does not describe 18 actual missed activations. Original files are retained with a separate edge audit. Strict IIE/EIE/A scores remain TP/FP/FN=12/3/0, 11/18/7 and 16/0/2.','',
+        '| Observations without controlled external stress | SVM stress predictions | Shadow external-path eligibility |','|---|---:|---:|',
+        '| High-QPS request-only intervals | 138/344（40.12%） | 0/344 |',
+        '| Post-stress mixed intervals with high QPS | 135/224（60.27%） | 0/224 |','',
+        'SVM outputs alone do not identify pressure sources reliably. Under controlled source labels these diagnostic outputs are external false positives, but the joint rules keep the external path closed. These are shadow results, not measured zero false actions. All 539 pure-normal inputs are classified normal, without IIE or external-path confirmations.','',
+        'Each of three CPU-mixture runs has one IIE reconfirmation after stress removal while QPS remains 1800. CPU contention had lowered IIE, which then rises again. These three unmatched edges have no new request-growth event, but do not represent alarms under low request load. They are retained.','',
+        '## Differences from the earlier 48 runs','',
+        'Earlier classification used fixed QPS/resource configurations. Here QPS changes while allocation stays at 3 cores/8 ways; 1800 QPS/3 cores differs from the training configuration of 1800/4 cores. Collection changes from ten RF events to 30 joint events, and PMU multiplexing temporarily changes from 4 ms to 1 ms. Models, ten-feature representation and thresholds are retained, but cross-batch score differences cannot be attributed to one factor.','',
+        'External-only and mixed groups share collection/resource settings within this batch, enabling comparison of cache-type changes. All high-latency runs, misclassifications and request-only stress predictions are retained. The complete 15/30 s and actual-edge/strict-three-frame scores are preserved; the composite-path scoring issue and source confirmations are documented separately.','',
+        '## Follow-up validation','',
+        'The request-growth and external-onset paths support proceeding to small real on-demand SVM integration checks on request-only and three mixed inputs before defining a new B/I/C comparison. Check R10 transitions, class-zero handling, CPU contention and whether cache/memory confusion changes actual resource direction.','',
+        'If continuous source-presence states are required, retention of previously confirmed request information under CPU contention needs separate treatment. The actual request-onset detections remain valid. No state-retention rule is changed here.','',
+        'This fixed-resource batch has zero new post-alarm classification calls and zero resource actions. Correct shadow routing does not establish fresh post-alarm sampling, actuation or latency benefits; same-frame diagnostic inputs are not new on-demand samples.','',
+        '## Complete records','',
+        f'- [Independent analysis recomputation]({(BASE/"recomputed_analysis/summary.json").as_posix()}); [Original SVM per-input verification]({(BASE/"official_model_verified.json").as_posix()}).',
+        f'- [Mixed-state statistics]({(review/"mixed_states.csv").as_posix()}); [False positives and routing by phase]({(review/"by_context.csv").as_posix()}); [Event statistics]({(review/"event_summary.csv").as_posix()}).',
+        f'- [Composite-path scoring audit]({(review/"gate_scoring_audit.json").as_posix()}).',
+        f'- [Raw data]({root.as_posix()}); [Full review files]({(review/"review.json").as_posix()}).',
+        'Original archive SHA256: `369d86de0b260bd28fa8d7dc947548bf037a45795deb4a267b6cba464870d2f0`.']
+    report=RECORDS/'20261114_IIE_SVM\u8054\u5408\u8bc6\u522b24\u6b21\u7ed3\u679c\u89e3\u91ca.md';report.write_text('\n'.join(lines_out)+'\n',encoding='utf-8',newline='\n')
     save(review/'validation.json',dict(material_passport=dict(origin_skill='academic-research-suite/experiment-agent',mode='validate',verification_status='ANALYZED; deterministic raw/inference/metric replays passed, physical experiments not repeated'),
         fallacy_scan_coverage='11/11',fallacy_scan=dict(simpson='All input groups, contexts and class subtypes separated',ecological='Interval percentages not independent repetitions; three seeds shown',
         berkson='All24 runs and predeclared scoring intervals retained',collider='No filtering by accuracy, latency or gate permission',base_rate='Lab windows not production alarm probabilities',

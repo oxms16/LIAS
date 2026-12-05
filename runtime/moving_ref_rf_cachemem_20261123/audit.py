@@ -75,12 +75,12 @@ def formula_and_sampling(frames, reports, actions, p):
                 assert equal(signal['eie'],previous_eie) and equal(signal['ucl'],ucl)
         elif signal['state'] == 'observed':
             raise AssertionError('Observed signal without a full preceding reference')
-        report = next((r for r in reversed(reports) if r['observed_seconds'] <= combined['end_seconds']),None)
-        eligible = bool(rates is not None and report is not None and report['completed_since_last_report']>0
-                        and combined['begin_seconds'] < report['observed_seconds'] <= combined['end_seconds']
-                        and report['p99_ms'] <= 10 and (last_action is None or
-                        combined['begin_seconds'] >= last_action and report['observed_seconds'] >= last_action+1))
-        assert eligible == signal.get('stable_admitted',eligible)
+        eligible = bool(rates is not None and combined.get('valid', False)
+                        and combined.get('full_interval', False)
+                        and 0 <= combined['begin_seconds'] < combined['end_seconds']
+                        and all(k in rates and math.isfinite(rates[k]) and rates[k] >= 0 for k in features)
+                        and (last_action is None or combined['begin_seconds'] >= last_action))
+        assert eligible == signal.get('reference_admitted',eligible)
         if eligible:
             reference.append(rates)
             reference = reference[-p['baseline_frames']:]

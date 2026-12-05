@@ -37,9 +37,9 @@ def run(a):
                 current=state();require_idle(current)
                 assert current['cpu_pmu_mux_interval_ms']=='1' and identities()==frozen
                 save(root/'progress.json',dict(running=c['id'],completed=len(completed),planned=len(rows)))
-                print(f'【运行开始】{c["id"]}',flush=True)
+                print(f'[Run started] {c["id"]}',flush=True)
                 r=run_case(root,c,parameters(c),tau,load_base(),frozen);completed.append(r)
-                print(f'【运行结束】{c["id"]} status={r["status"]} RF={r["RF_calls"]} actions={len(r["actions"])}',flush=True)
+                print(f'[Run finished] {c["id"]} status={r["status"]} RF={r["RF_calls"]} actions={len(r["actions"])}',flush=True)
                 if r['status']!='passed':raise RuntimeError('Retained technical failure; no automatic hardware retry')
         finally:
             pmu.restore()

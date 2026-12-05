@@ -1,19 +1,17 @@
-# 本轮代码变更
+# Core execution changes, 2026-11-03
 
-2026-11-03：仅新增core_abci_20261103目录。
+* `be_readiness.py` copies and verifies the existing native FM executable/input,
+  runs an owned container with a 180 s deadline, and restores resources.
+* The writable-input repair addresses freqmine opening the input with r+b;
+  the initial failed read-only attempt is retained.
+* `mechanisms.py` and `check_mechanisms.py` implement and check the shared shadow
+  formulas, A/B/C/I switches, request merging, limits and seeded RF fallback.
+* `run_preflight.py` checks actual Xapian/FM collection and two scheduled CPU/CAT
+  actions. CPU-set comparisons accept equivalent range/enumeration notation.
+* The third integration version separates the ten-event RF warm-up probe from
+  22-event monitoring after 30-event collection failed its unchanged PMU gate.
+* `audit_preflight.py` independently checks 54,000 requests, raw clocks,
+  source/model identities, RF vectors, PMU runtime and scheduled action roles.
 
-- be_readiness.py：只读复制现有FM的可核对二进制/native输入，在带唯一归属标签的新容器测一个固定任务；有180秒上限、全程退出/内存记录、独立清理和原容器/文件/CAT核验。
-- README.md：明确先核验真实BE、四版本共用代码和论文/历史实现差异；本轮不直接执行长批次或宣称调度收益。
-- .gitignore：大输入保存在个人目录，不进入源码Git。
-
-原始/data/yfqiao/lias_tpds、已有实验目录及所有冻结数据、τ均不修改。新容器不拉镜像，不改原FM/SC，不做全机CAT重置。
-
-v2修复：首次尝试发现freqmine以r+b打开输入（data.cpp），只读输入绑定无法打开，退出2。改为创建临时容器后、启动计时前复制私有可写输入到/tmp；原数据与缓存哈希仍核验。保留be_native_01失败，不自动覆盖或重试。
-
-新增mechanisms.py/check_mechanisms.py：共用abs EIE、原始偏差窗口UCL、无额外EWMA的signed IIE，以及四模式开关/预算/显式RF0 fallback。仅供开发及本轮影子检查，尚非完整稳定窗口/回收实现。新增run_preflight.py：真实Xapian+FM、统一PMU/RF输入、两次按时间安排的增核/增缓存、socket0定向CAT和完整恢复。复用原采集器/perf解析及已修复收尾；通过哈希约束原采集器，原文件不改。动作日志不伪装为真实信号触发，影子策略不产生独立性能样本。
-
-联合检查v2：CPU集合比较支持范围与枚举等价，新增等价回归检查；仅对新鲜三列延迟数据计算请求量/P99。integration_01在LC启动前停止，旧二进制仅为备份的捕获副本，不计新请求；恢复通过。协议及新输出标v2，旧尝试不改写。
-
-联合检查v3：integration_02的30事件同时采集无法通过预先10%最小运行比例门槛，在BE前停止，原数据/失败保留。改为预热阶段单独RF10探测5.5秒（独立日志/退出/有效帧要求），随后22事件持续采集；维持10%与90%有效帧要求，预热25秒。RF不是连续实时结果，所有影子输出注明预热RF来源与年龄；此变更仅用于分段可采性及执行器验收，不当作完整四策略实现。输出integration_03，与旧尝试区分。
-
-新增audit_preflight.py：只读核查54000条原始延迟、SHA/P99、源码和RF模型身份，重新以真实RF向量调用模型，核查既定PMU门槛及预设动作身份。其加入发生在性能运行结束后，不影响采集。
+Earlier data and attempts remain unchanged. No completed A/B/C/I performance
+comparison is implied by these preparation checks.

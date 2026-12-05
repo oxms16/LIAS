@@ -9,7 +9,7 @@ from pathlib import Path
 from statistics import median
 import numpy as np
 from common import read, save, sha
-from moving_signals import EIE, MovingReference, admit_stable, average, relative_deviations
+from moving_signals import EIE, MovingReference, admit_reference, average, relative_deviations
 
 
 def load(folder):
@@ -52,21 +52,16 @@ def signal_rows(folder, count, qos_ms, required_ms=None):
     for frame in frames:
         if frame['kind'] != 'main' or not frame['eligible_roi'] or frame['suppress_detector']:
             continue
-        valid = frame['valid'] and reference.valid(frame['rates'])
+        valid = admit_reference(frame) and reference.valid(frame['rates'])
         means = reference.means() if valid else None
         adjacent = last is not None and abs(frame['begin_seconds'] - last) <= .05
-        report_id = frame.get('reference_report_id')
-        if 'reference_report_id' in frame:
-            report = next((r for r in reports if r['id'] == report_id), None)
-        else:
-            report = next((r for r in reversed(reports) if r['observed_seconds'] <= frame['end_seconds']), None)
         terms_e = relative_deviations(frame['rates'], means, eie) if means else {}
         terms_i = relative_deviations(frame['rates'], means, iie) if means else {}
         observed = detector.update(terms_e, adjacent=adjacent)
         output.append({'begin_seconds': frame['begin_seconds'], 'end_seconds': frame['end_seconds'],
                        'adjacent': adjacent, 'valid': valid, 'ucl_ready': observed['ucl'] is not None,
                        'iie': average(terms_i, True), 'eie_new_alarm': observed['new_alarm']})
-        if valid and admit_stable(frame, report, qos_ms):
+        if valid and admit_reference(frame):
             reference.admit(frame['rates'])
         last = frame['end_seconds'] if valid else None
     return output, reports, actual_ms

@@ -18,11 +18,11 @@ bench_name =["masstree","xapian","img-dnn","sphinx","moses"]
 # bench_name =["masstree"]
 THREADS = 8
 
-# 配置日志记录
+
 log_file_path = f"/home/yfqiao/exper/data_tailbench_lats/knee_result_{THREADS}_0517_without_taskset.txt"
 logging.basicConfig(filename=log_file_path, level=logging.ERROR)
 
-# 获取p95延迟和最大延迟的函数
+
 def get_p95lat_maxlat(name):
     filename = f"/home/yfqiao/exper/data_tailbench_lats/lats/{name}.txt"
     with open(filename, "r") as file:
@@ -31,7 +31,7 @@ def get_p95lat_maxlat(name):
     max_lat = re.search(r"max latency (\d+\.\d+)", text)
     return float(p95_lat.group(1)), float(max_lat.group(1))
 
-# 运行基准测试并记录结果的函数
+
 def run_benchmark(name, qps):
     for q in qps:
         REQUESTS = q * 5
@@ -46,7 +46,7 @@ def run_benchmark(name, qps):
         use_time = (datetime.datetime.now() - now).seconds
         logging.error(f"use_time {use_time}")
 
-# 各基准测试的QPS配置
+
 qps_config = {
     "xapian": list(range(100, 8000, 100)),
     "masstree": [10, 20, 30, 40, 50, 60, 70, 80, 90] + list(range(100, 5000, 100)) + list(range(5000, 8000, 500)),
@@ -56,7 +56,7 @@ qps_config = {
     "moses": [10, 20, 30, 40, 50, 60, 70, 80, 90] + list(range(100, 2501, 100)),
 }
 
-# 运行所有基准测试
+
 for name in bench_name:
     if name in qps_config:
         run_benchmark(name, qps_config[name])

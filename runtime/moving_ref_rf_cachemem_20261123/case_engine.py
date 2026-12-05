@@ -90,9 +90,7 @@ def run_case(root,case,p,tau,base,frozen):
                         combined=dict(f,begin_seconds=pair_first['begin_seconds'],
                                       interval_seconds=pair_first['interval_seconds']+f['interval_seconds'],
                                       rates=rates or {},valid=rates is not None)
-                        report=next((r for r in reversed(reporter.snapshot())
-                                     if r['observed_seconds']<=combined['end_seconds']),None)
-                        obs=signal.update(combined,report,10)
+                        obs=signal.update(combined)
                         f['paired_frame_id']=pair_first['stream_frame_id']
                         pair_first=None
                         if not physical:
@@ -104,9 +102,7 @@ def run_case(root,case,p,tau,base,frozen):
                     else:
                         pair_first=f if f['valid'] and f['full_interval'] else None
                 else:
-                    report=next((r for r in reversed(reporter.snapshot())
-                                 if r['observed_seconds']<=f['end_seconds']),None)
-                    obs=signal.update(f,report,10)
+                    obs=signal.update(f)
                     if not physical:
                         f['controller_reset_serial']=control.reset_serial
                         f['source_detectors'],f['iie_observer'],f['joint']=control.observe(

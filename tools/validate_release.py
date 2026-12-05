@@ -1,5 +1,5 @@
 """Read-only package identity/syntax checks. Never imports acquisition scripts."""
-import hashlib,json
+import hashlib,json,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -15,7 +15,17 @@ def main():
         if '.venv' in p.parts:continue
         try:compile(p.read_text(encoding='utf-8-sig'),str(p),'exec')
         except Exception as e:errors.append({'path':str(p.relative_to(ROOT)),'error':str(e)})
+    english_files = 0
+    for p in ROOT.rglob('*'):
+        if not p.is_file() or p.suffix not in ('.py', '.sh', '.c', '.cpp', '.md', '.ipynb'):
+            continue
+        if '.git' in p.parts or '.venv' in p.parts or '__pycache__' in p.parts:
+            continue
+        english_files += 1
+        if re.search(r'[\u3400-\u9fff]', p.read_text(encoding='utf-8-sig')):
+            errors.append({'path':str(p.relative_to(ROOT)), 'error':'Non-English source/documentation text'})
     result={'files_checked':len(expected['files']),'python_files_parsed':len(python_files),
+            'english_source_files_checked':english_files,
             'errors':errors,'hardware_executed':False,
             'scope':'Identity and syntax only. See docs/KNOWN_GAPS.md for deployment and data limits.'}
     print(json.dumps(result,indent=2))

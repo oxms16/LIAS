@@ -17,8 +17,8 @@ SCRIPTS = Path.home() / '.codex' / 'skills' / 'nature-figure' / 'scripts'
 sys.path.insert(0, str(SCRIPTS))
 from audit_panel_alignment import require_matplotlib_panel_alignment
 
-EXISTING = ROOT / 'TPDS_师兄毕设/revision准备/实验记录/20261123_Fig12_RF三应用复验/results.json'
-FRESH = ROOT / '正式D36结果与数据处理_20261128.md'
+EXISTING = ROOT / 'TPDS_\u5e08\u5144\u6bd5\u8bbe/revision\u51c6\u5907/\u5b9e\u9a8c\u8bb0\u5f55/20261123_Fig12_RF\u4e09\u5e94\u7528\u590d\u9a8c/results.json'
+FRESH = ROOT / '\u6b63\u5f0fD36\u7ed3\u679c\u4e0e\u6570\u636e\u5904\u7406_20261128.md'
 CLASSES = ['No stress', 'CPU', 'Cache', 'Memory']
 
 
@@ -40,10 +40,10 @@ def build_data():
     # all 88 errors, and that 87 errors interchange No stress/Cache while the
     # sole other error is Specjbb Cache -> Memory. These statements uniquely
     # determine the three matrices below. No individual predictions are invented.
-    assert '四类各90个计分输入' in report
-    assert '剩余88个错误中87个是正常与缓存压力相互混淆' in report
-    assert '另1个为Specjbb缓存判内存' in report
-    assert '正常22/90被判缓存、缓存40/90被判正常' in report
+    assert '90 scored inputs per class' in report
+    assert '87 of the remaining 88 errors confuse normal execution and cache stress' in report
+    assert 'The other error classifies Specjbb cache stress as memory stress' in report
+    assert '22/90 normal inputs are classified as cache stress; 40/90 cache inputs as normal' in report
 
     covered = existing['xapian_configuration48']['1800/4/8']
     assert covered['n'] == 402 and covered['correct'] == 398

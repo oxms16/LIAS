@@ -21,8 +21,6 @@ signals=importlib.util.module_from_spec(spec);spec.loader.exec_module(signals)
 def reconstruct(frames, reports, eie_features, v, qos_ms=10.):
     reference=signals.MovingReference([*eie_features,*v['iie_features']],20)
     detector=signals.EIE(v['window'],v['alpha'],v['scale'],v['eie_k'],absolute=True,ucl_source='smoothed')
-    reports=sorted(reports,key=lambda r:r['observed_seconds'])
-    times=[r['observed_seconds'] for r in reports]
     last=None;rows=[]
     for f in frames:
         if f['kind']!='main' or not f['eligible_roi'] or f['suppress_detector']:
@@ -39,9 +37,7 @@ def reconstruct(frames, reports, eie_features, v, qos_ms=10.):
         if valid and abs((end-begin)-v['normal_ms']/1000)>.15*v['normal_ms']/1000:
             raise ValueError('Archive interval differs from planned actual sampling interval')
         eie=detector.update(terms,adjacent=adjacent)
-        index=bisect_right(times,end)-1
-        report=reports[index] if index>=0 else None
-        admitted=valid and signals.admit_stable(f,report,qos_ms)
+        admitted=valid and signals.admit_reference(f)
         rows.append(dict(begin=begin,end=end,observed=observed,valid=valid,adjacent=adjacent,
             iie=signals.average(iie_terms,absolute=True),eie=eie,admitted=admitted))
         if admitted:reference.admit(f['rates'])

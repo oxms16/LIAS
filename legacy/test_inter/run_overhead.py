@@ -27,7 +27,7 @@ import numpy as np
 from scipy import stats
 import random
 
-# 记录平稳时期每一个候选counter的值列表
+
 mean_value_dic = {}
 entropy_now = None
 entropy_list = []
@@ -86,9 +86,9 @@ def getLatPct(latsFile,file_path):
         
 
 def clear_cache():
-    # 清除页面缓存、目录条目和inode
+
     os.system('sync; echo 3 | sudo tee /proc/sys/vm/drop_caches')
-    # 清除交换空间
+
     os.system('sudo swapoff -a && sudo swapon -a')
 
 def clear_page_cache():
@@ -97,7 +97,7 @@ def clear_page_cache():
 
 def run_pcm(pcm_interval, pcm_csv_path):
     # start_event.wait()
-    # 运行 pcm
+
     pcm_command = f"sudo modprobe msr && sudo /data/lizz_lab/lizz/hjc/coloactedOF/pcm/pcm/build/bin/pcm {pcm_interval} -csv='{pcm_csv_path}'"
     # sudo /data/lizz_lab/lizz/hjc/coloactedOF/pcm/pcm/build/bin/pcm 1 -csv=test.csv -i=10
     print(pcm_command)
@@ -111,17 +111,17 @@ def run_pcm(pcm_interval, pcm_csv_path):
 
 def kill_pcm_pid():
     try:
-        # 使用 `ps -ef | grep pcm` 命令查找所有与 pcm 相关的进程
+
         result = subprocess.run("ps -ef | grep pcm | grep -v grep", shell=True, stdout=subprocess.PIPE, text=True)
         
-        # 提取出所有相关进程的 PID
+
         pids = [line.split()[1] for line in result.stdout.splitlines()]
         
         if not pids:
             print("No PCM process found.")
             return
         
-        # 打印找到的 PID 并逐一杀死这些进程
+
         for pid in pids:
             print(f"Killing PCM process with PID: {pid}")
             subprocess.run(f"sudo kill -9 {pid}", shell=True)
@@ -136,11 +136,11 @@ def kill_pcm_pid():
 
 def extract_events_dict(perf_output, events_num):
     event_dict = {}
-    # 读取文件的最后 events_num 行
+
     with open(perf_output, 'r') as f:
-        # 先读取所有行
+
         lines = f.readlines()
-        # 取最后 events_num 行
+
         lines = lines[-events_num:]
 
     for line in lines:
@@ -179,19 +179,19 @@ def calculate_entropy(perf_output, selected_events, sorted_last, events_num, is_
     # print(event_dict)
     if is_update:
         print("Update real-time counters")
-        # 记录跟踪的counters
+
         for event in event_dict.keys():
             mean_value_dic[event].append(event_dict[event])
         
-    # 若为空
+
     if all(len(value) == 0 for value in mean_value_dic.values()):
         print("empty")
         entropy_now = 0
-    # 若不为空
+
     else:
         print("Calculate entropy")
         print(f"Logged counter num:{len(mean_value_dic[random.choice(list(mean_value_dic.keys()))])}")
-        # 计算entropy
+
         ma_values = []
         for event, _ in sorted_last:
             mean_value = np.mean(mean_value_dic[event])
@@ -217,56 +217,56 @@ def calculate_entropy(perf_output, selected_events, sorted_last, events_num, is_
 
 
 def monitor_file(filepath, logpath, perf_op_path, f_name, pid, monitor_events_str, co_flag, selected_events, sorted_last, events_num):
-    # 获取文件的初始修改时间
+
     last_mod_time = os.path.getmtime(filepath)
     
-    no_change_count = 0  # 初始化无变化计数器
+    no_change_count = 0
     Modif_count = 0
-    exit_mechanism_enabled = False  # 开始时禁用退出机制
+    exit_mechanism_enabled = False
 
     with open(filepath, 'r') as f:
-        # 读取文件的初始内容，并移动到文件末尾
+
         f.seek(0, os.SEEK_END)
 
         while True:
-            # 获取当前的修改时间
+
             current_mod_time = os.path.getmtime(filepath)
             if current_mod_time != last_mod_time:
                 
-                # 首次检测到latency报告时，启动perf
+
                 if Modif_count == 0 and co_flag == True:
                     subprocess.Popen(f"sudo perf stat -I 1000 -e {monitor_events_str} -p {pid} -o {perf_op_path}/{f_name} sleep 50", shell=True)
                     print("start perf")
                 elif Modif_count != 0 and co_flag == True:
-                    # 在后台线程运行 calculate_entropy
+
                     entropy_thread = threading.Thread(target=calculate_entropy, args=(f"{perf_op_path}/{f_name}", selected_events, sorted_last, events_num,True))
                     entropy_thread.start()
 
                 Modif_count += 1
                 print(f"Modification detected ({Modif_count}): {current_mod_time}")
                 last_mod_time = current_mod_time
-                no_change_count = 0  # 重置无变化计数器
+                no_change_count = 0
 
-                # 启用退出机制，因为文件已经发生变化
+
                 exit_mechanism_enabled = True
 
-                # 读取新增加的内容
+
                 with open(filepath, 'r') as new_f:
                     lines = new_f.readlines()
 
-                # 记录变化
+
                 with open(logpath, 'a') as log_f:
                     log_f.write(f"=== {time.ctime()} ===\n")
-                    log_f.writelines(lines[-10:])  # 记录最后10行
+                    log_f.writelines(lines[-10:])
                     log_f.write("\n")
             else:
                 if exit_mechanism_enabled:
-                    no_change_count += 1  # 增加无变化计数器
-                    if no_change_count >= 4:  # 如果连续4次无变化，退出函数
+                    no_change_count += 1
+                    if no_change_count >= 4:
                         print("No changes detected for 2 seconds. Exiting.")
                         break
 
-            # 每0.5秒检查一次文件变化
+
             time.sleep(0.5)
 
 def reset_COS():
@@ -427,7 +427,7 @@ f_name = "events.txt"
 
 monitor_file(file_to_watch, output_log, perf_op_path, f_name, pid, monitor_events_str, co_flag, selected_events, sorted_last, len(monitor_events))
 
-# 连续2s无变化，退出monitor_file，并记录详细lats
+
 latsFile = f"/data/docker/volumes/{LC_APP_CONTAINER[lc_app]}/_data/tailbench-v0.9/{lc_app}/lats.bin"
 lat_filename = f'{file_name}.txt'
 output_file_path = f"/data/yfqiao/exper/test_inter/data_overhead/{folder_name}/{lat_filename}"

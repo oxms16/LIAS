@@ -8,9 +8,9 @@ import itertools
 perf_process = None
 
 def clear_cache():
-    # 清除页面缓存、目录条目和inode
+
     os.system('sync; echo 3 | sudo tee /proc/sys/vm/drop_caches')
-    # 清除交换空间
+
     os.system('sudo swapoff -a && sudo swapon -a')
 
 def run_perf_stat(events_list, output_file):
@@ -86,7 +86,7 @@ be_apps = ["SC", "FA", "FM"]
 for be_app in be_apps:
     subprocess.call(f"docker update --cpuset-cpus='0-19' {be_app} && docker start {be_app}", shell=True) 
 
-    # 单个类别
+
     for category in most_used_categories:
         events_list = events_dict[category]
         output_file_prefix = f"{category}_events"
@@ -112,7 +112,7 @@ for be_app in be_apps:
         output_file_prefix = f"{comb[0]}_{comb[1]}_{comb[2]}_{comb[3]}_{comb[4]}_events"
         run_experiment(events_list, be_app, output_file_prefix)
 
-    # 所有类别组合
+
     all_events_list = []
     for category in most_used_categories:
         all_events_list += events_dict[category]

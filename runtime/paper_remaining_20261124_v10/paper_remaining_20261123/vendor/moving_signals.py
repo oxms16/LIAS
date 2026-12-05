@@ -77,14 +77,17 @@ class EIE:
                     alarm=self.streak >= self.confirmation, new_alarm=self.streak == self.confirmation)
 
 
-def admit_stable(frame, report, qos_ms, last_action_end=None):
-    """Development rule. A report observed during the complete PC frame qualifies it."""
-    if report is None or report['completed_since_last_report'] <= 0:
+def admit_reference(frame, last_action_end=None):
+    """Accept a complete valid PC interval, independently of application reports."""
+    if not frame.get('valid', False) or not frame.get('full_interval', False):
         return False
     begin, end = frame['begin_seconds'], frame['end_seconds']
-    observed = report['observed_seconds']
+    if not isfinite(begin) or not isfinite(end) or not 0 <= begin < end:
+        return False
+    observed = frame.get('observed_seconds', end)
+    if not isfinite(observed) or observed < end:
+        return False
     if last_action_end is not None:
-        # Use a full post-action PC interval and allow one reporting period to expire.
-        if begin < last_action_end or observed < last_action_end + 1.0:
+        if not isfinite(last_action_end) or begin < last_action_end:
             return False
-    return begin < observed <= end and isfinite(report['p99_ms']) and report['p99_ms'] <= qos_ms
+    return True

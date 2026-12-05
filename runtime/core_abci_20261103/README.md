@@ -1,55 +1,39 @@
-# 核心 A/B/C/I 的第一步：真实 BE 与公共执行口径核验
+# Core A/B/C/I execution checks
 
-所属行动 A00/A02/A03。用户于2026-11-03授权按分批路线开始；先完成执行准备，不启动三应用大矩阵。本目录新增个人实验代码，不修改师兄目录、历史采集器、标定和结果。
+This directory records the first native-BE and shared execution checks from
+2026-11-03. It is preparation code, not an independent system-performance result.
+Existing application binaries, inputs and earlier data are preserved.
 
-## 当前轮次
+The native check copies the existing freqmine binary and native input after
+verifying hashes. A private, labeled container runs one 20-thread task with no
+network and a 180 s technical deadline. Exit status, completed work, wall time
+and peak cgroup memory are recorded. The initial read-only mount failed because
+freqmine opens its input with r+b; the second attempt uses a private writable
+copy. The failed attempt is retained.
 
-1. 从现有FM容器只读复制freqmine二进制及native输入，核对内容哈希；不拉镜像。
-2. 使用相同本地镜像创建带唯一标签、无网络、NUMA0、CPU3–9的临时容器，执行一个20线程native任务。
-3. 记录正常退出、真实任务完成时间、日志和峰值cgroup内存；180秒技术时限。时限失败原样保留，不自动重试，不将取消任务算完成。
-4. 后续短检查核对Xapian、RF输入和互补CPU/LLC资源动作，再准备四版本小批次。此轮不宣称调度收益。
+The joint preflight uses Xapian at 600 QPS with ten threads and 54,000 requests,
+initially 3 cores/8 ways for LC and 7 cores/12 ways for BE. FM begins at about
+45 s; scheduled actuator checks change LC to 5 cores at about 55 s and 12 ways
+at about 65 s. CPU, CAT and files are read back and restored. These scheduled
+actions are execution checks, not detector-triggered scheduling results.
 
-首次be_native_01以退出2停止：源码data.cpp用r+b打开输入，与只读绑定不兼容。已保留该尝试；v2在启动计时前docker cp出临时容器内的独立可写输入，原容器和个人缓存输入继续保护。新尝试使用新输出目录，不覆盖第一次。
+The shadow A/B/C/I definitions switch fixed EIE T versus UCL and enable/disable
+IIE. The original implementation uses absolute EIE, an unsmoothed aggregate UCL
+window with population SD plus 1e-6, and signed IIE without EWMA. The first 20
+valid samples establish a fixed causal reference. Historical RF class-zero
+fallback and resource steps are retained here. This is not the later moving
+reference implementation.
 
-本轮命令写在下述脚本中，输出必须为新目录。源码在Git内，运行数据、复制的215MB输入和临时容器均不属于源码版本。容器结束后删除，仅保留输出；已有FM/SC不修改、不删除。
+`check_mechanisms.py` checks switches, confirmation, missing-frame resets,
+request merging, limits and seeded fallback. `audit_preflight.py` checks raw
+request counts/clocks, source/model hashes, real RF vectors, PMU validity,
+action roles and restoration without changing collection.
 
-```bash
-cd /home/zhaoanbang/lias_revision/core_abci_20261103
-/home/yfqiao/miniconda3/bin/python be_readiness.py --out runs/be_native_02 --execute
-```
-
-## 四版本的最小共用定义
-
-A：固定T的EIE驱动动作，IIE关闭；B：UCL的EIE驱动动作，IIE关闭；C：UCL及IIE动作；I：IIE动作，EIE驱动动作关闭。I对应审稿要求，不额外发明策略。各版本采集同一套指标、使用相同公共计算与资源执行代码。
-
-作者EIE实现是逐项绝对相对偏差的平均，再EWMA。图10的UCL窗口是原始偏差均值，初始EWMA等于首个观测，标准差ddof=0并加1e-6；论文的滑窗输入和ddof则有差异。新对照必须显式选定一套，不混用先前有符号诊断的smoothed-window定义。旧固定T/资源动作及RF特征需保持来源可追溯。IIE为选定特征相对偏差的有符号均值，无额外EWMA。
-
-最近稳定基线如何更新、动作后如何处理、同时报警合并、资源回收规则及最终阈值尚须在公共实现/协议中落地；不能仅凭本轮BE通过就开始四版本收益比较。先作实现级核验，不搜索新聚合或新基线。
-
-## 联合短检查（新增）
-
-run_preflight.py运行一项Xapian600QPS、10线程、54000请求的有界检查。初始LC3核8路/BE7核12路；ROI约45秒后启动一个真实FM native任务；约55秒做3→5核、约65秒做8→12路，BE相应减到5核8路。仅修改socket0 COS1/2及对应核关联，逐项核验；最后恢复全部原文件、LC配置和CAT。BE若尚未完成，允许在上限内排空，明确区分共运行区间与排空时间。
-
-这两次动作是**按时间安排的执行器检查**，不是指标触发的策略动作。30个事件用于EIE/IIE/RF的共同可采性检查。mechanisms.py提供作者abs EIE/raw-window UCL、公式IIE及四版本的共用影子计算/开关，所有输出均标shadow_only。基线暂用因果前20帧冻结，τ只借旧独立标定值作影子运算，不据此比较策略收益；没有宣称稳定滑动基线或完整回收策略已完成。
-
-check_mechanisms.py验证A/B阈值开关、B/C的IIE开关、I屏蔽EIE动作、三次连续和缺帧重置、合并/资源上限和互补分配。RF0沿用最近五次众数再CPU/cache二选一的历史规则，将随机种子显式固定并记录。双报警CPU请求取最大、缓存请求合并；这是待用于开发对照的明确工程规则，不声称来自未交接的历史实现。
-
-在服务器终端进入目录后执行下列检查；输出目录已存在时脚本拒绝覆盖，不自动重试：
-
-```bash
-cd /home/zhaoanbang/lias_revision/core_abci_20261103
-/home/yfqiao/miniconda3/bin/python check_mechanisms.py
-/home/yfqiao/miniconda3/bin/python run_preflight.py --out runs/integration_03 --execute
-```
-
-执行角色为A00及A02/A03共用执行链准备。一项联合短检查约2–3分钟，上限240秒；四策略影子输出不构成四次独立实验，也不能离线估计调度收益。正式四版本小批次须再冻结公共基线/动作后处理及资源回收定义，独立标定同监测集合下的τ，并给出新输入/版本顺序和确切运行指令。
-
-integration_01在启动LC前因CPU集合字符串格式检查停止：0-2与0,1,2是同一集合。v2改为集合比较，并避免把捕获的旧lats.bin计算成新结果；旧尝试保留，恢复核验全部通过，未产生新请求。后续使用新输出目录integration_02。
-
-integration_02确实启动LC，30事件联合采集仅47帧中3帧完整有效；ref_tsc41帧低于既定10%运行时间，因此在BE前按门槛停止。保留46个周期报告及全部原始perf，未宣称完成请求预算；进程、文件及资源恢复通过。v3不降低10%门槛、不删改特征或借别的计数器合成输入；把10个RF事件作为预热中独立5.5秒探测，再以原22事件持续采EIE/IIE。预热延长至25秒，其他ROI时序不变，新目录integration_03。影子决策使用的预热RF明确标旧值和年龄，不能视为实时分类/闭环。正式对照仍须补按需RF采集的公共入口，并重新标定其监控条件；不将分开可采说成30项同时可采。
-
-## 本轮完成状态
-
-上述命令为已完成尝试的身份记录，不要重新执行。be_native_02完成一个真实任务，integration_03完成54000条Xapian请求、另一个真实FM任务及两次现场资源动作；之前三次失败/停止均保留，最后恢复全部通过。没有执行正式A/B/C/I长批次。当前目录提供的是准备代码，尚无可用于收益比较的四版本批次命令。
-
-audit_preflight.py只读复核原始延迟哈希/条数/P99、冻结源码/模型哈希、RF真实特征向量预测、PMU运行比例及动作角色。所有科学定义和采集文件不改变。下一步补公共按需RF及明确动作后基线/回收规则，在同监测条件下独立标定，再冻结新到达种子的四版本对照。
+The first integration attempt stopped before launch on CPU-set string syntax;
+the next collected only 3 fully valid frames out of 47 under 30-event sampling.
+The qualified third attempt separates the ten RF events into a warm-up probe
+and retains the 22-event detection stream, with 25 s warm-up. Warm-up RF values
+are explicitly shadow inputs and are not fresh online classification results.
+`be_native_02` and `integration_03` completed their tasks and two scheduled
+resource checks. Earlier failures and restoration records are retained.
+Do not treat these checks as a completed four-policy performance batch.

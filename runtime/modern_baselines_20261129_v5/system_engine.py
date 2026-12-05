@@ -99,8 +99,8 @@ def run_case(out, matrix_case, spec, tau, identity):
     monitor = Monitor(spec, case, tau)
     save(out / 'case.json', case)
     save(out / 'effective_protocol.json', {'application': spec, 'tau0': tau,
-        'policy_version': 'moving-reference-RF-BIC-20261123-v1', 'reference_samples': 20,
-        'reference_qos_ms': spec['qos_ms'], 'mean_admission': 'previous_valid_full_seconds_with_online_visible_qualifying_P99',
+        'policy_version': 'counter-only-reference-RF-BIC-20261205-v1', 'reference_samples': 20,
+        'mean_admission': 'previous_valid_complete_PC_intervals_after_resource_action',
         'aggregation': 'absolute_per_term_mean_direct_mu_skip_zero', 'UCL': 'smoothed_W20_current_ddof1_L3_alpha0.3_no_epsilon',
         'confirmation': 3, 'sampling': '1s_normal_500ms_x10_after_real_joint_action',
         'RF0_fallback': False, 'in_run_reclaim': baseline is not None,
@@ -148,13 +148,9 @@ def run_case(out, matrix_case, spec, tau, identity):
                     pair = None
                 else:
                     pair = row if row['valid'] and row['full_interval'] else None
-            physical = combined if combined is not None else row
-            report = reports.latest(physical['end_seconds']) if interval == 1000 or combined is not None else None
-            row['reference_report_id'] = report['id'] if report else None
-            row['reference_report_published_seconds'] = report['published_seconds'] if report else None
             row['reference_read_seconds'] = elapsed()
             before = time.process_time()
-            observation = monitor.observe(row, report, allocation.cores, allocation.ways, half=interval == 500, combined=combined)
+            observation = monitor.observe(row, allocation.cores, allocation.ways, half=interval == 500, combined=combined)
             algorithm_cpu += time.process_time() - before
             row.update(observation)
             if precondition_gate is None and row['end_seconds'] >= roi + prefix:

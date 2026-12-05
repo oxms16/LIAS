@@ -55,10 +55,12 @@ class ExperimentTests(unittest.TestCase):
 
     def test_Login_missing_features_never_silently_replaced(self):
         case = next(c for c in cases(['C']) if c['application'] == 'login')
-        _, _, _, errors = resolve(case, self.apps, {})
+        apps = copy.deepcopy(self.apps)
+        apps['login']['iie_features'] = None
+        _, _, _, errors = resolve(case, apps, {})
         self.assertTrue(any('Missing original IIE' in e for e in errors))
         with self.assertRaisesRegex(ValueError, 'Missing original IIE'):
-            Monitor(self.apps['login'], case, .1)
+            Monitor(apps['login'], case, .1)
         baseline = next(c for c in cases(['baseline']) if c['application'] == 'login')
         self.assertFalse(Monitor(self.apps['login'], baseline, None).full)
 
@@ -106,9 +108,9 @@ class ExperimentTests(unittest.TestCase):
         monitor = Monitor(self.apps['xapian'], case, .7)
         for n in range(40):
             rates = {event: 1. for event in monitor.events}
-            f = {'stream_frame_id': n, 'valid': True, 'begin_seconds': n, 'end_seconds': n+1, 'rates': rates}
+            f = {'stream_frame_id': n, 'valid': True, 'full_interval': True, 'begin_seconds': n, 'end_seconds': n+1, 'rates': rates}
             r = {'observed_seconds': n+.5, 'completed_since_last_report': 100, 'p99_ms': 5.}
-            obs = monitor.observe(f, r, 3, 8)
+            obs = monitor.observe(f, 3, 8)
         self.assertEqual(obs['signals']['state'], 'observed')
         self.assertIsNone(obs['signals']['iie'])
         self.assertIn('original10', monitor.control.previous)
@@ -137,7 +139,7 @@ class ExperimentTests(unittest.TestCase):
                         reference_read_seconds=n+1.02)
                     r = dict(id=n, observed_seconds=n+.5, published_seconds=n+.51,
                              p99_ms=spec['qos_ms']/2, completed_since_last_report=100)
-                    f.update(monitor.observe(f, r, spec['cores'], spec['ways']))
+                    f.update(monitor.observe(f, spec['cores'], spec['ways']))
                     frames.append(f)
                     reports.append(r)
                 with tempfile.TemporaryDirectory() as temp:
@@ -168,7 +170,7 @@ class ExperimentTests(unittest.TestCase):
             r = {'id': n, 'observed_seconds': n + .5, 'published_seconds': n + .51,
                  'p99_ms': 5., 'completed_since_last_report': 100}
             f.update(reference_report_id=n, reference_read_seconds=n+1.02)
-            f.update(monitor.observe(f, r, 3, 8))
+            f.update(monitor.observe(f, 3, 8))
             reports.append(r)
             frames.append(f)
         self.assertTrue(frames[47]['iie_policy']['alarm'])

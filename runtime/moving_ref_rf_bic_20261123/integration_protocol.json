@@ -44,7 +44,7 @@
   ],
   "source_rule": "CPU3 int64 workers fixed0-2,cache1worker16MiB fixed6-9 COS3 sharedhigh8ways,memory2write64workers512MiB fixed6-9 COS2. Pressure strength/placement fixed acrossQPS; record worker work,LCimpact,IMC. No claim of single-resource pure stress.",
   "quality_rule": "Original >=10% counter runtime,>=90% active full-frame coverage,raw clock,ownership,source identity and restoration. Poor latency and model labels remain results.",
-  "version": "moving-reference-RF-BIC-20261123-v1",
+  "version": "counter-only-reference-RF-BIC-20261205-v1",
   "role": "Three-application B/I/C with moving EIE/IIE and on-demand RF",
   "scope": "Predeclared fixed-resource calibration, then B/I/C control with 0.5-second post-action tau learning",
   "technical_seed": 6051,
@@ -145,9 +145,9 @@
     "pmu_mux_ms": 1
   },
   "stable_reference": {
-    "previous_valid_qos_samples": 20,
-    "qos_ms": 10,
+    "previous_valid_pc_samples": 20,
     "current_sample_admitted_after_evaluation": true,
-    "exclude_action_boundary_and_first_report": true
+    "complete_interval_required": true,
+    "exclude_action_boundary": true
   }
 }

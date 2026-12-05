@@ -13,7 +13,7 @@ DEFAULT = dict(window=20, alpha=.3, scale=3, eie_k=3, iie_k=3,
 SEEDS = [7301, 7302, 7303]
 CAL_SEEDS = [7201, 7202]
 CAL_QPS = [600, 1200, 1800, 2400, 3000]
-FORMULA = dict(reference='20 previous valid QoS-compliant samples; compute before admit',
+FORMULA = dict(reference='20 previous complete valid PC samples; compute before admit; exclude action boundaries',
     eie='mean(abs((rate-mu)/mu)), EWMA', iie='mean(abs((rate-mu)/mu)), unsmoothed',
     zero_reference='omit; empty unavailable', ucl='last W smoothed EIE including current; sample SD; no epsilon',
     initial_tau='pooled quantile at highest tested level passing every repetition',

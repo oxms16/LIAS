@@ -92,7 +92,7 @@ def run(source, root):
         apps = read(source / 'applications.json')
         assert len(apps['login']['iie_features']) == 10 and apps['login']['initial_tau'] is None
         original = source_identity()
-        save(root / 'authorization.json', {'user_instruction': '那开始吧',
+        save(root / 'authorization.json', {'user_instruction': 'Start the work.',
             'scope': 'Login300 validation, then additional Masstree/Specjbb/Login F27 and D36 after technical gates',
             'old_successes_not_repeated': True, 'inspection_seconds': 3600,
             'Login_reference_QPS': 300, 'Login_profile_levels': LOGIN_LEVELS,

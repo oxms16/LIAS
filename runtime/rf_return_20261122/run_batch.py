@@ -29,9 +29,9 @@ def run(a):
             for c in rows:
                 require_idle(state());assert identities()==frozen
                 save(root/'progress.json',dict(running=c['id'],completed=len(completed),planned=len(rows)))
-                print(f'【短检查开始】{c["id"]}',flush=True)
+                print(f'[Short check started] {c["id"]}',flush=True)
                 r=run_case(root,c,parameters(c),tau,load_base(),frozen);completed.append(r)
-                print(f'【短检查结束】{c["id"]} status={r["status"]} RF={r["RF_calls"]} actions={len(r["actions"])}',flush=True)
+                print(f'[Short check finished] {c["id"]} status={r["status"]} RF={r["RF_calls"]} actions={len(r["actions"])}',flush=True)
                 if r['status']!='passed':raise RuntimeError('Retained technical failure; no automatic hardware retry')
         finally:
             after=state();restored=before==after and identities()==frozen

@@ -44,7 +44,7 @@
   ],
   "source_rule": "CPU3 int64 workers fixed0-2,cache1worker16MiB fixed6-9 COS3 sharedhigh8ways,memory2write64workers512MiB fixed6-9 COS2. Pressure strength/placement fixed acrossQPS; record worker work,LCimpact,IMC. No claim of single-resource pure stress.",
   "quality_rule": "Original >=10% counter runtime,>=90% active full-frame coverage,raw clock,ownership,source identity and restoration. Poor latency and model labels remain results.",
-  "version": "moving-reference-RF-cache-memory-supplement-20261123-v1",
+  "version": "counter-only-reference-RF-BIC-20261205-v1",
   "role": "Moses/Img-dnn request+cache/request+memory supplement to frozen BIC90",
   "scope": "Same frozen signals/controller/RF/tau and app-specific QPS/timing as parent; 36 supplemental formal runs.",
   "technical_seed": 6051,
@@ -116,10 +116,10 @@
     "pmu_mux_ms": 1
   },
   "stable_reference": {
-    "previous_valid_qos_samples": 20,
-    "qos_ms": 10,
+    "previous_valid_pc_samples": 20,
     "current_sample_admitted_after_evaluation": true,
-    "exclude_action_boundary_and_first_report": true
+    "complete_interval_required": true,
+    "exclude_action_boundary": true
   },
   "technical_seeds": {
     "traffic_cache": 6751,

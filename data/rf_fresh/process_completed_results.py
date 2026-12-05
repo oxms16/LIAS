@@ -138,38 +138,38 @@ def main():
     save(HERE/'local_metric_verification.json',{'passed':True,'new_arrays_checked_inputs':1440,
         'old_arrays_checked_fresh_inputs':1080,'all_36_run_metrics_and_3_app_metrics_reproduced':True,
         'original_sklearn_verified_on_server':True,'new_hardware_or_training_runs':False})
-    lines=['# D适配RF全新测试结果','',
-        '实验于北京时间2026-11-28 18:59:44结束，退出0。技术12/12、正式36/36，均未重试。正式共16,992,008个测量请求，每应用12次物理运行、四类各90个计分输入，共1080个新输入。模型在新测试前冻结，训练/开发/技术/新正式的运行与种子分离。','',
-        '## 同一批新输入上的旧、新RF对照','',
-        '| 应用 | 历史RF正确/总数 | 适配RF正确/总数 | 历史RF准确率 | 适配RF准确率 | 提高(百分点) | 新Macro-F1 |',
+    lines=['# Fresh tests of adapted RF models','',
+        'The experiment finished on 2026-11-28 at 18:59:44 Beijing time with exit code 0: 12/12 technical and 36/36 evaluation runs, without retries. Evaluation contains 16,992,008 measurement requests, 12 physical runs per application and 90 scored inputs per class, totaling 1080 fresh inputs. Models were frozen before testing; training, development, technical and evaluation runs use separate seeds.','',
+        '## Original and adapted RF on the same fresh inputs','',
+        '| Application | Original RF correct/total | Adapted RF correct/total | Original accuracy | Adapted accuracy | Change (pp) | Adapted macro-F1 |',
         '| --- | ---: | ---: | ---: | ---: | ---: | ---: |']
     for d in comparison:
         lines.append(f'| {DISPLAY[d["application"]]} | {d["historical_correct"]}/360 | {d["adapted_correct"]}/360 | {100*d["historical_accuracy"]:.2f}% | {100*d["adapted_accuracy"]:.2f}% | +{d["accuracy_gain_pp"]:.2f} | {d["adapted_macro_F1"]:.4f} |')
     lines += ['',
-        '对照中的历史RF也在这次新数据上计分，因此其数值与11月24日旧D36不同。配对结论使用上表，不将两个批次的历史准确率混为同一基线。此前本地100%/92.50%/87.22%是旧数据上的开发回放，本表98.89%/93.89%/82.78%才是适配模型在全新运行上的正式结果。','',
-        '每应用训练120条技术批数据（7151，四个物理运行），RF100树/seed42、原十项原始1秒计数不变。当前服务器sklearn1.3兼容权重在新测试前各拟合一次，与本地1.8在旧开发数据上预测一致。新技术7451，新正式7401/7403/7405；压力强度、资源、QPS、计分窗和有效性门槛保持。新、旧RF使用相同输入，未改标签、挑样或按准确率重试。','',
-        '## 逐类召回率','',
-        '| 应用 | 正常（旧→新） | CPU（旧→新） | 缓存（旧→新） | 内存（旧→新） |',
+        'The original RF is also scored on these fresh inputs, so its scores differ from the Nov 24 D36 results. Paired comparisons use the table above. Earlier local scores of 100%/92.50%/87.22% were development replay scores; 98.89%/93.89%/82.78% are the adapted-model results on fresh evaluation runs.','',
+        'Each application uses 120 training inputs from four technical runs with seed 7151, an RF with 100 trees and seed 42, and the original ten raw 1 s counters. Server sklearn 1.3-compatible weights were fitted once before fresh tests and match local 1.8 predictions on development data. Technical seed 7451 and evaluation seeds 7401/7403/7405 retain stress, resource, QPS, scoring-window and validity settings. Both RFs use identical inputs without relabeling, sample selection or accuracy-based retries.','',
+        '## Per-class recall','',
+        '| Application | Normal (original to adapted) | CPU | Cache | Memory |',
         '| --- | ---: | ---: | ---: | ---: |']
     for app,d in detailed.items():
         cells=[f'{100*d["historical"]["recall"][i]:.2f}%→{100*d["adapted"]["recall"][i]:.2f}%' for i in range(4)]
         lines.append('| '+DISPLAY[app]+' | '+' | '.join(cells)+' |')
     lines += ['',
-        '三个应用的CPU和内存压力输入，新RF均为每类90/90正确。剩余88个错误中87个是正常与缓存压力相互混淆，另1个为Specjbb缓存判内存。Login正常22/90被判缓存、缓存40/90被判正常；正常召回率由旧RF100%降为75.56%，缓存召回率由2.22%升为55.56%。因此总体识别明显改善，但不能写成所有类别都改善或Login已达到高精度。','',
-        '逐运行仍有波动：Login的7405种子正常运行14/30正确、缓存运行0/30正确；Specjbb的7405种子缓存运行12/30正确。逐运行和三组种子的结果全部保留，不能把应用汇总准确率当成每次独立运行的保证。fresh_D36_by_seed.csv另列每种子四类合计120个输入的结果；样本标准差只描述三组种子的波动，不将360个相关帧作为独立重复来推断显著性。','',
-        '## 六应用现有独立结果（评价规模不同）','',
-        '| 应用 | 输入数 | 准确率 | 结果身份 |','| --- | ---: | ---: | --- |']
+        'The adapted RF correctly classifies all 90 CPU and 90 memory inputs for each application. Of 88 remaining errors, 87 confuse normal and cache conditions; the other is Specjbb cache classified as memory. Login misclassifies 22/90 normal inputs as cache and 40/90 cache inputs as normal: normal recall changes from 100% to 75.56%, and cache recall from 2.22% to 55.56%. Aggregate improvements do not imply improvement in every class.','',
+        'Results vary by run: seed 7405 gives Login normal 14/30 and cache 0/30, and Specjbb cache 12/30. All run and seed results are retained. The by-seed CSV pools 120 inputs across four classes per seed. Sample SD describes variation across three seeds; 360 correlated frames are not independent experimental repetitions.','',
+        '## Existing independent results for six applications with different evaluation sizes','',
+        '| Application | Inputs | Accuracy | Result identity |','| --- | ---: | ---: | --- |']
     for d in six:
-        lines.append(f'| {DISPLAY[d["application"]]} | {d["n"]} | {100*d["accuracy"]:.2f}% | {"11月22日既有独立验证" if d["source"].startswith("existing") else "本次适配RF全新D36"} |')
+        lines.append(f'| {DISPLAY[d["application"]]} | {d["n"]} | {100*d["accuracy"]:.2f}% | {"Existing independent validation, Nov 22" if d["source"].startswith("existing") else "Fresh D36 with adapted RF"} |')
     lines += ['',
-        'Xapian既有结果跨多个资源/请求配置；Moses、Img-dnn沿用各自既有独立运行。新增三个应用本次为原模型配置的四类、三种子测试，不能称六应用同批同矩阵，也不计算跨六应用的整体准确率。','',
-        '## 审计与数据','',
-        '48次原始perf/逐请求延迟审计和固定计分窗复算通过，原audit/D_result均保留。新RF共1440个技术+正式输入、旧RF1080个新正式输入均与原环境sklearn预测/概率一致；本地再次核对数组推理和逐运行/应用统计一致。所有文件、CPU/NUMA/内存/配额、CAT恢复通过，PMU恢复4ms，源/模型身份不变。','',
-        '完整回传2205文件、894,907,714字节（约895 MB未压缩），逐文件SHA核验通过；归档392,513,605字节，SHA256为4fe61873cf0beff92999a21746f669112e6c96e2fe07a8b3e0c0cd9f3cca36d3。目录completed_raw_20261128保留逐请求延迟、原始perf、压力见证、配置/源身份、训练来源及全部模型版本。','',
-        '表格：fresh_D36_comparison.csv、fresh_D36_by_run.csv、fresh_D36_by_seed.csv、fresh_D36_per_class.csv、fresh_D36_predictions_1080.csv、six_LC_D_versioned_summary.csv。机器可读汇总fresh_D36_processed_results.json。复核依据completion_verification.json、full_raw_local_transfer_verification.json、local_metric_verification.json。','',
-        '## 版本与后续','',
-        '本次完成的是D适配权重的独立验证，已有历史模型、旧D、F和真实BE结果不改标。若后续将适配权重接入最终在线版本，应复核/重测对应三个LC的F；当前未开始新的F或进一步调参。剩余识别问题应优先研究正常与缓存压力的区分，并使用独立训练数据与后续新测试验证，不能在这批正式测试上继续调到满意为止。论文、英文和图表未改。']
-    (HERE/'正式D36结果与数据处理_20261128.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+        'Existing Xapian results span multiple resource/request configurations; Moses and Img-dnn retain their independent runs. The other three applications use four conditions and three seeds under the original model configurations. These are not one common six-application matrix, and no pooled six-application accuracy is calculated.','',
+        '## Audit and data','',
+        'Raw perf, request-latency and fixed-window audits passed for 48 runs; original audit/D_result files are retained. Adapted RF predictions/probabilities on 1440 technical/evaluation inputs and original RF outputs on 1080 fresh evaluation inputs match the original sklearn environment. Local array inference and run/application statistics agree. Files, CPU/NUMA/memory/quota and CAT were restored, PMU multiplexing returned to 4 ms, and source/model identities were preserved.','',
+        'All 2205 transferred files (894,907,714 uncompressed bytes) passed SHA verification. The 392,513,605-byte archive has SHA256 4fe61873cf0beff92999a21746f669112e6c96e2fe07a8b3e0c0cd9f3cca36d3. completed_raw_20261128 retains request latencies, raw perf, stress witnesses, configurations, source identities, training provenance and all model versions.','',
+        'Tables: fresh_D36_comparison.csv, fresh_D36_by_run.csv, fresh_D36_by_seed.csv, fresh_D36_per_class.csv, fresh_D36_predictions_1080.csv and six_LC_D_versioned_summary.csv. Machine-readable summary: fresh_D36_processed_results.json. Verification: completion_verification.json, full_raw_local_transfer_verification.json and local_metric_verification.json.','',
+        '## Versions and follow-up','',
+        'This completes independent validation of adapted D weights. Existing models and D/F/real-BE results retain their identities. Integrating adapted weights into online monitoring requires checking the corresponding three applications in F. No new F or further tuning was started. Remaining work concerns normal/cache separation using independent training and fresh testing, rather than tuning on these evaluation inputs. Manuscript and figures were unchanged.']
+    (HERE/'fresh_D36_results_20261128.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
     print(json.dumps({'comparison':comparison,'formal_requests':result['formal_requests'],
         'remaining_errors':len(errors),'normal_cache_errors':normal_cache,'local_checks_passed':True}))
 

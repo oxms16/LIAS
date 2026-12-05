@@ -1,6 +1,6 @@
-"""Live EIE/IIE using the previously audited moving-reference formulas."""
+"""Live EIE/IIE with counter-only moving-reference admission."""
 
-from moving_signals import EIE, MovingReference, admit_stable, average, relative_deviations
+from moving_signals import EIE, MovingReference, admit_reference, average, relative_deviations
 
 
 class Signals:
@@ -14,9 +14,9 @@ class Signals:
         self.last_end = None
         self.last_action_end = None
 
-    def update(self, frame, report, qos_ms):
+    def update(self, frame):
         rates = frame['rates'] if frame['valid'] else None
-        if not self.reference.valid(rates):
+        if not self.reference.valid(rates) or not admit_reference(frame, self.last_action_end):
             self.last_end = None
             self.detector.update({}, adjacent=False)
             return {'state': 'invalid', 'ucl_ready': False, 'iie': None}
@@ -24,7 +24,7 @@ class Signals:
         adjacent = self.last_end is not None and abs(frame['begin_seconds'] - self.last_end) <= .05
         self.last_end = frame['end_seconds']
         if means is None:
-            if admit_stable(frame, report, qos_ms, self.last_action_end):
+            if admit_reference(frame, self.last_action_end):
                 self.reference.admit(rates)
             self.baseline = self.reference.means()
             return {'state': 'fitting', 'ucl_ready': False, 'iie': None}
@@ -32,12 +32,12 @@ class Signals:
         iie_terms = relative_deviations(rates, means, self.iie)
         eie = self.detector.update(eie_terms, adjacent=adjacent)
         iie = average(iie_terms, absolute=True)
-        admitted = admit_stable(frame, report, qos_ms, self.last_action_end)
+        admitted = admit_reference(frame, self.last_action_end)
         if admitted:
             self.reference.admit(rates)
         self.baseline = self.reference.means()
         return {'state': 'observed' if iie is not None else 'invalid',
-                'reference': means, 'stable_admitted': admitted,
+                'reference': means, 'reference_admitted': admitted,
                 'eie_terms': eie_terms, 'iie_terms': iie_terms,
                 'raw_eie': eie['raw'], 'eie': eie['value'], 'ucl': eie['ucl'],
                 'ucl_ready': eie['ucl'] is not None, 'iie': iie,
@@ -52,7 +52,7 @@ class Signals:
     def half_second_iie(self, frame):
         means = self.reference.means()
         rates = frame['rates'] if frame['valid'] else None
-        if means is None or not self.reference.valid(rates):
+        if means is None or not self.reference.valid(rates) or not admit_reference(frame, self.last_action_end):
             return {'state': 'invalid', 'iie': None, 'ucl_ready': False}
         terms = relative_deviations(rates, means, self.iie)
         value = average(terms, absolute=True)

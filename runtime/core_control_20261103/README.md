@@ -1,56 +1,58 @@
-# 真实FM下的有界A/B/C/I开发闭环
+# Bounded A/B/C/I development control with native FM
 
-日期2026-11-03，所属A00/A02/A03。用户已授权推进下一步。新目录不覆盖旧预检、师兄源代码或冻结数据；本轮先验证真实EIE→新RF→动作、IIE-only→动作，再交付独立标定及四版本实跑命令。
+This development comparison uses Xapian, a fixed native freqmine task, initial
+3 cores/8 LLC ways, and a total 10-core/20-way budget. It examines the effects
+of replacing fixed EIE T with UCL and enabling IIE under common inputs.
 
-## 这一轮回答什么
+| Policy | External branch | Internal branch |
+|---|---|---|
+| A | Fixed T=0.15 | Disabled |
+| B | Original raw-window UCL | Disabled |
+| C | Same UCL as B | Enabled |
+| I | Disabled, no RF calls | Enabled |
 
-在同一Xapian、初始3核8路、10核20路总预算和真实FM固定任务下：固定T换成UCL、开启IIE分别改变哪些决策、LC延迟和BE完成时间？第一批是开发对照，随后再扩应用/轨迹和正式重复，不预设一定有正收益。
+All policies use absolute EIE, raw-window UCL and signed IIE without EWMA.
+The first 20 valid ROI samples establish a fixed causal reference, retained
+through resource actions. There is no in-run shrinking. Final shares remain
+through any BE drain and are restored afterwards. These bounded development
+rules do not claim a complete moving-window or production reclamation system.
 
-| 版本 | EIE动作阈值 | IIE动作 | 用途 |
-|---|---|---|---|
-| A | 历史固定T=0.15 | 关 | 与B隔离阈值机制；不是逐项历史版本复现 |
-| B | 作者代码的raw-window UCL | 关 | 与C隔离IIE |
-| C | 同B | 开 | 联合策略 |
-| I | EIE驱动动作关闭 | 开 | 审稿要求的IIE-only，RF不调用 |
+Three valid adjacent samples confirm alarms. Invalid frames and RF gaps reset
+confirmation. External alarms pause 22-event detection, collect a new complete
+roughly 1 s ten-event RF sample, run the existing RF and resume detection.
+Warm-up RF values do not drive control. CPU/cache requests retain historical
+steps; IIE requests +2 cores, simultaneous CPU requests use the maximum, and
+LLC requests merge. LC limits are 5 cores/12 ways; the owned BE gets the rest.
+Class zero uses the historical last-five majority and seeded CPU/cache fallback.
 
-## 公共执行规则
+Two A/I technical checks use seeds 551/552, FM at 60 s and QPS 600 to 3000
+at 90 s, with 234,000 measurement requests and a 480 s deadline. Their borrowed
+tau checks execution only. Six independent observer calibrations use seeds
+601/602 at 600/1200/1800 QPS. The highest tested load meeting the preset 10 ms,
+95%-of-periods criterion supplies the pooled IIE P95. No qualifying level stops
+the batch; T remains 0.15. Evaluation uses seeds 701/702/703, all four policies,
+and common workloads/resources with shuffled cyclic order (12 runs).
 
-沿用已核对的作者abs EIE及raw-window UCL，IIE是公式的signed相对偏差均值，无额外EWMA。前20个有效ROI帧的因果基线在整次有界运行中固定；动作后不重建、不缩容，资源保持到结束再恢复。该规则对四版本一致，延续已有开发版本，**不声称完整实现论文近期稳定窗口/回收策略**，也不开展新基线/新聚合搜索。
+An independent input driver keeps QPS/BE events from waiting on RF calls.
+Version 2 also moves latency evaluation into an independent Reporter after
+version 1 synchronous RF blocked reporting (50 versus 58 high-phase reports).
+The controller does not consume QoS. Maximum reporter polling gap is 0.9 s.
+Earlier technical data remain separate.
 
-连续3个有效采样确认；无效帧和RF采集缺口重置连续计数，不补零。EIE确认后停止22事件采集，临时仅采10个历史RF事件，取得一个满足运行比例门槛的完整约1秒新样本，再调用未修改的历史RF模型；随后恢复22事件。记录全部缺口和调用耗时。预热RF值不用于运行时决策。
-
-CPU/缓存动作沿用历史步长，IIE请求增加2核，双报警CPU请求取最大、缓存请求合并，上限5核12路。剩余份额给本轮BE，缩BE后扩大LC，不重置整机CAT。RF0采用最近五次调用的众数，再按显式种子作历史CPU/cache二选一；所有选择记录。两项上限都达到时跳过无用RF调用。正常BE提前完成是任务时间的结果，不删掉该次运行。
-
-“保持到结束”包括本轮BE排空：LC已结束而BE尚未结束时，仍保持最后份额，直至完整任务结束再恢复；报告排空和该约束，不将其包装成生产级空闲资源回收。计数器实际可采覆盖与检测器处理覆盖分别记录，停止切换时压下的边界帧也不冒充已参与决策。
-
-## 短检查与长批次
-
-短检查为A/I各一次、到达种子551/552：真实FM在ROI60秒启动，QPS在90秒从600切到3000，测量预算234000请求。沿用旧τ只验执行路径；参数来源与数据角色明确保存，不充当新标定或正式收益结果。预计各约3分钟，上限每次480秒。
-
-长批次先6次无BE、固定资源的observer标定：后段600/1200/1800各两个新到达种子601/602；同一套22/按需RF采集但不调资源。按既定10ms开发参考、95%周期报告满足的最高已测档，其IIE样本95分位冻结τ。T保持历史0.15，不在对照结果上调参；没有安全标定档时停止并保留全部数据。
-
-随后新到达种子701/702/703，各实跑A/B/C/I一次，共12次。每个版本使用相同输入事件时刻、线程、初始资源、总预算和一个相同FM native固定任务。版本顺序使用固定种子打乱的基础顺序及循环移位，减轻顺序影响。输入线程独立于同步RF调用，防止分类时间推迟QPS/BE事件。实际时刻全部记录，不能当成精确业务生效确认。
-
-评价记录整段逐请求P99、高阶段周期违例率、每个真实报警/分类/动作、RF缺口和有效观测覆盖、核秒/缓存路秒，以及FM固定任务完成时间和排空区间。10/20ms为开发参考，原稿表I不含这些延迟目标。BE工作量固定，不将IPC换算为吞吐。到达种子不等于查询内容随机化。
-
-v1实际A/I检查验证了动作与新RF，但发现同步RF会阻塞主循环读取周期延迟（A高段仅50个报告、I为58个）。该版原始数据和原技术状态保留，只作执行路径证据，不用来报告周期QoS版本优劣。v2将评价延迟采集移入独立Reporter线程，输入驱动、指标控制、QoS评价三条路径分开；记录轮询最大间隔并要求不超过0.9秒，不用采集到的QoS驱动资源策略。新短检查使用preflight_v2，旧目录不覆盖。
-
-## 代码结构
-
-- protocol.json：实验与质量门槛；controller.py：指标报警、请求新RF、合并动作，不能读取QPS/延迟。
-- runtime.py：采集器、CPU/CAT执行器及独立输入线程；run_cases.py：运行/记录/恢复。
-- freeze_tau.py：只用标定数据冻结τ；analyze.py：全部运行的原始校验、绝对指标及代表曲线。
-- verify_ready.py：核对经过测试的源码和实际A/I路径；run_all.sh：一次6+12工作流；status.sh：只读看进度。
-
-所有失败、超时和不完整结果保留，遇到质量问题停整批，不自动重试。性能差不是排除理由；超时记录为截尾/不完整并停下，不当成正常完成。有效采集器工作期间和整个ROI的观测覆盖分别报告，不能从分母中隐藏RF暂停的代价。
-
-## 运行交接
-
-只有通过实际短检查、产生匹配源码的readiness.json后，run_all.sh才允许启动。用户在服务器tmux中运行长批次，助手不代为悄悄启动。命令如下（实际交付以最新实验记录为准）：
+`controller.py` separates alarm tickets from resource plans; `runtime.py`
+handles collection, actuation and the input driver; `run_cases.py` records and
+restores; `freeze_tau.py` uses calibration only; `analyze.py` checks raw data;
+`verify_ready.py` requires matching technical qualification.
 
 ```bash
 cd /home/zhaoanbang/lias_revision/core_control_20261103
 bash run_all.sh
+bash status.sh
 ```
 
-预计约45–70分钟，取决于排队和RF调用；逐次上限480秒，失败立即停，不承诺一定跑到结束。输出为runs/run_日期_随机串，latest_run.txt记录路径。另一个SSH终端可以在同目录执行bash status.sh。原始二进制、逐帧和日志存磁盘，源码/协议入Git；当前代码若改变，必须重新核查短检查/发布身份，不绕过门禁。
+These commands document the original workflow. Use a new output directory and
+matching qualification for any new execution. Failures, timeouts, high latency
+and misclassifications are retained; technical failures stop the batch rather
+than triggering performance-based retries. Arrival seeds do not randomize query
+content. Native FM completion time is recorded directly, without converting IPC
+into application throughput.

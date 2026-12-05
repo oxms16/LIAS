@@ -23,10 +23,10 @@ def main():
     assert isinstance(svc,SVC) and svc.kernel=='rbf' and not svc.break_ties and not svc.probability
     np.savez_compressed(target,mean=scaler.mean_,scale=scaler.scale_,support=svc.support_vectors_,dual=svc.dual_coef_,
                         intercept=svc.intercept_,n_support=svc.n_support_,classes=svc.classes_,gamma=np.array(svc._gamma))
-    cohorts=['20261113_冻结分类模型新运行36次结果','20261113_冻结模型训练外48次结果','20261113_冻结模型训练外48次短验收']
+    cohorts=['20261113_\u51bb\u7ed3\u5206\u7c7b\u6a21\u578b\u65b0\u8fd0\u884c36\u6b21\u7ed3\u679c','20261113_\u51bb\u7ed3\u6a21\u578b\u8bad\u7ec3\u591648\u6b21\u7ed3\u679c','20261113_\u51bb\u7ed3\u6a21\u578b\u8bad\u7ec3\u591648\u6b21\u77ed\u9a8c\u6536']
     vectors=[];cohort_counts={}
     for name in cohorts:
-        root=PROJECT/'revision准备/实验记录'/name/'original/original_job/data'
+        root=PROJECT/'revision\u51c6\u5907/\u5b9e\u9a8c\u8bb0\u5f55'/name/'original/original_job/data'
         n=0
         for p in root.glob('*/predictions.json'):
             rows=json.loads(p.read_text(encoding='utf-8'));vectors.extend(r['input_vector'] for r in rows);n+=len(rows)

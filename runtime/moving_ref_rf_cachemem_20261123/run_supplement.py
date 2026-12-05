@@ -28,7 +28,7 @@ def main():
         for app in ['moses','img-dnn']:
             env=dict(os.environ,LIAS_APPLICATION=app)
             folder=root/app
-            print('【正式补跑】'+app+' 请求+缓存/内存，18次',flush=True)
+            print('[Supplement] '+app+' request growth plus cache/memory stress, 18 runs',flush=True)
             subprocess.run([sys.executable,str(HERE/'run_batch.py'),'--phase','evaluation',
                             '--out',str(folder),'--execute'],cwd=HERE,env=env,check=True)
             subprocess.run([sys.executable,str(HERE/'audit_posthoc_v2.py'),str(folder),'--out',
@@ -36,7 +36,7 @@ def main():
             completed.append(app)
             save(root/'progress.json',dict(completed_applications=completed,completed_runs=18*len(completed),planned=36))
         save(root/'complete.json',dict(passed=True,applications=completed,completed=36,planned=36,completed_unix=time.time()))
-        print('【正式补跑完成】36/36，原始审计与恢复通过。',flush=True)
+        print('[Supplement complete] 36/36; raw-data and restoration audits passed.',flush=True)
     finally:
         save(root/'exit.json',dict(completed_applications=completed,complete=(root/'complete.json').exists(),completed_unix=time.time()))
 
