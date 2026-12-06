@@ -7,6 +7,43 @@ This artifact contains the experiment implementations used in the study. It is
 not a production cloud service or a general-purpose deployable scheduler.
 Different experiment families retain their actual code/model versions.
 
+## Unified LIAS package
+
+For a complete, independently usable algorithm delivery, copy
+[`standalone/lias/`](standalone/lias/). It includes local frozen models, example
+configurations, an executable simulated backend, portable tests and provenance.
+It can be installed and used without the rest of this research repository.
+See its [quick start](standalone/lias/README.md).
+The complete source bundle is also available as
+[`standalone/lias-0.1.0.zip`](standalone/lias-0.1.0.zip).
+
+`src/lias/` provides the configurable monitoring and joint-control core, a frozen
+RF reader, an explicit hardware-backend interface, and a fixed-allocation replay
+CLI. New integrations can import this package instead of copying an experiment
+directory. Historical runtime snapshots and measured results remain unchanged.
+
+```bash
+python -m pip install -e .
+lias validate-config examples/configs/xapian.json
+python examples/run_observer.py
+python -m unittest discover -s tests -v
+```
+
+See [the package guide](docs/LIAS_PACKAGE.md) for configuration, the algorithm
+entry point, sampling/action contracts and validation scope. The core is tested
+offline; existing Linux hardware drivers have not been switched to the package.
+
+Maintainers edit `src/lias/`, then regenerate the standalone copy and optional
+source ZIP (NumPy required). Do not maintain the copied core independently:
+
+```bash
+python tools/build_standalone.py --archive standalone/lias-0.1.0.zip
+```
+
+The original 18 tests below retain historical migration comparisons. The
+standalone tests require no experiment directories and include frozen-model
+regression, payload integrity and simulated action/learning checks.
+
 ## Start here
 
 Python 3.11 or later is recommended for the offline tools. The release checks

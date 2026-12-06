@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "application": "img-dnn",
+  "mode": "C",
+  "eie_features": [
+    "dtlb_store_misses.walk_completed_1g",
+    "context-switches",
+    "dtlb_load_misses.walk_completed_1g",
+    "move_elimination.simd_not_eliminated",
+    "l2_lines_in.i",
+    "itlb.itlb_flush",
+    "itlb_misses.walk_completed_2m_4m",
+    "page_walker_loads.itlb_l2",
+    "dtlb_load_misses.walk_completed_2m_4m",
+    "page_walker_loads.itlb_l3"
+  ],
+  "iie_features": [
+    "fp_arith_inst_retired.128b_packed_double",
+    "uops_executed_port.port_2",
+    "lsd.uops",
+    "cpu_clk_unhalted.thread",
+    "br_misp_exec.nontaken_conditional",
+    "mem_load_uops_l3_hit_retired.xsnp_miss",
+    "cycle_activity.cycles_ldm_pending",
+    "uops_issued.slow_lea",
+    "br_misp_exec.taken_conditional",
+    "ld_blocks.no_sr"
+  ],
+  "rf_features": [
+    "iTLB-loads",
+    "icache.misses",
+    "itlb_misses.walk_completed_4k",
+    "itlb.itlb_flush",
+    "page_walker_loads.itlb_l3",
+    "itlb_misses.miss_causes_a_walk",
+    "L1-icache-load-misses",
+    "branch-misses",
+    "itlb_misses.stlb_hit_2m",
+    "cpu-migrations"
+  ],
+  "model_path": "../../runtime/moving_ref_rf_bic_20261123/models/img-dnn/rf_arrays.npz",
+  "model_sha256": "d54c9a454c7e11274efa87adeb0dc27fac22b1cb51bdaa0be1ad31ceb8f71be3",
+  "detection": {
+    "reference_samples": 20,
+    "ucl_window": 20,
+    "alpha": 0.3,
+    "limit": 3.0,
+    "eie_confirmation": 3,
+    "iie_confirmation": 3,
+    "gap_tolerance_seconds": 0.05
+  },
+  "learning": {
+    "initial_tau": 0.06875903017513964,
+    "samples": 10,
+    "quantile": 0.95,
+    "beta": 0.5,
+    "normal_interval_seconds": 1.0,
+    "learning_interval_seconds": 0.5
+  },
+  "resources": {
+    "initial_cores": 3,
+    "initial_ways": 8,
+    "max_cores": 6,
+    "max_ways": 12,
+    "iie_cpu_step": 1,
+    "cpu_small_step": 1,
+    "cpu_large_step": 2,
+    "cache_small_step": 2,
+    "cache_large_step": 4,
+    "growth_boundary": 1.0
+  },
+  "auxiliary": {
+    "features": [
+      "resource_stalls.any",
+      "cycle_activity.stalls_l1d_miss"
+    ],
+    "denominator": "instructions",
+    "reference_samples": 20,
+    "ucl_window": 20,
+    "alpha": 0.3,
+    "limit": 3.0,
+    "confirmation": 3,
+    "denominator_floor": 1.0,
+    "epsilon": 1e-06
+  }
+}
