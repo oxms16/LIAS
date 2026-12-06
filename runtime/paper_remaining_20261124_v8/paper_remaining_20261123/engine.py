@@ -67,7 +67,7 @@ def run_case(out, case, spec, tau, identity):
     save(out / 'case.json', case)
     save(out / 'effective_protocol.json', {'application': spec, 'tau0': tau,
         'policy_version': 'counter-only-reference-RF-BIC-20261205-v1', 'reference_samples': 20,
-        'mean_admission': 'previous_valid_complete_PC_intervals_after_resource_action',
+        
         'aggregation': 'absolute_per_term_mean_direct_mu_skip_zero', 'UCL': 'smoothed_W20_current_ddof1_L3_alpha0.3_no_epsilon',
         'confirmation': 3, 'sampling': '1s_normal_500ms_x10_after_real_joint_action',
         'RF0_fallback': False, 'in_run_reclaim': False,
