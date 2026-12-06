@@ -1,5 +1,6 @@
 """Core migration parity and integration contract tests; never use hardware."""
 import copy
+import gzip
 from dataclasses import replace
 import importlib.util
 import json
@@ -182,7 +183,8 @@ class MigrationParityTests(unittest.TestCase):
 
     def test_actual_recorded_rates_replay_matches_current_source(self):
         # This checks migration parity on measured inputs, NOT equivalence to historical P99-gated references.
-        d = json.loads((ROOT/'output/BC_revision_20261124/BC_evidence.json').read_text(encoding='utf-8'))
+        with gzip.open(ROOT/'output/BC_revision_20261124/BC_evidence.json.gz', 'rt', encoding='utf-8') as source:
+            d = json.load(source)
         for run in d['runs'][:3]:
             meta = run['files']['effective_protocol.json']['application']
             eie = tuple(meta['eie_features'])

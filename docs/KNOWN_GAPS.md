@@ -25,8 +25,10 @@
 7. **Raw data.** The repository is sufficient for the documented offline checks
    and source-table reproduction. It does not contain every raw request/perf file
    or all original profiling inputs.
-8. **Historical plot scripts.** Files in `historical_analysis/` are retained
-   unchanged and may refer to local QA tools or unavailable historical layouts.
+8. **Historical plot scripts.** The original `historical_analysis/` files are
+   retained unchanged in `runtime/history_sources.tar.gz` and restored with
+   `python tools/restore_history.py`. They may refer to local QA tools or
+   unavailable historical layouts.
    Use `tools/reproduce.py` for the tested portable plotting entry.
 
 These are source/packaging findings, not new experiments or changes to the paper.

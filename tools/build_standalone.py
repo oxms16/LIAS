@@ -44,9 +44,8 @@ dependencies = ["numpy>=1.24,<3"]
 [project.scripts]
 lias = "lias.cli:main"
 
-[tool.setuptools.packages.find]
-where = ["."]
-include = ["lias", "lias.*"]
+[tool.setuptools]
+packages = ["lias"]
 ''')
     write(destination/'requirements.txt', 'numpy>=1.24,<3\n')
     write(destination/'MANIFEST.in', '''include README.md LIAS_PACKAGE.md NOTICE.md requirements.txt

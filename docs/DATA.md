@@ -4,10 +4,12 @@ Included data are measured source tables, compact recorded traces, frozen model
 arrays, training matrices, model metadata and result summaries. They are not
 generated from simulated performance data.
 
-* `output/BC_revision_20261124/BC_evidence.json` holds 60 recorded fixed-resource
+* `output/BC_revision_20261124/BC_evidence.json.gz` holds 60 recorded fixed-resource
   runs. The supplied analysis recomputes 122,520 relative-deviation terms,
   8,627 EIE values, 7,487 UCL values and 4,286 IIE values. It is a signal-level
   check, not a fresh audit of every raw perf line or request latency.
+  The duplicate plaintext JSON was removed after verifying decoded equality;
+  see `provenance/cleanup_20261206.json` for its original identity.
 * Joint-control `.tar.gz` files hold periodic reports, driver events and summaries.
   They are data archives, not executable downloads. The compact main figure uses
   108 common runs and examples; the larger source set contains 126 runs.

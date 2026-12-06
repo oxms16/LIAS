@@ -79,7 +79,7 @@ files; after intentional edits, regenerate the manifest with the repository buil
 
 This bundle does not provide a qualified Linux perf/CAT adapter or reproduce
 historical closed-loop results. The full experiment artifact is available at
-[TPDS_interference](https://github.com/oxms16/TPDS_interference).
+[LIAS](https://github.com/oxms16/LIAS).
 Source paths in provenance and model metadata identify historical origins; they
 are not runtime dependencies of this folder.
 

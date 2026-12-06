@@ -1,5 +1,7 @@
 """Recompute B/C descriptive statistics from all 60 completed formal runs."""
+import argparse
 import csv
+import gzip
 import hashlib
 import json
 import math
@@ -10,7 +12,13 @@ from statistics import mean, median, stdev
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-data = json.loads((HERE / 'BC_evidence.json').read_text(encoding='utf-8'))
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--output-dir', type=Path,
+                    default=HERE.parents[1]/'reproduced/BC_revision_20261124')
+OUT = parser.parse_args().output_dir.resolve()
+OUT.mkdir(parents=True, exist_ok=True)
+with gzip.open(HERE / 'BC_evidence.json.gz', 'rt', encoding='utf-8') as source:
+    data = json.load(source)
 manifest = json.loads((HERE.parents[1] / 'output/final_experiment_handoff_20261124/manifest.json').read_text(encoding='utf-8-sig'))
 expected_prior = {r['name']:r['sha256'] for r in manifest['files']}
 prior_locations = {r['case']:r['local_folder'] for r in manifest['mapping'] if r['kind']=='formal'}
@@ -42,7 +50,7 @@ def write_csv(name, rows):
     if not rows:
         return
     keys = list(dict.fromkeys(k for r in rows for k in r))
-    with (HERE / name).open('w', encoding='utf-8-sig', newline='') as out:
+    with (OUT / name).open('w', encoding='utf-8-sig', newline='') as out:
         w = csv.DictWriter(out, fieldnames=keys)
         w.writeheader()
         w.writerows(rows)
@@ -227,5 +235,5 @@ summary={'runs':run_rows,'groups':group_rows,'applications':app_rows,'events':ev
          'event_definition':'new alarm rising edge within 15s after observed event confirmation; EIE uses recorded new_alarm; C uses false-to-true IIE alarm transition because its streak saturates at 3. Only full frames wholly inside window; prior alarms and eligible seconds reported separately.',
          'source_evidence_sha256':hashlib.sha256((HERE/'BC_evidence.json.gz').read_bytes()).hexdigest(),
          'scope':'Five completed LC applications; Login paused. No raw perf or request-level latency re-audit claimed here; recorded rates, references, terms, smoothing and UCL independently recalculated.'}
-(HERE/'BC_statistics.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf-8')
+(OUT/'BC_statistics.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf-8')
 print(json.dumps({'verification':verification,'applications':app_rows},indent=2))

@@ -1,9 +1,10 @@
 """Read-only aggregation of recorded frames in manuscript evaluation batches."""
-import json, subprocess
+import gzip, json, subprocess
 from pathlib import Path
 W=Path(__file__).resolve().parents[2]
 manifest=json.loads((W/'output/final_experiment_handoff_20261124/manifest.json').read_text(encoding='utf-8-sig'))
-bc=json.loads((W/'output/BC_revision_20261124/BC_evidence.json').read_bytes())
+with gzip.open(W/'output/BC_revision_20261124/BC_evidence.json.gz', 'rt', encoding='utf-8') as source:
+    bc=json.load(source)
 folders={r['original_folder']: 'BC_E_F_primary' for r in manifest['mapping'] if r['kind']=='formal'}
 for run in bc['runs']:folders[run['folder']]='BC_fixed_resource'
 roots={

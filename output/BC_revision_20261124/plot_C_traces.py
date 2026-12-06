@@ -7,6 +7,7 @@ post-start sample through LC exit, including the queue-draining stage.
 Quantitative grid; Python only; existing Figure 11 style inherited, not data logic.
 """
 import csv
+import gzip
 import json
 import math
 import sys
@@ -26,7 +27,8 @@ OUT.mkdir(exist_ok=True)
 sys.path.insert(0, str(Path.home() / '.codex/skills/nature-figure/scripts'))
 from audit_panel_alignment import require_matplotlib_panel_alignment
 
-bundle = json.loads((HERE/'BC_evidence.json').read_text(encoding='utf-8'))
+with gzip.open(HERE/'BC_evidence.json.gz', 'rt', encoding='utf-8') as source:
+    bundle = json.load(source)
 runs = [e['files'] for e in bundle['runs'] if e['files']['case.json']['stage']=='C']
 assert len(runs)==15
 apps = ['xapian','moses','img-dnn','specjbb','masstree']

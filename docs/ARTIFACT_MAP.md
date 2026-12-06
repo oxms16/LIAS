@@ -7,7 +7,7 @@ potentially changing rendered figure numbers.
 | Paper topic / asset | Main source / evidence | Scope |
 |---|---|---|
 | Unified configurable algorithm API | `src/lias/`, `examples/configs/`, `docs/LIAS_PACKAGE.md` | New common core and backend interface; offline migration checks, not a new hardware result |
-| Independent algorithm delivery | `standalone/lias/`, `tools/build_standalone.py` | Copyable source bundle with local frozen models, portable tests and simulated backend; regenerated from the canonical core |
+| Independent algorithm delivery | `standalone/lias-0.1.0.zip`, `tools/build_standalone.py` | Complete source bundle with local frozen models and portable tests; expanded folder generated instead of duplicated in Git |
 | EIE/IIE moving references and EWMA/UCL | `runtime/moving_ref_rf_bic_20261123/moving_signals.py`, `signals_live.py` | Original experiment implementation |
 | Joint decisions and post-action tau | Same directory, `controller.py`, `case_engine.py`, `sampling.py`, `actor.py` | Preserves observed control/learning rules |
 | Self-contained vendor form of those mechanisms | `runtime/paper_remaining_20261124_v12/paper_remaining_20261123/vendor/` | Used by remaining B/C/E/F experiments |
@@ -25,6 +25,10 @@ potentially changing rendered figure numbers.
 | New parameter implementation | `runtime/hyperparameter_20261130`, `hyperparameter_source_20261130` | Code/protocol only unless independent completion evidence is supplied |
 | Original characterization, RF feature ranking, collection overhead, knee scans | `legacy/test_inter`, `legacy/inter_pcm`, `legacy/perf_metrics`, `legacy/data_qps_lat`, `legacy/data_tailbench_lats` | Source notebooks/scripts retain original path dependencies; no claim of complete raw-data packaging |
 | System/selection/venn diagrams and other older figures | `paper_figures/`, `provenance/manuscript_assets.json` | PDF assets included; editable diagram originals and some exact generation pipelines not recovered |
+
+Historical `legacy/` and `historical_analysis/` paths in this map are preserved
+as archive members in `runtime/history_sources.tar.gz`. Restore them with
+`python tools/restore_history.py`; see [the reduced layout](REPOSITORY_LAYOUT.md).
 
 Original snapshots are organized by experimental provenance rather than rewritten
 into one supposed system version. Never replace frozen models or input lists in

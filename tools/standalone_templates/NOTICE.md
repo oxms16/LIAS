@@ -2,7 +2,7 @@
 
 This package is extracted from the LIAS research artifact for *Quantifying
 Colocation Interference via Performance Counters in Multi-tenant Clouds*:
-https://github.com/oxms16/TPDS_interference
+https://github.com/oxms16/LIAS
 
 Algorithm source origins and their hashes are recorded in
 `provenance/algorithm_sources.json`. Original model identity files accompany the

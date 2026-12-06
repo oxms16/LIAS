@@ -23,8 +23,9 @@ and the service action/learning demonstration.
 
 ## Delivery and maintenance
 
-`standalone/lias/` is the complete copyable folder. `standalone/lias-0.1.0.zip`
-contains that payload under `lias-0.1.0/`. Models are unchanged frozen exports.
+`standalone/lias-0.1.0.zip` is the complete tracked delivery, containing the
+payload under `lias-0.1.0/`. The expanded `standalone/lias/` folder is generated
+and ignored to avoid duplicating maintained source in Git. Models are unchanged frozen exports.
 The core's 12 Python files are copied byte-for-byte from `src/lias/`.
 Regenerate after canonical source or template changes:
 
