@@ -6,6 +6,8 @@ potentially changing rendered figure numbers.
 
 | Paper topic / asset | Main source / evidence | Scope |
 |---|---|---|
+| Unified configurable algorithm API | `src/lias/`, `examples/configs/`, `docs/LIAS_PACKAGE.md` | New common core and backend interface; offline migration checks, not a new hardware result |
+| Independent algorithm delivery | `standalone/lias/`, `tools/build_standalone.py` | Copyable source bundle with local frozen models, portable tests and simulated backend; regenerated from the canonical core |
 | EIE/IIE moving references and EWMA/UCL | `runtime/moving_ref_rf_bic_20261123/moving_signals.py`, `signals_live.py` | Original experiment implementation |
 | Joint decisions and post-action tau | Same directory, `controller.py`, `case_engine.py`, `sampling.py`, `actor.py` | Preserves observed control/learning rules |
 | Self-contained vendor form of those mechanisms | `runtime/paper_remaining_20261124_v12/paper_remaining_20261123/vendor/` | Used by remaining B/C/E/F experiments |

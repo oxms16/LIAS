@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "application": "moses",
+  "mode": "C",
+  "eie_features": [
+    "cpu-clock",
+    "task-clock",
+    "offcore_response.demand_rfo.llc_miss.remote_hitm",
+    "l2_lines_in.i",
+    "bus-cycles",
+    "icache.ifdata_stall",
+    "l2_trans.demand_data_rd",
+    "dtlb_load_misses.walk_duration",
+    "cpu_clk_unhalted.one_thread_active",
+    "cpu_clk_unhalted.ref_xclk_any"
+  ],
+  "iie_features": [
+    "cpu-clock",
+    "int_misc.recovery_cycles",
+    "uops_executed.core_cycles_ge_1",
+    "cache-references",
+    "fp_arith_inst_retired.scalar_double",
+    "br_inst_exec.taken_conditional",
+    "cpu_clk_unhalted.thread_p",
+    "dtlb_load_misses.stlb_hit_2m",
+    "cycle_activity.cycles_mem_any",
+    "move_elimination.int_eliminated"
+  ],
+  "rf_features": [
+    "node-load-misses",
+    "cpu-migrations",
+    "mem_load_uops_l3_miss_retired.remote_dram",
+    "l1d_pend_miss.pending",
+    "cpu_clk_unhalted.ref_xclk",
+    "offcore_response.all_reads.llc_miss.remote_hitm",
+    "cpu-cycles",
+    "uops_issued.stall_cycles",
+    "idq_uops_not_delivered.cycles_fe_was_ok",
+    "cpu_clk_unhalted.ref_xclk_any"
+  ],
+  "model_path": "../../models/moses/rf_arrays.npz",
+  "model_sha256": "5a7562612ae5a452c0a7a9f01ab5ed694e99683982aa78e73fc9ea88bbf6497e",
+  "detection": {
+    "reference_samples": 20,
+    "ucl_window": 20,
+    "alpha": 0.3,
+    "limit": 3.0,
+    "eie_confirmation": 3,
+    "iie_confirmation": 3,
+    "gap_tolerance_seconds": 0.05
+  },
+  "learning": {
+    "initial_tau": 0.16420876295783235,
+    "samples": 10,
+    "quantile": 0.95,
+    "beta": 0.5,
+    "normal_interval_seconds": 1.0,
+    "learning_interval_seconds": 0.5
+  },
+  "resources": {
+    "initial_cores": 3,
+    "initial_ways": 8,
+    "max_cores": 6,
+    "max_ways": 12,
+    "iie_cpu_step": 1,
+    "cpu_small_step": 1,
+    "cpu_large_step": 2,
+    "cache_small_step": 2,
+    "cache_large_step": 4,
+    "growth_boundary": 1.0
+  },
+  "auxiliary": {
+    "features": [
+      "resource_stalls.any",
+      "cycle_activity.stalls_l1d_miss"
+    ],
+    "denominator": "instructions",
+    "reference_samples": 20,
+    "ucl_window": 20,
+    "alpha": 0.3,
+    "limit": 3.0,
+    "confirmation": 3,
+    "denominator_floor": 1.0,
+    "epsilon": 1e-06
+  }
+}
