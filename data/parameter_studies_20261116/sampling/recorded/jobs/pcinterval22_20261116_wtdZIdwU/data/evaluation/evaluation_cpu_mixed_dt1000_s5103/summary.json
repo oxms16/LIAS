@@ -1,0 +1,158 @@
+{
+  "case": {
+    "id": "evaluation_cpu_mixed_dt1000_s5103",
+    "phase": "evaluation",
+    "interval_ms": 1000,
+    "seed": 5103,
+    "input": "cpu_mixed",
+    "events": [
+      {
+        "kind": "qps",
+        "seconds": 100,
+        "role": "traffic_step_1",
+        "qps": 1800
+      },
+      {
+        "kind": "pressure",
+        "seconds": 140,
+        "role": "external_on",
+        "qps": null
+      },
+      {
+        "kind": "qps",
+        "seconds": 170,
+        "role": "traffic_step_2",
+        "qps": 3000
+      },
+      {
+        "kind": "pressure_stop",
+        "seconds": 220,
+        "role": "external_off",
+        "qps": null
+      },
+      {
+        "kind": "qps",
+        "seconds": 240,
+        "role": "traffic_step_3",
+        "qps": 600
+      }
+    ],
+    "request_trace": [
+      [
+        0,
+        600
+      ],
+      [
+        100,
+        1800
+      ],
+      [
+        170,
+        3000
+      ],
+      [
+        240,
+        600
+      ]
+    ],
+    "nominal_roi_seconds": 300,
+    "expected_requests": 432000,
+    "external": "cpu",
+    "with_be": false,
+    "layout": "private",
+    "ordinal": 12,
+    "planned": 18
+  },
+  "status": "passed",
+  "checks": {
+    "no_failure": true,
+    "LC_exit0": true,
+    "fresh_binary": true,
+    "count_within9": true,
+    "clock_integrity": true,
+    "all_events": true,
+    "driver_timing": true,
+    "reporter": true,
+    "PMU_coverage": true,
+    "perf_exit": true,
+    "ready_before_inputs": true,
+    "pressure_lifecycle": true,
+    "pressure_placement": true,
+    "restored": true,
+    "no_cleanup_errors": true,
+    "no_actions": true
+  },
+  "failure": null,
+  "cleanup_errors": [],
+  "requests": 432000,
+  "expected_requests": 432000,
+  "roi_seconds": 16.70809756219387,
+  "LC_exit_seconds": 507.79336792603135,
+  "P99_ms": 31857.4537739,
+  "clock_integrity": {
+    "passed": true,
+    "checks": {
+      "nonempty_three_columns": true,
+      "all_latencies_within_run_duration": true,
+      "queue_plus_service_equals_sojourn": true,
+      "periodic_latency_within_run_duration": true
+    },
+    "elapsed_seconds": 507.79336792603135,
+    "guard_seconds": 1.0,
+    "impossible_rows": 0,
+    "inconsistent_rows": 0,
+    "impossible_reports": 0,
+    "maximum_ns": [
+      32090316769,
+      153401274,
+      32091816749
+    ],
+    "scope": "Keep all data;reject impossible measurements,not slow but physically possible outcomes"
+  },
+  "restored": true,
+  "latency_sha256": "319823927b7678edbe6b97cec1a82a4eda31454e2496ccc1d48127f56c772613",
+  "baseline": {
+    "cpu-clock": 712.6398741575671,
+    "task-clock": 713.0637461651994,
+    "context-switches": 817.0881408427379,
+    "itlb_misses.walk_completed_2m_4m": 1259.3902557349975,
+    "dtlb_load_misses.walk_completed_1g": 890.5314488300728,
+    "itlb_misses.stlb_hit_2m": 12093.462461599558,
+    "page_walker_loads.itlb_l3": 37637.142679912096,
+    "machine_clears.smc": 697.8116744135616,
+    "dtlb_load_misses.walk_completed_2m_4m": 169873.08343227004,
+    "page_walker_loads.dtlb_l3": 191731.01292208888,
+    "int_misc.recovery_cycles_any": 78001721.89352925,
+    "cpu_clk_unhalted.one_thread_active": 68602015.50705902,
+    "topdown-fetch-bubbles": 1276511666.7267113,
+    "uops_executed_port.port_1": 317415604.29729956,
+    "br_inst_exec.all_indirect_near_return": 21977932.808833577,
+    "arith.fpu_div_active": 2566543.303454345,
+    "resource_stalls.any": 849268325.0851953,
+    "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 18691.94023009833,
+    "cycle_activity.stalls_l1d_miss": 235645171.80328816,
+    "uops_executed.core": 2618132840.0530734
+  },
+  "active_monitor_coverage": 0.9959100204498977,
+  "pressure_cleanup": {
+    "restored": true,
+    "started": true,
+    "ready_seconds": 157.18476612120867,
+    "stopped_seconds": 237.04700107127428,
+    "planned_stop": true,
+    "oom_killed": false,
+    "exit_after_owned_stop": 0,
+    "live_before_our_stop": true
+  },
+  "pressure_ready_seconds": 157.18476612120867,
+  "pressure_stop_seconds": 237.04700107127428,
+  "pressure_CPU_seconds": 141.48,
+  "clock_ticks_per_second": 100,
+  "actual_resource_actions": 0,
+  "SVM_calls": 0,
+  "thresholds": {
+    "5": 1.0955569686908526,
+    "8": 1.0998029736997144,
+    "10": 1.2258526942822319
+  }
+}

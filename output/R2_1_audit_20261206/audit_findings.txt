@@ -1,0 +1,30 @@
+R2.1 existing-data audit, 2026-12-06
+All 126 existing run summaries and frames found on tpds; all summary SHA-256 values match plotting sources. 27,397 main-frame rows. Existing 36 C traces match collected rows exactly. No experiments executed.
+
+Retrospective onset scoring uses a 15-second window, matching the response-window duration already used in manuscript VII-G. Actual observed injection timestamps are used. Only valid, full, unsuppressed frames are scored. EIE/A use recorded new_alarm; IIE uses rising edges of confirmed ready alarms. Misses remain in the denominator. Median delays condition on detection. These are QPS-rise and injected-stress onset results, not independently labeled saturation classification.
+B/I inactive channels are still recorded; their detector outputs must not be presented as enabled controller decisions.
+
+{'scope': 'mixed', 'mode': 'B', 'event': 'traffic_up', 'channel': 'iie', 'events': '27', 'detected': '27', 'onset_detection_pct': '100.0', 'median_delay_s': '3.219202607870102', 'violation_and_detection_pairs': '27', 'median_lead_s': '-1.6728291437029839'}
+{'scope': 'mixed', 'mode': 'B', 'event': 'external_on', 'channel': 'eie', 'events': '27', 'detected': '17', 'onset_detection_pct': '62.96296296296296', 'median_delay_s': '3.7599054239690304', 'violation_and_detection_pairs': '17', 'median_lead_s': '-2.9639672823250294'}
+{'scope': 'mixed', 'mode': 'B', 'event': 'external_on', 'channel': 'aux', 'events': '27', 'detected': '18', 'onset_detection_pct': '66.66666666666667', 'median_delay_s': '3.8634745106101036', 'violation_and_detection_pairs': '18', 'median_lead_s': '-3.2664380874484777'}
+{'scope': 'mixed', 'mode': 'B', 'event': 'external_on', 'channel': 'external_union', 'events': '27', 'detected': '24', 'onset_detection_pct': '88.88888888888889', 'median_delay_s': '3.6411733757704496', 'violation_and_detection_pairs': '24', 'median_lead_s': '-2.915055327117443'}
+{'scope': 'mixed', 'mode': 'I', 'event': 'traffic_up', 'channel': 'iie', 'events': '27', 'detected': '27', 'onset_detection_pct': '100.0', 'median_delay_s': '3.3135230503976345', 'violation_and_detection_pairs': '24', 'median_lead_s': '-1.4411262478679419'}
+{'scope': 'mixed', 'mode': 'I', 'event': 'external_on', 'channel': 'eie', 'events': '27', 'detected': '18', 'onset_detection_pct': '66.66666666666667', 'median_delay_s': '5.347796101123095', 'violation_and_detection_pairs': '18', 'median_lead_s': '-4.694588826969266'}
+{'scope': 'mixed', 'mode': 'I', 'event': 'external_on', 'channel': 'aux', 'events': '27', 'detected': '20', 'onset_detection_pct': '74.07407407407408', 'median_delay_s': '3.6338003631681204', 'violation_and_detection_pairs': '20', 'median_lead_s': '-2.96596547216177'}
+{'scope': 'mixed', 'mode': 'I', 'event': 'external_on', 'channel': 'external_union', 'events': '27', 'detected': '24', 'onset_detection_pct': '88.88888888888889', 'median_delay_s': '3.6338003631681204', 'violation_and_detection_pairs': '24', 'median_lead_s': '-2.9022787176072598'}
+{'scope': 'mixed', 'mode': 'C', 'event': 'traffic_up', 'channel': 'iie', 'events': '27', 'detected': '27', 'onset_detection_pct': '100.0', 'median_delay_s': '3.3312875777482986', 'violation_and_detection_pairs': '25', 'median_lead_s': '-1.8315241485834122'}
+{'scope': 'mixed', 'mode': 'C', 'event': 'external_on', 'channel': 'eie', 'events': '27', 'detected': '11', 'onset_detection_pct': '40.74074074074074', 'median_delay_s': '8.203464951366186', 'violation_and_detection_pairs': '11', 'median_lead_s': '-7.5969871543347836'}
+{'scope': 'mixed', 'mode': 'C', 'event': 'external_on', 'channel': 'aux', 'events': '27', 'detected': '24', 'onset_detection_pct': '88.88888888888889', 'median_delay_s': '3.8121454045176506', 'violation_and_detection_pairs': '24', 'median_lead_s': '-3.06304993852973'}
+{'scope': 'mixed', 'mode': 'C', 'event': 'external_on', 'channel': 'external_union', 'events': '27', 'detected': '25', 'onset_detection_pct': '92.5925925925926', 'median_delay_s': '3.7911724112927914', 'violation_and_detection_pairs': '25', 'median_lead_s': '-2.9105713590979576'}
+
+C mixed QPS-rise windows also contain original EIE new alarms in 22/27 cases and EIE-or-A in 24/27 cases, before external injection. This shows detector responses are not exclusive cause labels. C external-on windows contain IIE rising edges in 3/27 cases; request rate remains high there. Do not equate these counts automatically with causal false positives.
+
+RF-only verified resource-changing actions whose RF sampling interval lies fully inside external injection: resource-type mismatch against injected stress is B 5/44 (11.36%), C 0/26 (0%). CPU stress expects CPU addition; cache/memory expect LLC addition. Excludes joint IIE actions, no-stress actions, no-op classifications and boundary samples. This is a restricted action-target compatibility check, not overall incorrect mitigation rate.
+
+The RF sample classification metrics computed from current Figure 12 are in figure12_sample_classification_metrics.csv. They are NOT event-level cause-identification metrics.
+
+The code route(e,a,i,mode) shows B enables EIE OR auxiliary A; C also includes A, with RF localization. B is not strict EIE-only, C is not strict two-signal EIE+IIE. Strict closed-loop pure EIE ablations require new runs if those exact comparisons are claimed.
+
+Initial tau source is prior fixed-resource physical calibration; protocol specifies frozen RF and predeclared formal runs. This supports separate calibration/testing, but does not by itself establish an untouched final test after every design decision.
+
+Missing for complete reviewer compliance: explicit independent operational labels for intrinsic saturation versus mere QPS increase, full cause-event/negative-exposure and action-correctness scoring protocol; strict EIE-only ablation runs if required. Existing logs suffice for further retrospective alarm/latency/action statistics. Do not claim a positive detection lead time: current post-onset P99-report comparison yields negative medians and may already begin in violation.

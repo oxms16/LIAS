@@ -1,0 +1,270 @@
+{
+  "status_at_snapshot": {
+    "state": "running",
+    "phase": "D_evaluation",
+    "observed_utc": "2026-12-05T11:22:25.858072+00:00",
+    "inspection_seconds": 3600,
+    "completed": 41,
+    "planned": 72,
+    "active": "D_masstree_cpu_s1260503",
+    "pid": 406774,
+    "attempt": 1,
+    "attempt_folder": "D_masstree_cpu_s1260503"
+  },
+  "snapshot_completed_runs": 41,
+  "complete_application_results": [
+    {
+      "application": "img-dnn",
+      "model": "LR",
+      "n": 360,
+      "accuracy": 0.8694444444444445,
+      "macro_f1": 0.8598920208009009,
+      "seed_accuracy": {
+        "1260501": 0.9,
+        "1260503": 0.75,
+        "1260505": 0.9583333333333334
+      }
+    },
+    {
+      "application": "img-dnn",
+      "model": "DT",
+      "n": 360,
+      "accuracy": 0.9055555555555556,
+      "macro_f1": 0.9020611957495839,
+      "seed_accuracy": {
+        "1260501": 0.975,
+        "1260503": 0.825,
+        "1260505": 0.9166666666666666
+      }
+    },
+    {
+      "application": "img-dnn",
+      "model": "RF_table",
+      "n": 360,
+      "accuracy": 0.9722222222222222,
+      "macro_f1": 0.9721362229102166,
+      "seed_accuracy": {
+        "1260501": 0.9916666666666667,
+        "1260503": 1.0,
+        "1260505": 0.925
+      }
+    },
+    {
+      "application": "img-dnn",
+      "model": "SVM",
+      "n": 360,
+      "accuracy": 0.9138888888888889,
+      "macro_f1": 0.9112567193613028,
+      "seed_accuracy": {
+        "1260501": 0.95,
+        "1260503": 0.7916666666666666,
+        "1260505": 1.0
+      }
+    },
+    {
+      "application": "img-dnn",
+      "model": "MLP",
+      "n": 360,
+      "accuracy": 0.8888888888888888,
+      "macro_f1": 0.8831168831168832,
+      "seed_accuracy": {
+        "1260501": 0.95,
+        "1260503": 0.75,
+        "1260505": 0.9666666666666667
+      }
+    },
+    {
+      "application": "img-dnn",
+      "model": "KNN",
+      "n": 360,
+      "accuracy": 0.8944444444444445,
+      "macro_f1": 0.8895206098979196,
+      "seed_accuracy": {
+        "1260501": 0.9583333333333334,
+        "1260503": 0.75,
+        "1260505": 0.975
+      }
+    },
+    {
+      "application": "img-dnn",
+      "model": "RF_system_refit",
+      "n": 360,
+      "accuracy": 0.9722222222222222,
+      "macro_f1": 0.9721362229102166,
+      "seed_accuracy": {
+        "1260501": 0.9916666666666667,
+        "1260503": 1.0,
+        "1260505": 0.925
+      }
+    },
+    {
+      "application": "moses",
+      "model": "LR",
+      "n": 360,
+      "accuracy": 0.7361111111111112,
+      "macro_f1": 0.6510765693971801,
+      "seed_accuracy": {
+        "1260501": 0.7416666666666667,
+        "1260503": 0.7333333333333333,
+        "1260505": 0.7333333333333333
+      }
+    },
+    {
+      "application": "moses",
+      "model": "DT",
+      "n": 360,
+      "accuracy": 0.625,
+      "macro_f1": 0.563163289453763,
+      "seed_accuracy": {
+        "1260501": 0.6833333333333333,
+        "1260503": 0.5916666666666667,
+        "1260505": 0.6
+      }
+    },
+    {
+      "application": "moses",
+      "model": "RF_table",
+      "n": 360,
+      "accuracy": 0.5277777777777778,
+      "macro_f1": 0.4751566599469807,
+      "seed_accuracy": {
+        "1260501": 0.5083333333333333,
+        "1260503": 0.5333333333333333,
+        "1260505": 0.5416666666666666
+      }
+    },
+    {
+      "application": "moses",
+      "model": "SVM",
+      "n": 360,
+      "accuracy": 0.7444444444444445,
+      "macro_f1": 0.6768321062875519,
+      "seed_accuracy": {
+        "1260501": 0.7583333333333333,
+        "1260503": 0.75,
+        "1260505": 0.725
+      }
+    },
+    {
+      "application": "moses",
+      "model": "MLP",
+      "n": 360,
+      "accuracy": 0.75,
+      "macro_f1": 0.6637381497221314,
+      "seed_accuracy": {
+        "1260501": 0.75,
+        "1260503": 0.75,
+        "1260505": 0.75
+      }
+    },
+    {
+      "application": "moses",
+      "model": "KNN",
+      "n": 360,
+      "accuracy": 0.625,
+      "macro_f1": 0.5857068759949794,
+      "seed_accuracy": {
+        "1260501": 0.7833333333333333,
+        "1260503": 0.5333333333333333,
+        "1260505": 0.5583333333333333
+      }
+    },
+    {
+      "application": "moses",
+      "model": "RF_system_refit",
+      "n": 360,
+      "accuracy": 0.5111111111111111,
+      "macro_f1": 0.4590907376169846,
+      "seed_accuracy": {
+        "1260501": 0.525,
+        "1260503": 0.5083333333333333,
+        "1260505": 0.5
+      }
+    },
+    {
+      "application": "xapian",
+      "model": "LR",
+      "n": 360,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "seed_accuracy": {
+        "1260501": 1.0,
+        "1260503": 1.0,
+        "1260505": 1.0
+      }
+    },
+    {
+      "application": "xapian",
+      "model": "DT",
+      "n": 360,
+      "accuracy": 0.8361111111111111,
+      "macro_f1": 0.8163836923821709,
+      "seed_accuracy": {
+        "1260501": 0.8,
+        "1260503": 0.8916666666666667,
+        "1260505": 0.8166666666666667
+      }
+    },
+    {
+      "application": "xapian",
+      "model": "RF_table",
+      "n": 360,
+      "accuracy": 0.9972222222222222,
+      "macro_f1": 0.997222136485694,
+      "seed_accuracy": {
+        "1260501": 1.0,
+        "1260503": 0.9916666666666667,
+        "1260505": 1.0
+      }
+    },
+    {
+      "application": "xapian",
+      "model": "SVM",
+      "n": 360,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "seed_accuracy": {
+        "1260501": 1.0,
+        "1260503": 1.0,
+        "1260505": 1.0
+      }
+    },
+    {
+      "application": "xapian",
+      "model": "MLP",
+      "n": 360,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "seed_accuracy": {
+        "1260501": 1.0,
+        "1260503": 1.0,
+        "1260505": 1.0
+      }
+    },
+    {
+      "application": "xapian",
+      "model": "KNN",
+      "n": 360,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "seed_accuracy": {
+        "1260501": 1.0,
+        "1260503": 1.0,
+        "1260505": 1.0
+      }
+    },
+    {
+      "application": "xapian",
+      "model": "RF_system_refit",
+      "n": 360,
+      "accuracy": 0.9972222222222222,
+      "macro_f1": 0.997222136485694,
+      "seed_accuracy": {
+        "1260501": 1.0,
+        "1260503": 0.9916666666666667,
+        "1260505": 1.0
+      }
+    }
+  ],
+  "warning": "Interim results only. Three complete applications; no six-app pooled accuracy, no model tuning."
+}

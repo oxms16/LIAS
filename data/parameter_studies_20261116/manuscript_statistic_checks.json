@@ -1,0 +1,288 @@
+{
+  "date": "2026-11-20",
+  "passed": true,
+  "scope": "Arithmetic reassembly from existing verified event, action and per-run records; no signal replay, new collection, fitting or physical run",
+  "sensitivity": {
+    "physical_source_runs": 45,
+    "related_replays": 540,
+    "aggregates_verified": 72,
+    "per_run_score_rows": 3240,
+    "selected_rows": [
+      {
+        "config": "default",
+        "channel": "EIE",
+        "TP": 29,
+        "FP": 25,
+        "FN": 6,
+        "unknown_positive": 1,
+        "delays_detected_median": 3.5776618905365467
+      },
+      {
+        "config": "default",
+        "channel": "IIE",
+        "TP": 27,
+        "FP": 3,
+        "FN": 6,
+        "unknown_positive": 0,
+        "delays_detected_median": 3.906883716583252
+      },
+      {
+        "config": "W_10",
+        "channel": "EIE",
+        "TP": 0,
+        "FP": 26,
+        "FN": 35,
+        "unknown_positive": 1,
+        "delays_detected_median": null
+      },
+      {
+        "config": "W_30",
+        "channel": "EIE",
+        "TP": 32,
+        "FP": 34,
+        "FN": 3,
+        "unknown_positive": 1,
+        "delays_detected_median": 2.6266907155513763
+      },
+      {
+        "config": "alpha_0.1",
+        "channel": "EIE",
+        "TP": 0,
+        "FP": 57,
+        "FN": 35,
+        "unknown_positive": 1,
+        "delays_detected_median": null
+      },
+      {
+        "config": "alpha_0.5",
+        "channel": "EIE",
+        "TP": 29,
+        "FP": 25,
+        "FN": 6,
+        "unknown_positive": 1,
+        "delays_detected_median": 2.6454919315874577
+      },
+      {
+        "config": "L_2.0",
+        "channel": "EIE",
+        "TP": 32,
+        "FP": 49,
+        "FN": 3,
+        "unknown_positive": 1,
+        "delays_detected_median": 2.5384060069918633
+      },
+      {
+        "config": "L_4.0",
+        "channel": "EIE",
+        "TP": 0,
+        "FP": 0,
+        "FN": 35,
+        "unknown_positive": 1,
+        "delays_detected_median": null
+      },
+      {
+        "config": "k_2",
+        "channel": "IIE",
+        "TP": 28,
+        "FP": 3,
+        "FN": 5,
+        "unknown_positive": 0,
+        "delays_detected_median": 2.8993387408554554
+      },
+      {
+        "config": "k_4",
+        "channel": "IIE",
+        "TP": 27,
+        "FP": 3,
+        "FN": 6,
+        "unknown_positive": 0,
+        "delays_detected_median": 4.915088601410389
+      },
+      {
+        "config": "tau_multiplier_0.8",
+        "channel": "IIE",
+        "TP": 27,
+        "FP": 8,
+        "FN": 6,
+        "unknown_positive": 0,
+        "delays_detected_median": 3.9049934931099415
+      },
+      {
+        "config": "tau_multiplier_1.2",
+        "channel": "IIE",
+        "TP": 27,
+        "FP": 3,
+        "FN": 6,
+        "unknown_positive": 0,
+        "delays_detected_median": 3.9101349264383316
+      }
+    ]
+  },
+  "PC_count_and_interval": {
+    "physical_calibrations": 4,
+    "physical_evaluations": 18,
+    "PC_subsets_share_capture": true,
+    "first_onset_results": [
+      {
+        "interval_ms": 1000,
+        "IIE_count": 5,
+        "first_onset_new_alarm": 6,
+        "first_onset_known": 6,
+        "detected_median_seconds": 4.044299431145191,
+        "normal_new_alarm_edges": 0
+      },
+      {
+        "interval_ms": 1000,
+        "IIE_count": 8,
+        "first_onset_new_alarm": 6,
+        "first_onset_known": 6,
+        "detected_median_seconds": 4.044299431145191,
+        "normal_new_alarm_edges": 0
+      },
+      {
+        "interval_ms": 1000,
+        "IIE_count": 10,
+        "first_onset_new_alarm": 6,
+        "first_onset_known": 6,
+        "detected_median_seconds": 4.044299431145191,
+        "normal_new_alarm_edges": 0
+      },
+      {
+        "interval_ms": 2000,
+        "IIE_count": 5,
+        "first_onset_new_alarm": 6,
+        "first_onset_known": 6,
+        "detected_median_seconds": 7.060289101675153,
+        "normal_new_alarm_edges": 0
+      },
+      {
+        "interval_ms": 2000,
+        "IIE_count": 8,
+        "first_onset_new_alarm": 6,
+        "first_onset_known": 6,
+        "detected_median_seconds": 7.060289101675153,
+        "normal_new_alarm_edges": 0
+      },
+      {
+        "interval_ms": 2000,
+        "IIE_count": 10,
+        "first_onset_new_alarm": 6,
+        "first_onset_known": 6,
+        "detected_median_seconds": 7.060289101675153,
+        "normal_new_alarm_edges": 0
+      }
+    ]
+  },
+  "learning_length": {
+    "physical_runs": 24,
+    "action_records": 50,
+    "learning_results": [
+      {
+        "strategy": "R20",
+        "actions": 24,
+        "completed_learning_epochs": 22,
+        "next_ready_delay_median_seconds": 21.72528705559671
+      },
+      {
+        "strategy": "R10",
+        "actions": 26,
+        "completed_learning_epochs": 24,
+        "next_ready_delay_median_seconds": 11.700857065618038
+      }
+    ],
+    "physical_pairs_verified": 12,
+    "single3000_pairs": [
+      {
+        "seed": 2401,
+        "second_action_advance_seconds": 10.020396519452333,
+        "R20_periods_over10_percent": 35.95505617977528,
+        "R10_periods_over10_percent": 19.10112359550562,
+        "core_seconds_change_percent": 11.451864763774843,
+        "whole_request_P99_change_percent": 2.085439319145266
+      },
+      {
+        "seed": 2402,
+        "second_action_advance_seconds": 9.939280182123184,
+        "R20_periods_over10_percent": 30.337078651685392,
+        "R10_periods_over10_percent": 21.11111111111111,
+        "core_seconds_change_percent": 1.5796072163812847,
+        "whole_request_P99_change_percent": 22.97454217342294
+      },
+      {
+        "seed": 2403,
+        "second_action_advance_seconds": 9.881332747638226,
+        "R20_periods_over10_percent": 29.545454545454547,
+        "R10_periods_over10_percent": 19.10112359550562,
+        "core_seconds_change_percent": 4.69354828851356,
+        "whole_request_P99_change_percent": -1.0139476862043861
+      }
+    ]
+  },
+  "sources": [
+    {
+      "path": "TPDS_interference/main.tex",
+      "bytes": 98792,
+      "sha256": "d7a653dd6b60fdf83b27378f591ae8ebd56d3e984735bf00430a43557391c7fb"
+    },
+    {
+      "path": "revision准备/实验记录/20261116_参数敏感性与准备成本/sensitivity/results.json",
+      "bytes": 6136211,
+      "sha256": "bb1045e4488596250582a5b21e5d5db01a3854e86138db82d51103bf4aa50afa"
+    },
+    {
+      "path": "revision准备/实验记录/20261116_参数敏感性与准备成本/sensitivity/independent_audit.json",
+      "bytes": 501,
+      "sha256": "8d7d914b59f9c72b1f8471e9021ebb0a67b68b9abefbbbc79e115b06aff42e2f"
+    },
+    {
+      "path": "revision准备/实验记录/20261116_参数敏感性与准备成本/参数重算结果解释.md",
+      "bytes": 5350,
+      "sha256": "a0d5e857678643b054f290ec2d3330b1d8eb3f1c61b8a481783b78b081958285"
+    },
+    {
+      "path": "revision准备/实验记录/20261117_IIE数量与采样22次结果/review/analysis.json",
+      "bytes": 301482,
+      "sha256": "2606d49ff98f3511348ae1c20a7f94fbf4264fa270731ecaa5bee04fb2257f66"
+    },
+    {
+      "path": "revision准备/实验记录/20261117_IIE数量与采样22次结果/review/verification.json",
+      "bytes": 1439,
+      "sha256": "c63384dd91720bb4227e9a9dbcd7e0fd8126412cce7f9752a944252464941c06"
+    },
+    {
+      "path": "revision准备/实验记录/20261117_IIE数量与采样22次结果解释.md",
+      "bytes": 9372,
+      "sha256": "1b564b9b4b0e27c874565a26dbc1f0d298354a5f52e50107f7bfd035d8c771b0"
+    },
+    {
+      "path": "revision准备/实验记录/20261113_R20_R10采样24次结果/review/summary.json",
+      "bytes": 17697,
+      "sha256": "78167ffa9800a93e63a50018c4660ddcf6b0d8978f05b9edabd7666c6566cd98"
+    },
+    {
+      "path": "revision准备/实验记录/20261113_R20_R10采样24次结果/review/learning.csv",
+      "bytes": 6232,
+      "sha256": "c1d02dab080faa837b3d7ac0e6e770c977cc5b8144e662e7603bcae10bd2239a"
+    },
+    {
+      "path": "revision准备/实验记录/20261113_R20_R10采样24次结果/review/runs.csv",
+      "bytes": 5499,
+      "sha256": "bc974e7f45e31b15d753d3af8e8ba9a6ae1ac98676e03821c5e7a3e644192f75"
+    },
+    {
+      "path": "revision准备/实验记录/20261113_R20_R10采样24次结果/review/paired.csv",
+      "bytes": 1286,
+      "sha256": "a3b84dd64bf7f3a15b70b2f64dac2a24b22df00631aa3e400cabdf7a88e7235b"
+    },
+    {
+      "path": "revision准备/实验记录/20261113_R20_R10采样24次结果/review/claim_checks.json",
+      "bytes": 4323,
+      "sha256": "ff2fb84f40ea6729a5fadf04a1141a71128b71888c6aab59c6df23e8c7c6aa40"
+    },
+    {
+      "path": "revision准备/实验记录/20261113_R20_R10采样24次结果解释.md",
+      "bytes": 9217,
+      "sha256": "35148898843e3ac4b2b5c7828f906ed21064831c7536bb95016afa0c9ea21ebd"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+﻿item,status,evidence,remaining
+dataset relationship,PARTIALLY_VERIFIED,provenance_audit.json and old-table reproduction,Original six-app exact predictions and train/test intersection not fully recovered
+prospective run-held-out test,VERIFIED_DONE,"72 formal runs, final_verification.json, overlap_audit.csv",Historical feature-selection process remains incomplete
+class precision/recall,VERIFIED_DONE,class_metrics.csv and summary.json confusions,Manuscript integration
+repeat variability,VERIFIED_DONE,"seed_metrics.csv, application_metrics.csv",n=3 precision limitation; no frame-level CI
+tuning and baseline configs,VERIFIED_DONE,"prospective_v1/protocol.json, models_frozen.json, training_inventory.json",Explicitly label RF30 versus RF100 and timing environment
+resource action definitions,PARTIAL_SOURCE_AUDIT,"controller.py resolve_resources, runtime.py apply",Target version alignment and exact hysteresis/failure/rollback statement
+two LC concurrent requests,UNRESOLVED,No concurrent LC test in this batch,Verified arbitration policy or explicit single-LC scope
+manuscript changes,NOT_PERFORMED,Main manuscript preserved,Author-reviewed integration and real table/section locations

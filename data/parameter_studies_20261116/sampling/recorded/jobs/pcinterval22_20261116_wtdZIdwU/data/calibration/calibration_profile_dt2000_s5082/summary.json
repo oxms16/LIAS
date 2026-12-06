@@ -1,0 +1,137 @@
+{
+  "case": {
+    "id": "calibration_profile_dt2000_s5082",
+    "phase": "calibration",
+    "interval_ms": 2000,
+    "seed": 5082,
+    "input": "profile",
+    "events": [
+      {
+        "kind": "qps",
+        "seconds": 140,
+        "role": "traffic_step_1",
+        "qps": 1200
+      },
+      {
+        "kind": "qps",
+        "seconds": 230,
+        "role": "traffic_step_2",
+        "qps": 1800
+      },
+      {
+        "kind": "qps",
+        "seconds": 320,
+        "role": "traffic_step_3",
+        "qps": 600
+      }
+    ],
+    "request_trace": [
+      [
+        0,
+        600
+      ],
+      [
+        140,
+        1200
+      ],
+      [
+        230,
+        1800
+      ],
+      [
+        320,
+        600
+      ]
+    ],
+    "nominal_roi_seconds": 380,
+    "expected_requests": 390000,
+    "external": "none",
+    "with_be": false,
+    "layout": "private",
+    "ordinal": 4,
+    "planned": 4
+  },
+  "status": "passed",
+  "checks": {
+    "no_failure": true,
+    "LC_exit0": true,
+    "fresh_binary": true,
+    "count_within9": true,
+    "clock_integrity": true,
+    "all_events": true,
+    "driver_timing": true,
+    "reporter": true,
+    "PMU_coverage": true,
+    "perf_exit": true,
+    "ready_before_inputs": true,
+    "pressure_lifecycle": true,
+    "pressure_placement": true,
+    "restored": true,
+    "no_cleanup_errors": true,
+    "no_actions": true
+  },
+  "failure": null,
+  "cleanup_errors": [],
+  "requests": 390000,
+  "expected_requests": 390000,
+  "roi_seconds": 15.587770249694586,
+  "LC_exit_seconds": 395.5339573919773,
+  "P99_ms": 9.81104576000001,
+  "clock_integrity": {
+    "passed": true,
+    "checks": {
+      "nonempty_three_columns": true,
+      "all_latencies_within_run_duration": true,
+      "queue_plus_service_equals_sojourn": true,
+      "periodic_latency_within_run_duration": true
+    },
+    "elapsed_seconds": 395.5339573919773,
+    "guard_seconds": 1.0,
+    "impossible_rows": 0,
+    "inconsistent_rows": 0,
+    "impossible_reports": 0,
+    "maximum_ns": [
+      41725755,
+      37996624,
+      45778222
+    ],
+    "scope": "Keep all data;reject impossible measurements,not slow but physically possible outcomes"
+  },
+  "restored": true,
+  "latency_sha256": "102a7c80578cb14ef7216d388bbab731c911291fef3df2e3878f3c35f0af43a2",
+  "baseline": {
+    "cpu-clock": 718.9423881942266,
+    "task-clock": 719.3744209858421,
+    "context-switches": 825.329520526176,
+    "itlb_misses.walk_completed_2m_4m": 1297.7906688970575,
+    "dtlb_load_misses.walk_completed_1g": 893.103302655685,
+    "itlb_misses.stlb_hit_2m": 11185.919751786505,
+    "page_walker_loads.itlb_l3": 40859.60922915101,
+    "machine_clears.smc": 1687.3400259353482,
+    "dtlb_load_misses.walk_completed_2m_4m": 170920.55805786033,
+    "page_walker_loads.dtlb_l3": 191785.70109616805,
+    "int_misc.recovery_cycles_any": 80040890.10060342,
+    "cpu_clk_unhalted.one_thread_active": 69454346.73455817,
+    "topdown-fetch-bubbles": 1300694228.3399694,
+    "uops_executed_port.port_1": 320140864.4733139,
+    "br_inst_exec.all_indirect_near_return": 22161968.508569337,
+    "arith.fpu_div_active": 2577580.027309655,
+    "resource_stalls.any": 869994753.1548164,
+    "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 20321.698344850094,
+    "cycle_activity.stalls_l1d_miss": 240843582.0113577,
+    "uops_executed.core": 2643704396.175984
+  },
+  "active_monitor_coverage": 1.0,
+  "pressure_cleanup": {
+    "restored": true,
+    "started": false,
+    "planned_stop": false
+  },
+  "pressure_ready_seconds": null,
+  "pressure_stop_seconds": null,
+  "pressure_CPU_seconds": 0.0,
+  "clock_ticks_per_second": 100,
+  "actual_resource_actions": 0,
+  "SVM_calls": 0,
+  "thresholds": null
+}

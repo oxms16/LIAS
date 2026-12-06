@@ -1,0 +1,197 @@
+{
+  "version": "IIE-R-window-pair-v1",
+  "role": "R20 versus R10 only; identical1s sampling,raw signed10PC,initial fixedmu,+1core,S3beta0.5. Four inputs x two windows x three fresh arrival seeds=24 independent noBE/noRF runs. User runs formal batch.",
+  "threads": 10,
+  "low_qps": 600,
+  "warmup_seconds": 15,
+  "baseline_frames": 20,
+  "ucl_window": 20,
+  "alpha": 0.3,
+  "ucl_L": 3.0,
+  "floor_native_units_per_second": 1.0,
+  "fixed_T": 0.15,
+  "consecutive": 3,
+  "initial_cores": 3,
+  "initial_ways": 8,
+  "max_cores": 6,
+  "max_ways": 8,
+  "minimum_runtime_percent": 10.0,
+  "minimum_interval_seconds": 0.8,
+  "maximum_interval_seconds": 1.5,
+  "minimum_active_monitor_coverage": 0.9,
+  "maximum_driver_start_lateness_seconds": 1.0,
+  "maximum_report_poll_gap_seconds": 0.9,
+  "minimum_calibration_high_iie_samples": 20,
+  "rf_deadline_seconds": 4.5,
+  "case_deadline_seconds": 600,
+  "be_deadline_seconds": 240,
+  "be_threads": 20,
+  "be_start_seconds": 60,
+  "qps_switch_seconds": 90,
+  "evaluation_high_qps": 3000,
+  "evaluation_high_seconds": 60,
+  "evaluation_seeds": [
+    701,
+    702,
+    703
+  ],
+  "calibration_qps": [
+    600,
+    1200,
+    1800
+  ],
+  "calibration_seeds": [
+    601,
+    602
+  ],
+  "calibration_switch_seconds": 60,
+  "calibration_high_seconds": 40,
+  "safe_report_fraction": 0.95,
+  "reference_qos_ms": [
+    10,
+    20
+  ],
+  "tau_quantile": 0.95,
+  "phase_guard_seconds": 2,
+  "order_seed": 20261103,
+  "preflight_tau": 1.2660074623438902,
+  "eie_features": [
+    "cpu-clock",
+    "task-clock",
+    "context-switches",
+    "itlb_misses.walk_completed_2m_4m",
+    "dtlb_load_misses.walk_completed_1g",
+    "itlb_misses.stlb_hit_2m",
+    "page_walker_loads.itlb_l3",
+    "machine_clears.smc",
+    "dtlb_load_misses.walk_completed_2m_4m",
+    "page_walker_loads.dtlb_l3"
+  ],
+  "iie_features": [
+    "int_misc.recovery_cycles_any",
+    "cpu_clk_unhalted.one_thread_active",
+    "topdown-fetch-bubbles",
+    "uops_executed_port.port_1",
+    "br_inst_exec.all_indirect_near_return",
+    "arith.fpu_div_active",
+    "resource_stalls.any",
+    "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+    "cycle_activity.stalls_l1d_miss",
+    "uops_executed.core"
+  ],
+  "auxiliary_events": [
+    "cpu-cycles",
+    "instructions"
+  ],
+  "input_root": "/home/OSML_Artifact/apps/tailbench-v0.9/tailbench.inputs/xapian",
+  "metric_rule": "Reuse verified author-code abs-before-mean EIE,first-raw EWMA,raw-window20 UCL/ddof0+1e-6; signed IIE noextraEWMA. Freeze causal first20validROI-frame baseline for entire bounded trial,including after actions. No QPS/latency input to controller. Same signals/warmup for all versions.",
+  "action_rule": "Same legacy CPU+1/+2 orLLC+2/+4 by RF and EIE relative growth;RF0 recent5call mode then seeded CPU/cache fallback. IIE requests+2cores. Merge simultaneous CPU requests bymax,pluscache,cap5cores12ways. No in-trial shrink or baseline reset;hold resources until normal end,then restore. These bounded rules do not claim the full manuscript stable-window/reclaim policy.",
+  "sampling_rule": "Monitor22events continuously except explicit RF gaps. EIEk3 requests a fresh RF10-only full1s interval: stop22,collectRF10,validate10percent runtime,call unchanged historical model on raw scaled counts,stopRF,restart22. Reset consecutive streaks across gap,retain EWMA/UCL/baseline;do notzero-fill. No stale warmup RF. NoRF when EIEdisabled or both budgets capped. Record active and whole-ROI coverage separately;planned RF pauses are measured overhead,not missing data exclusions.",
+  "calibration_rule": "Six noBE/fixed3core8way observer runs. Same22/on-demandRF collector and B detection but no resource actions. Highest tested QPS for which both seeds have>=95percent complete high-phase reports<=10ms;pooled95thpercentile observedIIE. Freeze numericaltau,sourceidentities andraw summaryhashes before evaluation. FixedT is historical0.15,not fitted to evaluation.",
+  "evaluation_rule": "Three fresh arrival-seed blocks,one fixed-work nativeFM task at60s and QPS600to3000 at90s;234000measurementrequests perrun. Same initial resources and10core20way socket0 budget,FM20threads/8GiB/private writable native input. A/B/C/I use the same shared code; Latin cyclic mode order with seeded base order. Fixed-work BE completion is an outcome;normal early BE completion is allowed,late task drains within deadline and reported separately.",
+  "quality_rule": "Preserve every attempt. Exit0,fresh3columnbinary,count within prospective9boundary,>=90percent valid fullframes and nominal slots while22collector active,>=1validfullframe per completedRFcall,independent driver eventtiming,normalBEcompletion,noOOM,source/file/resource restoration. Poor latency/BE performance is an outcome,not an exclusion criterion;timeout is retained as censored/incomplete and stops batch without automatic retry.",
+  "scope": "R20 versus R10 only; identical1s sampling,raw signed10PC,initial fixedmu,+1core,S3beta0.5. Four inputs x two windows x three fresh arrival seeds=24 independent noBE/noRF runs. User runs formal batch.",
+  "iie_cpu_step": 1,
+  "adaptive_spec": {
+    "version": "IIE-R-window-pair-v1",
+    "date": "2026-11-12",
+    "groups": [
+      "R20",
+      "R10"
+    ],
+    "evaluation_seeds": [
+      2401,
+      2402,
+      2403
+    ],
+    "smoke_seed": 2451,
+    "alpha": 0.5,
+    "ucl_window": 20,
+    "ucl_minimum_history": 3,
+    "ucl_L": 3.0,
+    "ucl_epsilon": 1e-06,
+    "consecutive": 3,
+    "floor": 1.0,
+    "gap_tolerance": 0.05,
+    "action_pause_seconds": 0,
+    "R_fit_frames": 10,
+    "R_beta": 0.5,
+    "initial_cores": 3,
+    "max_cores": 6,
+    "ways": 8,
+    "warmup_requests": 9000,
+    "inputs": {
+      "normal": [
+        [
+          0,
+          600
+        ],
+        [
+          150,
+          null
+        ]
+      ],
+      "single1800": [
+        [
+          0,
+          600
+        ],
+        [
+          60,
+          1800
+        ],
+        [
+          150,
+          null
+        ]
+      ],
+      "single3000": [
+        [
+          0,
+          600
+        ],
+        [
+          60,
+          3000
+        ],
+        [
+          150,
+          null
+        ]
+      ],
+      "double": [
+        [
+          0,
+          600
+        ],
+        [
+          60,
+          1800
+        ],
+        [
+          150,
+          3000
+        ],
+        [
+          240,
+          600
+        ],
+        [
+          330,
+          null
+        ]
+      ]
+    },
+    "scope": "R20 versus R10 only; identical1s sampling,raw signed10PC,initial fixedmu,+1core,S3beta0.5. Four inputs x two windows x three fresh arrival seeds=24 independent noBE/noRF runs. User runs formal batch.",
+    "calibration": "Same independent1200QPS seeds601/602, same71 valid samples, rawIIE Q95 initialtau; no recalibration per variant.",
+    "ucl_rule": "Inherited diagnostic only, not used to control R20/R10; unchanged between variants.",
+    "normalization": "No IIE normalization; raw signed10PC arithmetic mean identical to qualified R.",
+    "learning_samples": {
+      "R20": 20,
+      "R10": 10
+    },
+    "comparison_rule": "Report paired fullROI requestP99,10/20ms request fractions,coreseconds,actual actions,postaction readiness and both input changes/recovery. Descriptive3seed results; no statistical equivalence claim or automatic default switch before checking practical latency/resource/action differences.",
+    "source_group": "R",
+    "parent_version": "IIE-adaptive-controls-v3"
+  }
+}

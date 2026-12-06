@@ -1,0 +1,110 @@
+{
+  "case": {
+    "id": "evaluation_normal_dt1000_s5101",
+    "phase": "evaluation",
+    "interval_ms": 1000,
+    "seed": 5101,
+    "input": "normal",
+    "events": [],
+    "request_trace": [
+      [
+        0,
+        600
+      ]
+    ],
+    "nominal_roi_seconds": 300,
+    "expected_requests": 180000,
+    "external": "none",
+    "with_be": false,
+    "layout": "private",
+    "ordinal": 1,
+    "planned": 18
+  },
+  "status": "passed",
+  "checks": {
+    "no_failure": true,
+    "LC_exit0": true,
+    "fresh_binary": true,
+    "count_within9": true,
+    "clock_integrity": true,
+    "all_events": true,
+    "driver_timing": true,
+    "reporter": true,
+    "PMU_coverage": true,
+    "perf_exit": true,
+    "ready_before_inputs": true,
+    "pressure_lifecycle": true,
+    "pressure_placement": true,
+    "restored": true,
+    "no_cleanup_errors": true,
+    "no_actions": true
+  },
+  "failure": null,
+  "cleanup_errors": [],
+  "requests": 180000,
+  "expected_requests": 180000,
+  "roi_seconds": 15.643416460603476,
+  "LC_exit_seconds": 315.07444356009364,
+  "P99_ms": 3.0254694100000012,
+  "clock_integrity": {
+    "passed": true,
+    "checks": {
+      "nonempty_three_columns": true,
+      "all_latencies_within_run_duration": true,
+      "queue_plus_service_equals_sojourn": true,
+      "periodic_latency_within_run_duration": true
+    },
+    "elapsed_seconds": 315.07444356009364,
+    "guard_seconds": 1.0,
+    "impossible_rows": 0,
+    "inconsistent_rows": 0,
+    "impossible_reports": 0,
+    "maximum_ns": [
+      17083242,
+      15221641,
+      18763378
+    ],
+    "scope": "Keep all data;reject impossible measurements,not slow but physically possible outcomes"
+  },
+  "restored": true,
+  "latency_sha256": "10bd71965597ea82e33748b60eb8899168ac95e3de66cc726b68ff13bf81a68c",
+  "baseline": {
+    "cpu-clock": 721.5012958749182,
+    "task-clock": 721.9082136668989,
+    "context-switches": 824.5725568438551,
+    "itlb_misses.walk_completed_2m_4m": 1270.5275648263882,
+    "dtlb_load_misses.walk_completed_1g": 889.1267599554551,
+    "itlb_misses.stlb_hit_2m": 11406.999305939293,
+    "page_walker_loads.itlb_l3": 39339.676155341454,
+    "machine_clears.smc": 1584.3403251367695,
+    "dtlb_load_misses.walk_completed_2m_4m": 171119.3369618983,
+    "page_walker_loads.dtlb_l3": 193022.76135896676,
+    "int_misc.recovery_cycles_any": 79543250.00951377,
+    "cpu_clk_unhalted.one_thread_active": 69694619.65538852,
+    "topdown-fetch-bubbles": 1264711388.1890967,
+    "uops_executed_port.port_1": 324018402.066162,
+    "br_inst_exec.all_indirect_near_return": 22346270.20944623,
+    "arith.fpu_div_active": 2614706.9873117893,
+    "resource_stalls.any": 872971119.5528044,
+    "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 20007.784358410616,
+    "cycle_activity.stalls_l1d_miss": 241315950.16933537,
+    "uops_executed.core": 2634103244.078027
+  },
+  "active_monitor_coverage": 0.9966442953020134,
+  "pressure_cleanup": {
+    "restored": true,
+    "started": false,
+    "planned_stop": false
+  },
+  "pressure_ready_seconds": null,
+  "pressure_stop_seconds": null,
+  "pressure_CPU_seconds": 0.0,
+  "clock_ticks_per_second": 100,
+  "actual_resource_actions": 0,
+  "SVM_calls": 0,
+  "thresholds": {
+    "5": 1.0955569686908526,
+    "8": 1.0998029736997144,
+    "10": 1.2258526942822319
+  }
+}

@@ -88,3 +88,5 @@ The authors must select and add the project license before describing this as
 an open-source release. Third-party software retains its own terms; see
 [third-party dependencies](docs/THIRD_PARTY.md). No license is inferred from
 source availability.
+
+See [the December 6 experimental data update](docs/EXPERIMENT_DATA_UPDATE_20261206.md) for additional event, classifier, joint-control, parameter and validity evidence.

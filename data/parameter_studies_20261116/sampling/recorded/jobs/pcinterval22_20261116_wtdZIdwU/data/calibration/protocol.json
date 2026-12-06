@@ -1,0 +1,342 @@
+{
+  "phase": "calibration",
+  "cases": [
+    {
+      "id": "calibration_profile_dt1000_s5081",
+      "phase": "calibration",
+      "interval_ms": 1000,
+      "seed": 5081,
+      "input": "profile",
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 140,
+          "role": "traffic_step_1",
+          "qps": 1200
+        },
+        {
+          "kind": "qps",
+          "seconds": 230,
+          "role": "traffic_step_2",
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 320,
+          "role": "traffic_step_3",
+          "qps": 600
+        }
+      ],
+      "request_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          140,
+          1200
+        ],
+        [
+          230,
+          1800
+        ],
+        [
+          320,
+          600
+        ]
+      ],
+      "nominal_roi_seconds": 380,
+      "expected_requests": 390000,
+      "external": "none",
+      "with_be": false,
+      "layout": "private",
+      "ordinal": 1,
+      "planned": 4
+    },
+    {
+      "id": "calibration_profile_dt2000_s5081",
+      "phase": "calibration",
+      "interval_ms": 2000,
+      "seed": 5081,
+      "input": "profile",
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 140,
+          "role": "traffic_step_1",
+          "qps": 1200
+        },
+        {
+          "kind": "qps",
+          "seconds": 230,
+          "role": "traffic_step_2",
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 320,
+          "role": "traffic_step_3",
+          "qps": 600
+        }
+      ],
+      "request_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          140,
+          1200
+        ],
+        [
+          230,
+          1800
+        ],
+        [
+          320,
+          600
+        ]
+      ],
+      "nominal_roi_seconds": 380,
+      "expected_requests": 390000,
+      "external": "none",
+      "with_be": false,
+      "layout": "private",
+      "ordinal": 2,
+      "planned": 4
+    },
+    {
+      "id": "calibration_profile_dt1000_s5082",
+      "phase": "calibration",
+      "interval_ms": 1000,
+      "seed": 5082,
+      "input": "profile",
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 140,
+          "role": "traffic_step_1",
+          "qps": 1200
+        },
+        {
+          "kind": "qps",
+          "seconds": 230,
+          "role": "traffic_step_2",
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 320,
+          "role": "traffic_step_3",
+          "qps": 600
+        }
+      ],
+      "request_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          140,
+          1200
+        ],
+        [
+          230,
+          1800
+        ],
+        [
+          320,
+          600
+        ]
+      ],
+      "nominal_roi_seconds": 380,
+      "expected_requests": 390000,
+      "external": "none",
+      "with_be": false,
+      "layout": "private",
+      "ordinal": 3,
+      "planned": 4
+    },
+    {
+      "id": "calibration_profile_dt2000_s5082",
+      "phase": "calibration",
+      "interval_ms": 2000,
+      "seed": 5082,
+      "input": "profile",
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 140,
+          "role": "traffic_step_1",
+          "qps": 1200
+        },
+        {
+          "kind": "qps",
+          "seconds": 230,
+          "role": "traffic_step_2",
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 320,
+          "role": "traffic_step_3",
+          "qps": 600
+        }
+      ],
+      "request_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          140,
+          1200
+        ],
+        [
+          230,
+          1800
+        ],
+        [
+          320,
+          600
+        ]
+      ],
+      "nominal_roi_seconds": 380,
+      "expected_requests": 390000,
+      "external": "none",
+      "with_be": false,
+      "layout": "private",
+      "ordinal": 4,
+      "planned": 4
+    }
+  ],
+  "protocol": {
+    "date": "2026-11-16",
+    "version": "Xapian-PCcount-supported1and2s-v2",
+    "intervals_ms": [
+      1000,
+      2000
+    ],
+    "PC_counts": [
+      5,
+      8,
+      10
+    ],
+    "calibration_seeds": [
+      5081,
+      5082
+    ],
+    "evaluation_seeds": [
+      5101,
+      5103,
+      5105
+    ],
+    "technical_seed": 5151,
+    "inputs": [
+      "normal",
+      "request",
+      "cpu_mixed"
+    ],
+    "initial_cores": 3,
+    "initial_ways": 8,
+    "threads": 10,
+    "warmup_seconds": 15,
+    "low_qps": 600,
+    "baseline_frames": 20,
+    "ucl_window": 20,
+    "alpha": 0.3,
+    "ucl_L": 3.0,
+    "consecutive": 3,
+    "calibration_trace": [
+      [
+        0,
+        600
+      ],
+      [
+        140,
+        1200
+      ],
+      [
+        230,
+        1800
+      ],
+      [
+        320,
+        600
+      ]
+    ],
+    "calibration_end": 380,
+    "evaluation_trace": [
+      [
+        0,
+        600
+      ],
+      [
+        100,
+        1800
+      ],
+      [
+        170,
+        3000
+      ],
+      [
+        240,
+        600
+      ]
+    ],
+    "evaluation_end": 300,
+    "pressure_on": 140,
+    "pressure_off": 220,
+    "technical_trace": [
+      [
+        0,
+        600
+      ],
+      [
+        100,
+        1800
+      ],
+      [
+        160,
+        3000
+      ],
+      [
+        220,
+        600
+      ]
+    ],
+    "technical_end": 260,
+    "technical_normal_end": 160,
+    "technical_pressure_on": 130,
+    "technical_pressure_off": 190,
+    "case_deadline_seconds": 720,
+    "phase_guard_seconds": 2,
+    "minimum_runtime_percent": 10.0,
+    "minimum_active_monitor_coverage": 0.9,
+    "safe_fraction_per_run": 0.95,
+    "reference_ms": 10,
+    "calibration_quantile": 0.95,
+    "min_calibration_samples": 20,
+    "event_horizons_seconds": [
+      15,
+      30
+    ],
+    "matrix": "4 independent calibration trials then18 evaluation trials; each exposes5/8/10 subset detectors on identical complete10 inputs. Genuine0.5s qualification failed81.54percent valid coverage and remains archived,never repeated.",
+    "time_scale": "baseline20,W20,k3 remain sample counts;their physical durations change with actual0.5/1/2s sampling. Alpha fixed. No claim of equal wall-time smoothing.",
+    "calibration_rule": "Highest600/1200/1800 safe in all four profiles separately,95percent periodicP99<=10ms,>=20validIIE values each;pooltwo per interval,N andQ95;freeze6thresholds before evaluation.",
+    "role": "Fixed3core8way detector sensitivity. No SVM invocation/retraining,no resource actions or tau relearning;bad detections and latency retained.",
+    "stopping_rule": "Keep all predeclared trials;technical failure stops,no outcome-based retry or seed replacement.",
+    "authorization": "User explicitly asks start experiment;assistant qualifies and launches tmux then hands logs to user,no formal polling/analysis until user notifies completion.",
+    "unsupported_interval": {
+      "interval_ms": 500,
+      "source_directory": "pc_interval_20261116",
+      "job": "technical_20261116_b167l2R8",
+      "case": "technical_cpu_mixed_dt500_s5151",
+      "valid_coverage": 0.8154235145385588,
+      "required": 0.9,
+      "other_checks_passed": true,
+      "reason": "Per-event runtime below10percent makes full frame invalid. Technical feasibility only,not detector or P99 selection."
+    }
+  },
+  "thresholds": null
+}

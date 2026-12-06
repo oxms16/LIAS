@@ -1,0 +1,117 @@
+{
+  "version": "bounded-core-ABCI-on-demand-RF-v2-independent-reporter",
+  "role": "Fixed3core8way detector sensitivity. No SVM invocation/retraining,no resource actions or tau relearning;bad detections and latency retained.",
+  "threads": 10,
+  "low_qps": 600,
+  "warmup_seconds": 15,
+  "baseline_frames": 20,
+  "ucl_window": 20,
+  "alpha": 0.3,
+  "ucl_L": 3.0,
+  "floor_native_units_per_second": 1.0,
+  "fixed_T": 0.15,
+  "consecutive": 3,
+  "initial_cores": 3,
+  "initial_ways": 8,
+  "max_cores": 5,
+  "max_ways": 12,
+  "minimum_runtime_percent": 10.0,
+  "minimum_interval_seconds": 1.6,
+  "maximum_interval_seconds": 3.0,
+  "minimum_active_monitor_coverage": 0.9,
+  "maximum_driver_start_lateness_seconds": 1.0,
+  "maximum_report_poll_gap_seconds": 0.9,
+  "minimum_calibration_high_iie_samples": 20,
+  "rf_deadline_seconds": 4.5,
+  "case_deadline_seconds": 720,
+  "be_deadline_seconds": 240,
+  "be_threads": 20,
+  "be_start_seconds": 60,
+  "qps_switch_seconds": 90,
+  "evaluation_high_qps": 3000,
+  "evaluation_high_seconds": 60,
+  "evaluation_seeds": [
+    701,
+    702,
+    703
+  ],
+  "calibration_qps": [
+    600,
+    1200,
+    1800
+  ],
+  "calibration_seeds": [
+    601,
+    602
+  ],
+  "calibration_switch_seconds": 60,
+  "calibration_high_seconds": 40,
+  "safe_report_fraction": 0.95,
+  "reference_qos_ms": [
+    10,
+    20
+  ],
+  "tau_quantile": 0.95,
+  "phase_guard_seconds": 2,
+  "order_seed": 20261103,
+  "preflight_tau": 1.2660074623438902,
+  "eie_features": [
+    "cpu-clock",
+    "task-clock",
+    "context-switches",
+    "itlb_misses.walk_completed_2m_4m",
+    "dtlb_load_misses.walk_completed_1g",
+    "itlb_misses.stlb_hit_2m",
+    "page_walker_loads.itlb_l3",
+    "machine_clears.smc",
+    "dtlb_load_misses.walk_completed_2m_4m",
+    "page_walker_loads.dtlb_l3"
+  ],
+  "iie_features": [
+    "int_misc.recovery_cycles_any",
+    "cpu_clk_unhalted.one_thread_active",
+    "topdown-fetch-bubbles",
+    "uops_executed_port.port_1",
+    "br_inst_exec.all_indirect_near_return",
+    "arith.fpu_div_active",
+    "resource_stalls.any",
+    "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+    "cycle_activity.stalls_l1d_miss",
+    "uops_executed.core"
+  ],
+  "auxiliary_events": [
+    "cpu-cycles",
+    "instructions"
+  ],
+  "input_root": "/home/OSML_Artifact/apps/tailbench-v0.9/tailbench.inputs",
+  "metric_rule": "Reuse verified author-code abs-before-mean EIE,first-raw EWMA,raw-window20 UCL/ddof0+1e-6; signed IIE noextraEWMA. Freeze causal first20validROI-frame baseline for entire bounded trial,including after actions. No QPS/latency input to controller. Same signals/warmup for all versions.",
+  "action_rule": "Same legacy CPU+1/+2 orLLC+2/+4 by RF and EIE relative growth;RF0 recent5call mode then seeded CPU/cache fallback. IIE requests+2cores. Merge simultaneous CPU requests bymax,pluscache,cap5cores12ways. No in-trial shrink or baseline reset;hold resources until normal end,then restore. These bounded rules do not claim the full manuscript stable-window/reclaim policy.",
+  "sampling_rule": "Monitor22events continuously except explicit RF gaps. EIEk3 requests a fresh RF10-only full1s interval: stop22,collectRF10,validate10percent runtime,call unchanged historical model on raw scaled counts,stopRF,restart22. Reset consecutive streaks across gap,retain EWMA/UCL/baseline;do notzero-fill. No stale warmup RF. NoRF when EIEdisabled or both budgets capped. Record active and whole-ROI coverage separately;planned RF pauses are measured overhead,not missing data exclusions.",
+  "calibration_rule": "Six noBE/fixed3core8way observer runs. Same22/on-demandRF collector and B detection but no resource actions. Highest tested QPS for which both seeds have>=95percent complete high-phase reports<=10ms;pooled95thpercentile observedIIE. Freeze numericaltau,sourceidentities andraw summaryhashes before evaluation. FixedT is historical0.15,not fitted to evaluation.",
+  "evaluation_rule": "Three fresh arrival-seed blocks,one fixed-work nativeFM task at60s and QPS600to3000 at90s;234000measurementrequests perrun. Same initial resources and10core20way socket0 budget,FM20threads/8GiB/private writable native input. A/B/C/I use the same shared code; Latin cyclic mode order with seeded base order. Fixed-work BE completion is an outcome;normal early BE completion is allowed,late task drains within deadline and reported separately.",
+  "quality_rule": "Preserve every attempt. Exit0,fresh3columnbinary,count within prospective9boundary,>=90percent valid fullframes and nominal slots while22collector active,>=1validfullframe per completedRFcall,independent driver eventtiming,normalBEcompletion,noOOM,source/file/resource restoration. Poor latency/BE performance is an outcome,not an exclusion criterion;timeout is retained as censored/incomplete and stops batch without automatic retry.",
+  "scope": "First bounded development comparison,not final confirmatory generalization;3arrival seeds not fullquery randomness. 10/20ms are development references,not TableI targets. No FA recovery,extraLC exploration,new aggregation or matchedQPS baseline. Moses/Img-dnn remain subsequent core applications. User starts long6cal+12eval batch after validated handoff.",
+  "application": "xapian",
+  "sample_interval_ms": 2000,
+  "source_spec": {
+    "candidate_features": [
+      "resource_stalls.any",
+      "cycle_activity.stalls_l1d_miss"
+    ],
+    "stressors": {
+      "none": null,
+      "cpu": {
+        "cpuset": "0-2",
+        "arguments": [
+          "--cpu",
+          "3",
+          "--cpu-method",
+          "int64",
+          "--cpu-load",
+          "100"
+        ]
+      }
+    },
+    "stress_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4"
+  }
+}

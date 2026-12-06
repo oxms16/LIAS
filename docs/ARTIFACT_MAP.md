@@ -27,3 +27,5 @@ potentially changing rendered figure numbers.
 Original snapshots are organized by experimental provenance rather than rewritten
 into one supposed system version. Never replace frozen models or input lists in
 one result family with the latest files from another family.
+
+See [the December 6 experimental data update](EXPERIMENT_DATA_UPDATE_20261206.md) for additional event, classifier, joint-control, parameter and validity evidence.

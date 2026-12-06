@@ -1,0 +1,102 @@
+{
+  "version": "IIE-R-window-pair-v1",
+  "date": "2026-11-12",
+  "groups": [
+    "R20",
+    "R10"
+  ],
+  "evaluation_seeds": [
+    2401,
+    2402,
+    2403
+  ],
+  "smoke_seed": 2451,
+  "alpha": 0.5,
+  "ucl_window": 20,
+  "ucl_minimum_history": 3,
+  "ucl_L": 3.0,
+  "ucl_epsilon": 1e-06,
+  "consecutive": 3,
+  "floor": 1.0,
+  "gap_tolerance": 0.05,
+  "action_pause_seconds": 0,
+  "R_fit_frames": 20,
+  "R_beta": 0.5,
+  "initial_cores": 3,
+  "max_cores": 6,
+  "ways": 8,
+  "warmup_requests": 9000,
+  "inputs": {
+    "normal": [
+      [
+        0,
+        600
+      ],
+      [
+        150,
+        null
+      ]
+    ],
+    "single1800": [
+      [
+        0,
+        600
+      ],
+      [
+        60,
+        1800
+      ],
+      [
+        150,
+        null
+      ]
+    ],
+    "single3000": [
+      [
+        0,
+        600
+      ],
+      [
+        60,
+        3000
+      ],
+      [
+        150,
+        null
+      ]
+    ],
+    "double": [
+      [
+        0,
+        600
+      ],
+      [
+        60,
+        1800
+      ],
+      [
+        150,
+        3000
+      ],
+      [
+        240,
+        600
+      ],
+      [
+        330,
+        null
+      ]
+    ]
+  },
+  "scope": "R20 versus R10 only; identical1s sampling,raw signed10PC,initial fixedmu,+1core,S3beta0.5. Four inputs x two windows x three fresh arrival seeds=24 independent noBE/noRF runs. User runs formal batch.",
+  "calibration": "Same independent1200QPS seeds601/602, same71 valid samples, rawIIE Q95 initialtau; no recalibration per variant.",
+  "ucl_rule": "Inherited diagnostic only, not used to control R20/R10; unchanged between variants.",
+  "normalization": "No IIE normalization; raw signed10PC arithmetic mean identical to qualified R.",
+  "learning_samples": {
+    "R20": 20,
+    "R10": 10
+  },
+  "comparison_rule": "Report paired fullROI requestP99,10/20ms request fractions,coreseconds,actual actions,postaction readiness and both input changes/recovery. Descriptive3seed results; no statistical equivalence claim or automatic default switch before checking practical latency/resource/action differences.",
+  "source_group": "R",
+  "parent_version": "IIE-adaptive-controls-v3"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "evaluation_double_R20_s2402",
+  "strategy": "R20",
+  "learning_samples": 20,
+  "input": "double",
+  "seed": 2402,
+  "mode": "I",
+  "with_be": false,
+  "observer": false,
+  "schedule": [
+    [
+      0,
+      600
+    ],
+    [
+      60,
+      1800
+    ],
+    [
+      150,
+      3000
+    ],
+    [
+      240,
+      600
+    ],
+    [
+      330,
+      null
+    ]
+  ],
+  "expected_requests": 522000,
+  "nominal_seconds": 330,
+  "ordinal": 11,
+  "planned": 24
+}

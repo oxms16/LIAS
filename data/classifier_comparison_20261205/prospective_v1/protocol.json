@@ -1,0 +1,50 @@
+{
+  "status": "local train-only models frozen; hardware not started",
+  "main_models": [
+    "LR",
+    "DT",
+    "RF_table",
+    "SVM",
+    "MLP",
+    "KNN"
+  ],
+  "additional_reference": "RF_system_refit is a separate raw-count 100-tree reference, not the table RF30 and not a byte-identical released model",
+  "selection": "Original per-app ten features fixed; no feature reselection, no tuning, no test-data input",
+  "preprocessing": "StandardScaler fit on training only for main six; raw counts for RF_system_refit",
+  "seeds": [
+    1260501,
+    1260503,
+    1260505
+  ],
+  "technical_seed": 1260551,
+  "collection": "6 apps x 4 classes x 3 independent run groups; same collected input scored by all models",
+  "time_seconds": {
+    "run": 120,
+    "warmup": 15,
+    "pressure_start": 30,
+    "pressure_stop": 90
+  },
+  "scoring": "Reuse qualified D stable-window implementation; audit exact timestamps and 30 valid frames per class/run. No accuracy-based retries.",
+  "invalid_runs": "Preserve all attempts, reasons and restoration evidence. Stop on restoration failure.",
+  "outputs": [
+    "accuracy",
+    "macro_f1",
+    "weighted_f1",
+    "class_precision_recall_f1_support",
+    "confusion",
+    "per_run_group_metrics"
+  ],
+  "uncertainty": "Three run groups give limited precision; do not treat adjacent frames as independent or pool unequal app counts.",
+  "readiness_gates": [
+    "Verify remote engine handles all six applications",
+    "Confirm actual allocations/QPS and pressure qualification",
+    "Verify no historical seeds collide",
+    "Match model and feature hashes before collection",
+    "Check exclusive lock and restore resources"
+  ],
+  "environment": {
+    "sklearn": "1.8.0",
+    "numpy": "2.4.3",
+    "platform": "Windows-11-10.0.26300-SP0"
+  }
+}

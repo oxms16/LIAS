@@ -1,0 +1,52 @@
+{
+  "id": "calibration_profile_dt2000_s5082",
+  "phase": "calibration",
+  "interval_ms": 2000,
+  "seed": 5082,
+  "input": "profile",
+  "events": [
+    {
+      "kind": "qps",
+      "seconds": 140,
+      "role": "traffic_step_1",
+      "qps": 1200
+    },
+    {
+      "kind": "qps",
+      "seconds": 230,
+      "role": "traffic_step_2",
+      "qps": 1800
+    },
+    {
+      "kind": "qps",
+      "seconds": 320,
+      "role": "traffic_step_3",
+      "qps": 600
+    }
+  ],
+  "request_trace": [
+    [
+      0,
+      600
+    ],
+    [
+      140,
+      1200
+    ],
+    [
+      230,
+      1800
+    ],
+    [
+      320,
+      600
+    ]
+  ],
+  "nominal_roi_seconds": 380,
+  "expected_requests": 390000,
+  "external": "none",
+  "with_be": false,
+  "layout": "private",
+  "ordinal": 4,
+  "planned": 4
+}

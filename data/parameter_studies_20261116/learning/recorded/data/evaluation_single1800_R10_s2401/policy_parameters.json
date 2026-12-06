@@ -1,0 +1,613 @@
+{
+  "strategy": "R",
+  "base0": {
+    "int_misc.recovery_cycles_any": 78023959.58085012,
+    "cpu_clk_unhalted.one_thread_active": 68680928.00236225,
+    "topdown-fetch-bubbles": 1279441515.4123092,
+    "uops_executed_port.port_1": 316143798.541365,
+    "br_inst_exec.all_indirect_near_return": 21909748.557382766,
+    "arith.fpu_div_active": 2575262.434120281,
+    "resource_stalls.any": 867080995.7582489,
+    "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 20241.970257379537,
+    "cycle_activity.stalls_l1d_miss": 237945596.18021527,
+    "uops_executed.core": 2596389315.4953074
+  },
+  "baseline": {
+    "int_misc.recovery_cycles_any": 78023959.58085012,
+    "cpu_clk_unhalted.one_thread_active": 68680928.00236225,
+    "topdown-fetch-bubbles": 1279441515.4123092,
+    "uops_executed_port.port_1": 316143798.541365,
+    "br_inst_exec.all_indirect_near_return": 21909748.557382766,
+    "arith.fpu_div_active": 2575262.434120281,
+    "resource_stalls.any": 867080995.7582489,
+    "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 20241.970257379537,
+    "cycle_activity.stalls_l1d_miss": 237945596.18021527,
+    "uops_executed.core": 2596389315.4953074
+  },
+  "sums": {
+    "int_misc.recovery_cycles_any": 0.0,
+    "cpu_clk_unhalted.one_thread_active": 0.0,
+    "topdown-fetch-bubbles": 0.0,
+    "uops_executed_port.port_1": 0.0,
+    "br_inst_exec.all_indirect_near_return": 0.0,
+    "arith.fpu_div_active": 0.0,
+    "resource_stalls.any": 0.0,
+    "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 0.0,
+    "cycle_activity.stalls_l1d_miss": 0.0,
+    "uops_executed.core": 0.0
+  },
+  "reference_frames": 0,
+  "z": 2.513254078807831,
+  "window": [
+    2.670880119048543,
+    2.4886796845741435,
+    2.535459886492171,
+    2.54048037019339,
+    2.549322408395927,
+    2.5256083027613276,
+    2.6159576363041266,
+    2.5605554621649462,
+    2.427485027691435,
+    2.369125734595981,
+    2.4277294539740155,
+    2.396113846991013,
+    2.405629437940482,
+    2.4933519546949925,
+    2.5352656763156562,
+    2.572454655654594,
+    2.497370064337423,
+    2.476694076105602,
+    2.3845189529736452,
+    2.513254078807831
+  ],
+  "tau": 2.577122617247742,
+  "epochs": [
+    {
+      "id": 1,
+      "trigger_frame_id": 78,
+      "verified_seconds": 80.17178360745311,
+      "from_cores": 3,
+      "to_cores": 4,
+      "fit": [
+        {
+          "frame_id": 80,
+          "begin": 80.70356129349129,
+          "end": 81.7050660944913,
+          "value": 2.147378158129632
+        },
+        {
+          "frame_id": 81,
+          "begin": 81.7050660944913,
+          "end": 82.7065130934913,
+          "value": 2.4154561808606188
+        },
+        {
+          "frame_id": 82,
+          "begin": 82.7065130934913,
+          "end": 83.70797220649129,
+          "value": 2.0553262425831873
+        },
+        {
+          "frame_id": 83,
+          "begin": 83.70797220649129,
+          "end": 84.7097090704913,
+          "value": 2.3834086187435957
+        },
+        {
+          "frame_id": 84,
+          "begin": 84.7097090704913,
+          "end": 85.7111371474913,
+          "value": 2.3959613729557
+        },
+        {
+          "frame_id": 85,
+          "begin": 85.7111371474913,
+          "end": 86.7115249664913,
+          "value": 2.476051901982791
+        },
+        {
+          "frame_id": 86,
+          "begin": 86.7115249664913,
+          "end": 87.7132189404913,
+          "value": 2.3421370736020686
+        },
+        {
+          "frame_id": 87,
+          "begin": 87.7132189404913,
+          "end": 88.7146778934913,
+          "value": 2.2072861499157748
+        },
+        {
+          "frame_id": 88,
+          "begin": 88.7146778934913,
+          "end": 89.71555043449129,
+          "value": 2.3599687684481245
+        },
+        {
+          "frame_id": 89,
+          "begin": 89.71555043449129,
+          "end": 90.7170979504913,
+          "value": 2.3019109686497776
+        }
+      ],
+      "candidate": 2.4487838274778135,
+      "fit_end": 90.7170979504913,
+      "tau_updates": [
+        {
+          "frame_id": 89,
+          "before": 1.2752883031965818,
+          "after": 1.8620360653371977,
+          "kind": "fit_publish"
+        },
+        {
+          "frame_id": 90,
+          "before": 1.8620360653371977,
+          "after": 2.155409946407506,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 91,
+          "before": 2.155409946407506,
+          "after": 2.3020968869426595,
+          "kind": "future_publish"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "trigger_frame_id": 92,
+      "verified_seconds": 94.15946714580059,
+      "from_cores": 4,
+      "to_cores": 5,
+      "fit": [
+        {
+          "frame_id": 94,
+          "begin": 94.7226139664913,
+          "end": 95.7242856234913,
+          "value": 2.42265975158673
+        },
+        {
+          "frame_id": 95,
+          "begin": 95.7242856234913,
+          "end": 96.7256579734913,
+          "value": 2.342314941781089
+        },
+        {
+          "frame_id": 96,
+          "begin": 96.7256579734913,
+          "end": 97.7271312824913,
+          "value": 2.1200752461536823
+        },
+        {
+          "frame_id": 97,
+          "begin": 97.7271312824913,
+          "end": 98.7289683114913,
+          "value": 2.2461380138693423
+        },
+        {
+          "frame_id": 98,
+          "begin": 98.7289683114913,
+          "end": 99.73060516749129,
+          "value": 2.4184625588191704
+        },
+        {
+          "frame_id": 99,
+          "begin": 99.73060516749129,
+          "end": 100.7315606294913,
+          "value": 2.2644017509603205
+        },
+        {
+          "frame_id": 100,
+          "begin": 100.7315606294913,
+          "end": 101.7331068074913,
+          "value": 2.322670777735945
+        },
+        {
+          "frame_id": 101,
+          "begin": 101.7331068074913,
+          "end": 102.73469531849129,
+          "value": 2.284215860570865
+        },
+        {
+          "frame_id": 102,
+          "begin": 102.73469531849129,
+          "end": 103.7355580214913,
+          "value": 2.5164076578818593
+        },
+        {
+          "frame_id": 103,
+          "begin": 103.7355580214913,
+          "end": 104.7371874574913,
+          "value": 2.386903197281221
+        }
+      ],
+      "candidate": 2.474221100049051,
+      "fit_end": 104.7371874574913,
+      "tau_updates": [
+        {
+          "frame_id": 103,
+          "before": 2.3020968869426595,
+          "after": 2.388158993495855,
+          "kind": "fit_publish"
+        },
+        {
+          "frame_id": 104,
+          "before": 2.388158993495855,
+          "after": 2.431190046772453,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 105,
+          "before": 2.431190046772453,
+          "after": 2.4527055734107517,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 106,
+          "before": 2.4527055734107517,
+          "after": 2.4634633367299013,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 107,
+          "before": 2.4634633367299013,
+          "after": 2.468842218389476,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 108,
+          "before": 2.468842218389476,
+          "after": 2.4715316592192633,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 109,
+          "before": 2.4715316592192633,
+          "after": 2.4728763796341573,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 110,
+          "before": 2.4728763796341573,
+          "after": 2.473548739841604,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 111,
+          "before": 2.473548739841604,
+          "after": 2.4738849199453274,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 112,
+          "before": 2.4738849199453274,
+          "after": 2.4740530099971894,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 113,
+          "before": 2.4740530099971894,
+          "after": 2.47413705502312,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 114,
+          "before": 2.47413705502312,
+          "after": 2.4741790775360855,
+          "kind": "future_publish"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "trigger_frame_id": 115,
+      "verified_seconds": 117.28715044632554,
+      "from_cores": 5,
+      "to_cores": 6,
+      "fit": [
+        {
+          "frame_id": 117,
+          "begin": 117.7566552864913,
+          "end": 118.7580474294913,
+          "value": 2.22677610840712
+        },
+        {
+          "frame_id": 118,
+          "begin": 118.7580474294913,
+          "end": 119.7598577744913,
+          "value": 2.5067878218518524
+        },
+        {
+          "frame_id": 119,
+          "begin": 119.7598577744913,
+          "end": 120.7617570584913,
+          "value": 2.491330128925744
+        },
+        {
+          "frame_id": 120,
+          "begin": 120.7617570584913,
+          "end": 121.7635421304913,
+          "value": 2.3620434202685474
+        },
+        {
+          "frame_id": 121,
+          "begin": 121.7635421304913,
+          "end": 122.7652082624913,
+          "value": 2.385749962481019
+        },
+        {
+          "frame_id": 122,
+          "begin": 122.7652082624913,
+          "end": 123.7668159614913,
+          "value": 2.4097137946268528
+        },
+        {
+          "frame_id": 123,
+          "begin": 123.7668159614913,
+          "end": 124.7675980354913,
+          "value": 2.54024022282642
+        },
+        {
+          "frame_id": 124,
+          "begin": 124.7675980354913,
+          "end": 125.7693702554913,
+          "value": 2.5122808880712904
+        },
+        {
+          "frame_id": 125,
+          "begin": 125.7693702554913,
+          "end": 126.77095305149129,
+          "value": 2.607299121774619
+        },
+        {
+          "frame_id": 126,
+          "begin": 126.77095305149129,
+          "end": 127.77276143949129,
+          "value": 2.3248645499800977
+        }
+      ],
+      "candidate": 2.5771226172479293,
+      "fit_end": 127.77276143949129,
+      "tau_updates": [
+        {
+          "frame_id": 126,
+          "before": 2.4741790775360855,
+          "after": 2.5256508473920074,
+          "kind": "fit_publish"
+        },
+        {
+          "frame_id": 127,
+          "before": 2.5256508473920074,
+          "after": 2.551386732319968,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 128,
+          "before": 2.551386732319968,
+          "after": 2.5642546747839488,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 129,
+          "before": 2.5642546747839488,
+          "after": 2.570688646015939,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 130,
+          "before": 2.570688646015939,
+          "after": 2.573905631631934,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 131,
+          "before": 2.573905631631934,
+          "after": 2.5755141244399318,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 132,
+          "before": 2.5755141244399318,
+          "after": 2.5763183708439303,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 133,
+          "before": 2.5763183708439303,
+          "after": 2.57672049404593,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 134,
+          "before": 2.57672049404593,
+          "after": 2.57692155564693,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 135,
+          "before": 2.57692155564693,
+          "after": 2.5770220864474296,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 136,
+          "before": 2.5770220864474296,
+          "after": 2.5770723518476792,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 137,
+          "before": 2.5770723518476792,
+          "after": 2.5770974845478043,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 138,
+          "before": 2.5770974845478043,
+          "after": 2.5771100508978666,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 139,
+          "before": 2.5771100508978666,
+          "after": 2.577116334072898,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 140,
+          "before": 2.577116334072898,
+          "after": 2.577119475660414,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 141,
+          "before": 2.577119475660414,
+          "after": 2.5771210464541716,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 142,
+          "before": 2.5771210464541716,
+          "after": 2.5771218318510503,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 143,
+          "before": 2.5771218318510503,
+          "after": 2.57712222454949,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 144,
+          "before": 2.57712222454949,
+          "after": 2.57712242089871,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 145,
+          "before": 2.57712242089871,
+          "after": 2.5771225190733196,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 146,
+          "before": 2.5771225190733196,
+          "after": 2.5771225681606245,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 147,
+          "before": 2.5771225681606245,
+          "after": 2.577122592704277,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 148,
+          "before": 2.577122592704277,
+          "after": 2.577122604976103,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 149,
+          "before": 2.577122604976103,
+          "after": 2.5771226111120162,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 150,
+          "before": 2.5771226111120162,
+          "after": 2.577122614179973,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 151,
+          "before": 2.577122614179973,
+          "after": 2.577122615713951,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 152,
+          "before": 2.577122615713951,
+          "after": 2.57712261648094,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 153,
+          "before": 2.57712261648094,
+          "after": 2.577122616864435,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 154,
+          "before": 2.577122616864435,
+          "after": 2.5771226170561823,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 155,
+          "before": 2.5771226170561823,
+          "after": 2.577122617152056,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 156,
+          "before": 2.577122617152056,
+          "after": 2.5771226171999926,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 157,
+          "before": 2.5771226171999926,
+          "after": 2.577122617223961,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 158,
+          "before": 2.577122617223961,
+          "after": 2.577122617235945,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 159,
+          "before": 2.577122617235945,
+          "after": 2.5771226172419373,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 160,
+          "before": 2.5771226172419373,
+          "after": 2.5771226172449335,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 161,
+          "before": 2.5771226172449335,
+          "after": 2.5771226172464314,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 162,
+          "before": 2.5771226172464314,
+          "after": 2.5771226172471806,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 163,
+          "before": 2.5771226172471806,
+          "after": 2.577122617247555,
+          "kind": "future_publish"
+        },
+        {
+          "frame_id": 164,
+          "before": 2.577122617247555,
+          "after": 2.577122617247742,
+          "kind": "future_publish"
+        }
+      ]
+    }
+  ],
+  "pending": null,
+  "sequence": 3,
+  "tau_streak": 0,
+  "ucl_streak": 0
+}

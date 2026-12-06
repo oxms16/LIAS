@@ -1,0 +1,64 @@
+{
+  "id": "evaluation_cpu_mixed_dt2000_s5101",
+  "phase": "evaluation",
+  "interval_ms": 2000,
+  "seed": 5101,
+  "input": "cpu_mixed",
+  "events": [
+    {
+      "kind": "qps",
+      "seconds": 100,
+      "role": "traffic_step_1",
+      "qps": 1800
+    },
+    {
+      "kind": "pressure",
+      "seconds": 140,
+      "role": "external_on",
+      "qps": null
+    },
+    {
+      "kind": "qps",
+      "seconds": 170,
+      "role": "traffic_step_2",
+      "qps": 3000
+    },
+    {
+      "kind": "pressure_stop",
+      "seconds": 220,
+      "role": "external_off",
+      "qps": null
+    },
+    {
+      "kind": "qps",
+      "seconds": 240,
+      "role": "traffic_step_3",
+      "qps": 600
+    }
+  ],
+  "request_trace": [
+    [
+      0,
+      600
+    ],
+    [
+      100,
+      1800
+    ],
+    [
+      170,
+      3000
+    ],
+    [
+      240,
+      600
+    ]
+  ],
+  "nominal_roi_seconds": 300,
+  "expected_requests": 432000,
+  "external": "cpu",
+  "with_be": false,
+  "layout": "private",
+  "ordinal": 6,
+  "planned": 18
+}

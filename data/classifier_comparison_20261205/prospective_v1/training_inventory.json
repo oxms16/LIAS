@@ -1,0 +1,225 @@
+[
+  {
+    "application": "img-dnn",
+    "training_rows": 384,
+    "training_runs": 8,
+    "class_counts": [
+      240,
+      48,
+      48,
+      48
+    ],
+    "training_cases": [
+      "training_cache_s4201",
+      "training_cache_s4202",
+      "training_cpu_s4201",
+      "training_cpu_s4202",
+      "training_memory_s4201",
+      "training_memory_s4202",
+      "training_none_s4201",
+      "training_none_s4202"
+    ],
+    "features": [
+      "iTLB-loads",
+      "icache.misses",
+      "itlb_misses.walk_completed_4k",
+      "itlb.itlb_flush",
+      "page_walker_loads.itlb_l3",
+      "itlb_misses.miss_causes_a_walk",
+      "L1-icache-load-misses",
+      "branch-misses",
+      "itlb_misses.stlb_hit_2m",
+      "cpu-migrations"
+    ],
+    "dataset": "D:\\TPDS\\LIAS_open_source_20261201\\repository\\runtime\\hyperparameter_source_20261130\\models\\img-dnn\\training_dataset.npz",
+    "dataset_sha256": "ef3ab96f0534877a4cc37c773cd4a83968d6caec467d82103772b6733c99f30d"
+  },
+  {
+    "application": "moses",
+    "training_rows": 153,
+    "training_runs": 5,
+    "class_counts": [
+      81,
+      24,
+      24,
+      24
+    ],
+    "training_cases": [
+      "cal_stair_s3701",
+      "cal_stair_s3702",
+      "qualification_cache_s3712",
+      "qualification_cpu_s3711",
+      "qualification_memory_s3713"
+    ],
+    "features": [
+      "node-load-misses",
+      "cpu-migrations",
+      "mem_load_uops_l3_miss_retired.remote_dram",
+      "l1d_pend_miss.pending",
+      "cpu_clk_unhalted.ref_xclk",
+      "offcore_response.all_reads.llc_miss.remote_hitm",
+      "cpu-cycles",
+      "uops_issued.stall_cycles",
+      "idq_uops_not_delivered.cycles_fe_was_ok",
+      "cpu_clk_unhalted.ref_xclk_any"
+    ],
+    "dataset": "D:\\TPDS\\LIAS_open_source_20261201\\repository\\runtime\\hyperparameter_source_20261130\\models\\moses\\training_dataset.npz",
+    "dataset_sha256": "2f252b1000e5ee5a6b4baf4a01eb6b34b10333b7703f16c65284c6a4d7769157"
+  },
+  {
+    "application": "xapian",
+    "training_rows": 1206,
+    "training_runs": 36,
+    "class_counts": [
+      315,
+      297,
+      297,
+      297
+    ],
+    "training_cases": [
+      "evaluation_cache_q1800_c4w8_s2501",
+      "evaluation_cache_q1800_c4w8_s2502",
+      "evaluation_cache_q1800_c4w8_s2503",
+      "evaluation_cache_q3000_c6w8_s2501",
+      "evaluation_cache_q3000_c6w8_s2502",
+      "evaluation_cache_q3000_c6w8_s2503",
+      "evaluation_cache_q600_c3w8_s2501",
+      "evaluation_cache_q600_c3w8_s2502",
+      "evaluation_cache_q600_c3w8_s2503",
+      "evaluation_cpu_q1800_c4w8_s2501",
+      "evaluation_cpu_q1800_c4w8_s2502",
+      "evaluation_cpu_q1800_c4w8_s2503",
+      "evaluation_cpu_q3000_c6w8_s2501",
+      "evaluation_cpu_q3000_c6w8_s2502",
+      "evaluation_cpu_q3000_c6w8_s2503",
+      "evaluation_cpu_q600_c3w8_s2501",
+      "evaluation_cpu_q600_c3w8_s2502",
+      "evaluation_cpu_q600_c3w8_s2503",
+      "evaluation_memory_q1800_c4w8_s2501",
+      "evaluation_memory_q1800_c4w8_s2502",
+      "evaluation_memory_q1800_c4w8_s2503",
+      "evaluation_memory_q3000_c6w8_s2501",
+      "evaluation_memory_q3000_c6w8_s2502",
+      "evaluation_memory_q3000_c6w8_s2503",
+      "evaluation_memory_q600_c3w8_s2501",
+      "evaluation_memory_q600_c3w8_s2502",
+      "evaluation_memory_q600_c3w8_s2503",
+      "evaluation_none_q1800_c4w8_s2501",
+      "evaluation_none_q1800_c4w8_s2502",
+      "evaluation_none_q1800_c4w8_s2503",
+      "evaluation_none_q3000_c6w8_s2501",
+      "evaluation_none_q3000_c6w8_s2502",
+      "evaluation_none_q3000_c6w8_s2503",
+      "evaluation_none_q600_c3w8_s2501",
+      "evaluation_none_q600_c3w8_s2502",
+      "evaluation_none_q600_c3w8_s2503"
+    ],
+    "features": [
+      "cpu_clk_unhalted.ref_xclk",
+      "ref-cycles",
+      "cpu-migrations",
+      "dtlb_load_misses.walk_completed_2m_4m",
+      "page_walker_loads.dtlb_l2",
+      "task-clock",
+      "cpu_clk_unhalted.ref_tsc",
+      "bus-cycles",
+      "cpu_clk_unhalted.ref_xclk_any",
+      "cycle_activity.cycles_l1d_miss"
+    ],
+    "dataset": "D:\\TPDS\\LIAS_open_source_20261201\\repository\\runtime\\hyperparameter_source_20261130\\models\\xapian\\training_dataset.npz",
+    "dataset_sha256": "c3d3e45dd6642e93ff13dcf9e7506f4219c4cea347ff6afa723eda4daae37fc9"
+  },
+  {
+    "application": "login",
+    "training_rows": 120,
+    "training_runs": 4,
+    "class_counts": [
+      30,
+      30,
+      30,
+      30
+    ],
+    "training_cases": [
+      "D_technical_login_cache_s7151",
+      "D_technical_login_cpu_s7151",
+      "D_technical_login_memory_s7151",
+      "D_technical_login_none_s7151"
+    ],
+    "features": [
+      "node-load-misses",
+      "dTLB-store-misses",
+      "offcore_response.all_reads.llc_miss.remote_dram",
+      "icache.misses",
+      "l1d_pend_miss.pending",
+      "L1-icache-load-misses",
+      "icache.ifdata_stall",
+      "uops_retired.stall_cycles",
+      "ref-cycles",
+      "cpu_clk_unhalted.thread_p"
+    ],
+    "dataset": "D:\\TPDS\\LIAS_open_source_20261201\\repository\\runtime\\d_rf_adaptation_20261128_v1\\models\\login\\training_dataset.npz",
+    "dataset_sha256": "f07b217828acefd958ae0d427ab93d2f7a1b795267579d3bb225dff505b96683"
+  },
+  {
+    "application": "masstree",
+    "training_rows": 120,
+    "training_runs": 4,
+    "class_counts": [
+      30,
+      30,
+      30,
+      30
+    ],
+    "training_cases": [
+      "D_technical_masstree_cache_s7151",
+      "D_technical_masstree_cpu_s7151",
+      "D_technical_masstree_memory_s7151",
+      "D_technical_masstree_none_s7151"
+    ],
+    "features": [
+      "cpu_clk_unhalted.ref_xclk",
+      "node-load-misses",
+      "iTLB-loads",
+      "ref-cycles",
+      "cpu-migrations",
+      "l1d_pend_miss.fb_full",
+      "task-clock",
+      "bus-cycles",
+      "offcore_response.all_data_rd.llc_miss.remote_dram",
+      "offcore_requests_outstanding.demand_data_rd"
+    ],
+    "dataset": "D:\\TPDS\\LIAS_open_source_20261201\\repository\\runtime\\d_rf_adaptation_20261128_v1\\models\\masstree\\training_dataset.npz",
+    "dataset_sha256": "6b14a9cd736c47e24bed5d5fce8a394ed96e461bc935533c9895c50d98952b7d"
+  },
+  {
+    "application": "specjbb",
+    "training_rows": 120,
+    "training_runs": 4,
+    "class_counts": [
+      30,
+      30,
+      30,
+      30
+    ],
+    "training_cases": [
+      "D_technical_specjbb_cache_s7151",
+      "D_technical_specjbb_cpu_s7151",
+      "D_technical_specjbb_memory_s7151",
+      "D_technical_specjbb_none_s7151"
+    ],
+    "features": [
+      "icache.misses",
+      "page_walker_loads.dtlb_l1",
+      "itlb_misses.stlb_hit_4k",
+      "cycle_activity.stalls_total",
+      "topdown-total-slots",
+      "itlb_misses.stlb_hit",
+      "resource_stalls.sb",
+      "dtlb_store_misses.walk_completed",
+      "context-switches",
+      "idq_uops_not_delivered.cycles_le_3_uop_deliv.core"
+    ],
+    "dataset": "D:\\TPDS\\LIAS_open_source_20261201\\repository\\runtime\\d_rf_adaptation_20261128_v1\\models\\specjbb\\training_dataset.npz",
+    "dataset_sha256": "a51ffe658c916cf4cfe415cb67120127b2e9cc176cf791e7ee9b9e0d730db000"
+  }
+]

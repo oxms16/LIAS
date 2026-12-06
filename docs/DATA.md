@@ -30,3 +30,5 @@ data URL is claimed before the authors publish one. For a full raw-data release,
 preserve the existing run IDs and original hashes, and publish bulky data as a
 separate versioned artifact with a stable URL. Releasing this repository alone
 does not establish that all raw traces have been released.
+
+See [the December 6 experimental data update](EXPERIMENT_DATA_UPDATE_20261206.md) for additional event, classifier, joint-control, parameter and validity evidence.

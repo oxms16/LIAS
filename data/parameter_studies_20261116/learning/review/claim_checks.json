@@ -1,0 +1,135 @@
+{
+  "passed": true,
+  "normal_runs_without_alarm_or_action": 6,
+  "down_runs_without_early_alarm_or_extra_action": 6,
+  "single3000": [
+    {
+      "seed": 2401,
+      "strategy": "R20",
+      "reports": 89,
+      "period_P99_median_ms": 8.795329,
+      "periods_over10_percent": 35.95505617977528,
+      "first_action_delay_seconds": 4.3036902621388435,
+      "second_action_delay_seconds": 28.3748518563807,
+      "early_peak_ms": 176.913358,
+      "peak_delay_seconds": 4.0233711041510105
+    },
+    {
+      "seed": 2401,
+      "strategy": "R10",
+      "reports": 89,
+      "period_P99_median_ms": 5.129088,
+      "periods_over10_percent": 19.10112359550562,
+      "first_action_delay_seconds": 4.268614541739225,
+      "second_action_delay_seconds": 18.354455336928368,
+      "early_peak_ms": 184.421424,
+      "peak_delay_seconds": 4.037767734378576
+    },
+    {
+      "seed": 2402,
+      "strategy": "R10",
+      "reports": 90,
+      "period_P99_median_ms": 6.9398855,
+      "periods_over10_percent": 21.11111111111111,
+      "first_action_delay_seconds": 4.301996864378452,
+      "second_action_delay_seconds": 18.278044935315847,
+      "early_peak_ms": 212.214501,
+      "peak_delay_seconds": 4.055679339915514
+    },
+    {
+      "seed": 2402,
+      "strategy": "R20",
+      "reports": 89,
+      "period_P99_median_ms": 7.481237,
+      "periods_over10_percent": 30.337078651685392,
+      "first_action_delay_seconds": 4.2717558071017265,
+      "second_action_delay_seconds": 28.21732511743903,
+      "early_peak_ms": 178.93334,
+      "peak_delay_seconds": 3.964355953037739
+    },
+    {
+      "seed": 2403,
+      "strategy": "R20",
+      "reports": 88,
+      "period_P99_median_ms": 6.1486155,
+      "periods_over10_percent": 29.545454545454547,
+      "first_action_delay_seconds": 4.477819234132767,
+      "second_action_delay_seconds": 28.48036990314722,
+      "early_peak_ms": 256.911364,
+      "peak_delay_seconds": 4.969393026083708
+    },
+    {
+      "seed": 2403,
+      "strategy": "R10",
+      "reports": 89,
+      "period_P99_median_ms": 5.024504,
+      "periods_over10_percent": 19.10112359550562,
+      "first_action_delay_seconds": 4.518250085413456,
+      "second_action_delay_seconds": 18.599037155508995,
+      "early_peak_ms": 278.234977,
+      "peak_delay_seconds": 4.976003173738718
+    }
+  ],
+  "second_action_advance": [
+    {
+      "seed": 2401,
+      "second_action_advance_seconds": 10.020396519452333
+    },
+    {
+      "seed": 2402,
+      "second_action_advance_seconds": 9.939280182123184
+    },
+    {
+      "seed": 2403,
+      "second_action_advance_seconds": 9.881332747638226
+    }
+  ],
+  "recovery": [
+    {
+      "case": "evaluation_double_R10_s2401",
+      "early_iie_median": -0.03798014084991271,
+      "after_down_actions": 0,
+      "early_alarm_frames": 0,
+      "early_unknown_state_frames": 0
+    },
+    {
+      "case": "evaluation_double_R20_s2401",
+      "early_iie_median": -0.0519153762040875,
+      "after_down_actions": 0,
+      "early_alarm_frames": 0,
+      "early_unknown_state_frames": 0
+    },
+    {
+      "case": "evaluation_double_R20_s2402",
+      "early_iie_median": -0.022400503602451854,
+      "after_down_actions": 0,
+      "early_alarm_frames": 0,
+      "early_unknown_state_frames": 1
+    },
+    {
+      "case": "evaluation_double_R10_s2402",
+      "early_iie_median": -0.051267245918763846,
+      "after_down_actions": 0,
+      "early_alarm_frames": 0,
+      "early_unknown_state_frames": 0
+    },
+    {
+      "case": "evaluation_double_R10_s2403",
+      "early_iie_median": -0.017943783823349616,
+      "after_down_actions": 0,
+      "early_alarm_frames": 0,
+      "early_unknown_state_frames": 0
+    },
+    {
+      "case": "evaluation_double_R20_s2403",
+      "early_iie_median": -0.03520489838015177,
+      "after_down_actions": 0,
+      "early_alarm_frames": 0,
+      "early_unknown_state_frames": 0
+    }
+  ],
+  "first_peak_precedes_window_effect_all_six": true,
+  "queue_fraction_over100_ms_median_above99_percent_all_six": true,
+  "scope": "Checks phase reports, not synthetic per-request timestamps; no extra hardware run.",
+  "script_sha256": "573f3c0b1ad439d7698f7f3cc457abd75b9f406f99b4d9255b872d24ff988d59"
+}
