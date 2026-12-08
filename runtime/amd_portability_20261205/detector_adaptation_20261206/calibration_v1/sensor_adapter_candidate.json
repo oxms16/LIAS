@@ -1,0 +1,64 @@
+{
+  "status": "OFFLINE_ADAPTER_CANDIDATE_NOT_ONLINE_QUALIFIED",
+  "eie_features": [
+    "bp_l1_tlb_miss_l2_tlb_miss.if4k",
+    "iTLB-load-misses",
+    "cpu-clock",
+    "de_dis_dispatch_token_stalls1.load_queue_token_stall",
+    "de_dis_dispatch_token_stalls0.retire_token_stall",
+    "de_dis_dispatch_token_stalls1.store_queue_token_stall",
+    "de_dis_dispatch_token_stalls0.alu_token_stall",
+    "ic_fetch_stall.ic_stall_any",
+    "cycles",
+    "ls_l1_d_tlb_miss.tlb_reload_4k_l2_miss"
+  ],
+  "iie_features": [
+    "cpu-clock",
+    "dTLB-load-misses",
+    "ic_cache_fill_l2",
+    "ic_fetch_stall.ic_stall_any",
+    "de_dis_uop_queue_empty_di0",
+    "bp_l1_tlb_miss_l2_tlb_miss.if4k",
+    "ls_l1_d_tlb_miss.tlb_reload_4k_l2_hit",
+    "iTLB-load-misses",
+    "ic_cache_fill_sys",
+    "cache-misses"
+  ],
+  "A_features": [
+    "de_dis_dispatch_token_stalls1.load_queue_token_stall",
+    "de_dis_dispatch_token_stalls1.store_queue_token_stall"
+  ],
+  "initial_tau": 0.056237109642537565,
+  "calibration_qps": 1200,
+  "reference": {
+    "window": 20,
+    "admission": "counter-only complete ROI",
+    "relative": "abs((x-mu)/mu), skip zero mu"
+  },
+  "EIE": {
+    "alpha": 0.3,
+    "UCL_window": 20,
+    "UCL_source": "smoothed",
+    "ddof": 1,
+    "L": 3,
+    "epsilon": 0,
+    "confirmation": 3
+  },
+  "IIE": {
+    "confirmation": 3,
+    "action_learning_interval_seconds": 0.5,
+    "valid_learning_samples": 10,
+    "tau_quantile": 0.95,
+    "beta": 0.5
+  },
+  "A": {
+    "role": "Native load/store queue dispatch backpressure; no exact Intel event equivalence",
+    "computation": "Retain separate per-instruction scaled first20 fixed-reference A; raw20 UCL ddof0 epsilon1e-6 k3"
+  },
+  "RF_model_identity_sha256": "822130d2bbc9cf0ffdb25e29b9fdb0dc8b1b90a77501271c491b9b742bd59621",
+  "RF_model_unchanged": true,
+  "IIE_features_identity_sha256": "55299d8f3e1aa536ac98314ba456dd28237cb36fd0785370aaf41e58204d51a8",
+  "calibration_identity_sha256": "ae9cb9b7924bb0dcf7c42c2f363eea9ef7bd6a6b2ec5e9bc193b70900705454f",
+  "EIE_selection": "6462 training-only correlation/stability candidate; online detector qualification pending",
+  "next_gate": "Native live counter routing, fresh on-demand RF, action and .5s10sample learning/restoration short checks"
+}

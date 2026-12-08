@@ -1,0 +1,54 @@
+{
+  "qualified": true,
+  "application": "xapian",
+  "platform": "AMD EPYC7K62",
+  "cores": 2,
+  "ways": 8,
+  "qos_ms": 10,
+  "selected_qps": 1200,
+  "qualified_levels": [
+    300,
+    600,
+    900,
+    1200
+  ],
+  "tau": 0.056237109642537565,
+  "valid_IIE_samples": 80,
+  "repeats": [
+    {
+      "name": "internal_c2w8_q1200_s6481",
+      "seed": 6481,
+      "qps": 1200,
+      "IIE_samples": 40,
+      "compliant_fraction": 1.0
+    },
+    {
+      "name": "internal_c2w8_q1200_s6482",
+      "seed": 6482,
+      "qps": 1200,
+      "IIE_samples": 40,
+      "compliant_fraction": 1.0
+    }
+  ],
+  "quantile": "P95 numpy linear",
+  "rule": "Both repeats>=95% full periodic P99<=10ms and>=20 valid IIE samples; highest measured qualified level; pool both repeats",
+  "reference": "Previous20 complete valid ROI PC intervals; evaluate before admission, abs per-term direct/mu; skip zero means; no latency/QoS filter",
+  "ROI_boundary": "Conservative first observed ROI report time; only full PC intervals beginning at/after this boundary; no latency-dependent admission",
+  "calibration_uses_selection_seed": true,
+  "independence": "Calibration-development repeats6481/6482; not independent of PC-selection development. Neither formal6501-6503 nor pressure-RF holdout6472 used.",
+  "frozen_IIE_features_sha256": "55299d8f3e1aa536ac98314ba456dd28237cb36fd0785370aaf41e58204d51a8",
+  "evidence": {
+    "replay_sha256": "6bcd837bf99d166a5e9cf9257c91be7a2e3b011d551d284006b0949c34faae9b",
+    "source_batch_sha256": "7c4ad4654f139d8a099657701d15e68b8ea80fb5dc6f0fa9aafc812af091c469",
+    "data_loader_sha256": "5d079f17c128429bd1860ab8139b43824ad72652e7845a000f9e2f92e34b9dc1",
+    "calibration_script_sha256": "59f51279aacf597e3313e2c6e78a57e489f9c7889ac17411afef5281f3d24bcc",
+    "runtime": {
+      "signals_live.py": "7744c2372fcbf7f08d03e898f44d14af98fc8c9bd7bcb1b4a0095016dd4863f9",
+      "moving_signals.py": "4553dc02dc9f0ac7345bf466e06cf09f2604127efb8cbed6bc80ccda817bd98e"
+    }
+  },
+  "independent_formula_checks": 475,
+  "online_deployed": false,
+  "dynamic_tau_learning_qualified": false,
+  "formal_evaluation_started": false
+}

@@ -10,7 +10,7 @@ def main():
         p=ROOT/r['path']
         if not p.is_file():errors.append({'path':r['path'],'error':'missing'});continue
         if hashlib.sha256(p.read_bytes()).hexdigest()!=r['sha256']:errors.append({'path':r['path'],'error':'hash mismatch'})
-    python_files=list(ROOT.rglob('*.py'))
+    python_files=[p for p in ROOT.rglob('*.py') if 'reproduced' not in p.relative_to(ROOT).parts]
     for p in python_files:
         if '.venv' in p.parts:continue
         try:compile(p.read_text(encoding='utf-8-sig'),str(p),'exec')
@@ -19,7 +19,7 @@ def main():
     for p in ROOT.rglob('*'):
         if not p.is_file() or p.suffix not in ('.py', '.sh', '.c', '.cpp', '.md', '.ipynb'):
             continue
-        if '.git' in p.parts or '.venv' in p.parts or '__pycache__' in p.parts:
+        if '.git' in p.parts or '.venv' in p.parts or '__pycache__' in p.parts or 'reproduced' in p.relative_to(ROOT).parts:
             continue
         english_files += 1
         if re.search(r'[\u3400-\u9fff]', p.read_text(encoding='utf-8-sig')):

@@ -1,0 +1,42 @@
+{
+  "training_seed": 6481,
+  "holdout_seed": 6482,
+  "formal_evaluation_used": false,
+  "recipe": "MI top20 AND window RF importance top20; average-linkage 1-|corr| clusters10; highest importance representative",
+  "window_statistics": [
+    "mean",
+    "variance",
+    "P25",
+    "P50",
+    "P75"
+  ],
+  "percentiles_source": "Reuse login_selection.py existing25/50/75 statistics",
+  "window_label": "Five aligned full one-second intervals; empirical request-level P99 of their pooled raw records >10ms, not average of periodic P99.",
+  "parameters": {
+    "window_seconds": 5,
+    "stride_seconds": 1,
+    "mutual_information_neighbors": 3,
+    "mutual_information_random_state": 42,
+    "importance_model": "RF100 random_state42 class_weightNone",
+    "top_rank_count": 20,
+    "clusters": 10,
+    "cluster_distance": "1-abs(Pearson)",
+    "linkage": "average"
+  },
+  "note": "Window RF is an offline IIE selector; existing online pressure RF is unchanged",
+  "normalization": "Training Z-score; counters raw rates for deployed IIE; zero-variance counters excluded",
+  "MI_resolution": "Mean of each counter over five complete PC frames vs pooled request P99 over five complete latency periods",
+  "alignment": "One-to-one five-frame/five-period windows; >=80% overlap of larger span and <=0.5s centre offset; no fractional PC or request imputation",
+  "preprocessing_revision": "v1 stopped before model fit: strict1s joins retained zero frames for q600; v2 aligns full5s windows before fitting; no holdout-driven changes",
+  "overlap": "Five-second windows overlap within each physical run; split is by complete arrival-seed runs",
+  "source_hashes": {
+    "select_iie_amd.py": "fe5b69a0c3ea4f784788f9339a3ba37ba309bc5d7aa0c070e73faa69151c31bf",
+    "amd_detector_data.py": "5d079f17c128429bd1860ab8139b43824ad72652e7845a000f9e2f92e34b9dc1",
+    "plan.json": "047b4af9e40057d5aa6709f41bc9fd1a3ae0c3f052fe2a0e9552a68e687dcdaa",
+    "batch_qualification.json": "7c4ad4654f139d8a099657701d15e68b8ea80fb5dc6f0fa9aafc812af091c469"
+  },
+  "software": {
+    "numpy": "2.2.6",
+    "sklearn": "1.8.0"
+  }
+}

@@ -16,6 +16,15 @@ two-/three-LC and heterogeneous-BE measurements, limitations, and offline verifi
 python tools/verify_concurrency.py
 ```
 
+## AMD platform validation
+
+See [the AMD experiment and complete raw evidence](docs/AMD_PORTABILITY_20261206.md)
+for nine paired static/IIE-only/full-Lias runs and frozen native models.
+
+```bash
+python tools/verify_amd.py
+```
+
 ## Start here
 
 Python 3.11 or later is recommended for the offline tools. The release checks

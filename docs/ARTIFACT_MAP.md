@@ -31,3 +31,9 @@ one result family with the latest files from another family.
 See [the December 6 experimental data update](EXPERIMENT_DATA_UPDATE_20261206.md) for additional event, classifier, joint-control, parameter and validity evidence.
 
 Concurrent LC and heterogeneous BE detection evidence: see [the experiment guide](CONCURRENCY_EXPERIMENTS_20261207.md), `data/concurrency_20261207/`, and the two corresponding runtime directories. This fixed-allocation evidence is separate from the closed-loop B/I/C and real-BE studies.
+
+## AMD platform evidence
+
+The nine formal AMD Xapian+freqmine runs, full request/perf traces, native RF,
+calibration and provenance are described in [AMD platform validation](AMD_PORTABILITY_20261206.md).
+Offline entrypoint: `python tools/verify_amd.py`.

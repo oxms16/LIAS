@@ -1,0 +1,322 @@
+{
+  "features": [
+    "cpu-clock",
+    "dTLB-load-misses",
+    "ic_cache_fill_l2",
+    "ic_fetch_stall.ic_stall_any",
+    "de_dis_uop_queue_empty_di0",
+    "bp_l1_tlb_miss_l2_tlb_miss.if4k",
+    "ls_l1_d_tlb_miss.tlb_reload_4k_l2_hit",
+    "iTLB-load-misses",
+    "ic_cache_fill_sys",
+    "cache-misses"
+  ],
+  "training_windows": 331,
+  "training_class_counts": [
+    276,
+    55
+  ],
+  "training_frames": 331,
+  "training_case_windows": [
+    {
+      "name": "internal_c2w8_q300_s6481",
+      "qps": 300,
+      "windows": 55,
+      "violating": 0,
+      "strict_one_second_joins": 58,
+      "max_window_centre_offset": 0.15743951549193724,
+      "min_window_overlap_fraction": 0.9659661664675184
+    },
+    {
+      "name": "internal_c2w8_q600_s6481",
+      "qps": 600,
+      "windows": 55,
+      "violating": 0,
+      "strict_one_second_joins": 0,
+      "max_window_centre_offset": 0.24650262996807015,
+      "min_window_overlap_fraction": 0.9498213218790366
+    },
+    {
+      "name": "internal_c2w8_q900_s6481",
+      "qps": 900,
+      "windows": 55,
+      "violating": 0,
+      "strict_one_second_joins": 0,
+      "max_window_centre_offset": 0.25735210251106366,
+      "min_window_overlap_fraction": 0.9483545637311215
+    },
+    {
+      "name": "internal_c2w8_q1200_s6481",
+      "qps": 1200,
+      "windows": 56,
+      "violating": 0,
+      "strict_one_second_joins": 59,
+      "max_window_centre_offset": 0.12465581250603464,
+      "min_window_overlap_fraction": 0.9734904088949976
+    },
+    {
+      "name": "internal_c2w8_q1500_s6481",
+      "qps": 1500,
+      "windows": 55,
+      "violating": 0,
+      "strict_one_second_joins": 58,
+      "max_window_centre_offset": 0.1195132634906173,
+      "min_window_overlap_fraction": 0.97537281604828
+    },
+    {
+      "name": "internal_c2w8_q1800_s6481",
+      "qps": 1800,
+      "windows": 55,
+      "violating": 55,
+      "strict_one_second_joins": 58,
+      "max_window_centre_offset": 0.16565224900836029,
+      "min_window_overlap_fraction": 0.9666805618245636
+    }
+  ],
+  "MI_ranking": [
+    {
+      "event": "de_dis_uop_queue_empty_di0",
+      "score": 1.4067026668231808
+    },
+    {
+      "event": "instructions",
+      "score": 1.4052415929897286
+    },
+    {
+      "event": "de_dis_dispatch_token_stalls1.load_queue_token_stall",
+      "score": 1.4007083133249867
+    },
+    {
+      "event": "ex_ret_cops",
+      "score": 1.3919458338315316
+    },
+    {
+      "event": "ex_ret_brn_misp",
+      "score": 1.3869005799629983
+    },
+    {
+      "event": "ic_fetch_stall.ic_stall_any",
+      "score": 1.382981405326869
+    },
+    {
+      "event": "context-switches",
+      "score": 1.3778315494659457
+    },
+    {
+      "event": "cpu-clock",
+      "score": 1.3721627684753566
+    },
+    {
+      "event": "task-clock",
+      "score": 1.3697496209283053
+    },
+    {
+      "event": "ic_cache_fill_sys",
+      "score": 1.3673308124710704
+    },
+    {
+      "event": "iTLB-load-misses",
+      "score": 1.3645564687200675
+    },
+    {
+      "event": "cache-references",
+      "score": 1.3587687024689319
+    },
+    {
+      "event": "L1-dcache-load-misses",
+      "score": 1.3572061305411052
+    },
+    {
+      "event": "cycles",
+      "score": 1.3526270853804743
+    },
+    {
+      "event": "cache-misses",
+      "score": 1.345979200614647
+    },
+    {
+      "event": "bp_l1_tlb_miss_l2_tlb_miss.if4k",
+      "score": 1.3432530223815764
+    },
+    {
+      "event": "ic_cache_fill_l2",
+      "score": 1.3425345710102974
+    },
+    {
+      "event": "dTLB-load-misses",
+      "score": 1.3415021977449375
+    },
+    {
+      "event": "ls_dc_accesses",
+      "score": 1.3384851804932278
+    },
+    {
+      "event": "ls_l1_d_tlb_miss.tlb_reload_4k_l2_hit",
+      "score": 1.3376875656517284
+    },
+    {
+      "event": "de_dis_dispatch_token_stalls0.retire_token_stall",
+      "score": 1.3275246734589987
+    },
+    {
+      "event": "de_dis_dispatch_token_stalls0.alu_token_stall",
+      "score": 1.3266248624578667
+    },
+    {
+      "event": "ls_l1_d_tlb_miss.tlb_reload_4k_l2_miss",
+      "score": 1.3204719629625017
+    },
+    {
+      "event": "de_dis_dispatch_token_stalls1.store_queue_token_stall",
+      "score": 1.2816046485531003
+    },
+    {
+      "event": "cpu-migrations",
+      "score": 1.205948442906473
+    }
+  ],
+  "importance_ranking": [
+    {
+      "event": "de_dis_dispatch_token_stalls0.alu_token_stall",
+      "score": 0.08
+    },
+    {
+      "event": "de_dis_dispatch_token_stalls0.retire_token_stall",
+      "score": 0.08
+    },
+    {
+      "event": "cpu-clock",
+      "score": 0.06
+    },
+    {
+      "event": "dTLB-load-misses",
+      "score": 0.06
+    },
+    {
+      "event": "ic_cache_fill_l2",
+      "score": 0.06
+    },
+    {
+      "event": "ic_fetch_stall.ic_stall_any",
+      "score": 0.06
+    },
+    {
+      "event": "de_dis_dispatch_token_stalls1.store_queue_token_stall",
+      "score": 0.05
+    },
+    {
+      "event": "de_dis_uop_queue_empty_di0",
+      "score": 0.05
+    },
+    {
+      "event": "ex_ret_brn_misp",
+      "score": 0.05
+    },
+    {
+      "event": "ex_ret_cops",
+      "score": 0.05
+    },
+    {
+      "event": "instructions",
+      "score": 0.05
+    },
+    {
+      "event": "bp_l1_tlb_miss_l2_tlb_miss.if4k",
+      "score": 0.04
+    },
+    {
+      "event": "ls_l1_d_tlb_miss.tlb_reload_4k_l2_hit",
+      "score": 0.04
+    },
+    {
+      "event": "task-clock",
+      "score": 0.04
+    },
+    {
+      "event": "L1-dcache-load-misses",
+      "score": 0.03
+    },
+    {
+      "event": "cycles",
+      "score": 0.03
+    },
+    {
+      "event": "iTLB-load-misses",
+      "score": 0.03
+    },
+    {
+      "event": "ic_cache_fill_sys",
+      "score": 0.03
+    },
+    {
+      "event": "ls_dc_accesses",
+      "score": 0.03
+    },
+    {
+      "event": "cache-misses",
+      "score": 0.02
+    },
+    {
+      "event": "de_dis_dispatch_token_stalls1.load_queue_token_stall",
+      "score": 0.02
+    },
+    {
+      "event": "ls_l1_d_tlb_miss.tlb_reload_4k_l2_miss",
+      "score": 0.02
+    },
+    {
+      "event": "cache-references",
+      "score": 0.01
+    },
+    {
+      "event": "context-switches",
+      "score": 0.01
+    },
+    {
+      "event": "cpu-migrations",
+      "score": 0.0
+    }
+  ],
+  "intersection": [
+    "cpu-clock",
+    "task-clock",
+    "cycles",
+    "instructions",
+    "cache-misses",
+    "L1-dcache-load-misses",
+    "dTLB-load-misses",
+    "iTLB-load-misses",
+    "ex_ret_cops",
+    "ex_ret_brn_misp",
+    "de_dis_uop_queue_empty_di0",
+    "ic_fetch_stall.ic_stall_any",
+    "ls_l1_d_tlb_miss.tlb_reload_4k_l2_hit",
+    "bp_l1_tlb_miss_l2_tlb_miss.if4k",
+    "ls_dc_accesses",
+    "ic_cache_fill_l2",
+    "ic_cache_fill_sys"
+  ],
+  "clusters": {
+    "cpu-clock": 3,
+    "task-clock": 3,
+    "cycles": 1,
+    "instructions": 0,
+    "cache-misses": 5,
+    "L1-dcache-load-misses": 0,
+    "dTLB-load-misses": 6,
+    "iTLB-load-misses": 9,
+    "ex_ret_cops": 0,
+    "ex_ret_brn_misp": 0,
+    "de_dis_uop_queue_empty_di0": 0,
+    "ic_fetch_stall.ic_stall_any": 1,
+    "ls_l1_d_tlb_miss.tlb_reload_4k_l2_hit": 7,
+    "bp_l1_tlb_miss_l2_tlb_miss.if4k": 2,
+    "ls_dc_accesses": 0,
+    "ic_cache_fill_l2": 4,
+    "ic_cache_fill_sys": 8
+  },
+  "dropped_constant_events": [],
+  "protocol_sha256": "de2db7776038fafc5ed1bb395f83ff48f159758e9c7db63d5eb51bc3abc06df0",
+  "frozen_utc": "2026-12-06T10:03:25.164336+00:00",
+  "holdout_raw_loaded": false
+}

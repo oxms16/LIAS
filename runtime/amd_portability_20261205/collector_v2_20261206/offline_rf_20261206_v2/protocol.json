@@ -1,0 +1,27 @@
+{
+  "role": "AMD RF development candidate, not EIE/IIE/A selection or closed-loop qualification",
+  "training_and_feature_selection_seed": 6462,
+  "heldout_seed": 6472,
+  "features_selected": 10,
+  "label_rule": "Known generator conditions, not pure bottleneck identification",
+  "input": "perf scaled counts per complete nominal-one-second process interval; clock units converted to ns; no second running-ratio scaling",
+  "eligibility": "All events numeric/nonnegative, runtime >=10%; full .8-1.5s interval; two-second margins after ROI-first-report or pressure-ready and before stop",
+  "balance": "Training only: same number per physical run, the minimum eligible count among training runs; uniformly spaced chronological indices",
+  "selection": "One 100-tree RF importance ranking on balanced 6462 data; exclude exact train-constant columns; deterministic feature-name tie break; top10",
+  "final_fit": "One 100-tree RF on those 10 columns and the same balanced 6462 data",
+  "parameters": {
+    "n_estimators": 100,
+    "random_state": 42,
+    "n_jobs": 1,
+    "max_features": "sqrt",
+    "class_weight": null
+  },
+  "holdout_rule": "Read 6472 feature vectors only after model/feature identity frozen; all eligible validation frames retained; no tuning/refit after scoring",
+  "accuracy_gate": "No numerical acceptance threshold invented; report frame and equally weighted physical-run metrics and class recalls",
+  "sklearn": "1.8.0",
+  "numpy": "2.2.6",
+  "source_sha256": "04190eef33082638266b470b4da6eb0a3c7765c1c5b58487714dbfc5e12379ab",
+  "acquisition_version": "explicit all-thread collector v2; independent per-run CPU scope gate",
+  "corpus_qualification_sha256": "14d02f5ac331455c2119215b9c50a0257dfe3ef432a2d2c138d724c9cfd6b00b",
+  "record_boundary": "Actual records retained; source-derived +/-9 rule independently reviewed, no fabrication"
+}

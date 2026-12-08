@@ -1,0 +1,79 @@
+{
+  "frozen_features_sha256": "55299d8f3e1aa536ac98314ba456dd28237cb36fd0785370aaf41e58204d51a8",
+  "holdout_seed": 6482,
+  "windows": 334,
+  "class_counts": [
+    278,
+    56
+  ],
+  "accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "confusion_matrix": [
+    [
+      278,
+      0
+    ],
+    [
+      0,
+      56
+    ]
+  ],
+  "physical_run_windows": [
+    {
+      "name": "internal_c2w8_q300_s6482",
+      "qps": 300,
+      "windows": 55,
+      "violating": 0,
+      "strict_one_second_joins": 58,
+      "max_window_centre_offset": 0.03557404004251907,
+      "min_window_overlap_fraction": 0.9922458626533082
+    },
+    {
+      "name": "internal_c2w8_q600_s6482",
+      "qps": 600,
+      "windows": 55,
+      "violating": 0,
+      "strict_one_second_joins": 58,
+      "max_window_centre_offset": 0.03358232498963787,
+      "min_window_overlap_fraction": 0.9924321623826305
+    },
+    {
+      "name": "internal_c2w8_q900_s6482",
+      "qps": 900,
+      "windows": 56,
+      "violating": 0,
+      "strict_one_second_joins": 59,
+      "max_window_centre_offset": 0.08650693399903275,
+      "min_window_overlap_fraction": 0.9826573061158363
+    },
+    {
+      "name": "internal_c2w8_q1200_s6482",
+      "qps": 1200,
+      "windows": 56,
+      "violating": 0,
+      "strict_one_second_joins": 59,
+      "max_window_centre_offset": 0.15591503199367196,
+      "min_window_overlap_fraction": 0.9680047969285058
+    },
+    {
+      "name": "internal_c2w8_q1500_s6482",
+      "qps": 1500,
+      "windows": 56,
+      "violating": 0,
+      "strict_one_second_joins": 59,
+      "max_window_centre_offset": 0.12957210151378717,
+      "min_window_overlap_fraction": 0.9722862223381248
+    },
+    {
+      "name": "internal_c2w8_q1800_s6482",
+      "qps": 1800,
+      "windows": 56,
+      "violating": 56,
+      "strict_one_second_joins": 59,
+      "max_window_centre_offset": 0.14240193202284956,
+      "min_window_overlap_fraction": 0.971415252913667
+    }
+  ],
+  "interpretation": "Offline window-selector check on heldout request seed; not online IIE alarm accuracy or pressure RF accuracy",
+  "refit_after_holdout": false
+}

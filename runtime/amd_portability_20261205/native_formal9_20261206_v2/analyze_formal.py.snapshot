@@ -1,0 +1,58 @@
+"""All nine audited physical runs, no filtering on decisions or achieved QoS."""
+import math
+from statistics import median
+from common_io import BASE,read,sha,save
+
+
+def summarize(rows):
+    assert len(rows)==9
+    indexed={(r['seed'],r['mode']):r for r in rows}
+    assert len(indexed)==9 and set(indexed)=={(s,m) for s in (6501,6502,6503) for m in 'SIC'}
+    groups=[];paired=[]
+    for mode in 'SIC':
+        own=[r for r in rows if r['mode']==mode]
+        groups.append(dict(mode=mode,runs=3,median_P99_ms=median(r['P99_ms'] for r in own),
+            min_P99_ms=min(r['P99_ms'] for r in own),max_P99_ms=max(r['P99_ms'] for r in own),
+            median_BE_throughput=median(r['BE_throughput'] for r in own),
+            min_BE_throughput=min(r['BE_throughput'] for r in own),max_BE_throughput=max(r['BE_throughput'] for r in own)))
+    for seed in (6501,6502,6503):
+        baseline=indexed[seed,'S']
+        for mode in 'IC':
+            row=indexed[seed,mode]
+            paired.append(dict(seed=seed,mode=mode,baseline='S',
+                P99_ratio=row['P99_ms']/baseline['P99_ms'],
+                P99_change_percent=100*(row['P99_ms']/baseline['P99_ms']-1),
+                BE_throughput_ratio=row['BE_throughput']/baseline['BE_throughput'],
+                BE_throughput_change_percent=100*(row['BE_throughput']/baseline['BE_throughput']-1)))
+    return dict(groups=groups,paired_vs_static=paired,
+        paired_median_changes=[dict(mode=mode,median_P99_change_percent=median(r['P99_change_percent'] for r in paired if r['mode']==mode),
+            median_BE_throughput_change_percent=median(r['BE_throughput_change_percent'] for r in paired if r['mode']==mode)) for mode in 'IC'])
+
+
+def main():
+    status=read(BASE/'batch/exit.json');assert status['passed'] and status['completed']==9
+    plan=read(BASE/'plan.json');rows=[];hashes={}
+    for case in plan['cases']:
+        audit_path=BASE/'audits'/(case['name']+'.json');audit=read(audit_path)
+        assert audit['passed'] and audit['source_manifest_sha256']==sha(BASE/'source_manifest.json')
+        out=BASE/'runs'/case['name']
+        for path,digest in audit['artifact_hashes'].items():assert sha(out/path)==digest,(case['name'],path)
+        hashes[str(audit_path.relative_to(BASE))]=sha(audit_path)
+        rows.append({k:v for k,v in audit.items() if k!='artifact_hashes'})
+    result=dict(passed=True,completed=9,all_BE_full_LC_overlap=all(r['BE_full_LC_overlap'] for r in rows),
+        formal_overlap_qualified=all(r['BE_full_LC_overlap'] for r in rows),
+        physical_runs=rows,**summarize(rows),source_manifest_sha256=sha(BASE/'source_manifest.json'),audit_hashes=hashes,
+        inclusion='All nine audited runs; no selection on QoS/actions/RF; overlap qualification separately retained')
+    save(BASE/'analysis/results.json',result)
+    lines=['# AMD正式九次对照结果','',
+        '每个数字按独立物理运行计算，三种方法各三个配对请求种子。下表P99与BE吞吐量分别取三次运行的中位数，不跨运行合并请求。',
+        '', '| 方法 | 运行数 | LC P99中位数(ms) | BE吞吐量中位数(交易/s) |', '|---|---:|---:|---:|']
+    for group in result['groups']:
+        lines.append('| %s | 3 | %.6f | %.6f |'%(group['mode'],group['median_P99_ms'],group['median_BE_throughput']))
+    lines += ['', '完整BE工作均位于LC ROI内：%s。未按动作、RF调用或QoS结果筛选。逐运行指标、重叠比例和同种子相对static的变化见results.json。'%result['all_BE_full_LC_overlap'],
+        '', 'S=static固定2核8way；I=IIE-only；C=full Lias。此文件是实验分析记录，不自动合入论文。']
+    (BASE/'analysis/RESULTS.md').write_text('\n'.join(lines)+'\n')
+    print(__import__('json').dumps(dict(completed=9,overlap_qualified=result['all_BE_full_LC_overlap'],groups=result['groups']),indent=2))
+
+
+if __name__=='__main__':main()
