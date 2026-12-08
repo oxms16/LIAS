@@ -84,3 +84,15 @@ are retained as `analyze_formal.py.snapshot`, with `snapshot_file_map.json`
 recording the original filename. The verifier restores it under `reproduced/`
 before checking the original source-manifest identity. No experiment source
 bytes have been translated or silently relabeled.
+
+## Development source scope
+
+The runtime root also preserves `detector_feature_audit.py`, `amd_detector_data.py`,
+`select_iie_amd.py`, `calibrate_amd_tau.py`, and
+`collector_v2_20261206/offline_rf_v2.py`. These are the original development
+programs for the native counter selections, model fitting and calibration.
+Their historical working-directory dependencies are preserved. The complete raw
+development profile corpus is not bundled, so these scripts are source evidence,
+not an additional self-contained reproduction command. Frozen training/test rows,
+feature rankings, calibration replay outputs and identities are included. The
+self-contained offline command above verifies all nine formal raw runs.
