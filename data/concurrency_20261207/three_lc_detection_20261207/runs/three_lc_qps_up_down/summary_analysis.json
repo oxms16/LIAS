@@ -1,0 +1,1461 @@
+{
+  "applications": {
+    "xapian": {
+      "first_ready_seconds": 40.05569557923672,
+      "normal_windows": [
+        [
+          40.05569557923672,
+          60.026297237724066
+        ],
+        [
+          135.37457708269358,
+          150.31885635107756
+        ],
+        [
+          225.3064456358552,
+          240.00617987290025
+        ],
+        [
+          315.33376647531986,
+          330.0205240100622
+        ],
+        [
+          406.2600612901151,
+          420
+        ]
+      ],
+      "normal_frames": 74,
+      "normal_new_confirmations": {
+        "EIE": 0,
+        "IIE": 1,
+        "A": 0
+      },
+      "events": [
+        {
+          "role": "individual_up",
+          "affected_LCs": [
+            "xapian"
+          ],
+          "own_input_changed": true,
+          "start_seconds": 60.27189964056015,
+          "events": [
+            {
+              "at": 60,
+              "kind": "qps",
+              "target": "xapian",
+              "value": 1800,
+              "role": "individual_up",
+              "begin_seconds": 60.026297237724066,
+              "acknowledged_seconds": 60.27189964056015,
+              "detail": {
+                "qps_file_readback": 1800
+              }
+            }
+          ],
+          "window": [
+            60.27189964056015,
+            75.27189964056015
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.11739943921566,
+              "confirmed_frames": 5
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.11739943921566,
+              "confirmed_frames": 13
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_down",
+          "affected_LCs": [
+            "xapian"
+          ],
+          "own_input_changed": true,
+          "start_seconds": 90.37457708269358,
+          "events": [
+            {
+              "at": 90,
+              "kind": "qps",
+              "target": "xapian",
+              "value": 600,
+              "role": "individual_down",
+              "begin_seconds": 90.03642997145653,
+              "acknowledged_seconds": 90.37457708269358,
+              "detail": {
+                "qps_file_readback": 600
+              }
+            }
+          ],
+          "window": [
+            90.37457708269358,
+            105.37457708269358
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 4.8561645075678825,
+              "confirmed_frames": 5
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.8399684578180313,
+              "confirmed_frames": 12
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_up",
+          "affected_LCs": [
+            "moses"
+          ],
+          "own_input_changed": false,
+          "start_seconds": 150.5353558845818,
+          "events": [
+            {
+              "at": 150,
+              "kind": "qps",
+              "target": "moses",
+              "value": 400,
+              "role": "individual_up",
+              "begin_seconds": 150.31885635107756,
+              "acknowledged_seconds": 150.5353558845818,
+              "detail": {
+                "qps_file_readback": 400
+              }
+            }
+          ],
+          "window": [
+            150.5353558845818,
+            165.5353558845818
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 6.811694372445345,
+              "confirmed_frames": 4
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 2.7753063924610615,
+              "confirmed_frames": 10
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.9523646496236324,
+              "confirmed_frames": 4
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_down",
+          "affected_LCs": [
+            "moses"
+          ],
+          "own_input_changed": false,
+          "start_seconds": 180.3064456358552,
+          "events": [
+            {
+              "at": 180,
+              "kind": "qps",
+              "target": "moses",
+              "value": 100,
+              "role": "individual_down",
+              "begin_seconds": 180.034641277045,
+              "acknowledged_seconds": 180.3064456358552,
+              "detail": {
+                "qps_file_readback": 100
+              }
+            }
+          ],
+          "window": [
+            180.3064456358552,
+            195.3064456358552
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 5.089556697756052,
+              "confirmed_frames": 3
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.0463667660951614,
+              "confirmed_frames": 13
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_up",
+          "affected_LCs": [
+            "img-dnn"
+          ],
+          "own_input_changed": false,
+          "start_seconds": 240.2502382993698,
+          "events": [
+            {
+              "at": 240,
+              "kind": "qps",
+              "target": "img-dnn",
+              "value": 1800,
+              "role": "individual_up",
+              "begin_seconds": 240.00617987290025,
+              "acknowledged_seconds": 240.2502382993698,
+              "detail": {
+                "qps_file_readback": 1800
+              }
+            }
+          ],
+          "window": [
+            240.2502382993698,
+            255.2502382993698
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 5.434360198676586,
+              "confirmed_frames": 1
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 4.232250325381756,
+              "confirmed_frames": 2
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_down",
+          "affected_LCs": [
+            "img-dnn"
+          ],
+          "own_input_changed": false,
+          "start_seconds": 270.33376647531986,
+          "events": [
+            {
+              "at": 270,
+              "kind": "qps",
+              "target": "img-dnn",
+              "value": 600,
+              "role": "individual_down",
+              "begin_seconds": 270.0357964038849,
+              "acknowledged_seconds": 270.33376647531986,
+              "detail": {
+                "qps_file_readback": 600
+              }
+            }
+          ],
+          "window": [
+            270.33376647531986,
+            285.33376647531986
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 7.19270484149456,
+              "confirmed_frames": 2
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.1922967955470085,
+              "confirmed_frames": 3
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": 8.206325262784958,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "joint_up",
+          "affected_LCs": [
+            "xapian",
+            "moses",
+            "img-dnn"
+          ],
+          "own_input_changed": true,
+          "start_seconds": 330.6363594792783,
+          "events": [
+            {
+              "at": 330,
+              "kind": "qps",
+              "target": "xapian",
+              "value": 1800,
+              "role": "joint_up",
+              "begin_seconds": 330.0205240100622,
+              "acknowledged_seconds": 330.2423700802028,
+              "detail": {
+                "qps_file_readback": 1800
+              }
+            },
+            {
+              "at": 330,
+              "kind": "qps",
+              "target": "moses",
+              "value": 400,
+              "role": "joint_up",
+              "begin_seconds": 330.24244825541973,
+              "acknowledged_seconds": 330.4319701939821,
+              "detail": {
+                "qps_file_readback": 400
+              }
+            },
+            {
+              "at": 330,
+              "kind": "qps",
+              "target": "img-dnn",
+              "value": 1800,
+              "role": "joint_up",
+              "begin_seconds": 330.43202639743686,
+              "acknowledged_seconds": 330.6363594792783,
+              "detail": {
+                "qps_file_readback": 1800
+              }
+            }
+          ],
+          "window": [
+            330.6363594792783,
+            345.6363594792783
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 1.9698323793709278,
+              "confirmed_frames": 6
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 1.9698323793709278,
+              "confirmed_frames": 14
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.967888619750738,
+              "confirmed_frames": 4
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "joint_down",
+          "affected_LCs": [
+            "xapian",
+            "moses",
+            "img-dnn"
+          ],
+          "own_input_changed": true,
+          "start_seconds": 361.2600612901151,
+          "events": [
+            {
+              "at": 360,
+              "kind": "qps",
+              "target": "xapian",
+              "value": 600,
+              "role": "joint_down",
+              "begin_seconds": 360.0312125980854,
+              "acknowledged_seconds": 360.5797537229955,
+              "detail": {
+                "qps_file_readback": 600
+              }
+            },
+            {
+              "at": 360,
+              "kind": "qps",
+              "target": "moses",
+              "value": 100,
+              "role": "joint_down",
+              "begin_seconds": 360.57982417196035,
+              "acknowledged_seconds": 360.90190641209483,
+              "detail": {
+                "qps_file_readback": 100
+              }
+            },
+            {
+              "at": 360,
+              "kind": "qps",
+              "target": "img-dnn",
+              "value": 600,
+              "role": "joint_down",
+              "begin_seconds": 360.901980638504,
+              "acknowledged_seconds": 361.2600612901151,
+              "detail": {
+                "qps_file_readback": 600
+              }
+            }
+          ],
+          "window": [
+            361.2600612901151,
+            376.2600612901151
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 2.403471704572439,
+              "confirmed_frames": 3
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 2.403471704572439,
+              "confirmed_frames": 13
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        }
+      ]
+    },
+    "moses": {
+      "first_ready_seconds": 40.05501701263848,
+      "normal_windows": [
+        [
+          40.05501701263848,
+          60.026297237724066
+        ],
+        [
+          135.37457708269358,
+          150.31885635107756
+        ],
+        [
+          225.3064456358552,
+          240.00617987290025
+        ],
+        [
+          315.33376647531986,
+          330.0205240100622
+        ],
+        [
+          406.2600612901151,
+          420
+        ]
+      ],
+      "normal_frames": 74,
+      "normal_new_confirmations": {
+        "EIE": 0,
+        "IIE": 0,
+        "A": 0
+      },
+      "events": [
+        {
+          "role": "individual_up",
+          "affected_LCs": [
+            "xapian"
+          ],
+          "own_input_changed": false,
+          "start_seconds": 60.27189964056015,
+          "events": [
+            {
+              "at": 60,
+              "kind": "qps",
+              "target": "xapian",
+              "value": 1800,
+              "role": "individual_up",
+              "begin_seconds": 60.026297237724066,
+              "acknowledged_seconds": 60.27189964056015,
+              "detail": {
+                "qps_file_readback": 1800
+              }
+            }
+          ],
+          "window": [
+            60.27189964056015,
+            75.27189964056015
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 5.064306065440178,
+              "confirmed_frames": 2
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_down",
+          "affected_LCs": [
+            "xapian"
+          ],
+          "own_input_changed": false,
+          "start_seconds": 90.37457708269358,
+          "events": [
+            {
+              "at": 90,
+              "kind": "qps",
+              "target": "xapian",
+              "value": 600,
+              "role": "individual_down",
+              "begin_seconds": 90.03642997145653,
+              "acknowledged_seconds": 90.37457708269358,
+              "detail": {
+                "qps_file_readback": 600
+              }
+            }
+          ],
+          "window": [
+            90.37457708269358,
+            105.37457708269358
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 9.85040295124054,
+              "confirmed_frames": 2
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": 3.842238813638687,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_up",
+          "affected_LCs": [
+            "moses"
+          ],
+          "own_input_changed": true,
+          "start_seconds": 150.5353558845818,
+          "events": [
+            {
+              "at": 150,
+              "kind": "qps",
+              "target": "moses",
+              "value": 400,
+              "role": "individual_up",
+              "begin_seconds": 150.31885635107756,
+              "acknowledged_seconds": 150.5353558845818,
+              "detail": {
+                "qps_file_readback": 400
+              }
+            }
+          ],
+          "window": [
+            150.5353558845818,
+            165.5353558845818
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 2.777353074401617,
+              "confirmed_frames": 4
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 1.8636155501008034,
+              "confirmed_frames": 14
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.9549921080470085,
+              "confirmed_frames": 4
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_down",
+          "affected_LCs": [
+            "moses"
+          ],
+          "own_input_changed": true,
+          "start_seconds": 180.3064456358552,
+          "events": [
+            {
+              "at": 180,
+              "kind": "qps",
+              "target": "moses",
+              "value": 100,
+              "role": "individual_down",
+              "begin_seconds": 180.034641277045,
+              "acknowledged_seconds": 180.3064456358552,
+              "detail": {
+                "qps_file_readback": 100
+              }
+            }
+          ],
+          "window": [
+            180.3064456358552,
+            195.3064456358552
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 6.059148646891117,
+              "confirmed_frames": 5
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.0486026406288147,
+              "confirmed_frames": 13
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_up",
+          "affected_LCs": [
+            "img-dnn"
+          ],
+          "own_input_changed": false,
+          "start_seconds": 240.2502382993698,
+          "events": [
+            {
+              "at": 240,
+              "kind": "qps",
+              "target": "img-dnn",
+              "value": 1800,
+              "role": "individual_up",
+              "begin_seconds": 240.00617987290025,
+              "acknowledged_seconds": 240.2502382993698,
+              "detail": {
+                "qps_file_readback": 1800
+              }
+            }
+          ],
+          "window": [
+            240.2502382993698,
+            255.2502382993698
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_down",
+          "affected_LCs": [
+            "img-dnn"
+          ],
+          "own_input_changed": false,
+          "start_seconds": 270.33376647531986,
+          "events": [
+            {
+              "at": 270,
+              "kind": "qps",
+              "target": "img-dnn",
+              "value": 600,
+              "role": "individual_down",
+              "begin_seconds": 270.0357964038849,
+              "acknowledged_seconds": 270.33376647531986,
+              "detail": {
+                "qps_file_readback": 600
+              }
+            }
+          ],
+          "window": [
+            270.33376647531986,
+            285.33376647531986
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": 3.1398868076503277,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "joint_up",
+          "affected_LCs": [
+            "xapian",
+            "moses",
+            "img-dnn"
+          ],
+          "own_input_changed": true,
+          "start_seconds": 330.6363594792783,
+          "events": [
+            {
+              "at": 330,
+              "kind": "qps",
+              "target": "xapian",
+              "value": 1800,
+              "role": "joint_up",
+              "begin_seconds": 330.0205240100622,
+              "acknowledged_seconds": 330.2423700802028,
+              "detail": {
+                "qps_file_readback": 1800
+              }
+            },
+            {
+              "at": 330,
+              "kind": "qps",
+              "target": "moses",
+              "value": 400,
+              "role": "joint_up",
+              "begin_seconds": 330.24244825541973,
+              "acknowledged_seconds": 330.4319701939821,
+              "detail": {
+                "qps_file_readback": 400
+              }
+            },
+            {
+              "at": 330,
+              "kind": "qps",
+              "target": "img-dnn",
+              "value": 1800,
+              "role": "joint_up",
+              "begin_seconds": 330.43202639743686,
+              "acknowledged_seconds": 330.6363594792783,
+              "detail": {
+                "qps_file_readback": 1800
+              }
+            }
+          ],
+          "window": [
+            330.6363594792783,
+            345.6363594792783
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 2.9500393867492676,
+              "confirmed_frames": 4
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 2.9500393867492676,
+              "confirmed_frames": 13
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.9151106365025043,
+              "confirmed_frames": 3
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "joint_down",
+          "affected_LCs": [
+            "xapian",
+            "moses",
+            "img-dnn"
+          ],
+          "own_input_changed": true,
+          "start_seconds": 361.2600612901151,
+          "events": [
+            {
+              "at": 360,
+              "kind": "qps",
+              "target": "xapian",
+              "value": 600,
+              "role": "joint_down",
+              "begin_seconds": 360.0312125980854,
+              "acknowledged_seconds": 360.5797537229955,
+              "detail": {
+                "qps_file_readback": 600
+              }
+            },
+            {
+              "at": 360,
+              "kind": "qps",
+              "target": "moses",
+              "value": 100,
+              "role": "joint_down",
+              "begin_seconds": 360.57982417196035,
+              "acknowledged_seconds": 360.90190641209483,
+              "detail": {
+                "qps_file_readback": 100
+              }
+            },
+            {
+              "at": 360,
+              "kind": "qps",
+              "target": "img-dnn",
+              "value": 600,
+              "role": "joint_down",
+              "begin_seconds": 360.901980638504,
+              "acknowledged_seconds": 361.2600612901151,
+              "detail": {
+                "qps_file_readback": 600
+              }
+            }
+          ],
+          "window": [
+            361.2600612901151,
+            376.2600612901151
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 2.350824434310198,
+              "confirmed_frames": 1
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.3672933727502823,
+              "confirmed_frames": 12
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        }
+      ]
+    },
+    "img-dnn": {
+      "first_ready_seconds": 40.066157861386806,
+      "normal_windows": [
+        [
+          40.066157861386806,
+          60.026297237724066
+        ],
+        [
+          135.37457708269358,
+          150.31885635107756
+        ],
+        [
+          225.3064456358552,
+          240.00617987290025
+        ],
+        [
+          315.33376647531986,
+          330.0205240100622
+        ],
+        [
+          406.2600612901151,
+          420
+        ]
+      ],
+      "normal_frames": 74,
+      "normal_new_confirmations": {
+        "EIE": 1,
+        "IIE": 2,
+        "A": 0
+      },
+      "events": [
+        {
+          "role": "individual_up",
+          "affected_LCs": [
+            "xapian"
+          ],
+          "own_input_changed": false,
+          "start_seconds": 60.27189964056015,
+          "events": [
+            {
+              "at": 60,
+              "kind": "qps",
+              "target": "xapian",
+              "value": 1800,
+              "role": "individual_up",
+              "begin_seconds": 60.026297237724066,
+              "acknowledged_seconds": 60.27189964056015,
+              "detail": {
+                "qps_file_readback": 1800
+              }
+            }
+          ],
+          "window": [
+            60.27189964056015,
+            75.27189964056015
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.1204562336206436,
+              "confirmed_frames": 5
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_down",
+          "affected_LCs": [
+            "xapian"
+          ],
+          "own_input_changed": false,
+          "start_seconds": 90.37457708269358,
+          "events": [
+            {
+              "at": 90,
+              "kind": "qps",
+              "target": "xapian",
+              "value": 600,
+              "role": "individual_down",
+              "begin_seconds": 90.03642997145653,
+              "acknowledged_seconds": 90.37457708269358,
+              "detail": {
+                "qps_file_readback": 600
+              }
+            }
+          ],
+          "window": [
+            90.37457708269358,
+            105.37457708269358
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 1.8461235091090202,
+              "confirmed_frames": 5
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": 9.903004664927721,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_up",
+          "affected_LCs": [
+            "moses"
+          ],
+          "own_input_changed": false,
+          "start_seconds": 150.5353558845818,
+          "events": [
+            {
+              "at": 150,
+              "kind": "qps",
+              "target": "moses",
+              "value": 400,
+              "role": "individual_up",
+              "begin_seconds": 150.31885635107756,
+              "acknowledged_seconds": 150.5353558845818,
+              "detail": {
+                "qps_file_readback": 400
+              }
+            }
+          ],
+          "window": [
+            150.5353558845818,
+            165.5353558845818
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.95712224021554,
+              "confirmed_frames": 3
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 2.829947479069233,
+              "confirmed_frames": 13
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.95712224021554,
+              "confirmed_frames": 4
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_down",
+          "affected_LCs": [
+            "moses"
+          ],
+          "own_input_changed": false,
+          "start_seconds": 180.3064456358552,
+          "events": [
+            {
+              "at": 180,
+              "kind": "qps",
+              "target": "moses",
+              "value": 100,
+              "role": "individual_down",
+              "begin_seconds": 180.034641277045,
+              "acknowledged_seconds": 180.3064456358552,
+              "detail": {
+                "qps_file_readback": 100
+              }
+            }
+          ],
+          "window": [
+            180.3064456358552,
+            195.3064456358552
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 6.111878499388695,
+              "confirmed_frames": 5
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.1012392602860928,
+              "confirmed_frames": 12
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 13,
+          "valid_frames": 13,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_up",
+          "affected_LCs": [
+            "img-dnn"
+          ],
+          "own_input_changed": true,
+          "start_seconds": 240.2502382993698,
+          "events": [
+            {
+              "at": 240,
+              "kind": "qps",
+              "target": "img-dnn",
+              "value": 1800,
+              "role": "individual_up",
+              "begin_seconds": 240.00617987290025,
+              "acknowledged_seconds": 240.2502382993698,
+              "detail": {
+                "qps_file_readback": 1800
+              }
+            }
+          ],
+          "window": [
+            240.2502382993698,
+            255.2502382993698
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.4210934713482857,
+              "confirmed_frames": 5
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 2.224169708788395,
+              "confirmed_frames": 13
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 4.234501626342535,
+              "confirmed_frames": 3
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "individual_down",
+          "affected_LCs": [
+            "img-dnn"
+          ],
+          "own_input_changed": true,
+          "start_seconds": 270.33376647531986,
+          "events": [
+            {
+              "at": 270,
+              "kind": "qps",
+              "target": "img-dnn",
+              "value": 600,
+              "role": "individual_down",
+              "begin_seconds": 270.0357964038849,
+              "acknowledged_seconds": 270.33376647531986,
+              "detail": {
+                "qps_file_readback": 600
+              }
+            }
+          ],
+          "window": [
+            270.33376647531986,
+            285.33376647531986
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.194481298327446,
+              "confirmed_frames": 3
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.194481298327446,
+              "confirmed_frames": 12
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "joint_up",
+          "affected_LCs": [
+            "xapian",
+            "moses",
+            "img-dnn"
+          ],
+          "own_input_changed": true,
+          "start_seconds": 330.6363594792783,
+          "events": [
+            {
+              "at": 330,
+              "kind": "qps",
+              "target": "xapian",
+              "value": 1800,
+              "role": "joint_up",
+              "begin_seconds": 330.0205240100622,
+              "acknowledged_seconds": 330.2423700802028,
+              "detail": {
+                "qps_file_readback": 1800
+              }
+            },
+            {
+              "at": 330,
+              "kind": "qps",
+              "target": "moses",
+              "value": 400,
+              "role": "joint_up",
+              "begin_seconds": 330.24244825541973,
+              "acknowledged_seconds": 330.4319701939821,
+              "detail": {
+                "qps_file_readback": 400
+              }
+            },
+            {
+              "at": 330,
+              "kind": "qps",
+              "target": "img-dnn",
+              "value": 1800,
+              "role": "joint_up",
+              "begin_seconds": 330.43202639743686,
+              "acknowledged_seconds": 330.6363594792783,
+              "detail": {
+                "qps_file_readback": 1800
+              }
+            }
+          ],
+          "window": [
+            330.6363594792783,
+            345.6363594792783
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.004972968250513,
+              "confirmed_frames": 7
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.004972968250513,
+              "confirmed_frames": 13
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 4.019288085401058,
+              "confirmed_frames": 3
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        },
+        {
+          "role": "joint_down",
+          "affected_LCs": [
+            "xapian",
+            "moses",
+            "img-dnn"
+          ],
+          "own_input_changed": true,
+          "start_seconds": 361.2600612901151,
+          "events": [
+            {
+              "at": 360,
+              "kind": "qps",
+              "target": "xapian",
+              "value": 600,
+              "role": "joint_down",
+              "begin_seconds": 360.0312125980854,
+              "acknowledged_seconds": 360.5797537229955,
+              "detail": {
+                "qps_file_readback": 600
+              }
+            },
+            {
+              "at": 360,
+              "kind": "qps",
+              "target": "moses",
+              "value": 100,
+              "role": "joint_down",
+              "begin_seconds": 360.57982417196035,
+              "acknowledged_seconds": 360.90190641209483,
+              "detail": {
+                "qps_file_readback": 100
+              }
+            },
+            {
+              "at": 360,
+              "kind": "qps",
+              "target": "img-dnn",
+              "value": 600,
+              "role": "joint_down",
+              "begin_seconds": 360.901980638504,
+              "acknowledged_seconds": 361.2600612901151,
+              "detail": {
+                "qps_file_readback": 600
+              }
+            }
+          ],
+          "window": [
+            361.2600612901151,
+            376.2600612901151
+          ],
+          "channels": {
+            "EIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 2.456360846757889,
+              "confirmed_frames": 2
+            },
+            "IIE": {
+              "active_before": false,
+              "new_confirmation": true,
+              "delay_seconds": 2.456360846757889,
+              "confirmed_frames": 13
+            },
+            "A": {
+              "active_before": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "confirmed_frames": 0
+            }
+          },
+          "frames": 14,
+          "valid_frames": 14,
+          "downshift_three_not_above_tau_seconds": null,
+          "interpretation": "Downshift responses and peer responses are separate from settled-low false alarms"
+        }
+      ]
+    }
+  },
+  "scope": "One run with 3 LCs, individual up/down then joint up/down; fixed 3 cores/6 ways each",
+  "joint_start_note": "Commands have measured small skew; common start is latest acknowledgement; detector state is not reset"
+}

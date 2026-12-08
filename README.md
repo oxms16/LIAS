@@ -7,6 +7,15 @@ This artifact contains the experiment implementations used in the study. It is
 not a production cloud service or a general-purpose deployable scheduler.
 Different experiment families retain their actual code/model versions.
 
+## Concurrent LC and mixed-BE evidence
+
+See [the concurrency experiments](docs/CONCURRENCY_EXPERIMENTS_20261207.md) for
+two-/three-LC and heterogeneous-BE measurements, limitations, and offline verification.
+
+```bash
+python tools/verify_concurrency.py
+```
+
 ## Start here
 
 Python 3.11 or later is recommended for the offline tools. The release checks

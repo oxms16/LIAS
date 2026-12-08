@@ -1,0 +1,43 @@
+{
+  "checked_unix": 1796653677.174196,
+  "applications": {
+    "xapian": {
+      "CpusetCpus": true,
+      "CpusetMems": true,
+      "RPS_NOW": true,
+      "latency_of_last_second.txt": true,
+      "lats.bin": true,
+      "moses.ini": true
+    },
+    "moses": {
+      "CpusetCpus": true,
+      "CpusetMems": true,
+      "RPS_NOW": true,
+      "latency_of_last_second.txt": true,
+      "lats.bin": true,
+      "moses.ini": true
+    },
+    "img-dnn": {
+      "CpusetCpus": true,
+      "CpusetMems": true,
+      "RPS_NOW": true,
+      "latency_of_last_second.txt": true,
+      "lats.bin": true,
+      "moses.ini": true
+    }
+  },
+  "resctrl": {
+    "COS1": true,
+    "COS2": true,
+    "COS3": true
+  },
+  "pmu": {
+    "/sys/bus/event_source/devices/cpu/perf_event_mux_interval_ms": true
+  },
+  "passed": true,
+  "predecessor": {
+    "state": "paused_by_user",
+    "completed_count": 31,
+    "remaining_count": 95
+  }
+}

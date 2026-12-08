@@ -1,0 +1,1247 @@
+{
+  "scope": "Five physical scenarios, one arrival seed 7051; allocation fixed, no control",
+  "completed_beijing": "2026-12-07T19:26:33.823862+08:00",
+  "verification": {
+    "passed": true,
+    "archive_sha256": "1c0ce49aa91ecab4689a38c86fe23a9aa14b9580778b40f425291ca51a2a8c2c",
+    "archive_files_verified": 173,
+    "scenarios": {
+      "one_lc_two_be": {
+        "raw_audit": {
+          "passed": true,
+          "applications": {
+            "xapian": {
+              "frames": 199,
+              "valid": 199,
+              "coverage": 1.0,
+              "first_ready_seconds": 40.06152829764168,
+              "raw_frames": 200,
+              "tau_unchanged": true
+            }
+          },
+          "raw_count_and_signal_replay": true,
+          "restoration_ok": true
+        },
+        "independent_formula_audit": {
+          "passed": true,
+          "formula_observations": {
+            "xapian": 179
+          },
+          "frames": 199,
+          "independent_of_lias_imports": true,
+          "checks": [
+            "prior moving reference",
+            "absolute relative deviations",
+            "EWMA",
+            "smoothed-window sample-SD UCL",
+            "EIE confirmations",
+            "IIE confirmations",
+            "unchanged tau"
+          ]
+        },
+        "runtime_source_files_checked": 17
+      },
+      "two_lc_cache": {
+        "raw_audit": {
+          "passed": true,
+          "applications": {
+            "xapian": {
+              "frames": 199,
+              "valid": 199,
+              "coverage": 1.0,
+              "first_ready_seconds": 40.0637044803315,
+              "raw_frames": 200,
+              "tau_unchanged": true
+            },
+            "moses": {
+              "frames": 199,
+              "valid": 199,
+              "coverage": 1.0,
+              "first_ready_seconds": 40.05877341049162,
+              "raw_frames": 200,
+              "tau_unchanged": true
+            }
+          },
+          "raw_count_and_signal_replay": true,
+          "restoration_ok": true
+        },
+        "independent_formula_audit": {
+          "passed": true,
+          "formula_observations": {
+            "xapian": 179,
+            "moses": 179
+          },
+          "frames": 398,
+          "independent_of_lias_imports": true,
+          "checks": [
+            "prior moving reference",
+            "absolute relative deviations",
+            "EWMA",
+            "smoothed-window sample-SD UCL",
+            "EIE confirmations",
+            "IIE confirmations",
+            "unchanged tau"
+          ]
+        },
+        "runtime_source_files_checked": 17
+      },
+      "two_lc_cpu": {
+        "raw_audit": {
+          "passed": true,
+          "applications": {
+            "xapian": {
+              "frames": 199,
+              "valid": 199,
+              "coverage": 1.0,
+              "first_ready_seconds": 40.063231702683915,
+              "raw_frames": 200,
+              "tau_unchanged": true
+            },
+            "moses": {
+              "frames": 199,
+              "valid": 199,
+              "coverage": 1.0,
+              "first_ready_seconds": 40.06113548021886,
+              "raw_frames": 200,
+              "tau_unchanged": true
+            }
+          },
+          "raw_count_and_signal_replay": true,
+          "restoration_ok": true
+        },
+        "independent_formula_audit": {
+          "passed": true,
+          "formula_observations": {
+            "xapian": 179,
+            "moses": 179
+          },
+          "frames": 398,
+          "independent_of_lias_imports": true,
+          "checks": [
+            "prior moving reference",
+            "absolute relative deviations",
+            "EWMA",
+            "smoothed-window sample-SD UCL",
+            "EIE confirmations",
+            "IIE confirmations",
+            "unchanged tau"
+          ]
+        },
+        "runtime_source_files_checked": 17
+      },
+      "two_lc_memory": {
+        "raw_audit": {
+          "passed": true,
+          "applications": {
+            "xapian": {
+              "frames": 199,
+              "valid": 199,
+              "coverage": 1.0,
+              "first_ready_seconds": 40.061376842259854,
+              "raw_frames": 200,
+              "tau_unchanged": true
+            },
+            "moses": {
+              "frames": 199,
+              "valid": 199,
+              "coverage": 1.0,
+              "first_ready_seconds": 40.057421378318224,
+              "raw_frames": 200,
+              "tau_unchanged": true
+            }
+          },
+          "raw_count_and_signal_replay": true,
+          "restoration_ok": true
+        },
+        "independent_formula_audit": {
+          "passed": true,
+          "formula_observations": {
+            "xapian": 179,
+            "moses": 179
+          },
+          "frames": 398,
+          "independent_of_lias_imports": true,
+          "checks": [
+            "prior moving reference",
+            "absolute relative deviations",
+            "EWMA",
+            "smoothed-window sample-SD UCL",
+            "EIE confirmations",
+            "IIE confirmations",
+            "unchanged tau"
+          ]
+        },
+        "runtime_source_files_checked": 17
+      },
+      "two_lc_qps": {
+        "raw_audit": {
+          "passed": true,
+          "applications": {
+            "xapian": {
+              "frames": 199,
+              "valid": 199,
+              "coverage": 1.0,
+              "first_ready_seconds": 40.06156131605395,
+              "raw_frames": 200,
+              "tau_unchanged": true
+            },
+            "moses": {
+              "frames": 199,
+              "valid": 199,
+              "coverage": 1.0,
+              "first_ready_seconds": 40.054302371821485,
+              "raw_frames": 200,
+              "tau_unchanged": true
+            }
+          },
+          "raw_count_and_signal_replay": true,
+          "restoration_ok": true
+        },
+        "independent_formula_audit": {
+          "passed": true,
+          "formula_observations": {
+            "xapian": 179,
+            "moses": 179
+          },
+          "frames": 398,
+          "independent_of_lias_imports": true,
+          "checks": [
+            "prior moving reference",
+            "absolute relative deviations",
+            "EWMA",
+            "smoothed-window sample-SD UCL",
+            "EIE confirmations",
+            "IIE confirmations",
+            "unchanged tau"
+          ]
+        },
+        "runtime_source_files_checked": 17
+      }
+    },
+    "role": "All five single-seed evaluation scenarios; no hardware rerun",
+    "logged_frames": 1791,
+    "formula_observations": 1611
+  },
+  "scenarios": {
+    "one_lc_two_be": {
+      "applications": {
+        "xapian": {
+          "frames": 199,
+          "valid_perf_frames": 199,
+          "first_ucl_ready_seconds": 40.06152829764168,
+          "baseline_ready_frames": 20,
+          "baseline_new_confirmations": {
+            "EIE": 0,
+            "IIE": 0,
+            "A": 0
+          },
+          "events": [
+            {
+              "event": {
+                "kind": "mixed_BE_start",
+                "target": "FM+SC",
+                "at": 60,
+                "begin_seconds": 60.02200450375676,
+                "acknowledged_seconds": 61.00335219502449,
+                "individual_start_events": [
+                  {
+                    "at": 60,
+                    "kind": "start",
+                    "target": "FM",
+                    "begin_seconds": 60.02200450375676,
+                    "acknowledged_seconds": 60.52999319136143,
+                    "detail": {
+                      "container": "lias-concurrent-0d51edce8620-fm",
+                      "state": {
+                        "Status": "running",
+                        "Running": true,
+                        "Paused": false,
+                        "Restarting": false,
+                        "OOMKilled": false,
+                        "Dead": false,
+                        "Pid": 3237770,
+                        "ExitCode": 0,
+                        "Error": "",
+                        "StartedAt": "2026-12-07T11:24:09.707724148Z",
+                        "FinishedAt": "0001-01-01T00:00:00Z"
+                      },
+                      "top": "PID                 COMMAND             COMMAND\n3237770             sh                  /bin/sh -c while :; do \"$@\" || exit $?; done lias-repeat /lias-input/freqmine /tmp/webdocs_250k.dat 11000\n3237783             freqmine            /lias-input/freqmine /tmp/webdocs_250k.dat 11000\n",
+                      "scope": "Worker observed; not exact first contention timestamp"
+                    }
+                  },
+                  {
+                    "at": 60,
+                    "kind": "start",
+                    "target": "SC",
+                    "begin_seconds": 60.53008180111647,
+                    "acknowledged_seconds": 61.00335219502449,
+                    "detail": {
+                      "container": "lias-concurrent-0d51edce8620-sc",
+                      "state": {
+                        "Status": "running",
+                        "Running": true,
+                        "Paused": false,
+                        "Restarting": false,
+                        "OOMKilled": false,
+                        "Dead": false,
+                        "Pid": 3237864,
+                        "ExitCode": 0,
+                        "Error": "",
+                        "StartedAt": "2026-12-07T11:24:10.188803596Z",
+                        "FinishedAt": "0001-01-01T00:00:00Z"
+                      },
+                      "top": "PID                 COMMAND             COMMAND\n3237864             sh                  /bin/sh -c while :; do \"$@\" || exit $?; done lias-repeat /lias-input/streamcluster 10 20 128 1000000 200000 5000 none /tmp/centres.txt 2\n3237878             streamcluster       /lias-input/streamcluster 10 20 128 1000000 200000 5000 none /tmp/centres.txt 2\n",
+                      "scope": "Worker observed; not exact first contention timestamp"
+                    }
+                  }
+                ]
+              },
+              "window": [
+                61.00335219502449,
+                76.00335219502449
+              ],
+              "observed_frames": 14,
+              "valid_signal_frames": 14,
+              "coverage_fraction": 0.9333333333333333,
+              "channels": {
+                "EIE": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 2.1885900869965553,
+                  "alarm_frames": 5
+                },
+                "IIE": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                },
+                "A": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                }
+              },
+              "interpretation": "Injection is an input manipulation; effective contention requires independent evidence.",
+              "period_latency_after": {
+                "window": [
+                  66.00335219502449,
+                  96.00335219502449
+                ],
+                "sampled_period_reports": 15,
+                "median_period_P99_ms": 8.037609,
+                "maximum_period_P99_ms": 10.822463,
+                "median_completed_per_sampled_report": 598,
+                "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+              }
+            }
+          ],
+          "all_trace_new_confirmations": {
+            "EIE": 3,
+            "IIE": 0,
+            "A": 0
+          },
+          "normal_period_latency": {
+            "window": [
+              40.06152829764168,
+              60.02200450375676
+            ],
+            "sampled_period_reports": 10,
+            "median_period_P99_ms": 6.08993,
+            "maximum_period_P99_ms": 8.359791,
+            "median_completed_per_sampled_report": 601.0,
+            "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+          }
+        }
+      },
+      "status": {
+        "ok": true,
+        "error": null,
+        "restoration_errors": []
+      },
+      "limitation": "No resource adaptation, no RF localization, no cross-NUMA claim; periodic raw reports remain separate.",
+      "multi_be_note": "FM/SC start acknowledgements are recorded separately. Shared-active interval starts at the later acknowledgement."
+    },
+    "two_lc_cache": {
+      "applications": {
+        "xapian": {
+          "frames": 199,
+          "valid_perf_frames": 199,
+          "first_ucl_ready_seconds": 40.0637044803315,
+          "baseline_ready_frames": 20,
+          "baseline_new_confirmations": {
+            "EIE": 0,
+            "IIE": 0,
+            "A": 0
+          },
+          "events": [
+            {
+              "event": {
+                "at": 60,
+                "kind": "start",
+                "target": "pressure",
+                "begin_seconds": 60.01741595566273,
+                "acknowledged_seconds": 60.48787985742092,
+                "detail": {
+                  "container": "lias-concurrent-4ec759db527a-pressure",
+                  "state": {
+                    "Status": "running",
+                    "Running": true,
+                    "Paused": false,
+                    "Restarting": false,
+                    "OOMKilled": false,
+                    "Dead": false,
+                    "Pid": 3219700,
+                    "ExitCode": 0,
+                    "Error": "",
+                    "StartedAt": "2026-12-07T11:16:22.163919253Z",
+                    "FinishedAt": "0001-01-01T00:00:00Z"
+                  },
+                  "top": "PID                 COMMAND             COMMAND\n3219700             stress-ng           stress-ng --cache 2 --cache-size 8M --timeout 200s --metrics-brief\n3219714             stress-ng-cache     stress-ng-cache [run]\n3219715             stress-ng-cache     stress-ng-cache [run]\n",
+                  "scope": "Worker observed; not exact first contention timestamp"
+                }
+              },
+              "window": [
+                60.48787985742092,
+                75.48787985742092
+              ],
+              "observed_frames": 14,
+              "valid_signal_frames": 14,
+              "coverage_fraction": 0.9333333333333333,
+              "channels": {
+                "EIE": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 3.7236375361680984,
+                  "alarm_frames": 3
+                },
+                "IIE": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                },
+                "A": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                }
+              },
+              "interpretation": "Injection is an input manipulation; effective contention requires independent evidence.",
+              "period_latency_after": {
+                "window": [
+                  65.48787985742092,
+                  95.48787985742092
+                ],
+                "sampled_period_reports": 15,
+                "median_period_P99_ms": 8.311569,
+                "maximum_period_P99_ms": 10.322414,
+                "median_completed_per_sampled_report": 593,
+                "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+              }
+            }
+          ],
+          "all_trace_new_confirmations": {
+            "EIE": 3,
+            "IIE": 0,
+            "A": 0
+          },
+          "normal_period_latency": {
+            "window": [
+              40.0637044803315,
+              60.01741595566273
+            ],
+            "sampled_period_reports": 10,
+            "median_period_P99_ms": 7.140832,
+            "maximum_period_P99_ms": 8.919954,
+            "median_completed_per_sampled_report": 602.0,
+            "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+          }
+        },
+        "moses": {
+          "frames": 199,
+          "valid_perf_frames": 199,
+          "first_ucl_ready_seconds": 40.05877341049162,
+          "baseline_ready_frames": 20,
+          "baseline_new_confirmations": {
+            "EIE": 1,
+            "IIE": 0,
+            "A": 0
+          },
+          "events": [
+            {
+              "event": {
+                "at": 60,
+                "kind": "start",
+                "target": "pressure",
+                "begin_seconds": 60.01741595566273,
+                "acknowledged_seconds": 60.48787985742092,
+                "detail": {
+                  "container": "lias-concurrent-4ec759db527a-pressure",
+                  "state": {
+                    "Status": "running",
+                    "Running": true,
+                    "Paused": false,
+                    "Restarting": false,
+                    "OOMKilled": false,
+                    "Dead": false,
+                    "Pid": 3219700,
+                    "ExitCode": 0,
+                    "Error": "",
+                    "StartedAt": "2026-12-07T11:16:22.163919253Z",
+                    "FinishedAt": "0001-01-01T00:00:00Z"
+                  },
+                  "top": "PID                 COMMAND             COMMAND\n3219700             stress-ng           stress-ng --cache 2 --cache-size 8M --timeout 200s --metrics-brief\n3219714             stress-ng-cache     stress-ng-cache [run]\n3219715             stress-ng-cache     stress-ng-cache [run]\n",
+                  "scope": "Worker observed; not exact first contention timestamp"
+                }
+              },
+              "window": [
+                60.48787985742092,
+                75.48787985742092
+              ],
+              "observed_frames": 14,
+              "valid_signal_frames": 14,
+              "coverage_fraction": 0.9333333333333333,
+              "channels": {
+                "EIE": {
+                  "active_before_event": true,
+                  "new_confirmation": true,
+                  "delay_seconds": 4.8199181370437145,
+                  "alarm_frames": 2
+                },
+                "IIE": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                },
+                "A": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                }
+              },
+              "interpretation": "Injection is an input manipulation; effective contention requires independent evidence.",
+              "period_latency_after": {
+                "window": [
+                  65.48787985742092,
+                  95.48787985742092
+                ],
+                "sampled_period_reports": 15,
+                "median_period_P99_ms": 7.36045,
+                "maximum_period_P99_ms": 10.034856,
+                "median_completed_per_sampled_report": 101,
+                "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+              }
+            }
+          ],
+          "all_trace_new_confirmations": {
+            "EIE": 6,
+            "IIE": 1,
+            "A": 0
+          },
+          "normal_period_latency": {
+            "window": [
+              40.05877341049162,
+              60.01741595566273
+            ],
+            "sampled_period_reports": 10,
+            "median_period_P99_ms": 5.5702175,
+            "maximum_period_P99_ms": 7.533185,
+            "median_completed_per_sampled_report": 100.0,
+            "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+          }
+        }
+      },
+      "status": {
+        "ok": true,
+        "error": null,
+        "restoration_errors": []
+      },
+      "limitation": "No resource adaptation, no RF localization, no cross-NUMA claim; periodic raw reports remain separate.",
+      "multi_be_note": "FM/SC start acknowledgements are recorded separately. Shared-active interval starts at the later acknowledgement."
+    },
+    "two_lc_cpu": {
+      "applications": {
+        "xapian": {
+          "frames": 199,
+          "valid_perf_frames": 199,
+          "first_ucl_ready_seconds": 40.063231702683915,
+          "baseline_ready_frames": 20,
+          "baseline_new_confirmations": {
+            "EIE": 0,
+            "IIE": 0,
+            "A": 0
+          },
+          "events": [
+            {
+              "event": {
+                "at": 60,
+                "kind": "start",
+                "target": "pressure",
+                "begin_seconds": 60.004225585609674,
+                "acknowledged_seconds": 60.63941442966461,
+                "detail": {
+                  "container": "lias-concurrent-46318f55f7a4-pressure",
+                  "state": {
+                    "Status": "running",
+                    "Running": true,
+                    "Paused": false,
+                    "Restarting": false,
+                    "OOMKilled": false,
+                    "Dead": false,
+                    "Pid": 3209787,
+                    "ExitCode": 0,
+                    "Error": "",
+                    "StartedAt": "2026-12-07T11:12:29.567928224Z",
+                    "FinishedAt": "0001-01-01T00:00:00Z"
+                  },
+                  "top": "PID                 COMMAND             COMMAND\n3209787             stress-ng           stress-ng --cpu 2 --timeout 200s --metrics-brief\n3209844             stress-ng-cpu       stress-ng-cpu [run]\n3209845             stress-ng-cpu       stress-ng-cpu [run]\n",
+                  "scope": "Worker observed; not exact first contention timestamp"
+                }
+              },
+              "window": [
+                60.63941442966461,
+                75.63941442966461
+              ],
+              "observed_frames": 14,
+              "valid_signal_frames": 14,
+              "coverage_fraction": 0.9333333333333333,
+              "channels": {
+                "EIE": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 5.589795041829348,
+                  "alarm_frames": 2
+                },
+                "IIE": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                },
+                "A": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                }
+              },
+              "interpretation": "Injection is an input manipulation; effective contention requires independent evidence.",
+              "period_latency_after": {
+                "window": [
+                  65.63941442966461,
+                  95.63941442966461
+                ],
+                "sampled_period_reports": 15,
+                "median_period_P99_ms": 7.650946,
+                "maximum_period_P99_ms": 9.083865,
+                "median_completed_per_sampled_report": 594,
+                "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+              }
+            }
+          ],
+          "all_trace_new_confirmations": {
+            "EIE": 3,
+            "IIE": 0,
+            "A": 0
+          },
+          "normal_period_latency": {
+            "window": [
+              40.063231702683915,
+              60.004225585609674
+            ],
+            "sampled_period_reports": 10,
+            "median_period_P99_ms": 6.153582500000001,
+            "maximum_period_P99_ms": 9.522388,
+            "median_completed_per_sampled_report": 602.0,
+            "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+          }
+        },
+        "moses": {
+          "frames": 199,
+          "valid_perf_frames": 199,
+          "first_ucl_ready_seconds": 40.06113548021886,
+          "baseline_ready_frames": 20,
+          "baseline_new_confirmations": {
+            "EIE": 1,
+            "IIE": 0,
+            "A": 0
+          },
+          "events": [
+            {
+              "event": {
+                "at": 60,
+                "kind": "start",
+                "target": "pressure",
+                "begin_seconds": 60.004225585609674,
+                "acknowledged_seconds": 60.63941442966461,
+                "detail": {
+                  "container": "lias-concurrent-46318f55f7a4-pressure",
+                  "state": {
+                    "Status": "running",
+                    "Running": true,
+                    "Paused": false,
+                    "Restarting": false,
+                    "OOMKilled": false,
+                    "Dead": false,
+                    "Pid": 3209787,
+                    "ExitCode": 0,
+                    "Error": "",
+                    "StartedAt": "2026-12-07T11:12:29.567928224Z",
+                    "FinishedAt": "0001-01-01T00:00:00Z"
+                  },
+                  "top": "PID                 COMMAND             COMMAND\n3209787             stress-ng           stress-ng --cpu 2 --timeout 200s --metrics-brief\n3209844             stress-ng-cpu       stress-ng-cpu [run]\n3209845             stress-ng-cpu       stress-ng-cpu [run]\n",
+                  "scope": "Worker observed; not exact first contention timestamp"
+                }
+              },
+              "window": [
+                60.63941442966461,
+                75.63941442966461
+              ],
+              "observed_frames": 14,
+              "valid_signal_frames": 14,
+              "coverage_fraction": 0.9333333333333333,
+              "channels": {
+                "EIE": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 4.728818979114294,
+                  "alarm_frames": 1
+                },
+                "IIE": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                },
+                "A": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                }
+              },
+              "interpretation": "Injection is an input manipulation; effective contention requires independent evidence.",
+              "period_latency_after": {
+                "window": [
+                  65.63941442966461,
+                  95.63941442966461
+                ],
+                "sampled_period_reports": 15,
+                "median_period_P99_ms": 5.836286,
+                "maximum_period_P99_ms": 7.170987,
+                "median_completed_per_sampled_report": 100,
+                "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+              }
+            }
+          ],
+          "all_trace_new_confirmations": {
+            "EIE": 3,
+            "IIE": 1,
+            "A": 0
+          },
+          "normal_period_latency": {
+            "window": [
+              40.06113548021886,
+              60.004225585609674
+            ],
+            "sampled_period_reports": 10,
+            "median_period_P99_ms": 5.6640315,
+            "maximum_period_P99_ms": 7.826287,
+            "median_completed_per_sampled_report": 100.0,
+            "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+          }
+        }
+      },
+      "status": {
+        "ok": true,
+        "error": null,
+        "restoration_errors": []
+      },
+      "limitation": "No resource adaptation, no RF localization, no cross-NUMA claim; periodic raw reports remain separate.",
+      "multi_be_note": "FM/SC start acknowledgements are recorded separately. Shared-active interval starts at the later acknowledgement."
+    },
+    "two_lc_memory": {
+      "applications": {
+        "xapian": {
+          "frames": 199,
+          "valid_perf_frames": 199,
+          "first_ucl_ready_seconds": 40.061376842259854,
+          "baseline_ready_frames": 20,
+          "baseline_new_confirmations": {
+            "EIE": 0,
+            "IIE": 0,
+            "A": 0
+          },
+          "events": [
+            {
+              "event": {
+                "at": 60,
+                "kind": "start",
+                "target": "pressure",
+                "begin_seconds": 60.00369443371892,
+                "acknowledged_seconds": 60.47261558100581,
+                "detail": {
+                  "container": "lias-concurrent-6b5847178265-pressure",
+                  "state": {
+                    "Status": "running",
+                    "Running": true,
+                    "Paused": false,
+                    "Restarting": false,
+                    "OOMKilled": false,
+                    "Dead": false,
+                    "Pid": 3229552,
+                    "ExitCode": 0,
+                    "Error": "",
+                    "StartedAt": "2026-12-07T11:20:14.758683977Z",
+                    "FinishedAt": "0001-01-01T00:00:00Z"
+                  },
+                  "top": "PID                 COMMAND             COMMAND\n3229552             stress-ng           stress-ng --vm 2 --vm-bytes 512M --vm-keep --vm-method write64 --timeout 200s --metrics-brief\n3229577             stress-ng-vm        stress-ng-vm [wait]\n3229578             stress-ng-vm        stress-ng-vm [wait]\n3229580             stress-ng-vm        stress-ng-vm [run]\n3229581             stress-ng-vm        stress-ng-vm [run]\n",
+                  "scope": "Worker observed; not exact first contention timestamp"
+                }
+              },
+              "window": [
+                60.47261558100581,
+                75.47261558100581
+              ],
+              "observed_frames": 14,
+              "valid_signal_frames": 14,
+              "coverage_fraction": 0.9333333333333333,
+              "channels": {
+                "EIE": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 3.742381926625967,
+                  "alarm_frames": 4
+                },
+                "IIE": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                },
+                "A": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 3.742381926625967,
+                  "alarm_frames": 3
+                }
+              },
+              "interpretation": "Injection is an input manipulation; effective contention requires independent evidence.",
+              "period_latency_after": {
+                "window": [
+                  65.47261558100581,
+                  95.47261558100581
+                ],
+                "sampled_period_reports": 14,
+                "median_period_P99_ms": 9.630582,
+                "maximum_period_P99_ms": 13.230362,
+                "median_completed_per_sampled_report": 600.0,
+                "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+              }
+            }
+          ],
+          "all_trace_new_confirmations": {
+            "EIE": 3,
+            "IIE": 0,
+            "A": 1
+          },
+          "normal_period_latency": {
+            "window": [
+              40.061376842259854,
+              60.00369443371892
+            ],
+            "sampled_period_reports": 10,
+            "median_period_P99_ms": 6.3551785,
+            "maximum_period_P99_ms": 8.300148,
+            "median_completed_per_sampled_report": 601.0,
+            "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+          }
+        },
+        "moses": {
+          "frames": 199,
+          "valid_perf_frames": 199,
+          "first_ucl_ready_seconds": 40.057421378318224,
+          "baseline_ready_frames": 20,
+          "baseline_new_confirmations": {
+            "EIE": 0,
+            "IIE": 0,
+            "A": 0
+          },
+          "events": [
+            {
+              "event": {
+                "at": 60,
+                "kind": "start",
+                "target": "pressure",
+                "begin_seconds": 60.00369443371892,
+                "acknowledged_seconds": 60.47261558100581,
+                "detail": {
+                  "container": "lias-concurrent-6b5847178265-pressure",
+                  "state": {
+                    "Status": "running",
+                    "Running": true,
+                    "Paused": false,
+                    "Restarting": false,
+                    "OOMKilled": false,
+                    "Dead": false,
+                    "Pid": 3229552,
+                    "ExitCode": 0,
+                    "Error": "",
+                    "StartedAt": "2026-12-07T11:20:14.758683977Z",
+                    "FinishedAt": "0001-01-01T00:00:00Z"
+                  },
+                  "top": "PID                 COMMAND             COMMAND\n3229552             stress-ng           stress-ng --vm 2 --vm-bytes 512M --vm-keep --vm-method write64 --timeout 200s --metrics-brief\n3229577             stress-ng-vm        stress-ng-vm [wait]\n3229578             stress-ng-vm        stress-ng-vm [wait]\n3229580             stress-ng-vm        stress-ng-vm [run]\n3229581             stress-ng-vm        stress-ng-vm [run]\n",
+                  "scope": "Worker observed; not exact first contention timestamp"
+                }
+              },
+              "window": [
+                60.47261558100581,
+                75.47261558100581
+              ],
+              "observed_frames": 14,
+              "valid_signal_frames": 14,
+              "coverage_fraction": 0.9333333333333333,
+              "channels": {
+                "EIE": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 2.83312014490366,
+                  "alarm_frames": 5
+                },
+                "IIE": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 3.7444587349891663,
+                  "alarm_frames": 5
+                },
+                "A": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 3.7444587349891663,
+                  "alarm_frames": 3
+                }
+              },
+              "interpretation": "Injection is an input manipulation; effective contention requires independent evidence.",
+              "period_latency_after": {
+                "window": [
+                  65.47261558100581,
+                  95.47261558100581
+                ],
+                "sampled_period_reports": 14,
+                "median_period_P99_ms": 16.663846,
+                "maximum_period_P99_ms": 21.615054,
+                "median_completed_per_sampled_report": 100.0,
+                "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+              }
+            }
+          ],
+          "all_trace_new_confirmations": {
+            "EIE": 3,
+            "IIE": 3,
+            "A": 1
+          },
+          "normal_period_latency": {
+            "window": [
+              40.057421378318224,
+              60.00369443371892
+            ],
+            "sampled_period_reports": 10,
+            "median_period_P99_ms": 5.430296,
+            "maximum_period_P99_ms": 7.971264,
+            "median_completed_per_sampled_report": 100.0,
+            "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+          }
+        }
+      },
+      "status": {
+        "ok": true,
+        "error": null,
+        "restoration_errors": []
+      },
+      "limitation": "No resource adaptation, no RF localization, no cross-NUMA claim; periodic raw reports remain separate.",
+      "multi_be_note": "FM/SC start acknowledgements are recorded separately. Shared-active interval starts at the later acknowledgement."
+    },
+    "two_lc_qps": {
+      "applications": {
+        "xapian": {
+          "frames": 199,
+          "valid_perf_frames": 199,
+          "first_ucl_ready_seconds": 40.06156131605395,
+          "baseline_ready_frames": 20,
+          "baseline_new_confirmations": {
+            "EIE": 1,
+            "IIE": 0,
+            "A": 0
+          },
+          "events": [
+            {
+              "event": {
+                "at": 60,
+                "kind": "qps",
+                "target": "xapian",
+                "value": 1800,
+                "begin_seconds": 60.02449140697718,
+                "acknowledged_seconds": 60.24347795918584,
+                "detail": {
+                  "qps_file_readback": 1800
+                }
+              },
+              "window": [
+                60.24347795918584,
+                75.24347795918584
+              ],
+              "observed_frames": 14,
+              "valid_signal_frames": 14,
+              "coverage_fraction": 0.9333333333333333,
+              "channels": {
+                "EIE": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 3.0424049869179726,
+                  "alarm_frames": 6
+                },
+                "IIE": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 3.0424049869179726,
+                  "alarm_frames": 6
+                },
+                "A": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 3.9517867602407932,
+                  "alarm_frames": 3
+                }
+              },
+              "interpretation": "Injection is an input manipulation; effective contention requires independent evidence.",
+              "period_latency_after": {
+                "window": [
+                  65.24347795918584,
+                  95.24347795918584
+                ],
+                "sampled_period_reports": 14,
+                "median_period_P99_ms": 7.9896835,
+                "maximum_period_P99_ms": 11.300085,
+                "median_completed_per_sampled_report": 1814.5,
+                "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+              }
+            },
+            {
+              "event": {
+                "at": 120,
+                "kind": "qps",
+                "target": "moses",
+                "value": 400,
+                "begin_seconds": 120.00311735644937,
+                "acknowledged_seconds": 120.19887218624353,
+                "detail": {
+                  "qps_file_readback": 400
+                }
+              },
+              "window": [
+                120.19887218624353,
+                135.19887218624353
+              ],
+              "observed_frames": 13,
+              "valid_signal_frames": 13,
+              "coverage_fraction": 0.8666666666666667,
+              "channels": {
+                "EIE": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 8
+                },
+                "IIE": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                },
+                "A": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 4.0955736972391605,
+                  "alarm_frames": 4
+                }
+              },
+              "interpretation": "Injection is an input manipulation; effective contention requires independent evidence.",
+              "period_latency_after": {
+                "window": [
+                  125.19887218624353,
+                  155.19887218624353
+                ],
+                "sampled_period_reports": 15,
+                "median_period_P99_ms": 17.446139,
+                "maximum_period_P99_ms": 22.690457,
+                "median_completed_per_sampled_report": 1778,
+                "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+              }
+            }
+          ],
+          "all_trace_new_confirmations": {
+            "EIE": 5,
+            "IIE": 1,
+            "A": 2
+          },
+          "normal_period_latency": {
+            "window": [
+              40.06156131605395,
+              60.02449140697718
+            ],
+            "sampled_period_reports": 10,
+            "median_period_P99_ms": 5.907363500000001,
+            "maximum_period_P99_ms": 8.89311,
+            "median_completed_per_sampled_report": 601.0,
+            "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+          }
+        },
+        "moses": {
+          "frames": 199,
+          "valid_perf_frames": 199,
+          "first_ucl_ready_seconds": 40.054302371821485,
+          "baseline_ready_frames": 20,
+          "baseline_new_confirmations": {
+            "EIE": 0,
+            "IIE": 0,
+            "A": 0
+          },
+          "events": [
+            {
+              "event": {
+                "at": 60,
+                "kind": "qps",
+                "target": "xapian",
+                "value": 1800,
+                "begin_seconds": 60.02449140697718,
+                "acknowledged_seconds": 60.24347795918584,
+                "detail": {
+                  "qps_file_readback": 1800
+                }
+              },
+              "window": [
+                60.24347795918584,
+                75.24347795918584
+              ],
+              "observed_frames": 14,
+              "valid_signal_frames": 14,
+              "coverage_fraction": 0.9333333333333333,
+              "channels": {
+                "EIE": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                },
+                "IIE": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                },
+                "A": {
+                  "active_before_event": false,
+                  "new_confirmation": false,
+                  "delay_seconds": null,
+                  "alarm_frames": 0
+                }
+              },
+              "interpretation": "Injection is an input manipulation; effective contention requires independent evidence.",
+              "period_latency_after": {
+                "window": [
+                  65.24347795918584,
+                  95.24347795918584
+                ],
+                "sampled_period_reports": 15,
+                "median_period_P99_ms": 6.718547,
+                "maximum_period_P99_ms": 11.018808,
+                "median_completed_per_sampled_report": 99,
+                "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+              }
+            },
+            {
+              "event": {
+                "at": 120,
+                "kind": "qps",
+                "target": "moses",
+                "value": 400,
+                "begin_seconds": 120.00311735644937,
+                "acknowledged_seconds": 120.19887218624353,
+                "detail": {
+                  "qps_file_readback": 400
+                }
+              },
+              "window": [
+                120.19887218624353,
+                135.19887218624353
+              ],
+              "observed_frames": 14,
+              "valid_signal_frames": 14,
+              "coverage_fraction": 0.9333333333333333,
+              "channels": {
+                "EIE": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 3.062710914760828,
+                  "alarm_frames": 5
+                },
+                "IIE": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 3.062710914760828,
+                  "alarm_frames": 13
+                },
+                "A": {
+                  "active_before_event": false,
+                  "new_confirmation": true,
+                  "delay_seconds": 4.042874790728092,
+                  "alarm_frames": 3
+                }
+              },
+              "interpretation": "Injection is an input manipulation; effective contention requires independent evidence.",
+              "period_latency_after": {
+                "window": [
+                  125.19887218624353,
+                  155.19887218624353
+                ],
+                "sampled_period_reports": 15,
+                "median_period_P99_ms": 23.916242,
+                "maximum_period_P99_ms": 32.880743,
+                "median_completed_per_sampled_report": 406,
+                "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+              }
+            }
+          ],
+          "all_trace_new_confirmations": {
+            "EIE": 3,
+            "IIE": 1,
+            "A": 1
+          },
+          "normal_period_latency": {
+            "window": [
+              40.054302371821485,
+              60.02449140697718
+            ],
+            "sampled_period_reports": 10,
+            "median_period_P99_ms": 5.295661,
+            "maximum_period_P99_ms": 9.067074,
+            "median_completed_per_sampled_report": 100.0,
+            "note": "Period reports sampled about every two seconds; not all-request P99 or full throughput."
+          }
+        }
+      },
+      "status": {
+        "ok": true,
+        "error": null,
+        "restoration_errors": []
+      },
+      "limitation": "No resource adaptation, no RF localization, no cross-NUMA claim; periodic raw reports remain separate.",
+      "multi_be_note": "FM/SC start acknowledgements are recorded separately. Shared-active interval starts at the later acknowledgement."
+    }
+  }
+}

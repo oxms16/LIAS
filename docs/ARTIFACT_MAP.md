@@ -29,3 +29,5 @@ into one supposed system version. Never replace frozen models or input lists in
 one result family with the latest files from another family.
 
 See [the December 6 experimental data update](EXPERIMENT_DATA_UPDATE_20261206.md) for additional event, classifier, joint-control, parameter and validity evidence.
+
+Concurrent LC and heterogeneous BE detection evidence: see [the experiment guide](CONCURRENCY_EXPERIMENTS_20261207.md), `data/concurrency_20261207/`, and the two corresponding runtime directories. This fixed-allocation evidence is separate from the closed-loop B/I/C and real-BE studies.

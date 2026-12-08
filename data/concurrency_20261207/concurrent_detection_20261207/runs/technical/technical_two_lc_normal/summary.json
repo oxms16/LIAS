@@ -1,0 +1,35 @@
+{
+  "applications": {
+    "xapian": {
+      "frames": 79,
+      "valid_perf_frames": 79,
+      "first_ucl_ready_seconds": 40.06369306550586,
+      "baseline_ready_frames": 40,
+      "baseline_new_confirmations": {
+        "EIE": 1,
+        "IIE": 0,
+        "A": 0
+      },
+      "events": []
+    },
+    "moses": {
+      "frames": 79,
+      "valid_perf_frames": 79,
+      "first_ucl_ready_seconds": 40.0610722447462,
+      "baseline_ready_frames": 40,
+      "baseline_new_confirmations": {
+        "EIE": 1,
+        "IIE": 0,
+        "A": 0
+      },
+      "events": []
+    }
+  },
+  "status": {
+    "ok": true,
+    "error": null,
+    "restoration_errors": []
+  },
+  "limitation": "No resource adaptation, no RF localization, no cross-NUMA claim; periodic raw reports remain separate.",
+  "multi_be_note": "FM/SC start acknowledgements are recorded separately. Shared-active interval starts at the later acknowledgement."
+}

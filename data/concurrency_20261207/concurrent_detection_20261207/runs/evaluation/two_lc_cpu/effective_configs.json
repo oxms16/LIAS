@@ -1,0 +1,152 @@
+{
+  "xapian": {
+    "schema_version": 1,
+    "application": "xapian",
+    "mode": "C",
+    "eie_features": [
+      "cpu-clock",
+      "task-clock",
+      "context-switches",
+      "itlb_misses.walk_completed_2m_4m",
+      "dtlb_load_misses.walk_completed_1g",
+      "itlb_misses.stlb_hit_2m",
+      "page_walker_loads.itlb_l3",
+      "machine_clears.smc",
+      "dtlb_load_misses.walk_completed_2m_4m",
+      "page_walker_loads.dtlb_l3"
+    ],
+    "iie_features": [
+      "int_misc.recovery_cycles_any",
+      "cpu_clk_unhalted.one_thread_active",
+      "topdown-fetch-bubbles",
+      "uops_executed_port.port_1",
+      "br_inst_exec.all_indirect_near_return",
+      "arith.fpu_div_active",
+      "resource_stalls.any",
+      "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd",
+      "cycle_activity.stalls_l1d_miss",
+      "uops_executed.core"
+    ],
+    "rf_features": [],
+    "model_path": null,
+    "model_sha256": null,
+    "detection": {
+      "reference_samples": 20,
+      "ucl_window": 20,
+      "alpha": 0.3,
+      "limit": 3.0,
+      "eie_confirmation": 3,
+      "iie_confirmation": 3,
+      "gap_tolerance_seconds": 0.05
+    },
+    "learning": {
+      "initial_tau": 0.7374218031165205,
+      "samples": 10,
+      "quantile": 0.95,
+      "beta": 0.5,
+      "normal_interval_seconds": 1.0,
+      "learning_interval_seconds": 0.5
+    },
+    "resources": {
+      "initial_cores": 3,
+      "initial_ways": 8,
+      "max_cores": 3,
+      "max_ways": 8,
+      "iie_cpu_step": 1,
+      "cpu_small_step": 1,
+      "cpu_large_step": 2,
+      "cache_small_step": 2,
+      "cache_large_step": 4,
+      "growth_boundary": 1.0
+    },
+    "auxiliary": {
+      "features": [
+        "resource_stalls.any",
+        "cycle_activity.stalls_l1d_miss"
+      ],
+      "denominator": "instructions",
+      "reference_samples": 20,
+      "ucl_window": 20,
+      "alpha": 0.3,
+      "limit": 3.0,
+      "confirmation": 3,
+      "denominator_floor": 1.0,
+      "epsilon": 1e-06
+    }
+  },
+  "moses": {
+    "schema_version": 1,
+    "application": "moses",
+    "mode": "C",
+    "eie_features": [
+      "cpu-clock",
+      "task-clock",
+      "offcore_response.demand_rfo.llc_miss.remote_hitm",
+      "l2_lines_in.i",
+      "bus-cycles",
+      "icache.ifdata_stall",
+      "l2_trans.demand_data_rd",
+      "dtlb_load_misses.walk_duration",
+      "cpu_clk_unhalted.one_thread_active",
+      "cpu_clk_unhalted.ref_xclk_any"
+    ],
+    "iie_features": [
+      "cpu-clock",
+      "int_misc.recovery_cycles",
+      "uops_executed.core_cycles_ge_1",
+      "cache-references",
+      "fp_arith_inst_retired.scalar_double",
+      "br_inst_exec.taken_conditional",
+      "cpu_clk_unhalted.thread_p",
+      "dtlb_load_misses.stlb_hit_2m",
+      "cycle_activity.cycles_mem_any",
+      "move_elimination.int_eliminated"
+    ],
+    "rf_features": [],
+    "model_path": null,
+    "model_sha256": null,
+    "detection": {
+      "reference_samples": 20,
+      "ucl_window": 20,
+      "alpha": 0.3,
+      "limit": 3.0,
+      "eie_confirmation": 3,
+      "iie_confirmation": 3,
+      "gap_tolerance_seconds": 0.05
+    },
+    "learning": {
+      "initial_tau": 0.16420876295783235,
+      "samples": 10,
+      "quantile": 0.95,
+      "beta": 0.5,
+      "normal_interval_seconds": 1.0,
+      "learning_interval_seconds": 0.5
+    },
+    "resources": {
+      "initial_cores": 3,
+      "initial_ways": 8,
+      "max_cores": 3,
+      "max_ways": 8,
+      "iie_cpu_step": 1,
+      "cpu_small_step": 1,
+      "cpu_large_step": 2,
+      "cache_small_step": 2,
+      "cache_large_step": 4,
+      "growth_boundary": 1.0
+    },
+    "auxiliary": {
+      "features": [
+        "resource_stalls.any",
+        "cycle_activity.stalls_l1d_miss"
+      ],
+      "denominator": "instructions",
+      "reference_samples": 20,
+      "ucl_window": 20,
+      "alpha": 0.3,
+      "limit": 3.0,
+      "confirmation": 3,
+      "denominator_floor": 1.0,
+      "epsilon": 1e-06
+    }
+  }
+}

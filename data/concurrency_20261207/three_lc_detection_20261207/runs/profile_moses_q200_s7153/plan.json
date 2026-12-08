@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "phase": "calibration",
+  "duration_seconds": 90,
+  "warmup_seconds": 25,
+  "seed": 7153,
+  "cache_domain": 0,
+  "minimum_runtime_percent": 10.0,
+  "pmu_mux_ms": 1,
+  "reference_rule": "counter-only",
+  "readiness_deadline_seconds": 55,
+  "reuse_resctrl_groups": [
+    "COS1",
+    "COS2",
+    "COS3"
+  ],
+  "global_lock": "<COLLECTION_ROOT>/xapian_experiment.lock",
+  "purpose": "Three-LC fixed-resource detection; no external pressure or resource adaptation",
+  "evaluation_window_seconds": 15,
+  "lcs": [
+    {
+      "name": "moses",
+      "container": "moses",
+      "cpus": "3-5",
+      "mask": "fc0",
+      "mems": "0",
+      "config": "configs/moses.json",
+      "root": "/home/OSML_Artifact/apps/tailbench-v0.9/moses",
+      "executable": "moses_integrated",
+      "low_qps": 200,
+      "high_qps": 400,
+      "threads": 5
+    }
+  ],
+  "workers": [],
+  "events": [],
+  "calibration_level_qps": 200
+}

@@ -1,0 +1,201 @@
+{
+  "applications": {
+    "xapian": {
+      "frames": 199,
+      "valid_perf_frames": 199,
+      "first_ucl_ready_seconds": 40.06156131605395,
+      "baseline_ready_frames": 20,
+      "baseline_new_confirmations": {
+        "EIE": 1,
+        "IIE": 0,
+        "A": 0
+      },
+      "events": [
+        {
+          "event": {
+            "at": 60,
+            "kind": "qps",
+            "target": "xapian",
+            "value": 1800,
+            "begin_seconds": 60.02449140697718,
+            "acknowledged_seconds": 60.24347795918584,
+            "detail": {
+              "qps_file_readback": 1800
+            }
+          },
+          "window": [
+            60.24347795918584,
+            75.24347795918584
+          ],
+          "observed_frames": 14,
+          "valid_signal_frames": 14,
+          "coverage_fraction": 0.9333333333333333,
+          "channels": {
+            "EIE": {
+              "active_before_event": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.0424049869179726,
+              "alarm_frames": 6
+            },
+            "IIE": {
+              "active_before_event": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.0424049869179726,
+              "alarm_frames": 6
+            },
+            "A": {
+              "active_before_event": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.9517867602407932,
+              "alarm_frames": 3
+            }
+          },
+          "interpretation": "Injection is an input manipulation; effective contention requires independent evidence."
+        },
+        {
+          "event": {
+            "at": 120,
+            "kind": "qps",
+            "target": "moses",
+            "value": 400,
+            "begin_seconds": 120.00311735644937,
+            "acknowledged_seconds": 120.19887218624353,
+            "detail": {
+              "qps_file_readback": 400
+            }
+          },
+          "window": [
+            120.19887218624353,
+            135.19887218624353
+          ],
+          "observed_frames": 13,
+          "valid_signal_frames": 13,
+          "coverage_fraction": 0.8666666666666667,
+          "channels": {
+            "EIE": {
+              "active_before_event": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "alarm_frames": 8
+            },
+            "IIE": {
+              "active_before_event": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "alarm_frames": 0
+            },
+            "A": {
+              "active_before_event": false,
+              "new_confirmation": true,
+              "delay_seconds": 4.0955736972391605,
+              "alarm_frames": 4
+            }
+          },
+          "interpretation": "Injection is an input manipulation; effective contention requires independent evidence."
+        }
+      ]
+    },
+    "moses": {
+      "frames": 199,
+      "valid_perf_frames": 199,
+      "first_ucl_ready_seconds": 40.054302371821485,
+      "baseline_ready_frames": 20,
+      "baseline_new_confirmations": {
+        "EIE": 0,
+        "IIE": 0,
+        "A": 0
+      },
+      "events": [
+        {
+          "event": {
+            "at": 60,
+            "kind": "qps",
+            "target": "xapian",
+            "value": 1800,
+            "begin_seconds": 60.02449140697718,
+            "acknowledged_seconds": 60.24347795918584,
+            "detail": {
+              "qps_file_readback": 1800
+            }
+          },
+          "window": [
+            60.24347795918584,
+            75.24347795918584
+          ],
+          "observed_frames": 14,
+          "valid_signal_frames": 14,
+          "coverage_fraction": 0.9333333333333333,
+          "channels": {
+            "EIE": {
+              "active_before_event": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "alarm_frames": 0
+            },
+            "IIE": {
+              "active_before_event": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "alarm_frames": 0
+            },
+            "A": {
+              "active_before_event": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "alarm_frames": 0
+            }
+          },
+          "interpretation": "Injection is an input manipulation; effective contention requires independent evidence."
+        },
+        {
+          "event": {
+            "at": 120,
+            "kind": "qps",
+            "target": "moses",
+            "value": 400,
+            "begin_seconds": 120.00311735644937,
+            "acknowledged_seconds": 120.19887218624353,
+            "detail": {
+              "qps_file_readback": 400
+            }
+          },
+          "window": [
+            120.19887218624353,
+            135.19887218624353
+          ],
+          "observed_frames": 14,
+          "valid_signal_frames": 14,
+          "coverage_fraction": 0.9333333333333333,
+          "channels": {
+            "EIE": {
+              "active_before_event": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.062710914760828,
+              "alarm_frames": 5
+            },
+            "IIE": {
+              "active_before_event": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.062710914760828,
+              "alarm_frames": 13
+            },
+            "A": {
+              "active_before_event": false,
+              "new_confirmation": true,
+              "delay_seconds": 4.042874790728092,
+              "alarm_frames": 3
+            }
+          },
+          "interpretation": "Injection is an input manipulation; effective contention requires independent evidence."
+        }
+      ]
+    }
+  },
+  "status": {
+    "ok": true,
+    "error": null,
+    "restoration_errors": []
+  },
+  "limitation": "No resource adaptation, no RF localization, no cross-NUMA claim; periodic raw reports remain separate.",
+  "multi_be_note": "FM/SC start acknowledgements are recorded separately. Shared-active interval starts at the later acknowledgement."
+}

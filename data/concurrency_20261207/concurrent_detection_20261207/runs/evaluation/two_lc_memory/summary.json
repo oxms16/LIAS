@@ -1,0 +1,147 @@
+{
+  "applications": {
+    "xapian": {
+      "frames": 199,
+      "valid_perf_frames": 199,
+      "first_ucl_ready_seconds": 40.061376842259854,
+      "baseline_ready_frames": 20,
+      "baseline_new_confirmations": {
+        "EIE": 0,
+        "IIE": 0,
+        "A": 0
+      },
+      "events": [
+        {
+          "event": {
+            "at": 60,
+            "kind": "start",
+            "target": "pressure",
+            "begin_seconds": 60.00369443371892,
+            "acknowledged_seconds": 60.47261558100581,
+            "detail": {
+              "container": "lias-concurrent-6b5847178265-pressure",
+              "state": {
+                "Status": "running",
+                "Running": true,
+                "Paused": false,
+                "Restarting": false,
+                "OOMKilled": false,
+                "Dead": false,
+                "Pid": 3229552,
+                "ExitCode": 0,
+                "Error": "",
+                "StartedAt": "2026-12-07T11:20:14.758683977Z",
+                "FinishedAt": "0001-01-01T00:00:00Z"
+              },
+              "top": "PID                 COMMAND             COMMAND\n3229552             stress-ng           stress-ng --vm 2 --vm-bytes 512M --vm-keep --vm-method write64 --timeout 200s --metrics-brief\n3229577             stress-ng-vm        stress-ng-vm [wait]\n3229578             stress-ng-vm        stress-ng-vm [wait]\n3229580             stress-ng-vm        stress-ng-vm [run]\n3229581             stress-ng-vm        stress-ng-vm [run]\n",
+              "scope": "Worker observed; not exact first contention timestamp"
+            }
+          },
+          "window": [
+            60.47261558100581,
+            75.47261558100581
+          ],
+          "observed_frames": 14,
+          "valid_signal_frames": 14,
+          "coverage_fraction": 0.9333333333333333,
+          "channels": {
+            "EIE": {
+              "active_before_event": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.742381926625967,
+              "alarm_frames": 4
+            },
+            "IIE": {
+              "active_before_event": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "alarm_frames": 0
+            },
+            "A": {
+              "active_before_event": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.742381926625967,
+              "alarm_frames": 3
+            }
+          },
+          "interpretation": "Injection is an input manipulation; effective contention requires independent evidence."
+        }
+      ]
+    },
+    "moses": {
+      "frames": 199,
+      "valid_perf_frames": 199,
+      "first_ucl_ready_seconds": 40.057421378318224,
+      "baseline_ready_frames": 20,
+      "baseline_new_confirmations": {
+        "EIE": 0,
+        "IIE": 0,
+        "A": 0
+      },
+      "events": [
+        {
+          "event": {
+            "at": 60,
+            "kind": "start",
+            "target": "pressure",
+            "begin_seconds": 60.00369443371892,
+            "acknowledged_seconds": 60.47261558100581,
+            "detail": {
+              "container": "lias-concurrent-6b5847178265-pressure",
+              "state": {
+                "Status": "running",
+                "Running": true,
+                "Paused": false,
+                "Restarting": false,
+                "OOMKilled": false,
+                "Dead": false,
+                "Pid": 3229552,
+                "ExitCode": 0,
+                "Error": "",
+                "StartedAt": "2026-12-07T11:20:14.758683977Z",
+                "FinishedAt": "0001-01-01T00:00:00Z"
+              },
+              "top": "PID                 COMMAND             COMMAND\n3229552             stress-ng           stress-ng --vm 2 --vm-bytes 512M --vm-keep --vm-method write64 --timeout 200s --metrics-brief\n3229577             stress-ng-vm        stress-ng-vm [wait]\n3229578             stress-ng-vm        stress-ng-vm [wait]\n3229580             stress-ng-vm        stress-ng-vm [run]\n3229581             stress-ng-vm        stress-ng-vm [run]\n",
+              "scope": "Worker observed; not exact first contention timestamp"
+            }
+          },
+          "window": [
+            60.47261558100581,
+            75.47261558100581
+          ],
+          "observed_frames": 14,
+          "valid_signal_frames": 14,
+          "coverage_fraction": 0.9333333333333333,
+          "channels": {
+            "EIE": {
+              "active_before_event": false,
+              "new_confirmation": true,
+              "delay_seconds": 2.83312014490366,
+              "alarm_frames": 5
+            },
+            "IIE": {
+              "active_before_event": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.7444587349891663,
+              "alarm_frames": 5
+            },
+            "A": {
+              "active_before_event": false,
+              "new_confirmation": true,
+              "delay_seconds": 3.7444587349891663,
+              "alarm_frames": 3
+            }
+          },
+          "interpretation": "Injection is an input manipulation; effective contention requires independent evidence."
+        }
+      ]
+    }
+  },
+  "status": {
+    "ok": true,
+    "error": null,
+    "restoration_errors": []
+  },
+  "limitation": "No resource adaptation, no RF localization, no cross-NUMA claim; periodic raw reports remain separate.",
+  "multi_be_note": "FM/SC start acknowledgements are recorded separately. Shared-active interval starts at the later acknowledgement."
+}

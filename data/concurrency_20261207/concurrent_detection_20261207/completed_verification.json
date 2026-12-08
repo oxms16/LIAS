@@ -1,0 +1,221 @@
+{
+  "passed": true,
+  "archive_sha256": "1c0ce49aa91ecab4689a38c86fe23a9aa14b9580778b40f425291ca51a2a8c2c",
+  "archive_files_verified": 173,
+  "scenarios": {
+    "one_lc_two_be": {
+      "raw_audit": {
+        "passed": true,
+        "applications": {
+          "xapian": {
+            "frames": 199,
+            "valid": 199,
+            "coverage": 1.0,
+            "first_ready_seconds": 40.06152829764168,
+            "raw_frames": 200,
+            "tau_unchanged": true
+          }
+        },
+        "raw_count_and_signal_replay": true,
+        "restoration_ok": true
+      },
+      "independent_formula_audit": {
+        "passed": true,
+        "formula_observations": {
+          "xapian": 179
+        },
+        "frames": 199,
+        "independent_of_lias_imports": true,
+        "checks": [
+          "prior moving reference",
+          "absolute relative deviations",
+          "EWMA",
+          "smoothed-window sample-SD UCL",
+          "EIE confirmations",
+          "IIE confirmations",
+          "unchanged tau"
+        ]
+      },
+      "runtime_source_files_checked": 17
+    },
+    "two_lc_cache": {
+      "raw_audit": {
+        "passed": true,
+        "applications": {
+          "xapian": {
+            "frames": 199,
+            "valid": 199,
+            "coverage": 1.0,
+            "first_ready_seconds": 40.0637044803315,
+            "raw_frames": 200,
+            "tau_unchanged": true
+          },
+          "moses": {
+            "frames": 199,
+            "valid": 199,
+            "coverage": 1.0,
+            "first_ready_seconds": 40.05877341049162,
+            "raw_frames": 200,
+            "tau_unchanged": true
+          }
+        },
+        "raw_count_and_signal_replay": true,
+        "restoration_ok": true
+      },
+      "independent_formula_audit": {
+        "passed": true,
+        "formula_observations": {
+          "xapian": 179,
+          "moses": 179
+        },
+        "frames": 398,
+        "independent_of_lias_imports": true,
+        "checks": [
+          "prior moving reference",
+          "absolute relative deviations",
+          "EWMA",
+          "smoothed-window sample-SD UCL",
+          "EIE confirmations",
+          "IIE confirmations",
+          "unchanged tau"
+        ]
+      },
+      "runtime_source_files_checked": 17
+    },
+    "two_lc_cpu": {
+      "raw_audit": {
+        "passed": true,
+        "applications": {
+          "xapian": {
+            "frames": 199,
+            "valid": 199,
+            "coverage": 1.0,
+            "first_ready_seconds": 40.063231702683915,
+            "raw_frames": 200,
+            "tau_unchanged": true
+          },
+          "moses": {
+            "frames": 199,
+            "valid": 199,
+            "coverage": 1.0,
+            "first_ready_seconds": 40.06113548021886,
+            "raw_frames": 200,
+            "tau_unchanged": true
+          }
+        },
+        "raw_count_and_signal_replay": true,
+        "restoration_ok": true
+      },
+      "independent_formula_audit": {
+        "passed": true,
+        "formula_observations": {
+          "xapian": 179,
+          "moses": 179
+        },
+        "frames": 398,
+        "independent_of_lias_imports": true,
+        "checks": [
+          "prior moving reference",
+          "absolute relative deviations",
+          "EWMA",
+          "smoothed-window sample-SD UCL",
+          "EIE confirmations",
+          "IIE confirmations",
+          "unchanged tau"
+        ]
+      },
+      "runtime_source_files_checked": 17
+    },
+    "two_lc_memory": {
+      "raw_audit": {
+        "passed": true,
+        "applications": {
+          "xapian": {
+            "frames": 199,
+            "valid": 199,
+            "coverage": 1.0,
+            "first_ready_seconds": 40.061376842259854,
+            "raw_frames": 200,
+            "tau_unchanged": true
+          },
+          "moses": {
+            "frames": 199,
+            "valid": 199,
+            "coverage": 1.0,
+            "first_ready_seconds": 40.057421378318224,
+            "raw_frames": 200,
+            "tau_unchanged": true
+          }
+        },
+        "raw_count_and_signal_replay": true,
+        "restoration_ok": true
+      },
+      "independent_formula_audit": {
+        "passed": true,
+        "formula_observations": {
+          "xapian": 179,
+          "moses": 179
+        },
+        "frames": 398,
+        "independent_of_lias_imports": true,
+        "checks": [
+          "prior moving reference",
+          "absolute relative deviations",
+          "EWMA",
+          "smoothed-window sample-SD UCL",
+          "EIE confirmations",
+          "IIE confirmations",
+          "unchanged tau"
+        ]
+      },
+      "runtime_source_files_checked": 17
+    },
+    "two_lc_qps": {
+      "raw_audit": {
+        "passed": true,
+        "applications": {
+          "xapian": {
+            "frames": 199,
+            "valid": 199,
+            "coverage": 1.0,
+            "first_ready_seconds": 40.06156131605395,
+            "raw_frames": 200,
+            "tau_unchanged": true
+          },
+          "moses": {
+            "frames": 199,
+            "valid": 199,
+            "coverage": 1.0,
+            "first_ready_seconds": 40.054302371821485,
+            "raw_frames": 200,
+            "tau_unchanged": true
+          }
+        },
+        "raw_count_and_signal_replay": true,
+        "restoration_ok": true
+      },
+      "independent_formula_audit": {
+        "passed": true,
+        "formula_observations": {
+          "xapian": 179,
+          "moses": 179
+        },
+        "frames": 398,
+        "independent_of_lias_imports": true,
+        "checks": [
+          "prior moving reference",
+          "absolute relative deviations",
+          "EWMA",
+          "smoothed-window sample-SD UCL",
+          "EIE confirmations",
+          "IIE confirmations",
+          "unchanged tau"
+        ]
+      },
+      "runtime_source_files_checked": 17
+    }
+  },
+  "role": "All five single-seed evaluation scenarios; no hardware rerun",
+  "logged_frames": 1791,
+  "formula_observations": 1611
+}

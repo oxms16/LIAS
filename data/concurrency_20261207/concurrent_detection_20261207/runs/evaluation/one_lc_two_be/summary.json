@@ -1,0 +1,113 @@
+{
+  "applications": {
+    "xapian": {
+      "frames": 199,
+      "valid_perf_frames": 199,
+      "first_ucl_ready_seconds": 40.06152829764168,
+      "baseline_ready_frames": 20,
+      "baseline_new_confirmations": {
+        "EIE": 0,
+        "IIE": 0,
+        "A": 0
+      },
+      "events": [
+        {
+          "event": {
+            "kind": "mixed_BE_start",
+            "target": "FM+SC",
+            "at": 60,
+            "begin_seconds": 60.02200450375676,
+            "acknowledged_seconds": 61.00335219502449,
+            "individual_start_events": [
+              {
+                "at": 60,
+                "kind": "start",
+                "target": "FM",
+                "begin_seconds": 60.02200450375676,
+                "acknowledged_seconds": 60.52999319136143,
+                "detail": {
+                  "container": "lias-concurrent-0d51edce8620-fm",
+                  "state": {
+                    "Status": "running",
+                    "Running": true,
+                    "Paused": false,
+                    "Restarting": false,
+                    "OOMKilled": false,
+                    "Dead": false,
+                    "Pid": 3237770,
+                    "ExitCode": 0,
+                    "Error": "",
+                    "StartedAt": "2026-12-07T11:24:09.707724148Z",
+                    "FinishedAt": "0001-01-01T00:00:00Z"
+                  },
+                  "top": "PID                 COMMAND             COMMAND\n3237770             sh                  /bin/sh -c while :; do \"$@\" || exit $?; done lias-repeat /lias-input/freqmine /tmp/webdocs_250k.dat 11000\n3237783             freqmine            /lias-input/freqmine /tmp/webdocs_250k.dat 11000\n",
+                  "scope": "Worker observed; not exact first contention timestamp"
+                }
+              },
+              {
+                "at": 60,
+                "kind": "start",
+                "target": "SC",
+                "begin_seconds": 60.53008180111647,
+                "acknowledged_seconds": 61.00335219502449,
+                "detail": {
+                  "container": "lias-concurrent-0d51edce8620-sc",
+                  "state": {
+                    "Status": "running",
+                    "Running": true,
+                    "Paused": false,
+                    "Restarting": false,
+                    "OOMKilled": false,
+                    "Dead": false,
+                    "Pid": 3237864,
+                    "ExitCode": 0,
+                    "Error": "",
+                    "StartedAt": "2026-12-07T11:24:10.188803596Z",
+                    "FinishedAt": "0001-01-01T00:00:00Z"
+                  },
+                  "top": "PID                 COMMAND             COMMAND\n3237864             sh                  /bin/sh -c while :; do \"$@\" || exit $?; done lias-repeat /lias-input/streamcluster 10 20 128 1000000 200000 5000 none /tmp/centres.txt 2\n3237878             streamcluster       /lias-input/streamcluster 10 20 128 1000000 200000 5000 none /tmp/centres.txt 2\n",
+                  "scope": "Worker observed; not exact first contention timestamp"
+                }
+              }
+            ]
+          },
+          "window": [
+            61.00335219502449,
+            76.00335219502449
+          ],
+          "observed_frames": 14,
+          "valid_signal_frames": 14,
+          "coverage_fraction": 0.9333333333333333,
+          "channels": {
+            "EIE": {
+              "active_before_event": false,
+              "new_confirmation": true,
+              "delay_seconds": 2.1885900869965553,
+              "alarm_frames": 5
+            },
+            "IIE": {
+              "active_before_event": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "alarm_frames": 0
+            },
+            "A": {
+              "active_before_event": false,
+              "new_confirmation": false,
+              "delay_seconds": null,
+              "alarm_frames": 0
+            }
+          },
+          "interpretation": "Injection is an input manipulation; effective contention requires independent evidence."
+        }
+      ]
+    }
+  },
+  "status": {
+    "ok": true,
+    "error": null,
+    "restoration_errors": []
+  },
+  "limitation": "No resource adaptation, no RF localization, no cross-NUMA claim; periodic raw reports remain separate.",
+  "multi_be_note": "FM/SC start acknowledgements are recorded separately. Shared-active interval starts at the later acknowledgement."
+}
