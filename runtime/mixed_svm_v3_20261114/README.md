@@ -1,4 +1,4 @@
-# Frozen SVM with IIE/EIE/A: fixed-resource mixed-source recognition
+# Frozen SVM: fixed-resource mixed-source recognition
 
 Formal24 runs: normal, traffic-only, cpu/cache/memory-only, traffic+cpu/cache/memory;3 fresh seeds2801/2802/2803.
 LC3cores0-2,8ways0xff000,10threads,16GiB,NUMA0. Complement witness7cores/12ways. No actual resource actions.
@@ -7,7 +7,7 @@ CPU3workers0-2;cache1worker16MiB6-9 PID/COS3 shares original8ways;memory2workers
 5,184,000 measurement and216,000 warmup requests. Technical4 runs normal+three mixed use2851,ROI150s,traffic60..125,pressure80..110;594000measurement+36000warmup.
 
 One30-event raw perf stream provides independently validated22-event signal and original10-event count projections.
-Preserve original scaled counts/order/units for SVM; rates for original EIE, normalized independent auxiliary A and signed IIE.
+Preserve original scaled counts/order/units for SVM; runtime signal projections retain their recorded normalization and units.
 Twenty valid ROI samples establish frozen initial means; original20raw UCL/EWMA0.3,consecutive3,IIE tau1.2752883031965818.
 No resource actions means no R10 post-action learning in this batch; R10 remains the subsequent closed-loop choice.
 
@@ -15,7 +15,7 @@ SVM_candidate.joblib is byte-identical to the final three-training-configuration
 NumPy only evaluates exported scaler/support/dual/intercept/gamma parameters.9577 original-runtime parity examples are frozen.
 check_offline verifies formula replay, unknown-state routing, matrix and exported inference. local_verify verifies all newly acquired inputs against original sklearn1.8 after download.
 
-Continuous SVM results are diagnostic. Accepted C routing is shadow permission only: A->classifier, otherwise EIE and known-low IIE->classifier, both confirmed->IIE,unknown never low.
+Continuous SVM results are diagnostic. C routing is evaluated in shadow mode only; an unknown IIE state is never treated as a low-load observation.
 Actual alarm-triggered classifier calls remain null/zero and actions empty. A same-interval diagnosis is never claimed to be a fresh call after an alarm.
 SVM0 is preserved raw; no fallback/resource decision is executed. No mitigation or BE-performance benefit claimed.
 

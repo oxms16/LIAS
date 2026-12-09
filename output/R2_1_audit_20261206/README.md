@@ -1,5 +1,5 @@
 # Mixed-cause event and action audit
-Retrospective analysis of 126 recorded B/I/C runs, including 27 mixed runs per policy; no new hardware runs were performed by this audit. B enables EIE or auxiliary A, so it is not a strict EIE-only ablation.
+Retrospective analysis of 126 recorded B/I/C runs, including 27 mixed runs per policy; no new hardware runs were performed by this audit. B evaluates the implemented external-interference handling path and is not a strict EIE-only ablation.
 
 Run from the repository root:
 ```

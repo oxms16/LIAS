@@ -12,11 +12,11 @@ Both indicators average absolute relative deviations, divide directly by
 positive reference means and omit zero-reference terms. An empty set is unknown.
 EIE uses EWMA; IIE is unsmoothed. UCL uses the last W smoothed values including
 the current point, sample SD (W-1), sqrt(alpha/(2-alpha)), and no epsilon.
-EIE/IIE confirmation scans are independent; A and RF are unchanged.
+EIE/IIE confirmation scans are independent; other runtime mechanisms and RF are unchanged.
 
 Post-action defaults are 0.5 s x 10 valid samples, linear P95 and beta=0.5.
 Decision checking resumes on the next valid interval. With no new request, tau
-continues toward the same candidate. EIE/A/reference remain at 1 s and RF uses
+continues toward the same candidate. Monitoring and reference updates remain at 1 s and RF uses
 an independent 1 s sample. Beta scans change beta alone; quantile scans change
 both initial calibration and post-action candidate quantiles.
 
@@ -35,7 +35,7 @@ load is 600 QPS. Evaluation seeds are 7301/7302/7303, technical 7351, calibratio
 7201/7202. The 15-counter list needs an explicit ordered JSON list whose first
 ten match the existing IIE set, with justification for extra counters. Otherwise
 the PC family is blocked. Prefix subsets are not claimed optimal; collection
-cost follows the actual union including EIE/A events.
+cost follows the actual union of collected runtime events.
 
 ## Offline preparation and replay
 

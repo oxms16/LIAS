@@ -10,7 +10,7 @@ input and asset identities before starting a new batch.
 | B | Six LC x SC/FA/FM x three seeds, fixed-resource EIE/CPI | 54 |
 | C | Six LC x three seeds, 20/60/100% load phases | 18 |
 | E | Three LC x three native BE x external/joint x three seeds | 54 |
-| F | Three LC x off/EIE+A+RF/full x three seeds, fixed resources | 27 |
+| F | Three LC x off/external-interference monitoring/full x three seeds, fixed resources | 27 |
 | D | Independent RF evidence supplied separately | 0 |
 
 The 153-unit design excludes independent profiles/baselines and technical runs.
@@ -29,12 +29,12 @@ Online signals use absolute relative deviations from a moving 20-interval PC
 reference, direct division by positive means, zero-term omission, smoothed-EIE
 UCL with sample SD and three-interval confirmation. Reference admission uses
 complete valid PC observations and action timestamps. Current points are
-evaluated before admission. A retains its independent reference/UCL. RF model
+evaluated before admission. RF model
 weights and feature order remain unchanged. Calibration requires a matching
 application, initial resource allocation and reference request profile.
 
 Actual joint-control actions start ten valid 0.5 s IIE samples; normal collection
-then resumes at 1 s. EIE/A/reference use complete 1 s intervals during learning.
+then resumes at 1 s. Monitoring and reference updates use complete 1 s intervals during learning.
 F executes no resource actions and does not invent post-action learning cost.
 P99 and completed-request reports remain available to offline calibration and
 experiment evaluation, independently of the online policy.

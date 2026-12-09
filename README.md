@@ -67,7 +67,7 @@ See [the artifact map](docs/ARTIFACT_MAP.md), [hardware reproduction guide](docs
 ## Version rules
 
 The reference implementation uses application-specific counter sets, moving
-reference means, EIE/IIE, auxiliary alarm A, dynamic upper control limits,
+reference means, EIE/IIE, dynamic upper control limits, and
 on-demand RF classification. The actual
 configuration and model identity for each experiment are recorded with its
 source snapshot. Shared code with older directory names is a dependency, not
