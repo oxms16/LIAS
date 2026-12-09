@@ -68,7 +68,7 @@ See [the artifact map](docs/ARTIFACT_MAP.md), [hardware reproduction guide](docs
 
 The reference implementation uses application-specific counter sets, moving
 reference means, EIE/IIE, auxiliary alarm A, dynamic upper control limits,
-on-demand RF classification and post-action IIE threshold learning. The actual
+on-demand RF classification. The actual
 configuration and model identity for each experiment are recorded with its
 source snapshot. Shared code with older directory names is a dependency, not
 evidence that a later experiment used an older classifier or reference rule.
@@ -96,9 +96,9 @@ is in `data/baselines/` and `data/baselines_review/`.
 
 ## Publication status
 
-This is a release candidate prepared for author review. Hardware experiments
-have not been rerun from this assembled package on a clean machine. The original
-machine-specific acquisition scripts require the documented environment and
+Hardware experiments have not been rerun from this assembled package on a clean
+machine. The original machine-specific acquisition scripts require the documented
+environment and
 external benchmark assets. Some original selection/figure pipelines have gaps
 listed explicitly in `docs/KNOWN_GAPS.md`.
 
