@@ -1,5 +1,12 @@
 # Included data and interpretation
 
+The [Xapian parameter sensitivity release](../data/parameter_sensitivity_20261211/README.md)
+contains 60 original event runs and 30 supplementary no-pressure RF controls,
+with compact evidence bundles, a 90-run index, event-level figure source data,
+and a verification script. The RF controls use different seeds and are not
+paired RF classifications of the original events; no resource actions were
+executed. See the linked scope and provenance notes before combining results.
+
 Included data are measured source tables, compact recorded traces, frozen model
 arrays, training matrices, model metadata and result summaries. They are not
 generated from simulated performance data.

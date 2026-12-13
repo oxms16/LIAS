@@ -108,3 +108,8 @@ an open-source release. Third-party software retains its own terms; see
 source availability.
 
 See [the December 6 experimental data update](docs/EXPERIMENT_DATA_UPDATE_20261206.md) for additional event, classifier, joint-control, parameter and validity evidence.
+# Xapian parameter data update
+
+The [60-run parameter experiment and 30 supplementary RF controls](data/parameter_sensitivity_20261211/README.md)
+are available with compact traces, RF input/output records, a run index and
+SHA256 verification. The batches and their different seed ranges are documented separately.

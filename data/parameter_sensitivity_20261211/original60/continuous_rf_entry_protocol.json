@@ -1,0 +1,10 @@
+{
+  "rule": "A_alarm OR (EIE_alarm AND IIE_state == NotAbove)",
+  "auxiliary_sha256": "d4866d28231e3abe4f9c14aeb392694c0656409aa35e26934cce41a44b50c84f",
+  "A_parameters": "frozen code defaults; not coupled to EIE parameter scans",
+  "metric": "any RF-eligible state observed in window; earliest eligible observation defines delay",
+  "limitation": "No RF sample acquisition, inference, finish/gap reset or resource feedback is simulated. Eligibility windows may include a condition already active before the window. This is offline routing eligibility, not executed RF calls.",
+  "negative": "15s before command",
+  "positive": "15s after readiness",
+  "all_pairs_scorable": true
+}

@@ -1,0 +1,2345 @@
+{
+  "application": "xapian",
+  "formal": [
+    {
+      "id": "formal_xapian_QPS_s8101",
+      "application": "xapian",
+      "seed": 8101,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 1,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8103",
+      "application": "xapian",
+      "seed": 8103,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 2,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_memory_s8104",
+      "application": "xapian",
+      "seed": 8104,
+      "event_type": "memory",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "memory",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 3,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8113",
+      "application": "xapian",
+      "seed": 8113,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 4,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cache_s8105",
+      "application": "xapian",
+      "seed": 8105,
+      "event_type": "cache",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cache",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 5,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_memory_s8106",
+      "application": "xapian",
+      "seed": 8106,
+      "event_type": "memory",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "memory",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 6,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8111",
+      "application": "xapian",
+      "seed": 8111,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 7,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_BE_s8102",
+      "application": "xapian",
+      "seed": 8102,
+      "event_type": "BE",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "SC",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 8,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8102",
+      "application": "xapian",
+      "seed": 8102,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 9,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cache_s8103",
+      "application": "xapian",
+      "seed": 8103,
+      "event_type": "cache",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cache",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 10,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cache_s8104",
+      "application": "xapian",
+      "seed": 8104,
+      "event_type": "cache",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cache",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 11,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_memory_s8103",
+      "application": "xapian",
+      "seed": 8103,
+      "event_type": "memory",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "memory",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 12,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8108",
+      "application": "xapian",
+      "seed": 8108,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 13,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8115",
+      "application": "xapian",
+      "seed": 8115,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 14,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cpu_s8110",
+      "application": "xapian",
+      "seed": 8110,
+      "event_type": "cpu",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cpu",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 15,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8112",
+      "application": "xapian",
+      "seed": 8112,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 16,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8118",
+      "application": "xapian",
+      "seed": 8118,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 17,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8116",
+      "application": "xapian",
+      "seed": 8116,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 18,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cache_s8108",
+      "application": "xapian",
+      "seed": 8108,
+      "event_type": "cache",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cache",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 19,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cpu_s8109",
+      "application": "xapian",
+      "seed": 8109,
+      "event_type": "cpu",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cpu",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 20,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_memory_s8107",
+      "application": "xapian",
+      "seed": 8107,
+      "event_type": "memory",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "memory",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 21,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cpu_s8101",
+      "application": "xapian",
+      "seed": 8101,
+      "event_type": "cpu",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cpu",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 22,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_BE_s8108",
+      "application": "xapian",
+      "seed": 8108,
+      "event_type": "BE",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "SC",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 23,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_memory_s8108",
+      "application": "xapian",
+      "seed": 8108,
+      "event_type": "memory",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "memory",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 24,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_BE_s8103",
+      "application": "xapian",
+      "seed": 8103,
+      "event_type": "BE",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "SC",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 25,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8106",
+      "application": "xapian",
+      "seed": 8106,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 26,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cpu_s8104",
+      "application": "xapian",
+      "seed": 8104,
+      "event_type": "cpu",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cpu",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 27,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_BE_s8105",
+      "application": "xapian",
+      "seed": 8105,
+      "event_type": "BE",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "SC",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 28,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_BE_s8104",
+      "application": "xapian",
+      "seed": 8104,
+      "event_type": "BE",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "SC",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 29,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cpu_s8105",
+      "application": "xapian",
+      "seed": 8105,
+      "event_type": "cpu",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cpu",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 30,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_BE_s8101",
+      "application": "xapian",
+      "seed": 8101,
+      "event_type": "BE",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "SC",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 31,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_memory_s8105",
+      "application": "xapian",
+      "seed": 8105,
+      "event_type": "memory",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "memory",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 32,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8104",
+      "application": "xapian",
+      "seed": 8104,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 33,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_BE_s8106",
+      "application": "xapian",
+      "seed": 8106,
+      "event_type": "BE",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "SC",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 34,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_memory_s8110",
+      "application": "xapian",
+      "seed": 8110,
+      "event_type": "memory",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "memory",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 35,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8117",
+      "application": "xapian",
+      "seed": 8117,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 36,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8120",
+      "application": "xapian",
+      "seed": 8120,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 37,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8105",
+      "application": "xapian",
+      "seed": 8105,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 38,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cache_s8110",
+      "application": "xapian",
+      "seed": 8110,
+      "event_type": "cache",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cache",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 39,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cpu_s8103",
+      "application": "xapian",
+      "seed": 8103,
+      "event_type": "cpu",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cpu",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 40,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_memory_s8102",
+      "application": "xapian",
+      "seed": 8102,
+      "event_type": "memory",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "memory",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 41,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_BE_s8109",
+      "application": "xapian",
+      "seed": 8109,
+      "event_type": "BE",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "SC",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 42,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cpu_s8102",
+      "application": "xapian",
+      "seed": 8102,
+      "event_type": "cpu",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cpu",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 43,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cache_s8106",
+      "application": "xapian",
+      "seed": 8106,
+      "event_type": "cache",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cache",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 44,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_BE_s8110",
+      "application": "xapian",
+      "seed": 8110,
+      "event_type": "BE",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "SC",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 45,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cache_s8109",
+      "application": "xapian",
+      "seed": 8109,
+      "event_type": "cache",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cache",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 46,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_memory_s8109",
+      "application": "xapian",
+      "seed": 8109,
+      "event_type": "memory",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "memory",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 47,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cpu_s8108",
+      "application": "xapian",
+      "seed": 8108,
+      "event_type": "cpu",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cpu",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 48,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8114",
+      "application": "xapian",
+      "seed": 8114,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 49,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cache_s8102",
+      "application": "xapian",
+      "seed": 8102,
+      "event_type": "cache",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cache",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 50,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8109",
+      "application": "xapian",
+      "seed": 8109,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 51,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cpu_s8107",
+      "application": "xapian",
+      "seed": 8107,
+      "event_type": "cpu",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cpu",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 52,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cache_s8101",
+      "application": "xapian",
+      "seed": 8101,
+      "event_type": "cache",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cache",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 53,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cpu_s8106",
+      "application": "xapian",
+      "seed": 8106,
+      "event_type": "cpu",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cpu",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 54,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_cache_s8107",
+      "application": "xapian",
+      "seed": 8107,
+      "event_type": "cache",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cache",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 55,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_BE_s8107",
+      "application": "xapian",
+      "seed": 8107,
+      "event_type": "BE",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "SC",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 56,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8119",
+      "application": "xapian",
+      "seed": 8119,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 57,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8107",
+      "application": "xapian",
+      "seed": 8107,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 58,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_QPS_s8110",
+      "application": "xapian",
+      "seed": 8110,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 59,
+      "planned": 60
+    },
+    {
+      "id": "formal_xapian_memory_s8101",
+      "application": "xapian",
+      "seed": 8101,
+      "event_type": "memory",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "memory",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 60,
+      "planned": 60
+    }
+  ],
+  "technical": [
+    {
+      "id": "technical_xapian_QPS_s8151",
+      "application": "xapian",
+      "seed": 8151,
+      "event_type": "QPS",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": null,
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          90,
+          1800
+        ],
+        [
+          135,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 90,
+          "qps": 1800
+        },
+        {
+          "kind": "qps",
+          "seconds": 135,
+          "qps": 600
+        }
+      ],
+      "expected_requests": 162000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 1,
+      "planned": 5
+    },
+    {
+      "id": "technical_xapian_cpu_s8152",
+      "application": "xapian",
+      "seed": 8152,
+      "event_type": "cpu",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cpu",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 2,
+      "planned": 5
+    },
+    {
+      "id": "technical_xapian_memory_s8153",
+      "application": "xapian",
+      "seed": 8153,
+      "event_type": "memory",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "memory",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 3,
+      "planned": 5
+    },
+    {
+      "id": "technical_xapian_cache_s8154",
+      "application": "xapian",
+      "seed": 8154,
+      "event_type": "cache",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "cache",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 4,
+      "planned": 5
+    },
+    {
+      "id": "technical_xapian_BE_s8155",
+      "application": "xapian",
+      "seed": 8155,
+      "event_type": "BE",
+      "stage": "selection",
+      "variant": "raw_counter_replay",
+      "BE": "SC",
+      "qps_trace": [
+        [
+          0,
+          600
+        ]
+      ],
+      "events": [
+        {
+          "kind": "BE_start",
+          "seconds": 90
+        },
+        {
+          "kind": "BE_stop",
+          "seconds": 135
+        }
+      ],
+      "expected_requests": 108000,
+      "warmup_seconds": 15,
+      "end_seconds": 180,
+      "deadline_seconds": 480,
+      "be_deadline_seconds": 480,
+      "ordinal": 5,
+      "planned": 5
+    }
+  ],
+  "run_order_seed": 20261211,
+  "negative_window": "[actual_onset-15,actual_onset)",
+  "positive_window": "[actual_onset,actual_onset+15)",
+  "minimum_ready_coverage_s": 12,
+  "reference_samples": 20,
+  "baseline_qps": 600,
+  "raised_qps": 1800,
+  "W": [
+    10,
+    15,
+    20,
+    30,
+    40
+  ],
+  "alpha": [
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.7
+  ],
+  "L": [
+    2,
+    2.5,
+    3,
+    3.5,
+    4
+  ],
+  "kE": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "kI": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "scan": "21 one-factor settings, paired on same 60 traces; both signals evaluated for every event",
+  "resource_control": false,
+  "RF_sampling": false,
+  "no_performance_retries": true,
+  "pressure_strength": "reuse previously qualified fixed stressors; BE=repeat Streamcluster native workload",
+  "tau": "reuse independently calibrated counter-only Xapian initial_tau; no re-fit to formal results"
+}
