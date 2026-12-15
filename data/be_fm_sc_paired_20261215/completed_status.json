@@ -1,0 +1,432 @@
+{
+  "state": "complete",
+  "pid": 1365325,
+  "submitted": 1797318588.0034444,
+  "planned": 6,
+  "completed": 6,
+  "active": null,
+  "cases": {
+    "paired_FM_only_s7051": {
+      "condition": "FM_only",
+      "seed": 7051,
+      "qos": {
+        "full": {
+          "window": [
+            0,
+            134.58076135069132
+          ],
+          "reports": 131,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        },
+        "BE_active": {
+          "window": [
+            60.46775473281741,
+            133.58076135069132
+          ],
+          "reports": 71,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        },
+        "both_tasks_active": {
+          "window": [
+            63.46775473281741,
+            133.58076135069132
+          ],
+          "reports": 68,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        }
+      },
+      "tasks": {
+        "FM": {
+          "state": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-15T07:11:17.930116071Z",
+            "FinishedAt": "2026-12-15T07:12:30.615839183Z"
+          },
+          "observed_complete_seconds": 133.58076135069132,
+          "work_units": 250000,
+          "unit": "transactions/s",
+          "wall_seconds": 72.685723,
+          "throughput": 3439.4649964477894
+        }
+      },
+      "actions": 1,
+      "partial_report_snapshots": 0
+    },
+    "paired_FM_SC_s7051": {
+      "condition": "FM_SC",
+      "seed": 7051,
+      "qos": {
+        "full": {
+          "window": [
+            0,
+            274.84233536943793
+          ],
+          "reports": 267,
+          "violations": 1,
+          "violation_pct": 0.37453183520599254,
+          "qos_ms": 20
+        },
+        "BE_active": {
+          "window": [
+            60.52381380647421,
+            273.84233536943793
+          ],
+          "reports": 208,
+          "violations": 1,
+          "violation_pct": 0.4807692307692308,
+          "qos_ms": 20
+        },
+        "both_tasks_active": {
+          "window": [
+            64.0010573156178,
+            150.94830340519547
+          ],
+          "reports": 85,
+          "violations": 1,
+          "violation_pct": 1.1764705882352942,
+          "qos_ms": 20
+        }
+      },
+      "tasks": {
+        "FM": {
+          "state": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-15T07:14:02.653330865Z",
+            "FinishedAt": "2026-12-15T07:15:32.545529235Z"
+          },
+          "observed_complete_seconds": 150.94830340519547,
+          "work_units": 250000,
+          "unit": "transactions/s",
+          "wall_seconds": 89.892199,
+          "throughput": 2781.108959187882
+        },
+        "SC": {
+          "state": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-15T07:14:03.136795956Z",
+            "FinishedAt": "2026-12-15T07:17:35.930264532Z"
+          },
+          "observed_complete_seconds": 273.84233536943793,
+          "work_units": 1000000,
+          "unit": "points/s",
+          "wall_seconds": 212.793469,
+          "throughput": 4699.39234836197
+        }
+      },
+      "actions": 4,
+      "partial_report_snapshots": 0
+    },
+    "paired_FM_only_s7053": {
+      "condition": "FM_only",
+      "seed": 7053,
+      "qos": {
+        "full": {
+          "window": [
+            0,
+            127.21082578971982
+          ],
+          "reports": 124,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        },
+        "BE_active": {
+          "window": [
+            60.579635728150606,
+            126.21082578971982
+          ],
+          "reports": 63,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        },
+        "both_tasks_active": {
+          "window": [
+            63.579635728150606,
+            126.21082578971982
+          ],
+          "reports": 60,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        }
+      },
+      "tasks": {
+        "FM": {
+          "state": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-15T07:19:07.227640448Z",
+            "FinishedAt": "2026-12-15T07:20:12.617737194Z"
+          },
+          "observed_complete_seconds": 126.21082578971982,
+          "work_units": 250000,
+          "unit": "transactions/s",
+          "wall_seconds": 65.390097,
+          "throughput": 3823.2088874252627
+        }
+      },
+      "actions": 0,
+      "partial_report_snapshots": 0
+    },
+    "paired_FM_SC_s7053": {
+      "condition": "FM_SC",
+      "seed": 7053,
+      "qos": {
+        "full": {
+          "window": [
+            0,
+            275.48958906531334
+          ],
+          "reports": 269,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        },
+        "BE_active": {
+          "window": [
+            60.473347414284945,
+            274.48958906531334
+          ],
+          "reports": 210,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        },
+        "both_tasks_active": {
+          "window": [
+            64.0579960718751,
+            154.8392041437328
+          ],
+          "reports": 89,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        }
+      },
+      "tasks": {
+        "FM": {
+          "state": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-15T07:21:44.401691449Z",
+            "FinishedAt": "2026-12-15T07:23:18.78323714Z"
+          },
+          "observed_complete_seconds": 154.8392041437328,
+          "work_units": 250000,
+          "unit": "transactions/s",
+          "wall_seconds": 94.381546,
+          "throughput": 2648.8228959504436
+        },
+        "SC": {
+          "state": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-15T07:21:44.973855744Z",
+            "FinishedAt": "2026-12-15T07:25:18.335720919Z"
+          },
+          "observed_complete_seconds": 274.48958906531334,
+          "work_units": 1000000,
+          "unit": "points/s",
+          "wall_seconds": 213.361865,
+          "throughput": 4686.873167330066
+        }
+      },
+      "actions": 5,
+      "partial_report_snapshots": 0
+    },
+    "paired_FM_only_s7055": {
+      "condition": "FM_only",
+      "seed": 7055,
+      "qos": {
+        "full": {
+          "window": [
+            0,
+            127.30724195763469
+          ],
+          "reports": 124,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        },
+        "BE_active": {
+          "window": [
+            60.59408223628998,
+            126.30724195763469
+          ],
+          "reports": 63,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        },
+        "both_tasks_active": {
+          "window": [
+            63.59408223628998,
+            126.30724195763469
+          ],
+          "reports": 60,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        }
+      },
+      "tasks": {
+        "FM": {
+          "state": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-15T07:26:49.847870881Z",
+            "FinishedAt": "2026-12-15T07:27:55.590546655Z"
+          },
+          "observed_complete_seconds": 126.30724195763469,
+          "work_units": 250000,
+          "unit": "transactions/s",
+          "wall_seconds": 65.742676,
+          "throughput": 3802.704958343953
+        }
+      },
+      "actions": 0,
+      "partial_report_snapshots": 0
+    },
+    "paired_FM_SC_s7055": {
+      "condition": "FM_SC",
+      "seed": 7055,
+      "qos": {
+        "full": {
+          "window": [
+            0,
+            255.55123579874635
+          ],
+          "reports": 249,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        },
+        "BE_active": {
+          "window": [
+            60.6088252030313,
+            254.55123579874635
+          ],
+          "reports": 189,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        },
+        "both_tasks_active": {
+          "window": [
+            64.07631543651223,
+            138.72988736256957
+          ],
+          "reports": 72,
+          "violations": 0,
+          "violation_pct": 0.0,
+          "qos_ms": 20
+        }
+      },
+      "tasks": {
+        "FM": {
+          "state": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-15T07:29:27.502314692Z",
+            "FinishedAt": "2026-12-15T07:30:45.584975786Z"
+          },
+          "observed_complete_seconds": 138.72988736256957,
+          "work_units": 250000,
+          "unit": "transactions/s",
+          "wall_seconds": 78.082661,
+          "throughput": 3201.7351457835175
+        },
+        "SC": {
+          "state": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-15T07:29:27.976340063Z",
+            "FinishedAt": "2026-12-15T07:32:41.500260056Z"
+          },
+          "observed_complete_seconds": 254.55123579874635,
+          "work_units": 1000000,
+          "unit": "points/s",
+          "wall_seconds": 193.52392,
+          "throughput": 5167.319884797704
+        }
+      },
+      "actions": 2,
+      "partial_report_snapshots": 0
+    }
+  },
+  "acquired": 1797318588.0039651,
+  "finished": 1797319962.7907448
+}

@@ -1,0 +1,2978 @@
+[
+  {
+    "method": "Lias",
+    "case": {
+      "id": "xapian_qps_external_Lias_s7601",
+      "application": "xapian",
+      "scenario": "qps_external",
+      "method": "Lias",
+      "seed": 7601,
+      "pair_key": "xapian_qps_external_s7601",
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          180,
+          1800
+        ]
+      ],
+      "measurement_seconds": 300,
+      "expected_measurement_requests": 468000,
+      "precondition_seconds": 120,
+      "threads": 10,
+      "qos_ms": 10,
+      "initial_cores": 3,
+      "initial_ways": 8,
+      "max_cores": 6,
+      "max_ways": 12,
+      "pressure_events": [
+        {
+          "kind": "cpu",
+          "start_seconds": 120,
+          "stop_seconds": 150
+        },
+        {
+          "kind": "cache",
+          "start_seconds": 180,
+          "stop_seconds": 210
+        },
+        {
+          "kind": "memory",
+          "start_seconds": 240,
+          "stop_seconds": 270
+        }
+      ],
+      "readiness": "candidate_only_requires_new_telemetry_and_hardware_qualification",
+      "ordinal": 11,
+      "planned": 45,
+      "mb_per_way": 1.25,
+      "isolated_reference": {
+        "LC:xapian:600": 0.921081081081081,
+        "LC:xapian:1800": 0.9271140939597314,
+        "LC:moses:200": 0.7740955631399318,
+        "LC:moses:400": 0.6406756756756756,
+        "LC:img-dnn:1200": 1.2142033898305085,
+        "LC:img-dnn:1800": 1.1928523489932885,
+        "BE:cpu": 2.3698893663388674,
+        "BE:cache": 1.9291614492707636,
+        "BE:memory": 0.17935083427732967
+      },
+      "phase": "formal",
+      "stage": "E",
+      "variant": "joint",
+      "BE": null,
+      "expected_requests": 540000,
+      "end_seconds": 420,
+      "deadline_seconds": 720,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 180,
+          "qps": 1800
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "cpu",
+          "seconds": 240
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "cpu",
+          "seconds": 270
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "cache",
+          "seconds": 300
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "cache",
+          "seconds": 330
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "memory",
+          "seconds": 360
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "memory",
+          "seconds": 390
+        }
+      ]
+    },
+    "segments": [
+      {
+        "begin_s": 0.0,
+        "end_s": 63.693422831594944,
+        "cores": 3,
+        "ways": 8
+      },
+      {
+        "begin_s": 63.693422831594944,
+        "end_s": 124.78798831999302,
+        "cores": 4,
+        "ways": 8
+      },
+      {
+        "begin_s": 124.78798831999302,
+        "end_s": 129.36470330879092,
+        "cores": 5,
+        "ways": 8
+      },
+      {
+        "begin_s": 129.36470330879092,
+        "end_s": 246.0709093362093,
+        "cores": 6,
+        "ways": 8
+      },
+      {
+        "begin_s": 246.0709093362093,
+        "end_s": 300,
+        "cores": 6,
+        "ways": 10
+      }
+    ]
+  },
+  {
+    "method": "PARTIES",
+    "case": {
+      "id": "xapian_qps_external_PARTIES_s7601",
+      "application": "xapian",
+      "scenario": "qps_external",
+      "method": "PARTIES",
+      "seed": 7601,
+      "pair_key": "xapian_qps_external_s7601",
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          180,
+          1800
+        ]
+      ],
+      "measurement_seconds": 300,
+      "expected_measurement_requests": 468000,
+      "precondition_seconds": 120,
+      "threads": 10,
+      "qos_ms": 10,
+      "initial_cores": 3,
+      "initial_ways": 8,
+      "max_cores": 6,
+      "max_ways": 12,
+      "pressure_events": [
+        {
+          "kind": "cpu",
+          "start_seconds": 120,
+          "stop_seconds": 150
+        },
+        {
+          "kind": "cache",
+          "start_seconds": 180,
+          "stop_seconds": 210
+        },
+        {
+          "kind": "memory",
+          "start_seconds": 240,
+          "stop_seconds": 270
+        }
+      ],
+      "readiness": "candidate_only_requires_new_telemetry_and_hardware_qualification",
+      "ordinal": 12,
+      "planned": 45,
+      "mb_per_way": 1.25,
+      "isolated_reference": {
+        "LC:xapian:600": 0.921081081081081,
+        "LC:xapian:1800": 0.9271140939597314,
+        "LC:moses:200": 0.7740955631399318,
+        "LC:moses:400": 0.6406756756756756,
+        "LC:img-dnn:1200": 1.2142033898305085,
+        "LC:img-dnn:1800": 1.1928523489932885,
+        "BE:cpu": 2.3698893663388674,
+        "BE:cache": 1.9291614492707636,
+        "BE:memory": 0.17935083427732967
+      },
+      "phase": "formal",
+      "stage": "F",
+      "variant": "off",
+      "BE": null,
+      "expected_requests": 540000,
+      "end_seconds": 420,
+      "deadline_seconds": 720,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 180,
+          "qps": 1800
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "cpu",
+          "seconds": 240
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "cpu",
+          "seconds": 270
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "cache",
+          "seconds": 300
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "cache",
+          "seconds": 330
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "memory",
+          "seconds": 360
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "memory",
+          "seconds": 390
+        }
+      ]
+    },
+    "segments": [
+      {
+        "begin_s": 0.0,
+        "end_s": 4.568431105464697,
+        "cores": 3,
+        "ways": 8
+      },
+      {
+        "begin_s": 4.568431105464697,
+        "end_s": 9.432883318513632,
+        "cores": 2,
+        "ways": 8
+      },
+      {
+        "begin_s": 9.432883318513632,
+        "end_s": 14.498131480067968,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 14.498131480067968,
+        "end_s": 19.556114096194506,
+        "cores": 1,
+        "ways": 7
+      },
+      {
+        "begin_s": 19.556114096194506,
+        "end_s": 24.57677548378706,
+        "cores": 1,
+        "ways": 8
+      },
+      {
+        "begin_s": 24.57677548378706,
+        "end_s": 29.560626078397036,
+        "cores": 2,
+        "ways": 8
+      },
+      {
+        "begin_s": 29.560626078397036,
+        "end_s": 34.51214761286974,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 34.51214761286974,
+        "end_s": 39.485535349696875,
+        "cores": 1,
+        "ways": 7
+      },
+      {
+        "begin_s": 39.485535349696875,
+        "end_s": 44.66587680205703,
+        "cores": 1,
+        "ways": 8
+      },
+      {
+        "begin_s": 44.66587680205703,
+        "end_s": 49.595279064029455,
+        "cores": 2,
+        "ways": 8
+      },
+      {
+        "begin_s": 49.595279064029455,
+        "end_s": 54.568249981850386,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 54.568249981850386,
+        "end_s": 59.63401374593377,
+        "cores": 1,
+        "ways": 7
+      },
+      {
+        "begin_s": 59.63401374593377,
+        "end_s": 64.57939471304417,
+        "cores": 1,
+        "ways": 8
+      },
+      {
+        "begin_s": 64.57939471304417,
+        "end_s": 69.52148659899831,
+        "cores": 2,
+        "ways": 8
+      },
+      {
+        "begin_s": 69.52148659899831,
+        "end_s": 74.5585521236062,
+        "cores": 2,
+        "ways": 9
+      },
+      {
+        "begin_s": 74.5585521236062,
+        "end_s": 79.62056525051594,
+        "cores": 3,
+        "ways": 9
+      },
+      {
+        "begin_s": 79.62056525051594,
+        "end_s": 84.60836497694254,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 84.60836497694254,
+        "end_s": 89.57933016493917,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 89.57933016493917,
+        "end_s": 94.58264088258147,
+        "cores": 4,
+        "ways": 9
+      },
+      {
+        "begin_s": 94.58264088258147,
+        "end_s": 99.59769783914089,
+        "cores": 3,
+        "ways": 9
+      },
+      {
+        "begin_s": 99.59769783914089,
+        "end_s": 104.70521137490869,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 104.70521137490869,
+        "end_s": 109.5986046269536,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 109.5986046269536,
+        "end_s": 114.67842078953981,
+        "cores": 4,
+        "ways": 9
+      },
+      {
+        "begin_s": 114.67842078953981,
+        "end_s": 119.57185612246394,
+        "cores": 3,
+        "ways": 9
+      },
+      {
+        "begin_s": 119.57185612246394,
+        "end_s": 124.6239840388298,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 124.6239840388298,
+        "end_s": 129.68066061288118,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 129.68066061288118,
+        "end_s": 134.67361834272742,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 134.67361834272742,
+        "end_s": 139.74296920746565,
+        "cores": 5,
+        "ways": 11
+      },
+      {
+        "begin_s": 139.74296920746565,
+        "end_s": 144.72339947149158,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 144.72339947149158,
+        "end_s": 154.57892617210746,
+        "cores": 6,
+        "ways": 12
+      },
+      {
+        "begin_s": 154.57892617210746,
+        "end_s": 159.64171363785863,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 159.64171363785863,
+        "end_s": 164.61505138874054,
+        "cores": 5,
+        "ways": 11
+      },
+      {
+        "begin_s": 164.61505138874054,
+        "end_s": 169.63841719925404,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 169.63841719925404,
+        "end_s": 174.75564196705818,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 174.75564196705818,
+        "end_s": 179.55008456483483,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 179.55008456483483,
+        "end_s": 184.58076568692923,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 184.58076568692923,
+        "end_s": 189.6971943974495,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 189.6971943974495,
+        "end_s": 194.70344557240605,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 194.70344557240605,
+        "end_s": 199.69761727377772,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 199.69761727377772,
+        "end_s": 204.77005418017507,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 204.77005418017507,
+        "end_s": 209.68441927433014,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 209.68441927433014,
+        "end_s": 214.56671587005258,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 214.56671587005258,
+        "end_s": 224.6462904959917,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 224.6462904959917,
+        "end_s": 229.66700224205852,
+        "cores": 3,
+        "ways": 9
+      },
+      {
+        "begin_s": 229.66700224205852,
+        "end_s": 234.64160253480077,
+        "cores": 4,
+        "ways": 9
+      },
+      {
+        "begin_s": 234.64160253480077,
+        "end_s": 239.62017457187176,
+        "cores": 4,
+        "ways": 8
+      },
+      {
+        "begin_s": 239.62017457187176,
+        "end_s": 244.68945167213678,
+        "cores": 3,
+        "ways": 8
+      },
+      {
+        "begin_s": 244.68945167213678,
+        "end_s": 249.6646791137755,
+        "cores": 3,
+        "ways": 9
+      },
+      {
+        "begin_s": 249.6646791137755,
+        "end_s": 254.75713377445936,
+        "cores": 4,
+        "ways": 9
+      },
+      {
+        "begin_s": 254.75713377445936,
+        "end_s": 259.7152937762439,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 259.7152937762439,
+        "end_s": 269.60116421058774,
+        "cores": 5,
+        "ways": 10
+      },
+      {
+        "begin_s": 269.60116421058774,
+        "end_s": 274.6723309122026,
+        "cores": 5,
+        "ways": 11
+      },
+      {
+        "begin_s": 274.6723309122026,
+        "end_s": 279.6876022964716,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 279.6876022964716,
+        "end_s": 284.7230971939862,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 284.7230971939862,
+        "end_s": 294.6464203558862,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 294.6464203558862,
+        "end_s": 299.6885172948241,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 299.6885172948241,
+        "end_s": 300,
+        "cores": 4,
+        "ways": 11
+      }
+    ]
+  },
+  {
+    "method": "CLITE",
+    "case": {
+      "id": "xapian_qps_external_CLITE_s7601",
+      "application": "xapian",
+      "scenario": "qps_external",
+      "method": "CLITE",
+      "seed": 7601,
+      "pair_key": "xapian_qps_external_s7601",
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          180,
+          1800
+        ]
+      ],
+      "measurement_seconds": 300,
+      "expected_measurement_requests": 468000,
+      "precondition_seconds": 120,
+      "threads": 10,
+      "qos_ms": 10,
+      "initial_cores": 3,
+      "initial_ways": 8,
+      "max_cores": 6,
+      "max_ways": 12,
+      "pressure_events": [
+        {
+          "kind": "cpu",
+          "start_seconds": 120,
+          "stop_seconds": 150
+        },
+        {
+          "kind": "cache",
+          "start_seconds": 180,
+          "stop_seconds": 210
+        },
+        {
+          "kind": "memory",
+          "start_seconds": 240,
+          "stop_seconds": 270
+        }
+      ],
+      "readiness": "candidate_only_requires_new_telemetry_and_hardware_qualification",
+      "ordinal": 13,
+      "planned": 45,
+      "mb_per_way": 1.25,
+      "isolated_reference": {
+        "LC:xapian:600": 0.921081081081081,
+        "LC:xapian:1800": 0.9271140939597314,
+        "LC:moses:200": 0.7740955631399318,
+        "LC:moses:400": 0.6406756756756756,
+        "LC:img-dnn:1200": 1.2142033898305085,
+        "LC:img-dnn:1800": 1.1928523489932885,
+        "BE:cpu": 2.3698893663388674,
+        "BE:cache": 1.9291614492707636,
+        "BE:memory": 0.17935083427732967
+      },
+      "phase": "formal",
+      "stage": "F",
+      "variant": "off",
+      "BE": null,
+      "expected_requests": 540000,
+      "end_seconds": 420,
+      "deadline_seconds": 720,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 180,
+          "qps": 1800
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "cpu",
+          "seconds": 240
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "cpu",
+          "seconds": 270
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "cache",
+          "seconds": 300
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "cache",
+          "seconds": 330
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "memory",
+          "seconds": 360
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "memory",
+          "seconds": 390
+        }
+      ]
+    },
+    "segments": [
+      {
+        "begin_s": 0.0,
+        "end_s": 4.848742555826902,
+        "cores": 3,
+        "ways": 8
+      },
+      {
+        "begin_s": 4.848742555826902,
+        "end_s": 9.892445500940084,
+        "cores": 6,
+        "ways": 1
+      },
+      {
+        "begin_s": 9.892445500940084,
+        "end_s": 14.835677977651358,
+        "cores": 1,
+        "ways": 2
+      },
+      {
+        "begin_s": 14.835677977651358,
+        "end_s": 19.6507069170475,
+        "cores": 6,
+        "ways": 12
+      },
+      {
+        "begin_s": 19.6507069170475,
+        "end_s": 24.842510797083378,
+        "cores": 1,
+        "ways": 12
+      },
+      {
+        "begin_s": 24.842510797083378,
+        "end_s": 29.929058853536844,
+        "cores": 6,
+        "ways": 7
+      },
+      {
+        "begin_s": 29.929058853536844,
+        "end_s": 34.81803245469928,
+        "cores": 6,
+        "ways": 9
+      },
+      {
+        "begin_s": 34.81803245469928,
+        "end_s": 39.9285136424005,
+        "cores": 6,
+        "ways": 4
+      },
+      {
+        "begin_s": 39.9285136424005,
+        "end_s": 44.82357709109783,
+        "cores": 4,
+        "ways": 7
+      },
+      {
+        "begin_s": 44.82357709109783,
+        "end_s": 49.798251174390316,
+        "cores": 5,
+        "ways": 8
+      },
+      {
+        "begin_s": 49.798251174390316,
+        "end_s": 54.91848894953728,
+        "cores": 6,
+        "ways": 11
+      },
+      {
+        "begin_s": 54.91848894953728,
+        "end_s": 59.95869467407465,
+        "cores": 1,
+        "ways": 7
+      },
+      {
+        "begin_s": 59.95869467407465,
+        "end_s": 64.79721657931805,
+        "cores": 4,
+        "ways": 8
+      },
+      {
+        "begin_s": 64.79721657931805,
+        "end_s": 69.91904300451279,
+        "cores": 4,
+        "ways": 5
+      },
+      {
+        "begin_s": 69.91904300451279,
+        "end_s": 74.89784355089068,
+        "cores": 4,
+        "ways": 1
+      },
+      {
+        "begin_s": 74.89784355089068,
+        "end_s": 79.8537016659975,
+        "cores": 6,
+        "ways": 2
+      },
+      {
+        "begin_s": 79.8537016659975,
+        "end_s": 84.89750461280346,
+        "cores": 5,
+        "ways": 7
+      },
+      {
+        "begin_s": 84.89750461280346,
+        "end_s": 89.90385096147656,
+        "cores": 6,
+        "ways": 8
+      },
+      {
+        "begin_s": 89.90385096147656,
+        "end_s": 94.82120306044817,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 94.82120306044817,
+        "end_s": 99.95206947624683,
+        "cores": 3,
+        "ways": 7
+      },
+      {
+        "begin_s": 99.95206947624683,
+        "end_s": 104.69456760585308,
+        "cores": 2,
+        "ways": 9
+      },
+      {
+        "begin_s": 104.69456760585308,
+        "end_s": 109.62672114744782,
+        "cores": 4,
+        "ways": 6
+      },
+      {
+        "begin_s": 109.62672114744782,
+        "end_s": 114.71976772323251,
+        "cores": 3,
+        "ways": 4
+      },
+      {
+        "begin_s": 114.71976772323251,
+        "end_s": 119.74388232827187,
+        "cores": 6,
+        "ways": 10
+      },
+      {
+        "begin_s": 119.74388232827187,
+        "end_s": 124.84151203930378,
+        "cores": 2,
+        "ways": 2
+      },
+      {
+        "begin_s": 124.84151203930378,
+        "end_s": 129.81088880077004,
+        "cores": 4,
+        "ways": 4
+      },
+      {
+        "begin_s": 129.81088880077004,
+        "end_s": 134.85707126185298,
+        "cores": 3,
+        "ways": 3
+      },
+      {
+        "begin_s": 134.85707126185298,
+        "end_s": 139.6364215835929,
+        "cores": 6,
+        "ways": 1
+      },
+      {
+        "begin_s": 139.6364215835929,
+        "end_s": 144.8073567710817,
+        "cores": 4,
+        "ways": 9
+      },
+      {
+        "begin_s": 144.8073567710817,
+        "end_s": 149.7835720255971,
+        "cores": 3,
+        "ways": 8
+      },
+      {
+        "begin_s": 149.7835720255971,
+        "end_s": 154.86929352208972,
+        "cores": 1,
+        "ways": 10
+      },
+      {
+        "begin_s": 154.86929352208972,
+        "end_s": 159.83225493878126,
+        "cores": 3,
+        "ways": 6
+      },
+      {
+        "begin_s": 159.83225493878126,
+        "end_s": 164.72096894681454,
+        "cores": 2,
+        "ways": 9
+      },
+      {
+        "begin_s": 164.72096894681454,
+        "end_s": 169.8520078100264,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 169.8520078100264,
+        "end_s": 180.06591431051493,
+        "cores": 6,
+        "ways": 11
+      },
+      {
+        "begin_s": 180.06591431051493,
+        "end_s": 186.08948935940862,
+        "cores": 4,
+        "ways": 5
+      },
+      {
+        "begin_s": 186.08948935940862,
+        "end_s": 190.07549691572785,
+        "cores": 5,
+        "ways": 6
+      },
+      {
+        "begin_s": 190.07549691572785,
+        "end_s": 194.67898540571332,
+        "cores": 4,
+        "ways": 5
+      },
+      {
+        "begin_s": 194.67898540571332,
+        "end_s": 199.99917401000857,
+        "cores": 6,
+        "ways": 5
+      },
+      {
+        "begin_s": 199.99917401000857,
+        "end_s": 205.2631959542632,
+        "cores": 3,
+        "ways": 4
+      },
+      {
+        "begin_s": 205.2631959542632,
+        "end_s": 210.15747606754303,
+        "cores": 4,
+        "ways": 6
+      },
+      {
+        "begin_s": 210.15747606754303,
+        "end_s": 214.79346122220159,
+        "cores": 4,
+        "ways": 5
+      },
+      {
+        "begin_s": 214.79346122220159,
+        "end_s": 220.03387444093823,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 220.03387444093823,
+        "end_s": 224.75204199552536,
+        "cores": 4,
+        "ways": 8
+      },
+      {
+        "begin_s": 224.75204199552536,
+        "end_s": 230.00362841039896,
+        "cores": 5,
+        "ways": 7
+      },
+      {
+        "begin_s": 230.00362841039896,
+        "end_s": 240.11317736282945,
+        "cores": 1,
+        "ways": 2
+      },
+      {
+        "begin_s": 240.11317736282945,
+        "end_s": 244.8542905561626,
+        "cores": 4,
+        "ways": 5
+      },
+      {
+        "begin_s": 244.8542905561626,
+        "end_s": 249.76952246576548,
+        "cores": 5,
+        "ways": 6
+      },
+      {
+        "begin_s": 249.76952246576548,
+        "end_s": 255.07035844027996,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 255.07035844027996,
+        "end_s": 260.1733587794006,
+        "cores": 4,
+        "ways": 6
+      },
+      {
+        "begin_s": 260.1733587794006,
+        "end_s": 269.8409491814673,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 269.8409491814673,
+        "end_s": 274.7696808129549,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 274.7696808129549,
+        "end_s": 289.89810605347157,
+        "cores": 4,
+        "ways": 4
+      },
+      {
+        "begin_s": 289.89810605347157,
+        "end_s": 294.8481107391417,
+        "cores": 6,
+        "ways": 3
+      },
+      {
+        "begin_s": 294.8481107391417,
+        "end_s": 300,
+        "cores": 5,
+        "ways": 8
+      }
+    ]
+  },
+  {
+    "method": "OSML+",
+    "case": {
+      "id": "xapian_qps_external_OSML+_s7601",
+      "application": "xapian",
+      "scenario": "qps_external",
+      "method": "OSML+",
+      "seed": 7601,
+      "pair_key": "xapian_qps_external_s7601",
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          180,
+          1800
+        ]
+      ],
+      "measurement_seconds": 300,
+      "expected_measurement_requests": 468000,
+      "precondition_seconds": 120,
+      "threads": 10,
+      "qos_ms": 10,
+      "initial_cores": 3,
+      "initial_ways": 8,
+      "max_cores": 6,
+      "max_ways": 12,
+      "pressure_events": [
+        {
+          "kind": "cpu",
+          "start_seconds": 120,
+          "stop_seconds": 150
+        },
+        {
+          "kind": "cache",
+          "start_seconds": 180,
+          "stop_seconds": 210
+        },
+        {
+          "kind": "memory",
+          "start_seconds": 240,
+          "stop_seconds": 270
+        }
+      ],
+      "readiness": "candidate_only_requires_new_telemetry_and_hardware_qualification",
+      "ordinal": 14,
+      "planned": 45,
+      "mb_per_way": 1.25,
+      "isolated_reference": {
+        "LC:xapian:600": 0.921081081081081,
+        "LC:xapian:1800": 0.9271140939597314,
+        "LC:moses:200": 0.7740955631399318,
+        "LC:moses:400": 0.6406756756756756,
+        "LC:img-dnn:1200": 1.2142033898305085,
+        "LC:img-dnn:1800": 1.1928523489932885,
+        "BE:cpu": 2.3698893663388674,
+        "BE:cache": 1.9291614492707636,
+        "BE:memory": 0.17935083427732967
+      },
+      "phase": "formal",
+      "stage": "F",
+      "variant": "off",
+      "BE": null,
+      "expected_requests": 540000,
+      "end_seconds": 420,
+      "deadline_seconds": 720,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 180,
+          "qps": 1800
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "cpu",
+          "seconds": 240
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "cpu",
+          "seconds": 270
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "cache",
+          "seconds": 300
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "cache",
+          "seconds": 330
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "memory",
+          "seconds": 360
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "memory",
+          "seconds": 390
+        }
+      ]
+    },
+    "segments": [
+      {
+        "begin_s": 0.0,
+        "end_s": 0.2936513386666775,
+        "cores": 3,
+        "ways": 8
+      },
+      {
+        "begin_s": 0.2936513386666775,
+        "end_s": 0.7579734660685062,
+        "cores": 6,
+        "ways": 7
+      },
+      {
+        "begin_s": 0.7579734660685062,
+        "end_s": 1.4088587164878845,
+        "cores": 5,
+        "ways": 7
+      },
+      {
+        "begin_s": 1.4088587164878845,
+        "end_s": 1.8036672547459602,
+        "cores": 4,
+        "ways": 7
+      },
+      {
+        "begin_s": 1.8036672547459602,
+        "end_s": 2.233833823353052,
+        "cores": 3,
+        "ways": 7
+      },
+      {
+        "begin_s": 2.233833823353052,
+        "end_s": 2.6111365035176277,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 2.6111365035176277,
+        "end_s": 4.066947512328625,
+        "cores": 1,
+        "ways": 7
+      },
+      {
+        "begin_s": 4.066947512328625,
+        "end_s": 4.503761857748032,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 4.503761857748032,
+        "end_s": 5.033000934869051,
+        "cores": 1,
+        "ways": 7
+      },
+      {
+        "begin_s": 5.033000934869051,
+        "end_s": 5.45202773809433,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 5.45202773809433,
+        "end_s": 6.015617534518242,
+        "cores": 3,
+        "ways": 7
+      },
+      {
+        "begin_s": 6.015617534518242,
+        "end_s": 6.389003835618496,
+        "cores": 4,
+        "ways": 7
+      },
+      {
+        "begin_s": 6.389003835618496,
+        "end_s": 6.840782016515732,
+        "cores": 3,
+        "ways": 7
+      },
+      {
+        "begin_s": 6.840782016515732,
+        "end_s": 7.339057646691799,
+        "cores": 3,
+        "ways": 8
+      },
+      {
+        "begin_s": 7.339057646691799,
+        "end_s": 7.925797015428543,
+        "cores": 4,
+        "ways": 8
+      },
+      {
+        "begin_s": 7.925797015428543,
+        "end_s": 8.402427475899458,
+        "cores": 3,
+        "ways": 8
+      },
+      {
+        "begin_s": 8.402427475899458,
+        "end_s": 8.946976650506258,
+        "cores": 2,
+        "ways": 8
+      },
+      {
+        "begin_s": 8.946976650506258,
+        "end_s": 9.485486082732677,
+        "cores": 2,
+        "ways": 9
+      },
+      {
+        "begin_s": 9.485486082732677,
+        "end_s": 10.074912432581186,
+        "cores": 2,
+        "ways": 10
+      },
+      {
+        "begin_s": 10.074912432581186,
+        "end_s": 10.5427755266428,
+        "cores": 2,
+        "ways": 9
+      },
+      {
+        "begin_s": 10.5427755266428,
+        "end_s": 10.952935542911291,
+        "cores": 2,
+        "ways": 8
+      },
+      {
+        "begin_s": 10.952935542911291,
+        "end_s": 11.312395058572292,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 11.312395058572292,
+        "end_s": 11.94584246724844,
+        "cores": 1,
+        "ways": 7
+      },
+      {
+        "begin_s": 11.94584246724844,
+        "end_s": 12.33733370155096,
+        "cores": 1,
+        "ways": 6
+      },
+      {
+        "begin_s": 12.33733370155096,
+        "end_s": 12.727056339383125,
+        "cores": 1,
+        "ways": 5
+      },
+      {
+        "begin_s": 12.727056339383125,
+        "end_s": 13.337970241904259,
+        "cores": 1,
+        "ways": 6
+      },
+      {
+        "begin_s": 13.337970241904259,
+        "end_s": 13.741228550672531,
+        "cores": 2,
+        "ways": 6
+      },
+      {
+        "begin_s": 13.741228550672531,
+        "end_s": 14.174252267926931,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 14.174252267926931,
+        "end_s": 14.627332162111998,
+        "cores": 2,
+        "ways": 8
+      },
+      {
+        "begin_s": 14.627332162111998,
+        "end_s": 15.044045612215996,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 15.044045612215996,
+        "end_s": 15.800958648324013,
+        "cores": 1,
+        "ways": 7
+      },
+      {
+        "begin_s": 15.800958648324013,
+        "end_s": 16.2250408641994,
+        "cores": 1,
+        "ways": 8
+      },
+      {
+        "begin_s": 16.2250408641994,
+        "end_s": 17.762843169271946,
+        "cores": 2,
+        "ways": 8
+      },
+      {
+        "begin_s": 17.762843169271946,
+        "end_s": 18.245571918785572,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 18.245571918785572,
+        "end_s": 18.646583180874586,
+        "cores": 1,
+        "ways": 7
+      },
+      {
+        "begin_s": 18.646583180874586,
+        "end_s": 19.226022008806467,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 19.226022008806467,
+        "end_s": 19.657150235027075,
+        "cores": 3,
+        "ways": 7
+      },
+      {
+        "begin_s": 19.657150235027075,
+        "end_s": 20.16651016846299,
+        "cores": 3,
+        "ways": 6
+      },
+      {
+        "begin_s": 20.16651016846299,
+        "end_s": 20.64611467346549,
+        "cores": 3,
+        "ways": 7
+      },
+      {
+        "begin_s": 20.64611467346549,
+        "end_s": 21.104819897562265,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 21.104819897562265,
+        "end_s": 21.880563843995333,
+        "cores": 3,
+        "ways": 7
+      },
+      {
+        "begin_s": 21.880563843995333,
+        "end_s": 22.30693866685033,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 22.30693866685033,
+        "end_s": 22.734770838171244,
+        "cores": 1,
+        "ways": 7
+      },
+      {
+        "begin_s": 22.734770838171244,
+        "end_s": 23.418781902641058,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 23.418781902641058,
+        "end_s": 23.81832777708769,
+        "cores": 2,
+        "ways": 8
+      },
+      {
+        "begin_s": 23.81832777708769,
+        "end_s": 24.349084947258234,
+        "cores": 1,
+        "ways": 8
+      },
+      {
+        "begin_s": 24.349084947258234,
+        "end_s": 24.877470459789038,
+        "cores": 2,
+        "ways": 8
+      },
+      {
+        "begin_s": 24.877470459789038,
+        "end_s": 25.437837544828653,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 25.437837544828653,
+        "end_s": 26.031067345291376,
+        "cores": 3,
+        "ways": 7
+      },
+      {
+        "begin_s": 26.031067345291376,
+        "end_s": 26.420931704342365,
+        "cores": 2,
+        "ways": 7
+      },
+      {
+        "begin_s": 26.420931704342365,
+        "end_s": 26.805254574865103,
+        "cores": 1,
+        "ways": 7
+      },
+      {
+        "begin_s": 26.805254574865103,
+        "end_s": 27.566205341368914,
+        "cores": 1,
+        "ways": 8
+      },
+      {
+        "begin_s": 27.566205341368914,
+        "end_s": 28.02067905291915,
+        "cores": 1,
+        "ways": 9
+      },
+      {
+        "begin_s": 28.02067905291915,
+        "end_s": 28.529560409486294,
+        "cores": 1,
+        "ways": 10
+      },
+      {
+        "begin_s": 28.529560409486294,
+        "end_s": 28.931755390018225,
+        "cores": 1,
+        "ways": 9
+      },
+      {
+        "begin_s": 28.931755390018225,
+        "end_s": 31.61641502007842,
+        "cores": 1,
+        "ways": 10
+      },
+      {
+        "begin_s": 31.61641502007842,
+        "end_s": 35.40595604851842,
+        "cores": 2,
+        "ways": 10
+      },
+      {
+        "begin_s": 35.40595604851842,
+        "end_s": 36.088158424943686,
+        "cores": 1,
+        "ways": 10
+      },
+      {
+        "begin_s": 36.088158424943686,
+        "end_s": 36.87419956550002,
+        "cores": 1,
+        "ways": 9
+      },
+      {
+        "begin_s": 36.87419956550002,
+        "end_s": 37.50277200713754,
+        "cores": 1,
+        "ways": 10
+      },
+      {
+        "begin_s": 37.50277200713754,
+        "end_s": 37.927579663693905,
+        "cores": 2,
+        "ways": 10
+      },
+      {
+        "begin_s": 37.927579663693905,
+        "end_s": 38.33454732969403,
+        "cores": 2,
+        "ways": 11
+      },
+      {
+        "begin_s": 38.33454732969403,
+        "end_s": 38.80017490312457,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 38.80017490312457,
+        "end_s": 39.42365584149957,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 39.42365584149957,
+        "end_s": 39.860949229449034,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 39.860949229449034,
+        "end_s": 40.31902041658759,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 40.31902041658759,
+        "end_s": 40.7464719042182,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 40.7464719042182,
+        "end_s": 41.25259857624769,
+        "cores": 1,
+        "ways": 12
+      },
+      {
+        "begin_s": 41.25259857624769,
+        "end_s": 41.67215087637305,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 41.67215087637305,
+        "end_s": 42.153257343918085,
+        "cores": 1,
+        "ways": 12
+      },
+      {
+        "begin_s": 42.153257343918085,
+        "end_s": 42.61460415646434,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 42.61460415646434,
+        "end_s": 43.133100375533104,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 43.133100375533104,
+        "end_s": 43.56467916443944,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 43.56467916443944,
+        "end_s": 44.04068189486861,
+        "cores": 2,
+        "ways": 11
+      },
+      {
+        "begin_s": 44.04068189486861,
+        "end_s": 44.75013739988208,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 44.75013739988208,
+        "end_s": 45.19040445610881,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 45.19040445610881,
+        "end_s": 45.779483526945114,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 45.779483526945114,
+        "end_s": 47.15059085190296,
+        "cores": 1,
+        "ways": 12
+      },
+      {
+        "begin_s": 47.15059085190296,
+        "end_s": 47.55284793674946,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 47.55284793674946,
+        "end_s": 48.10938395559788,
+        "cores": 2,
+        "ways": 11
+      },
+      {
+        "begin_s": 48.10938395559788,
+        "end_s": 48.6119832880795,
+        "cores": 1,
+        "ways": 11
+      },
+      {
+        "begin_s": 48.6119832880795,
+        "end_s": 49.09140717610717,
+        "cores": 1,
+        "ways": 10
+      },
+      {
+        "begin_s": 49.09140717610717,
+        "end_s": 49.530126217752695,
+        "cores": 1,
+        "ways": 9
+      },
+      {
+        "begin_s": 49.530126217752695,
+        "end_s": 53.537176832556725,
+        "cores": 1,
+        "ways": 10
+      },
+      {
+        "begin_s": 53.537176832556725,
+        "end_s": 54.19067011401057,
+        "cores": 2,
+        "ways": 10
+      },
+      {
+        "begin_s": 54.19067011401057,
+        "end_s": 56.95855934545398,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 56.95855934545398,
+        "end_s": 57.39734506607056,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 57.39734506607056,
+        "end_s": 57.74693890661001,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 57.74693890661001,
+        "end_s": 58.2193800508976,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 58.2193800508976,
+        "end_s": 58.79576839879155,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 58.79576839879155,
+        "end_s": 59.167531445622444,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 59.167531445622444,
+        "end_s": 59.63339610397816,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 59.63339610397816,
+        "end_s": 60.12382389605045,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 60.12382389605045,
+        "end_s": 60.830195400863886,
+        "cores": 1,
+        "ways": 12
+      },
+      {
+        "begin_s": 60.830195400863886,
+        "end_s": 61.66923939064145,
+        "cores": 1,
+        "ways": 11
+      },
+      {
+        "begin_s": 61.66923939064145,
+        "end_s": 62.58850046992302,
+        "cores": 1,
+        "ways": 10
+      },
+      {
+        "begin_s": 62.58850046992302,
+        "end_s": 62.97832337394357,
+        "cores": 2,
+        "ways": 10
+      },
+      {
+        "begin_s": 62.97832337394357,
+        "end_s": 63.71209666132927,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 63.71209666132927,
+        "end_s": 64.19756635278463,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 64.19756635278463,
+        "end_s": 69.65880682691932,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 69.65880682691932,
+        "end_s": 70.14027854427695,
+        "cores": 5,
+        "ways": 11
+      },
+      {
+        "begin_s": 70.14027854427695,
+        "end_s": 70.51710331812501,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 70.51710331812501,
+        "end_s": 70.94202296808362,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 70.94202296808362,
+        "end_s": 71.33486224710941,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 71.33486224710941,
+        "end_s": 71.73047406598926,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 71.73047406598926,
+        "end_s": 72.58116472139955,
+        "cores": 1,
+        "ways": 12
+      },
+      {
+        "begin_s": 72.58116472139955,
+        "end_s": 73.89270105957985,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 73.89270105957985,
+        "end_s": 95.73185830935836,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 95.73185830935836,
+        "end_s": 98.53594247251749,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 98.53594247251749,
+        "end_s": 98.91648432612419,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 98.91648432612419,
+        "end_s": 99.35342960804701,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 99.35342960804701,
+        "end_s": 99.74900550022721,
+        "cores": 2,
+        "ways": 11
+      },
+      {
+        "begin_s": 99.74900550022721,
+        "end_s": 100.33702748268843,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 100.33702748268843,
+        "end_s": 100.93995114415884,
+        "cores": 1,
+        "ways": 12
+      },
+      {
+        "begin_s": 100.93995114415884,
+        "end_s": 101.55283987894654,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 101.55283987894654,
+        "end_s": 102.06927105784416,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 102.06927105784416,
+        "end_s": 107.67115587368608,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 107.67115587368608,
+        "end_s": 108.65566473454237,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 108.65566473454237,
+        "end_s": 109.13915371894836,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 109.13915371894836,
+        "end_s": 109.52723245695233,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 109.52723245695233,
+        "end_s": 109.88574964925647,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 109.88574964925647,
+        "end_s": 111.80027719214559,
+        "cores": 2,
+        "ways": 11
+      },
+      {
+        "begin_s": 111.80027719214559,
+        "end_s": 112.20650254935026,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 112.20650254935026,
+        "end_s": 113.14247462153435,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 113.14247462153435,
+        "end_s": 116.7069582901895,
+        "cores": 5,
+        "ways": 11
+      },
+      {
+        "begin_s": 116.7069582901895,
+        "end_s": 118.02977434173226,
+        "cores": 6,
+        "ways": 11
+      },
+      {
+        "begin_s": 118.02977434173226,
+        "end_s": 118.40732533484697,
+        "cores": 5,
+        "ways": 11
+      },
+      {
+        "begin_s": 118.40732533484697,
+        "end_s": 118.76448149234056,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 118.76448149234056,
+        "end_s": 119.1897984854877,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 119.1897984854877,
+        "end_s": 119.73930011317134,
+        "cores": 2,
+        "ways": 11
+      },
+      {
+        "begin_s": 119.73930011317134,
+        "end_s": 121.3068320453167,
+        "cores": 1,
+        "ways": 11
+      },
+      {
+        "begin_s": 121.3068320453167,
+        "end_s": 122.03706766292453,
+        "cores": 2,
+        "ways": 11
+      },
+      {
+        "begin_s": 122.03706766292453,
+        "end_s": 122.89383629336953,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 122.89383629336953,
+        "end_s": 123.49419267103076,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 123.49419267103076,
+        "end_s": 125.96643352881074,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 125.96643352881074,
+        "end_s": 126.82026521861553,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 126.82026521861553,
+        "end_s": 152.65168465673923,
+        "cores": 6,
+        "ways": 12
+      },
+      {
+        "begin_s": 152.65168465673923,
+        "end_s": 153.0201168693602,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 153.0201168693602,
+        "end_s": 153.42404152825475,
+        "cores": 6,
+        "ways": 12
+      },
+      {
+        "begin_s": 153.42404152825475,
+        "end_s": 153.80582931637764,
+        "cores": 6,
+        "ways": 11
+      },
+      {
+        "begin_s": 153.80582931637764,
+        "end_s": 154.34340780600905,
+        "cores": 6,
+        "ways": 10
+      },
+      {
+        "begin_s": 154.34340780600905,
+        "end_s": 154.73108300939202,
+        "cores": 5,
+        "ways": 10
+      },
+      {
+        "begin_s": 154.73108300939202,
+        "end_s": 155.12634371966124,
+        "cores": 5,
+        "ways": 11
+      },
+      {
+        "begin_s": 155.12634371966124,
+        "end_s": 155.51615868881345,
+        "cores": 5,
+        "ways": 10
+      },
+      {
+        "begin_s": 155.51615868881345,
+        "end_s": 155.88354276120663,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 155.88354276120663,
+        "end_s": 156.3339874111116,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 156.3339874111116,
+        "end_s": 156.75893437862396,
+        "cores": 2,
+        "ways": 10
+      },
+      {
+        "begin_s": 156.75893437862396,
+        "end_s": 157.15441939979792,
+        "cores": 1,
+        "ways": 10
+      },
+      {
+        "begin_s": 157.15441939979792,
+        "end_s": 157.54943111166358,
+        "cores": 1,
+        "ways": 9
+      },
+      {
+        "begin_s": 157.54943111166358,
+        "end_s": 158.2301249280572,
+        "cores": 2,
+        "ways": 9
+      },
+      {
+        "begin_s": 158.2301249280572,
+        "end_s": 163.68109473958611,
+        "cores": 2,
+        "ways": 10
+      },
+      {
+        "begin_s": 163.68109473958611,
+        "end_s": 164.15386093780398,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 164.15386093780398,
+        "end_s": 168.77042678371072,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 168.77042678371072,
+        "end_s": 169.18529187515378,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 169.18529187515378,
+        "end_s": 169.6464934758842,
+        "cores": 2,
+        "ways": 10
+      },
+      {
+        "begin_s": 169.6464934758842,
+        "end_s": 170.15224872529507,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 170.15224872529507,
+        "end_s": 171.96696632355452,
+        "cores": 2,
+        "ways": 10
+      },
+      {
+        "begin_s": 171.96696632355452,
+        "end_s": 172.76356379687786,
+        "cores": 2,
+        "ways": 11
+      },
+      {
+        "begin_s": 172.76356379687786,
+        "end_s": 173.18812424317002,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 173.18812424317002,
+        "end_s": 177.55601331219077,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 177.55601331219077,
+        "end_s": 177.98308526352048,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 177.98308526352048,
+        "end_s": 178.4373743534088,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 178.4373743534088,
+        "end_s": 178.8052502386272,
+        "cores": 2,
+        "ways": 10
+      },
+      {
+        "begin_s": 178.8052502386272,
+        "end_s": 179.3183304592967,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 179.3183304592967,
+        "end_s": 184.65385873243213,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 184.65385873243213,
+        "end_s": 185.2969890795648,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 185.2969890795648,
+        "end_s": 187.64095171168447,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 187.64095171168447,
+        "end_s": 188.1070968322456,
+        "cores": 5,
+        "ways": 10
+      },
+      {
+        "begin_s": 188.1070968322456,
+        "end_s": 188.50445803254843,
+        "cores": 5,
+        "ways": 11
+      },
+      {
+        "begin_s": 188.50445803254843,
+        "end_s": 188.9827756099403,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 188.9827756099403,
+        "end_s": 189.52532980963588,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 189.52532980963588,
+        "end_s": 189.9220841564238,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 189.9220841564238,
+        "end_s": 190.43590872362256,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 190.43590872362256,
+        "end_s": 191.60781770572066,
+        "cores": 5,
+        "ways": 10
+      },
+      {
+        "begin_s": 191.60781770572066,
+        "end_s": 192.03235595673323,
+        "cores": 6,
+        "ways": 10
+      },
+      {
+        "begin_s": 192.03235595673323,
+        "end_s": 192.48457669466734,
+        "cores": 5,
+        "ways": 10
+      },
+      {
+        "begin_s": 192.48457669466734,
+        "end_s": 193.22501362115145,
+        "cores": 6,
+        "ways": 10
+      },
+      {
+        "begin_s": 193.22501362115145,
+        "end_s": 193.66970501095057,
+        "cores": 6,
+        "ways": 9
+      },
+      {
+        "begin_s": 193.66970501095057,
+        "end_s": 194.08088115230203,
+        "cores": 5,
+        "ways": 9
+      },
+      {
+        "begin_s": 194.08088115230203,
+        "end_s": 194.46979158371687,
+        "cores": 4,
+        "ways": 9
+      },
+      {
+        "begin_s": 194.46979158371687,
+        "end_s": 195.00658738985658,
+        "cores": 5,
+        "ways": 9
+      },
+      {
+        "begin_s": 195.00658738985658,
+        "end_s": 195.60021103173494,
+        "cores": 5,
+        "ways": 8
+      },
+      {
+        "begin_s": 195.60021103173494,
+        "end_s": 196.10612063109875,
+        "cores": 4,
+        "ways": 8
+      },
+      {
+        "begin_s": 196.10612063109875,
+        "end_s": 196.6994246020913,
+        "cores": 4,
+        "ways": 7
+      },
+      {
+        "begin_s": 196.6994246020913,
+        "end_s": 197.29105956852436,
+        "cores": 4,
+        "ways": 8
+      },
+      {
+        "begin_s": 197.29105956852436,
+        "end_s": 197.6915819235146,
+        "cores": 3,
+        "ways": 8
+      },
+      {
+        "begin_s": 197.6915819235146,
+        "end_s": 198.09193310141563,
+        "cores": 4,
+        "ways": 8
+      },
+      {
+        "begin_s": 198.09193310141563,
+        "end_s": 198.67107863724232,
+        "cores": 3,
+        "ways": 8
+      },
+      {
+        "begin_s": 198.67107863724232,
+        "end_s": 199.05488340184093,
+        "cores": 3,
+        "ways": 9
+      },
+      {
+        "begin_s": 199.05488340184093,
+        "end_s": 199.5216975621879,
+        "cores": 2,
+        "ways": 9
+      },
+      {
+        "begin_s": 199.5216975621879,
+        "end_s": 200.0234515145421,
+        "cores": 3,
+        "ways": 9
+      },
+      {
+        "begin_s": 200.0234515145421,
+        "end_s": 200.41080529615283,
+        "cores": 4,
+        "ways": 9
+      },
+      {
+        "begin_s": 200.41080529615283,
+        "end_s": 200.79123587161303,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 200.79123587161303,
+        "end_s": 204.5615698993206,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 204.5615698993206,
+        "end_s": 204.95326580107212,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 204.95326580107212,
+        "end_s": 205.44825657457113,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 205.44825657457113,
+        "end_s": 206.11391286179423,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 206.11391286179423,
+        "end_s": 206.46925012022257,
+        "cores": 2,
+        "ways": 11
+      },
+      {
+        "begin_s": 206.46925012022257,
+        "end_s": 206.92803951725364,
+        "cores": 1,
+        "ways": 11
+      },
+      {
+        "begin_s": 206.92803951725364,
+        "end_s": 207.69042662158608,
+        "cores": 2,
+        "ways": 11
+      },
+      {
+        "begin_s": 207.69042662158608,
+        "end_s": 209.04387268796563,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 209.04387268796563,
+        "end_s": 209.5772746130824,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 209.5772746130824,
+        "end_s": 214.65592340007424,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 214.65592340007424,
+        "end_s": 215.09854337573051,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 215.09854337573051,
+        "end_s": 215.55194951221347,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 215.55194951221347,
+        "end_s": 217.11617440357804,
+        "cores": 1,
+        "ways": 12
+      },
+      {
+        "begin_s": 217.11617440357804,
+        "end_s": 217.54755529016256,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 217.54755529016256,
+        "end_s": 219.2749458067119,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 219.2749458067119,
+        "end_s": 223.71299934759736,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 223.71299934759736,
+        "end_s": 224.15937118977308,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 224.15937118977308,
+        "end_s": 224.95484921708703,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 224.95484921708703,
+        "end_s": 225.357135836035,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 225.357135836035,
+        "end_s": 229.60040010511875,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 229.60040010511875,
+        "end_s": 230.00379003584385,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 230.00379003584385,
+        "end_s": 230.4540882334113,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 230.4540882334113,
+        "end_s": 230.82937555760145,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 230.82937555760145,
+        "end_s": 233.679191313684,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 233.679191313684,
+        "end_s": 234.13094962015748,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 234.13094962015748,
+        "end_s": 234.541883058846,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 234.541883058846,
+        "end_s": 238.6242820173502,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 238.6242820173502,
+        "end_s": 239.02501602843404,
+        "cores": 5,
+        "ways": 11
+      },
+      {
+        "begin_s": 239.02501602843404,
+        "end_s": 239.41702614352107,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 239.41702614352107,
+        "end_s": 239.8152894899249,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 239.8152894899249,
+        "end_s": 241.515259552747,
+        "cores": 4,
+        "ways": 9
+      },
+      {
+        "begin_s": 241.515259552747,
+        "end_s": 241.9377347677946,
+        "cores": 3,
+        "ways": 9
+      },
+      {
+        "begin_s": 241.9377347677946,
+        "end_s": 242.41719699651003,
+        "cores": 4,
+        "ways": 9
+      },
+      {
+        "begin_s": 242.41719699651003,
+        "end_s": 243.62626498565078,
+        "cores": 3,
+        "ways": 9
+      },
+      {
+        "begin_s": 243.62626498565078,
+        "end_s": 244.57805013656616,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 244.57805013656616,
+        "end_s": 245.24421417713165,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 245.24421417713165,
+        "end_s": 251.85680148750544,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 251.85680148750544,
+        "end_s": 252.93319141492248,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 252.93319141492248,
+        "end_s": 253.61682649701834,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 253.61682649701834,
+        "end_s": 258.61955166608095,
+        "cores": 6,
+        "ways": 12
+      },
+      {
+        "begin_s": 258.61955166608095,
+        "end_s": 259.02749610319734,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 259.02749610319734,
+        "end_s": 263.2796231135726,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 263.2796231135726,
+        "end_s": 268.5716204531491,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 268.5716204531491,
+        "end_s": 271.6413074992597,
+        "cores": 6,
+        "ways": 12
+      },
+      {
+        "begin_s": 271.6413074992597,
+        "end_s": 272.0348318517208,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 272.0348318517208,
+        "end_s": 272.4457235597074,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 272.4457235597074,
+        "end_s": 272.9975900799036,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 272.9975900799036,
+        "end_s": 273.5668933130801,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 273.5668933130801,
+        "end_s": 273.9739940389991,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 273.9739940389991,
+        "end_s": 274.4513169936836,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 274.4513169936836,
+        "end_s": 275.1055372953415,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 275.1055372953415,
+        "end_s": 275.51546899974346,
+        "cores": 5,
+        "ways": 11
+      },
+      {
+        "begin_s": 275.51546899974346,
+        "end_s": 275.8795480802655,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 275.8795480802655,
+        "end_s": 276.3457126393914,
+        "cores": 6,
+        "ways": 12
+      },
+      {
+        "begin_s": 276.3457126393914,
+        "end_s": 276.9687241651118,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 276.9687241651118,
+        "end_s": 277.3750837408006,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 277.3750837408006,
+        "end_s": 277.8249295912683,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 277.8249295912683,
+        "end_s": 278.5509440712631,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 278.5509440712631,
+        "end_s": 279.24977965280414,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 279.24977965280414,
+        "end_s": 279.6881035938859,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 279.6881035938859,
+        "end_s": 280.44262581691146,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 280.44262581691146,
+        "end_s": 281.1093160659075,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 281.1093160659075,
+        "end_s": 281.488334864378,
+        "cores": 1,
+        "ways": 12
+      },
+      {
+        "begin_s": 281.488334864378,
+        "end_s": 281.97699869796634,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 281.97699869796634,
+        "end_s": 282.8958890326321,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 282.8958890326321,
+        "end_s": 287.55894577503204,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 287.55894577503204,
+        "end_s": 287.91986467316747,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 287.91986467316747,
+        "end_s": 288.30321015417576,
+        "cores": 2,
+        "ways": 12
+      },
+      {
+        "begin_s": 288.30321015417576,
+        "end_s": 292.93849589303136,
+        "cores": 3,
+        "ways": 12
+      },
+      {
+        "begin_s": 292.93849589303136,
+        "end_s": 293.34338619560003,
+        "cores": 4,
+        "ways": 12
+      },
+      {
+        "begin_s": 293.34338619560003,
+        "end_s": 295.6970044635236,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 295.6970044635236,
+        "end_s": 296.3363299779594,
+        "cores": 6,
+        "ways": 12
+      },
+      {
+        "begin_s": 296.3363299779594,
+        "end_s": 297.0458659566939,
+        "cores": 5,
+        "ways": 12
+      },
+      {
+        "begin_s": 297.0458659566939,
+        "end_s": 297.5020047239959,
+        "cores": 5,
+        "ways": 11
+      },
+      {
+        "begin_s": 297.5020047239959,
+        "end_s": 297.92973193898797,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 297.92973193898797,
+        "end_s": 298.3294758312404,
+        "cores": 3,
+        "ways": 11
+      },
+      {
+        "begin_s": 298.3294758312404,
+        "end_s": 298.7421521246433,
+        "cores": 4,
+        "ways": 11
+      },
+      {
+        "begin_s": 298.7421521246433,
+        "end_s": 299.31100852414966,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 299.31100852414966,
+        "end_s": 299.6997567676008,
+        "cores": 3,
+        "ways": 10
+      },
+      {
+        "begin_s": 299.6997567676008,
+        "end_s": 300,
+        "cores": 2,
+        "ways": 10
+      }
+    ]
+  },
+  {
+    "method": "Orchid",
+    "case": {
+      "id": "xapian_qps_external_Orchid_s7601",
+      "application": "xapian",
+      "scenario": "qps_external",
+      "method": "Orchid",
+      "seed": 7601,
+      "pair_key": "xapian_qps_external_s7601",
+      "qps_trace": [
+        [
+          0,
+          600
+        ],
+        [
+          180,
+          1800
+        ]
+      ],
+      "measurement_seconds": 300,
+      "expected_measurement_requests": 468000,
+      "precondition_seconds": 120,
+      "threads": 10,
+      "qos_ms": 10,
+      "initial_cores": 3,
+      "initial_ways": 8,
+      "max_cores": 6,
+      "max_ways": 12,
+      "pressure_events": [
+        {
+          "kind": "cpu",
+          "start_seconds": 120,
+          "stop_seconds": 150
+        },
+        {
+          "kind": "cache",
+          "start_seconds": 180,
+          "stop_seconds": 210
+        },
+        {
+          "kind": "memory",
+          "start_seconds": 240,
+          "stop_seconds": 270
+        }
+      ],
+      "readiness": "candidate_only_requires_new_telemetry_and_hardware_qualification",
+      "ordinal": 15,
+      "planned": 45,
+      "mb_per_way": 1.25,
+      "isolated_reference": {
+        "LC:xapian:600": 0.921081081081081,
+        "LC:xapian:1800": 0.9271140939597314,
+        "LC:moses:200": 0.7740955631399318,
+        "LC:moses:400": 0.6406756756756756,
+        "LC:img-dnn:1200": 1.2142033898305085,
+        "LC:img-dnn:1800": 1.1928523489932885,
+        "BE:cpu": 2.3698893663388674,
+        "BE:cache": 1.9291614492707636,
+        "BE:memory": 0.17935083427732967
+      },
+      "phase": "formal",
+      "stage": "F",
+      "variant": "off",
+      "BE": null,
+      "expected_requests": 540000,
+      "end_seconds": 420,
+      "deadline_seconds": 720,
+      "events": [
+        {
+          "kind": "qps",
+          "seconds": 180,
+          "qps": 1800
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "cpu",
+          "seconds": 240
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "cpu",
+          "seconds": 270
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "cache",
+          "seconds": 300
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "cache",
+          "seconds": 330
+        },
+        {
+          "kind": "pressure_start",
+          "pressure": "memory",
+          "seconds": 360
+        },
+        {
+          "kind": "pressure_stop",
+          "pressure": "memory",
+          "seconds": 390
+        }
+      ]
+    },
+    "segments": [
+      {
+        "begin_s": 0.0,
+        "end_s": 43.821266405284405,
+        "cores": 3,
+        "ways": 8
+      },
+      {
+        "begin_s": 43.821266405284405,
+        "end_s": 59.758479829877615,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 59.758479829877615,
+        "end_s": 75.76889893040061,
+        "cores": 1,
+        "ways": 10
+      },
+      {
+        "begin_s": 75.76889893040061,
+        "end_s": 91.53607759997249,
+        "cores": 4,
+        "ways": 2
+      },
+      {
+        "begin_s": 91.53607759997249,
+        "end_s": 107.82656319439411,
+        "cores": 1,
+        "ways": 6
+      },
+      {
+        "begin_s": 107.82656319439411,
+        "end_s": 124.48387292772532,
+        "cores": 6,
+        "ways": 7
+      },
+      {
+        "begin_s": 124.48387292772532,
+        "end_s": 157.50998836755753,
+        "cores": 4,
+        "ways": 10
+      },
+      {
+        "begin_s": 157.50998836755753,
+        "end_s": 173.70832144469023,
+        "cores": 1,
+        "ways": 3
+      },
+      {
+        "begin_s": 173.70832144469023,
+        "end_s": 190.0272369273007,
+        "cores": 2,
+        "ways": 11
+      },
+      {
+        "begin_s": 190.0272369273007,
+        "end_s": 206.38421783968806,
+        "cores": 4,
+        "ways": 6
+      },
+      {
+        "begin_s": 206.38421783968806,
+        "end_s": 223.05649664625525,
+        "cores": 3,
+        "ways": 4
+      },
+      {
+        "begin_s": 223.05649664625525,
+        "end_s": 239.14907362312078,
+        "cores": 1,
+        "ways": 12
+      },
+      {
+        "begin_s": 239.14907362312078,
+        "end_s": 255.71994114294648,
+        "cores": 1,
+        "ways": 9
+      },
+      {
+        "begin_s": 255.71994114294648,
+        "end_s": 272.2811552360654,
+        "cores": 5,
+        "ways": 3
+      },
+      {
+        "begin_s": 272.2811552360654,
+        "end_s": 288.53293804451823,
+        "cores": 5,
+        "ways": 6
+      },
+      {
+        "begin_s": 288.53293804451823,
+        "end_s": 300,
+        "cores": 1,
+        "ways": 9
+      }
+    ]
+  }
+]

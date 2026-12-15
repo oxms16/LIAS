@@ -1,0 +1,341 @@
+{
+  "status": "Corrected metric identities; previous LC completion throughput is not BE throughput",
+  "periodic_scope": "complete adjacent LC reports within ROI..ROI+380s; not all-request violation fraction",
+  "BE_scope": "CPU stress-ng int64 three-worker reported aggregate bogo ops/s real time, ungated; no per-period QoS filter",
+  "figure14_equivalence": false,
+  "figure14_missing": "Per-worker per-period instructions/cycles needed for QoS-gated IPC accumulation; unavailable in this batch",
+  "runs": [
+    {
+      "case": "formal_joint_cpu_s8101_ms1000",
+      "seed": 8101,
+      "interval_ms": 1000,
+      "qos_ms": 20,
+      "periods": 378,
+      "violated_periods": 60,
+      "periodic_qos_violation_pct": 15.873015873015873,
+      "BE_bogo_ops": 264972,
+      "BE_reported_real_seconds": 59.73,
+      "BE_bogo_ops_per_second_real_time": 4436.47,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8101_ms2000",
+      "seed": 8101,
+      "interval_ms": 2000,
+      "qos_ms": 20,
+      "periods": 378,
+      "violated_periods": 60,
+      "periodic_qos_violation_pct": 15.873015873015873,
+      "BE_bogo_ops": 266782,
+      "BE_reported_real_seconds": 59.76,
+      "BE_bogo_ops_per_second_real_time": 4464.53,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8101_ms250",
+      "seed": 8101,
+      "interval_ms": 250,
+      "qos_ms": 20,
+      "periods": 378,
+      "violated_periods": 60,
+      "periodic_qos_violation_pct": 15.873015873015873,
+      "BE_bogo_ops": 267853,
+      "BE_reported_real_seconds": 59.74,
+      "BE_bogo_ops_per_second_real_time": 4483.84,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8101_ms4000",
+      "seed": 8101,
+      "interval_ms": 4000,
+      "qos_ms": 20,
+      "periods": 378,
+      "violated_periods": 30,
+      "periodic_qos_violation_pct": 7.936507936507937,
+      "BE_bogo_ops": 260059,
+      "BE_reported_real_seconds": 59.72,
+      "BE_bogo_ops_per_second_real_time": 4354.56,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8101_ms500",
+      "seed": 8101,
+      "interval_ms": 500,
+      "qos_ms": 20,
+      "periods": 378,
+      "violated_periods": 60,
+      "periodic_qos_violation_pct": 15.873015873015873,
+      "BE_bogo_ops": 267654,
+      "BE_reported_real_seconds": 59.76,
+      "BE_bogo_ops_per_second_real_time": 4478.48,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8102_ms1000",
+      "seed": 8102,
+      "interval_ms": 1000,
+      "qos_ms": 20,
+      "periods": 377,
+      "violated_periods": 11,
+      "periodic_qos_violation_pct": 2.9177718832891246,
+      "BE_bogo_ops": 261125,
+      "BE_reported_real_seconds": 59.75,
+      "BE_bogo_ops_per_second_real_time": 4370.11,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8102_ms2000",
+      "seed": 8102,
+      "interval_ms": 2000,
+      "qos_ms": 20,
+      "periods": 377,
+      "violated_periods": 77,
+      "periodic_qos_violation_pct": 20.424403183023873,
+      "BE_bogo_ops": 264698,
+      "BE_reported_real_seconds": 59.71,
+      "BE_bogo_ops_per_second_real_time": 4432.72,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8102_ms250",
+      "seed": 8102,
+      "interval_ms": 250,
+      "qos_ms": 20,
+      "periods": 377,
+      "violated_periods": 60,
+      "periodic_qos_violation_pct": 15.915119363395226,
+      "BE_bogo_ops": 267903,
+      "BE_reported_real_seconds": 59.72,
+      "BE_bogo_ops_per_second_real_time": 4486.09,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8102_ms4000",
+      "seed": 8102,
+      "interval_ms": 4000,
+      "qos_ms": 20,
+      "periods": 377,
+      "violated_periods": 23,
+      "periodic_qos_violation_pct": 6.10079575596817,
+      "BE_bogo_ops": 258444,
+      "BE_reported_real_seconds": 59.69,
+      "BE_bogo_ops_per_second_real_time": 4329.43,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8102_ms500",
+      "seed": 8102,
+      "interval_ms": 500,
+      "qos_ms": 20,
+      "periods": 377,
+      "violated_periods": 60,
+      "periodic_qos_violation_pct": 15.915119363395226,
+      "BE_bogo_ops": 268297,
+      "BE_reported_real_seconds": 59.75,
+      "BE_bogo_ops_per_second_real_time": 4490.63,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8103_ms1000",
+      "seed": 8103,
+      "interval_ms": 1000,
+      "qos_ms": 20,
+      "periods": 377,
+      "violated_periods": 60,
+      "periodic_qos_violation_pct": 15.915119363395226,
+      "BE_bogo_ops": 267388,
+      "BE_reported_real_seconds": 59.72,
+      "BE_bogo_ops_per_second_real_time": 4477.44,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8103_ms2000",
+      "seed": 8103,
+      "interval_ms": 2000,
+      "qos_ms": 20,
+      "periods": 377,
+      "violated_periods": 78,
+      "periodic_qos_violation_pct": 20.689655172413794,
+      "BE_bogo_ops": 267852,
+      "BE_reported_real_seconds": 59.73,
+      "BE_bogo_ops_per_second_real_time": 4484.56,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8103_ms250",
+      "seed": 8103,
+      "interval_ms": 250,
+      "qos_ms": 20,
+      "periods": 377,
+      "violated_periods": 60,
+      "periodic_qos_violation_pct": 15.915119363395226,
+      "BE_bogo_ops": 267504,
+      "BE_reported_real_seconds": 59.72,
+      "BE_bogo_ops_per_second_real_time": 4478.97,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8103_ms4000",
+      "seed": 8103,
+      "interval_ms": 4000,
+      "qos_ms": 20,
+      "periods": 377,
+      "violated_periods": 60,
+      "periodic_qos_violation_pct": 15.915119363395226,
+      "BE_bogo_ops": 265716,
+      "BE_reported_real_seconds": 59.72,
+      "BE_bogo_ops_per_second_real_time": 4449.35,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    },
+    {
+      "case": "formal_joint_cpu_s8103_ms500",
+      "seed": 8103,
+      "interval_ms": 500,
+      "qos_ms": 20,
+      "periods": 377,
+      "violated_periods": 60,
+      "periodic_qos_violation_pct": 15.915119363395226,
+      "BE_bogo_ops": 266202,
+      "BE_reported_real_seconds": 59.73,
+      "BE_bogo_ops_per_second_real_time": 4457.01,
+      "BE_qos_gated_IPC_sum": null,
+      "missing": "No BE worker cycles/instructions or pressure_perf_sessions collected"
+    }
+  ],
+  "groups": [
+    {
+      "interval_ms": 250,
+      "n": 3,
+      "periodic_qos_violation_pct": {
+        "mean": 15.90108486660211,
+        "min": 15.873015873015873,
+        "max": 15.915119363395226,
+        "by_seed": [
+          15.873015873015873,
+          15.915119363395226,
+          15.915119363395226
+        ]
+      },
+      "BE_bogo_ops_per_second_real_time": {
+        "mean": 4482.966666666667,
+        "min": 4478.97,
+        "max": 4486.09,
+        "by_seed": [
+          4483.84,
+          4486.09,
+          4478.97
+        ]
+      }
+    },
+    {
+      "interval_ms": 500,
+      "n": 3,
+      "periodic_qos_violation_pct": {
+        "mean": 15.90108486660211,
+        "min": 15.873015873015873,
+        "max": 15.915119363395226,
+        "by_seed": [
+          15.873015873015873,
+          15.915119363395226,
+          15.915119363395226
+        ]
+      },
+      "BE_bogo_ops_per_second_real_time": {
+        "mean": 4475.373333333334,
+        "min": 4457.01,
+        "max": 4490.63,
+        "by_seed": [
+          4478.48,
+          4490.63,
+          4457.01
+        ]
+      }
+    },
+    {
+      "interval_ms": 1000,
+      "n": 3,
+      "periodic_qos_violation_pct": {
+        "mean": 11.56863570656674,
+        "min": 2.9177718832891246,
+        "max": 15.915119363395226,
+        "by_seed": [
+          15.873015873015873,
+          2.9177718832891246,
+          15.915119363395226
+        ]
+      },
+      "BE_bogo_ops_per_second_real_time": {
+        "mean": 4428.006666666667,
+        "min": 4370.11,
+        "max": 4477.44,
+        "by_seed": [
+          4436.47,
+          4370.11,
+          4477.44
+        ]
+      }
+    },
+    {
+      "interval_ms": 2000,
+      "n": 3,
+      "periodic_qos_violation_pct": {
+        "mean": 18.99569140948451,
+        "min": 15.873015873015873,
+        "max": 20.689655172413794,
+        "by_seed": [
+          15.873015873015873,
+          20.424403183023873,
+          20.689655172413794
+        ]
+      },
+      "BE_bogo_ops_per_second_real_time": {
+        "mean": 4460.6033333333335,
+        "min": 4432.72,
+        "max": 4484.56,
+        "by_seed": [
+          4464.53,
+          4432.72,
+          4484.56
+        ]
+      }
+    },
+    {
+      "interval_ms": 4000,
+      "n": 3,
+      "periodic_qos_violation_pct": {
+        "mean": 9.984141018623777,
+        "min": 6.10079575596817,
+        "max": 15.915119363395226,
+        "by_seed": [
+          7.936507936507937,
+          6.10079575596817,
+          15.915119363395226
+        ]
+      },
+      "BE_bogo_ops_per_second_real_time": {
+        "mean": 4377.780000000001,
+        "min": 4329.43,
+        "max": 4449.35,
+        "by_seed": [
+          4354.56,
+          4329.43,
+          4449.35
+        ]
+      }
+    }
+  ]
+}

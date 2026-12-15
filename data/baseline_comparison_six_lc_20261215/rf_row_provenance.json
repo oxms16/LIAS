@@ -1,0 +1,86 @@
+{
+  "original_csv": "H:\\TPDS_师兄毕设\\tmp\\cpu_diagnosis_20261215\\fig13_fig14_combined_20261214\\fig13_fig14_combined_20261214\\figure14_metrics.csv",
+  "original_sha256": "da906d6f8c28213ee3e78894ad4be2d48c740119b1600f72a0b1af0919f0f30e",
+  "changed_rows": [
+    [
+      "Img-dnn",
+      "Lias"
+    ],
+    [
+      "SPECjbb",
+      "Lias"
+    ]
+  ],
+  "sources": [
+    {
+      "application": "Img-dnn",
+      "before": {
+        "application": "Img-dnn",
+        "method": "Lias",
+        "qos_ms": "20",
+        "periods": "299",
+        "violations": "65",
+        "periodic_qos_violation_pct": "21.73913043478261",
+        "compliant_be_samples": "31",
+        "valid_be_samples": "174",
+        "compliant_be_instructions": "96245854583.0",
+        "scheduled_pressure_seconds": "90",
+        "compliant_be_gips": "1.0693983842555554",
+        "compliant_be_cumulative_ipc": "34.28485661795461"
+      },
+      "after": {
+        "application": "Img-dnn",
+        "method": "Lias",
+        "qos_ms": 20,
+        "periods": 299,
+        "violations": 57,
+        "periodic_qos_violation_pct": 19.06354515050167,
+        "compliant_be_samples": 54,
+        "valid_be_samples": 174,
+        "compliant_be_instructions": 257886691853.0,
+        "scheduled_pressure_seconds": 90,
+        "compliant_be_gips": 2.865407687255556,
+        "compliant_be_cumulative_ipc": 90.623237800702
+      },
+      "model_sha256": "d4f4f844f447e403f71cf32dd0097b91d03e351e1b3b42bdd356cf580ff77951",
+      "metrics_source": "H:\\TPDS_师兄毕设\\experiments\\rf_cpu_diagnosis_20261215\\img_repair\\closedloop\\raw\\qos_throughput.json",
+      "metrics_sha256": "46d1b053e3ca6871c740249d23bfd1bf99cc26d4cfb2b33bdba8d92ef87ad2a4"
+    },
+    {
+      "application": "SPECjbb",
+      "before": {
+        "application": "SPECjbb",
+        "method": "Lias",
+        "qos_ms": "10",
+        "periods": "299",
+        "violations": "24",
+        "periodic_qos_violation_pct": "8.02675585284281",
+        "compliant_be_samples": "111",
+        "valid_be_samples": "174",
+        "compliant_be_instructions": "288147009826.0",
+        "scheduled_pressure_seconds": "90",
+        "compliant_be_gips": "3.201633442511111",
+        "compliant_be_cumulative_ipc": "106.93229178759454"
+      },
+      "after": {
+        "application": "SPECjbb",
+        "method": "Lias",
+        "qos_ms": 10,
+        "periods": 299,
+        "violations": 2,
+        "periodic_qos_violation_pct": 0.6688963210702341,
+        "compliant_be_samples": 174,
+        "valid_be_samples": 174,
+        "compliant_be_instructions": 703880250535.0,
+        "scheduled_pressure_seconds": 90,
+        "compliant_be_gips": 7.82089167261111,
+        "compliant_be_cumulative_ipc": 254.9585736329191
+      },
+      "model_sha256": "735b0fd882d0fab9dbfa7e9774119ce65716c85010c9b04787df358b8d5a6f49",
+      "metrics_source": "H:\\TPDS_师兄毕设\\experiments\\rf_cpu_diagnosis_20261215\\closedloop\\raw\\qos_throughput.json",
+      "metrics_sha256": "5aa54512f28a752394818b6b814bb577389fe5252a82bcf0c967e872f100abd0"
+    }
+  ],
+  "remaining_rows_unchanged": 28,
+  "figure13_updated": false
+}

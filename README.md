@@ -113,3 +113,12 @@ See [the December 6 experimental data update](docs/EXPERIMENT_DATA_UPDATE_202612
 The [60-run parameter experiment and 30 supplementary RF controls](data/parameter_sensitivity_20261211/README.md)
 are available with compact traces, RF input/output records, a run index and
 SHA256 verification. The batches and their different seed ranges are documented separately.
+
+## Completed experiment update (December 15)
+
+See [the current experiment guide](docs/EXPERIMENT_UPDATE_20261215.md) for the six-LC baseline figures, adapted RF provenance, 48 dynamic LC/BE cases, six FM/SC paired cases and 15 sampling-interval closed loops. Reclamation and sixteen-core AMD development records are separately identified.
+
+```bash
+python tools/verify_update_20261215.py
+python tools/reproduce_update_20261215.py
+```

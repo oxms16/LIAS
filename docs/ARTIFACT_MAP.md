@@ -37,3 +37,7 @@ Concurrent LC and heterogeneous BE detection evidence: see [the experiment guide
 The nine formal AMD Xapian+freqmine runs, full request/perf traces, native RF,
 calibration and provenance are described in [AMD platform validation](AMD_PORTABILITY_20261206.md).
 Offline entrypoint: `python tools/verify_amd.py`.
+
+## December 15 completed experiments and current figures
+
+The [December 15 update](EXPERIMENT_UPDATE_20261215.md) maps the supplied current six-LC baseline figures to descriptive names in `paper_figures/current_20261215/`. Historical figure paths above remain unchanged. It also maps dynamic LC/BE, FM/SC pairs, sampling closed loops, and separately identified development evidence to topic-named data directories and exact archived sources.

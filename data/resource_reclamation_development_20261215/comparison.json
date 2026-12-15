@@ -1,0 +1,138 @@
+{
+  "metrics": [
+    {
+      "label": "Fig.15 original",
+      "status": "passed",
+      "requests": 468000,
+      "p99_ms": 602.9768271100004,
+      "violation_reports": 45,
+      "reports": 300,
+      "violation_fraction": 0.15,
+      "core_seconds": 1482.1538855396211,
+      "way_seconds": 2507.8581813275814,
+      "actions": 4,
+      "RF_calls": 8,
+      "checks": {
+        "no_runtime_failure": true,
+        "restored": true,
+        "reporter_coverage": true,
+        "request_count": true,
+        "latency_clock": true,
+        "valid_monitor_coverage": true,
+        "all_events": true,
+        "measurement_request_count": true,
+        "precondition_readiness": true,
+        "modern_decisions": true
+      }
+    },
+    {
+      "label": "Reclaim: 30s / 15s",
+      "status": "passed",
+      "requests": 468000,
+      "p99_ms": 566.8773266400003,
+      "violation_reports": 35,
+      "reports": 300,
+      "violation_fraction": 0.11666666666666667,
+      "core_seconds": 1482.965492311865,
+      "way_seconds": 2626.1107627525926,
+      "actions": 4,
+      "RF_calls": 7,
+      "checks": {
+        "no_runtime_failure": true,
+        "restored": true,
+        "reporter_coverage": true,
+        "request_count": true,
+        "latency_clock": true,
+        "valid_monitor_coverage": true,
+        "all_events": true,
+        "no_pending_reclaim": true,
+        "measurement_request_count": true,
+        "precondition_readiness": true
+      }
+    },
+    {
+      "label": "Reclaim: 10s / 5s",
+      "status": "passed",
+      "requests": 468000,
+      "p99_ms": 2860.4542461200003,
+      "violation_reports": 80,
+      "reports": 300,
+      "violation_fraction": 0.26666666666666666,
+      "core_seconds": 1157.23865602538,
+      "way_seconds": 2662.8693010807037,
+      "actions": 8,
+      "RF_calls": 13,
+      "checks": {
+        "no_runtime_failure": true,
+        "restored": true,
+        "reporter_coverage": true,
+        "request_count": true,
+        "latency_clock": true,
+        "valid_monitor_coverage": true,
+        "all_events": true,
+        "no_pending_reclaim": true,
+        "measurement_request_count": true,
+        "precondition_readiness": true
+      }
+    }
+  ],
+  "reclaim_events": [
+    {
+      "id": "reclaim-1",
+      "action_role": "reclaim_probe",
+      "from_cores": 4,
+      "from_ways": 8,
+      "to_cores": 3,
+      "to_ways": 8,
+      "reason": "sustained_counter_stability",
+      "needs_rf": false,
+      "changes_resources": true,
+      "verified_seconds": 242.206643845886,
+      "verified": true
+    },
+    {
+      "action_role": "reclaim_commit",
+      "seconds": 249.15908435359597,
+      "to_cores": 3,
+      "to_ways": 8
+    },
+    {
+      "id": "reclaim-2",
+      "action_role": "reclaim_probe",
+      "from_cores": 5,
+      "from_ways": 8,
+      "to_cores": 4,
+      "to_ways": 8,
+      "reason": "sustained_counter_stability",
+      "needs_rf": false,
+      "changes_resources": true,
+      "verified_seconds": 311.51037484034896,
+      "verified": true
+    },
+    {
+      "action_role": "reclaim_commit",
+      "seconds": 317.30064917728305,
+      "to_cores": 4,
+      "to_ways": 8
+    },
+    {
+      "id": "reclaim-3",
+      "action_role": "reclaim_probe",
+      "from_cores": 4,
+      "from_ways": 10,
+      "to_cores": 4,
+      "to_ways": 9,
+      "reason": "sustained_counter_stability",
+      "needs_rf": false,
+      "changes_resources": true,
+      "verified_seconds": 369.9303000047803,
+      "verified": true
+    },
+    {
+      "action_role": "reclaim_commit",
+      "seconds": 375.6001495048404,
+      "to_cores": 4,
+      "to_ways": 9
+    }
+  ]
+}

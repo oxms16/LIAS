@@ -1,0 +1,960 @@
+{
+  "status": "ANALYZED",
+  "scope": "Local raw online report/metric, timing acknowledgements, recorded restoration and BE throughput checks; no new hardware run or independent perf/formula reconstruction",
+  "cases": 48,
+  "totals": {
+    "actions": 254,
+    "denied": 756,
+    "partial_report_snapshots": 5
+  },
+  "runs": [
+    {
+      "case": "lc_xapian_cpu_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_xapian_cache_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_xapian_memory_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_moses_cpu_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 4,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_moses_cache_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 3,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_moses_memory_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_img-dnn_cpu_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 5,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_img-dnn_cache_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 5,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_img-dnn_memory_s7051",
+      "partial_report_snapshots": 1,
+      "actions": 5,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_xapian_moses_cpu_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 7,
+      "denied": 10,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "xapian",
+          "reason": "insufficient_contiguous_llc",
+          "request": {
+            "id": 3,
+            "trigger_frame_id": 161,
+            "trigger_end_seconds": 154.15534687249985,
+            "trigger_observed_seconds": 154.20403165370226,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 3,
+            "from_ways": 6,
+            "threshold": 0.6487125651384037,
+            "iie": 0.12326163145299449,
+            "growth": 0.18729479336862384,
+            "trigger_channel": "original10",
+            "triggering_value": 0.08124784275446323,
+            "growth_source": "original10",
+            "growth_value": 0.08124784275446323,
+            "action_role": "counter_triggered",
+            "raw_rf": 3,
+            "resolved_rf": 3,
+            "rf0_fallback_used": false,
+            "to_cores": 3,
+            "to_ways": 8,
+            "requested_cpu_step": 0,
+            "requested_way_step": 2,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_cache_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 7,
+      "denied": 18,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "xapian",
+          "reason": "insufficient_contiguous_llc",
+          "request": {
+            "id": 3,
+            "trigger_frame_id": 192,
+            "trigger_end_seconds": 185.38513694339872,
+            "trigger_observed_seconds": 185.62411681190133,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 3,
+            "from_ways": 6,
+            "threshold": 0.6440194452201458,
+            "iie": 0.08909428840137595,
+            "growth": 0.030112489405714007,
+            "trigger_channel": "original10",
+            "triggering_value": 0.0825419243493459,
+            "growth_source": "original10",
+            "growth_value": 0.0825419243493459,
+            "action_role": "counter_triggered",
+            "raw_rf": 3,
+            "resolved_rf": 3,
+            "rf0_fallback_used": false,
+            "to_cores": 3,
+            "to_ways": 8,
+            "requested_cpu_step": 0,
+            "requested_way_step": 2,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_memory_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 25,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "xapian",
+          "reason": "insufficient_contiguous_llc",
+          "request": {
+            "id": 3,
+            "trigger_frame_id": 104,
+            "trigger_end_seconds": 96.85211250119002,
+            "trigger_observed_seconds": 96.91488644853234,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 3,
+            "from_ways": 6,
+            "threshold": 0.7497070924161464,
+            "iie": 0.6153935820041956,
+            "growth": -0.00010193669001143481,
+            "trigger_channel": "original10",
+            "triggering_value": 0.5005044713064866,
+            "growth_source": "original10",
+            "growth_value": 0.5005044713064866,
+            "action_role": "counter_triggered",
+            "raw_rf": 3,
+            "resolved_rf": 3,
+            "rf0_fallback_used": false,
+            "to_cores": 3,
+            "to_ways": 8,
+            "requested_cpu_step": 0,
+            "requested_way_step": 2,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_img-dnn_cpu_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 4,
+      "denied": 66,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "img-dnn",
+          "reason": "insufficient_free_cores",
+          "request": {
+            "id": 2,
+            "trigger_frame_id": 73,
+            "trigger_end_seconds": 70.51805938037091,
+            "trigger_observed_seconds": 70.59794478863478,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 2,
+            "from_ways": 6,
+            "threshold": 0.1500210208551083,
+            "iie": 0.04459080639874645,
+            "growth": 1.1660302546137096,
+            "trigger_channel": "original10",
+            "triggering_value": 1.8467339422151219,
+            "growth_source": "original10",
+            "growth_value": 1.8467339422151219,
+            "action_role": "counter_triggered",
+            "raw_rf": 1,
+            "resolved_rf": 1,
+            "rf0_fallback_used": false,
+            "to_cores": 4,
+            "to_ways": 6,
+            "requested_cpu_step": 2,
+            "requested_way_step": 0,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_img-dnn_cache_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 4,
+      "denied": 70,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "img-dnn",
+          "reason": "insufficient_free_cores",
+          "request": {
+            "id": 1,
+            "trigger_frame_id": 64,
+            "trigger_end_seconds": 65.1226042848904,
+            "trigger_observed_seconds": 65.2716247215867,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "aux_confirmed",
+            "from_cores": 2,
+            "from_ways": 4,
+            "threshold": 0.10233429184303508,
+            "iie": 0.14276215761892092,
+            "growth": -0.08651078020360331,
+            "trigger_channel": "stall2_per_instruction",
+            "triggering_value": 0.3450133465780636,
+            "growth_source": "original10",
+            "growth_value": 0.3129081140346779,
+            "action_role": "counter_triggered",
+            "raw_rf": 1,
+            "resolved_rf": 1,
+            "rf0_fallback_used": false,
+            "to_cores": 3,
+            "to_ways": 4,
+            "requested_cpu_step": 1,
+            "requested_way_step": 0,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_img-dnn_memory_s7051",
+      "partial_report_snapshots": 1,
+      "actions": 4,
+      "denied": 73,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "img-dnn",
+          "reason": "insufficient_free_cores",
+          "request": {
+            "id": 2,
+            "trigger_frame_id": 87,
+            "trigger_end_seconds": 84.55094266464327,
+            "trigger_observed_seconds": 84.61938009411097,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 2,
+            "from_ways": 6,
+            "threshold": 0.14088283737072047,
+            "iie": 0.07193267762196712,
+            "growth": -0.13809298641290543,
+            "trigger_channel": "original10",
+            "triggering_value": 0.569305958653666,
+            "growth_source": "original10",
+            "growth_value": 0.569305958653666,
+            "action_role": "counter_triggered",
+            "raw_rf": 1,
+            "resolved_rf": 1,
+            "rf0_fallback_used": false,
+            "to_cores": 3,
+            "to_ways": 6,
+            "requested_cpu_step": 1,
+            "requested_way_step": 0,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_cpu_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_xapian_cache_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_xapian_memory_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_moses_cpu_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 4,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_moses_cache_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 5,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_moses_memory_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_img-dnn_cpu_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 5,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_img-dnn_cache_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 7,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_img-dnn_memory_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 5,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_xapian_moses_cpu_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 6,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "xapian",
+          "reason": "insufficient_contiguous_llc",
+          "request": {
+            "id": 6,
+            "trigger_frame_id": 154,
+            "trigger_end_seconds": 156.4404048269915,
+            "trigger_observed_seconds": 156.6376544572413,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 2,
+            "from_ways": 6,
+            "threshold": 1.908270003404109,
+            "iie": 0.11927608624682473,
+            "growth": 0.018133524674286076,
+            "trigger_channel": "original10",
+            "triggering_value": 0.08987716995740039,
+            "growth_source": "original10",
+            "growth_value": 0.08987716995740039,
+            "action_role": "counter_triggered",
+            "raw_rf": 2,
+            "resolved_rf": 2,
+            "rf0_fallback_used": false,
+            "to_cores": 2,
+            "to_ways": 8,
+            "requested_cpu_step": 0,
+            "requested_way_step": 2,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_cache_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 18,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "xapian",
+          "reason": "insufficient_contiguous_llc",
+          "request": {
+            "id": 3,
+            "trigger_frame_id": 165,
+            "trigger_end_seconds": 158.0743573429597,
+            "trigger_observed_seconds": 158.13684724271297,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 3,
+            "from_ways": 6,
+            "threshold": 0.6332008278076533,
+            "iie": 0.24639433095056576,
+            "growth": 0.03735632560472126,
+            "trigger_channel": "original10",
+            "triggering_value": 0.07115164499507551,
+            "growth_source": "original10",
+            "growth_value": 0.07115164499507551,
+            "action_role": "counter_triggered",
+            "raw_rf": 3,
+            "resolved_rf": 3,
+            "rf0_fallback_used": false,
+            "to_cores": 3,
+            "to_ways": 8,
+            "requested_cpu_step": 0,
+            "requested_way_step": 2,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_memory_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 8,
+      "denied": 16,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "xapian",
+          "reason": "insufficient_contiguous_llc",
+          "request": {
+            "id": 3,
+            "trigger_frame_id": 229,
+            "trigger_end_seconds": 222.18913914637784,
+            "trigger_observed_seconds": 222.2289567925036,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 3,
+            "from_ways": 6,
+            "threshold": 0.6389165735103948,
+            "iie": 0.060656689411331746,
+            "growth": 0.05699712053648589,
+            "trigger_channel": "original10",
+            "triggering_value": 0.07326751153131075,
+            "growth_source": "original10",
+            "growth_value": 0.07326751153131075,
+            "action_role": "counter_triggered",
+            "raw_rf": 3,
+            "resolved_rf": 3,
+            "rf0_fallback_used": false,
+            "to_cores": 3,
+            "to_ways": 8,
+            "requested_cpu_step": 0,
+            "requested_way_step": 2,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_img-dnn_cpu_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 4,
+      "denied": 53,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "img-dnn",
+          "reason": "insufficient_contiguous_llc",
+          "request": {
+            "id": 2,
+            "trigger_frame_id": 99,
+            "trigger_end_seconds": 96.59572320465443,
+            "trigger_observed_seconds": 96.6379101574421,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 2,
+            "from_ways": 6,
+            "threshold": 0.11190551526751008,
+            "iie": 0.05418493409309692,
+            "growth": -0.03068863656717936,
+            "trigger_channel": "original10",
+            "triggering_value": 0.3918278883618701,
+            "growth_source": "original10",
+            "growth_value": 0.3918278883618701,
+            "action_role": "counter_triggered",
+            "raw_rf": 3,
+            "resolved_rf": 3,
+            "rf0_fallback_used": false,
+            "to_cores": 2,
+            "to_ways": 8,
+            "requested_cpu_step": 0,
+            "requested_way_step": 2,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_img-dnn_cache_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 4,
+      "denied": 68,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "xapian",
+          "reason": "insufficient_contiguous_llc",
+          "request": {
+            "id": 2,
+            "trigger_frame_id": 54,
+            "trigger_end_seconds": 51.567802704872,
+            "trigger_observed_seconds": 51.64683749899268,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 2,
+            "from_ways": 6,
+            "threshold": 0.14979121483214625,
+            "iie": 0.04686453078703864,
+            "growth": -0.05401659318049304,
+            "trigger_channel": "original10",
+            "triggering_value": 0.13546152652538146,
+            "growth_source": "original10",
+            "growth_value": 0.13546152652538146,
+            "action_role": "counter_triggered",
+            "raw_rf": 2,
+            "resolved_rf": 2,
+            "rf0_fallback_used": false,
+            "to_cores": 2,
+            "to_ways": 8,
+            "requested_cpu_step": 0,
+            "requested_way_step": 2,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_img-dnn_memory_s7053",
+      "partial_report_snapshots": 1,
+      "actions": 4,
+      "denied": 80,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "img-dnn",
+          "reason": "insufficient_free_cores",
+          "request": {
+            "id": 2,
+            "trigger_frame_id": 80,
+            "trigger_end_seconds": 76.70127016423656,
+            "trigger_observed_seconds": 76.78067853301764,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 3,
+            "from_ways": 4,
+            "threshold": 0.15764872878227842,
+            "iie": 0.1347515972167903,
+            "growth": -0.12055623747159881,
+            "trigger_channel": "original10",
+            "triggering_value": 0.5903082001877313,
+            "growth_source": "original10",
+            "growth_value": 0.5903082001877313,
+            "action_role": "counter_triggered",
+            "raw_rf": 1,
+            "resolved_rf": 1,
+            "rf0_fallback_used": false,
+            "to_cores": 4,
+            "to_ways": 4,
+            "requested_cpu_step": 1,
+            "requested_way_step": 0,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_cpu_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_xapian_cache_s7055",
+      "partial_report_snapshots": 1,
+      "actions": 6,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_xapian_memory_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 8,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_moses_cpu_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 4,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_moses_cache_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_moses_memory_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 7,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_img-dnn_cpu_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 4,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_img-dnn_cache_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 4,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_img-dnn_memory_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 5,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "lc_xapian_moses_cpu_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 9,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "xapian",
+          "reason": "insufficient_contiguous_llc",
+          "request": {
+            "id": 3,
+            "trigger_frame_id": 103,
+            "trigger_end_seconds": 95.87910485247406,
+            "trigger_observed_seconds": 96.00347021222115,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 3,
+            "from_ways": 6,
+            "threshold": 1.9279100492479053,
+            "iie": 0.611304873239455,
+            "growth": 0.022137786020263863,
+            "trigger_channel": "original10",
+            "triggering_value": 0.47647853915477717,
+            "growth_source": "original10",
+            "growth_value": 0.47647853915477717,
+            "action_role": "counter_triggered",
+            "raw_rf": 3,
+            "resolved_rf": 3,
+            "rf0_fallback_used": false,
+            "to_cores": 3,
+            "to_ways": 8,
+            "requested_cpu_step": 0,
+            "requested_way_step": 2,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_cache_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 6,
+      "denied": 12,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "xapian",
+          "reason": "insufficient_contiguous_llc",
+          "request": {
+            "id": 3,
+            "trigger_frame_id": 102,
+            "trigger_end_seconds": 95.57349990206411,
+            "trigger_observed_seconds": 95.77447075024247,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 3,
+            "from_ways": 6,
+            "threshold": 1.8922763378232523,
+            "iie": 0.6252962996836727,
+            "growth": 0.04237870504752533,
+            "trigger_channel": "original10",
+            "triggering_value": 0.4682950486597529,
+            "growth_source": "original10",
+            "growth_value": 0.4682950486597529,
+            "action_role": "counter_triggered",
+            "raw_rf": 3,
+            "resolved_rf": 3,
+            "rf0_fallback_used": false,
+            "to_cores": 3,
+            "to_ways": 8,
+            "requested_cpu_step": 0,
+            "requested_way_step": 2,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_memory_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 7,
+      "denied": 18,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "xapian",
+          "reason": "insufficient_contiguous_llc",
+          "request": {
+            "id": 3,
+            "trigger_frame_id": 161,
+            "trigger_end_seconds": 154.10521136245302,
+            "trigger_observed_seconds": 154.16922997683287,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 3,
+            "from_ways": 6,
+            "threshold": 0.6294741759657705,
+            "iie": 0.14078123694656672,
+            "growth": -0.0019254116896863795,
+            "trigger_channel": "original10",
+            "triggering_value": 0.08602442818875583,
+            "growth_source": "original10",
+            "growth_value": 0.08602442818875583,
+            "action_role": "counter_triggered",
+            "raw_rf": 3,
+            "resolved_rf": 3,
+            "rf0_fallback_used": false,
+            "to_cores": 3,
+            "to_ways": 8,
+            "requested_cpu_step": 0,
+            "requested_way_step": 2,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_img-dnn_cpu_s7055",
+      "partial_report_snapshots": 1,
+      "actions": 4,
+      "denied": 64,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "xapian",
+          "reason": "insufficient_contiguous_llc",
+          "request": {
+            "id": 3,
+            "trigger_frame_id": 102,
+            "trigger_end_seconds": 95.16909248643029,
+            "trigger_observed_seconds": 95.20986649394035,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "original_without_confirmed_internal",
+            "from_cores": 3,
+            "from_ways": 6,
+            "threshold": 2.1411970692967026,
+            "iie": 0.6519797571679401,
+            "growth": 0.06845966299539914,
+            "trigger_channel": "original10",
+            "triggering_value": 0.5662657416087282,
+            "growth_source": "original10",
+            "growth_value": 0.5662657416087282,
+            "action_role": "counter_triggered",
+            "raw_rf": 3,
+            "resolved_rf": 3,
+            "rf0_fallback_used": false,
+            "to_cores": 3,
+            "to_ways": 8,
+            "requested_cpu_step": 0,
+            "requested_way_step": 2,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_img-dnn_cache_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 4,
+      "denied": 78,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "xapian",
+          "reason": "insufficient_free_cores",
+          "request": {
+            "id": 2,
+            "trigger_frame_id": 72,
+            "trigger_end_seconds": 68.51934645161133,
+            "trigger_observed_seconds": 68.58719171211123,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "aux_confirmed",
+            "from_cores": 3,
+            "from_ways": 4,
+            "threshold": 0.10984397008793648,
+            "iie": 1.1114950252360143,
+            "growth": -0.041844126131723745,
+            "trigger_channel": "original10",
+            "triggering_value": 1.0148955957639125,
+            "growth_source": "original10",
+            "growth_value": 1.0148955957639125,
+            "action_role": "counter_triggered",
+            "raw_rf": 1,
+            "resolved_rf": 1,
+            "rf0_fallback_used": false,
+            "to_cores": 4,
+            "to_ways": 4,
+            "requested_cpu_step": 1,
+            "requested_way_step": 0,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "lc_xapian_moses_img-dnn_memory_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 4,
+      "denied": 72,
+      "denial_example": [
+        {
+          "kind": "denied",
+          "app": "img-dnn",
+          "reason": "insufficient_free_cores",
+          "request": {
+            "id": 2,
+            "trigger_frame_id": 69,
+            "trigger_end_seconds": 68.51290523093678,
+            "trigger_observed_seconds": 68.59164883568883,
+            "eie_branch": true,
+            "iie_branch": false,
+            "needs_rf": true,
+            "reason": "aux_confirmed",
+            "from_cores": 3,
+            "from_ways": 4,
+            "threshold": 0.10233429184303508,
+            "iie": 0.2139168782777136,
+            "growth": 0.42824881976703855,
+            "trigger_channel": "stall2_per_instruction",
+            "triggering_value": 0.4422121226329411,
+            "growth_source": "original10",
+            "growth_value": 0.7061734461976944,
+            "action_role": "counter_triggered",
+            "raw_rf": 1,
+            "resolved_rf": 1,
+            "rf0_fallback_used": false,
+            "to_cores": 4,
+            "to_ways": 4,
+            "requested_cpu_step": 1,
+            "requested_way_step": 0,
+            "changes_resources": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "be_fm_then_sc_s7051",
+      "partial_report_snapshots": 0,
+      "actions": 5,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "be_fm_then_sc_s7053",
+      "partial_report_snapshots": 0,
+      "actions": 4,
+      "denied": 0,
+      "denial_example": []
+    },
+    {
+      "case": "be_fm_then_sc_s7055",
+      "partial_report_snapshots": 0,
+      "actions": 4,
+      "denied": 0,
+      "denial_example": []
+    }
+  ]
+}
