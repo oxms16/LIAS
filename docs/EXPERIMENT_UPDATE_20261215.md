@@ -11,7 +11,7 @@ paths. No hardware experiment was run to prepare this update.
 | FM-only versus FM+SC | `data/be_fm_sc_paired_20261215/` | Six cases: two conditions x three matched seeds. Original server identity: `be_sc_paired_20261215`. |
 | Sampling interval, closed loop | `data/sampling_interval_closedloop_20261215/` | 15 formal cases: five intervals x three seeds. Original server identity: `sampling_closedloop15_20261215_v2`. |
 | Resource reclamation development | `data/resource_reclamation_development_20261215/` | Original trajectory and 30s/15s and 10s/5s reclamation comparisons. Development evidence, separate from the published original resource-allocation figure. |
-| Sixteen-core AMD development | `data/amd_sixteen_core_development_20261215/` | Nine fixed-resource qualification cases, 4,031,999 requests. This is not a new formal Static/IIE-only/Lias policy comparison. The earlier four-core AMD experiment retains its identity. |
+| Sixteen-core AMD development | `data/amd_sixteen_core_development_20261215/` | Nine fixed-resource qualification cases, 4,031,999 requests. This is not a new formal Static/IIE-only/Lias policy comparison. The current completed16-core four-policy effect comparison supersedes the older four-core AMD main result; see [the current AMD guide](AMD_PORTABILITY_20261216.md). |
 
 ## Figures and metrics
 

@@ -18,8 +18,10 @@ python tools/verify_concurrency.py
 
 ## AMD platform validation
 
-See [the AMD experiment and complete raw evidence](docs/AMD_PORTABILITY_20261206.md)
-for nine paired static/IIE-only/full-Lias runs and frozen native models.
+See [the AMD experiment and complete raw evidence](docs/AMD_PORTABILITY_20261216.md)
+for twelve paired16-core Static/EIE-only/IIE-only/Lias effect runs, raw evidence
+and the frozen experimental relative-reference RF. BE completed-job rates are
+not QoS-gated IPC.
 
 ```bash
 python tools/verify_amd.py

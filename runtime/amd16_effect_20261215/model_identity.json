@@ -1,0 +1,24 @@
+{
+  "features": [
+    "de_dis_dispatch_token_stalls1.load_queue_token_stall",
+    "cpu-migrations",
+    "de_dis_dispatch_token_stalls1.store_queue_token_stall",
+    "de_dis_dispatch_token_stalls0.retire_token_stall",
+    "iTLB-load-misses",
+    "bp_l1_tlb_miss_l2_tlb_miss.if4k",
+    "de_dis_dispatch_token_stalls0.alu_token_stall",
+    "ic_fetch_stall.ic_stall_any",
+    "ic_cache_fill_sys",
+    "task-clock"
+  ],
+  "training_rows": 2571,
+  "seeds": [
+    6741,
+    6742
+  ],
+  "fit_calls": 1,
+  "preprocessing": "abs(rate-mu_RF)/mu_RF, zero reference maps0",
+  "reference": "First20 valid same-process normal ROI frames, fixed for RF only",
+  "independent_validation_passed": false,
+  "user_requested_direct_effect_evaluation": true
+}

@@ -34,8 +34,9 @@ Concurrent LC and heterogeneous BE detection evidence: see [the experiment guide
 
 ## AMD platform evidence
 
-The nine formal AMD Xapian+freqmine runs, full request/perf traces, native RF,
-calibration and provenance are described in [AMD platform validation](AMD_PORTABILITY_20261206.md).
+The twelve formal 16-core AMD Xapian+freqmine effect runs, four technical runs,
+complete traces and frozen experimental RF are described in [AMD platform validation](AMD_PORTABILITY_20261216.md).
+This replaces the earlier four-core main dataset. BE completed-job rates are not QoS-gated IPC.
 Offline entrypoint: `python tools/verify_amd.py`.
 
 ## December 15 completed experiments and current figures

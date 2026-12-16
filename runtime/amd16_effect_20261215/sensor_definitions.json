@@ -1,0 +1,55 @@
+{
+  "eie_features": [
+    "bp_l1_tlb_miss_l2_tlb_miss.if4k",
+    "iTLB-load-misses",
+    "cpu-clock",
+    "de_dis_dispatch_token_stalls1.load_queue_token_stall",
+    "de_dis_dispatch_token_stalls0.retire_token_stall",
+    "de_dis_dispatch_token_stalls1.store_queue_token_stall",
+    "de_dis_dispatch_token_stalls0.alu_token_stall",
+    "ic_fetch_stall.ic_stall_any",
+    "cycles",
+    "ls_l1_d_tlb_miss.tlb_reload_4k_l2_miss"
+  ],
+  "iie_features": [
+    "cpu-clock",
+    "dTLB-load-misses",
+    "ic_cache_fill_l2",
+    "ic_fetch_stall.ic_stall_any",
+    "de_dis_uop_queue_empty_di0",
+    "bp_l1_tlb_miss_l2_tlb_miss.if4k",
+    "ls_l1_d_tlb_miss.tlb_reload_4k_l2_hit",
+    "iTLB-load-misses",
+    "ic_cache_fill_sys",
+    "cache-misses"
+  ],
+  "A_features": [
+    "de_dis_dispatch_token_stalls1.load_queue_token_stall",
+    "de_dis_dispatch_token_stalls1.store_queue_token_stall"
+  ],
+  "reference": {
+    "window": 20,
+    "admission": "counter-only complete ROI",
+    "relative": "abs((x-mu)/mu), skip zero mu"
+  },
+  "EIE": {
+    "alpha": 0.3,
+    "UCL_window": 20,
+    "UCL_source": "smoothed",
+    "ddof": 1,
+    "L": 3,
+    "epsilon": 0,
+    "confirmation": 3
+  },
+  "IIE": {
+    "confirmation": 3,
+    "action_learning_interval_seconds": 0.5,
+    "valid_learning_samples": 10,
+    "tau_quantile": 0.95,
+    "beta": 0.5
+  },
+  "A": {
+    "role": "Native load/store queue dispatch backpressure; no exact Intel event equivalence",
+    "computation": "Retain separate per-instruction scaled first20 fixed-reference A; raw20 UCL ddof0 epsilon1e-6 k3"
+  }
+}
