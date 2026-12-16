@@ -12,6 +12,10 @@ Different experiment families retain their actual code/model versions.
 See [the concurrency experiments](docs/CONCURRENCY_EXPERIMENTS_20261207.md) for
 two-/three-LC and heterogeneous-BE measurements, limitations, and offline verification.
 
+The [three-LC resource-control runs](data/three_lc_control_20261215/) include
+original logs, effective configurations and the matching experiment code for
+three request-arrival seeds.
+
 ```bash
 python tools/verify_concurrency.py
 ```

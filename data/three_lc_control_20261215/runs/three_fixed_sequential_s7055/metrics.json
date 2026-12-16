@@ -1,0 +1,153 @@
+{
+  "phases": {
+    "xapian_up": {
+      "xapian": {
+        "reports": 27,
+        "violations": 27,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 2585.179104
+      },
+      "moses": {
+        "reports": 27,
+        "violations": 0,
+        "violation_pct": 0.0,
+        "median_period_p99_ms": 13.489113
+      },
+      "img-dnn": {
+        "reports": 27,
+        "violations": 0,
+        "violation_pct": 0.0,
+        "median_period_p99_ms": 12.358813
+      }
+    },
+    "moses_up": {
+      "xapian": {
+        "reports": 26,
+        "violations": 0,
+        "violation_pct": 0.0,
+        "median_period_p99_ms": 10.913730000000001
+      },
+      "moses": {
+        "reports": 27,
+        "violations": 27,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 1241.874177
+      },
+      "img-dnn": {
+        "reports": 27,
+        "violations": 27,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 34.945562
+      }
+    },
+    "img-dnn_up": {
+      "xapian": {
+        "reports": 26,
+        "violations": 1,
+        "violation_pct": 3.8461538461538463,
+        "median_period_p99_ms": 8.546585499999999
+      },
+      "moses": {
+        "reports": 27,
+        "violations": 0,
+        "violation_pct": 0.0,
+        "median_period_p99_ms": 13.172424
+      },
+      "img-dnn": {
+        "reports": 27,
+        "violations": 27,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 5838.435198
+      }
+    }
+  },
+  "actions": [],
+  "events": [
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "xapian",
+        "kind": "qps",
+        "value": 1800,
+        "role": "individual_up"
+      },
+      "acknowledged": 60.292130280286074
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 90,
+        "target": "xapian",
+        "kind": "qps",
+        "value": 600,
+        "role": "individual_down"
+      },
+      "acknowledged": 90.57696023955941
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "kind": "reset",
+        "target": "all",
+        "role": "baseline_reset"
+      },
+      "acknowledged": 105.50682710856199
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 180,
+        "target": "moses",
+        "kind": "qps",
+        "value": 400,
+        "role": "individual_up"
+      },
+      "acknowledged": 180.2287964746356
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 210,
+        "target": "moses",
+        "kind": "qps",
+        "value": 100,
+        "role": "individual_down"
+      },
+      "acknowledged": 210.48254827782512
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 225,
+        "kind": "reset",
+        "target": "all",
+        "role": "baseline_reset"
+      },
+      "acknowledged": 225.75024109706283
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 300,
+        "target": "img-dnn",
+        "kind": "qps",
+        "value": 1800,
+        "role": "individual_up"
+      },
+      "acknowledged": 300.371092453599
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 330,
+        "target": "img-dnn",
+        "kind": "qps",
+        "value": 600,
+        "role": "individual_down"
+      },
+      "acknowledged": 330.45651837810874
+    }
+  ]
+}

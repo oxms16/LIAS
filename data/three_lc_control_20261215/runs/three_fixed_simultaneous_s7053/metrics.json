@@ -1,0 +1,93 @@
+{
+  "phases": {
+    "joint_up": {
+      "xapian": {
+        "reports": 41,
+        "violations": 41,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 8670.545146
+      },
+      "moses": {
+        "reports": 40,
+        "violations": 40,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 4449.2899485
+      },
+      "img-dnn": {
+        "reports": 41,
+        "violations": 41,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 14363.471387
+      }
+    }
+  },
+  "actions": [],
+  "events": [
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "xapian",
+        "kind": "qps",
+        "value": 1800,
+        "role": "joint_up"
+      },
+      "acknowledged": 60.3421090207994
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "moses",
+        "kind": "qps",
+        "value": 400,
+        "role": "joint_up"
+      },
+      "acknowledged": 60.55709885805845
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "img-dnn",
+        "kind": "qps",
+        "value": 1800,
+        "role": "joint_up"
+      },
+      "acknowledged": 61.13866678997874
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "target": "xapian",
+        "kind": "qps",
+        "value": 600,
+        "role": "joint_down"
+      },
+      "acknowledged": 105.8845596536994
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "target": "moses",
+        "kind": "qps",
+        "value": 100,
+        "role": "joint_down"
+      },
+      "acknowledged": 106.33943535760045
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "target": "img-dnn",
+        "kind": "qps",
+        "value": 600,
+        "role": "joint_down"
+      },
+      "acknowledged": 106.93092868477106
+    }
+  ]
+}

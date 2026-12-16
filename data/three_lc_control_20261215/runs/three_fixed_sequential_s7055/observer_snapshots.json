@@ -1,0 +1,231 @@
+{
+  "xapian": {
+    "config_sha256": "e65a3b0ff72a0e0818e92fdc427df19b1406fea84218a203cb58d25f830d9829",
+    "allocation": {
+      "cores": 2,
+      "ways": 4
+    },
+    "reference": {
+      "cpu-clock": 926.155510169658,
+      "task-clock": 926.6407016447022,
+      "context-switches": 879.8303887760445,
+      "itlb_misses.walk_completed_2m_4m": 1066.3671275795996,
+      "dtlb_load_misses.walk_completed_1g": 630.1502975764715,
+      "itlb_misses.stlb_hit_2m": 10440.4399210471,
+      "page_walker_loads.itlb_l3": 24260.80089971597,
+      "machine_clears.smc": 29608.34443600702,
+      "dtlb_load_misses.walk_completed_2m_4m": 180502.88381143266,
+      "page_walker_loads.dtlb_l3": 149836.00583342006,
+      "int_misc.recovery_cycles_any": 79665402.87880795,
+      "cpu_clk_unhalted.one_thread_active": 89333615.4388208,
+      "topdown-fetch-bubbles": 1389881139.8503635,
+      "uops_executed_port.port_1": 323053670.1056637,
+      "br_inst_exec.all_indirect_near_return": 22522856.318454064,
+      "arith.fpu_div_active": 2662782.761402669,
+      "resource_stalls.any": 1015499389.1322758,
+      "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 19941.290722053942,
+      "cycle_activity.stalls_l1d_miss": 462508035.13784087,
+      "uops_executed.core": 2698828417.3563333
+    },
+    "controller": {
+      "eie_bank": {
+        "stall2_per_instruction": {
+          "baseline": {
+            "resource_stalls.any": 1057429875.1462927,
+            "cycle_activity.stalls_l1d_miss": 477086587.739831
+          },
+          "instruction_anchor": 1883993944.9550545,
+          "features": [
+            "resource_stalls.any",
+            "cycle_activity.stalls_l1d_miss"
+          ],
+          "denominator": "instructions"
+        }
+      },
+      "active_iie": {
+        "tau0": 0.10984397008793648,
+        "tau": 0.10984397008793648,
+        "baseline": {
+          "cpu-clock": 926.155510169658,
+          "task-clock": 926.6407016447022,
+          "context-switches": 879.8303887760445,
+          "itlb_misses.walk_completed_2m_4m": 1066.3671275795996,
+          "dtlb_load_misses.walk_completed_1g": 630.1502975764715,
+          "itlb_misses.stlb_hit_2m": 10440.4399210471,
+          "page_walker_loads.itlb_l3": 24260.80089971597,
+          "machine_clears.smc": 29608.34443600702,
+          "dtlb_load_misses.walk_completed_2m_4m": 180502.88381143266,
+          "page_walker_loads.dtlb_l3": 149836.00583342006,
+          "int_misc.recovery_cycles_any": 79665402.87880795,
+          "cpu_clk_unhalted.one_thread_active": 89333615.4388208,
+          "topdown-fetch-bubbles": 1389881139.8503635,
+          "uops_executed_port.port_1": 323053670.1056637,
+          "br_inst_exec.all_indirect_near_return": 22522856.318454064,
+          "arith.fpu_div_active": 2662782.761402669,
+          "resource_stalls.any": 1015499389.1322758,
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 19941.290722053942,
+          "cycle_activity.stalls_l1d_miss": 462508035.13784087,
+          "uops_executed.core": 2698828417.3563333
+        },
+        "epochs": []
+      },
+      "pending": null,
+      "rf_history": [],
+      "sequence": 0,
+      "mode": "C"
+    },
+    "next_interval_seconds": 1.0
+  },
+  "moses": {
+    "config_sha256": "c729808e4f8a4b34d57c743c6912537d6172ac3cc06a75a6fd931d95eb8623ea",
+    "allocation": {
+      "cores": 2,
+      "ways": 4
+    },
+    "reference": {
+      "cpu-clock": 509.0908520316937,
+      "task-clock": 509.25360873986784,
+      "offcore_response.demand_rfo.llc_miss.remote_hitm": 141.78701037170345,
+      "l2_lines_in.i": 29.85468008925027,
+      "bus-cycles": 49540791.37588772,
+      "icache.ifdata_stall": 19905360.261882238,
+      "l2_trans.demand_data_rd": 20179862.908910327,
+      "dtlb_load_misses.walk_duration": 38344774.34045165,
+      "cpu_clk_unhalted.one_thread_active": 49632717.64120863,
+      "cpu_clk_unhalted.ref_xclk_any": 49638680.2407828,
+      "int_misc.recovery_cycles": 7694121.929032479,
+      "uops_executed.core_cycles_ge_1": 277454008.1644851,
+      "cache-references": 23505345.692676134,
+      "fp_arith_inst_retired.scalar_double": 115685.24262442789,
+      "br_inst_exec.taken_conditional": 95103594.46581581,
+      "cpu_clk_unhalted.thread_p": 777390799.7383511,
+      "dtlb_load_misses.stlb_hit_2m": 49039.01429322863,
+      "cycle_activity.cycles_mem_any": 629218254.5468338,
+      "move_elimination.int_eliminated": 26723141.15471665
+    },
+    "controller": {
+      "eie_bank": {
+        "stall2_per_instruction": {
+          "baseline": {
+            "resource_stalls.any": 445413147.13551694,
+            "cycle_activity.stalls_l1d_miss": 317278914.80437815
+          },
+          "instruction_anchor": 560519733.4701959,
+          "features": [
+            "resource_stalls.any",
+            "cycle_activity.stalls_l1d_miss"
+          ],
+          "denominator": "instructions"
+        }
+      },
+      "active_iie": {
+        "tau0": 0.21168680508827903,
+        "tau": 0.21168680508827903,
+        "baseline": {
+          "cpu-clock": 509.0908520316937,
+          "task-clock": 509.25360873986784,
+          "offcore_response.demand_rfo.llc_miss.remote_hitm": 141.78701037170345,
+          "l2_lines_in.i": 29.85468008925027,
+          "bus-cycles": 49540791.37588772,
+          "icache.ifdata_stall": 19905360.261882238,
+          "l2_trans.demand_data_rd": 20179862.908910327,
+          "dtlb_load_misses.walk_duration": 38344774.34045165,
+          "cpu_clk_unhalted.one_thread_active": 49632717.64120863,
+          "cpu_clk_unhalted.ref_xclk_any": 49638680.2407828,
+          "int_misc.recovery_cycles": 7694121.929032479,
+          "uops_executed.core_cycles_ge_1": 277454008.1644851,
+          "cache-references": 23505345.692676134,
+          "fp_arith_inst_retired.scalar_double": 115685.24262442789,
+          "br_inst_exec.taken_conditional": 95103594.46581581,
+          "cpu_clk_unhalted.thread_p": 777390799.7383511,
+          "dtlb_load_misses.stlb_hit_2m": 49039.01429322863,
+          "cycle_activity.cycles_mem_any": 629218254.5468338,
+          "move_elimination.int_eliminated": 26723141.15471665
+        },
+        "epochs": []
+      },
+      "pending": null,
+      "rf_history": [],
+      "sequence": 0,
+      "mode": "C"
+    },
+    "next_interval_seconds": 1.0
+  },
+  "img-dnn": {
+    "config_sha256": "f45a8764bcafad96b114b14319b87bd64d30016f987d3247ce4395719078519e",
+    "allocation": {
+      "cores": 2,
+      "ways": 4
+    },
+    "reference": {
+      "dtlb_store_misses.walk_completed_1g": 0.0,
+      "context-switches": 944.8978476124284,
+      "dtlb_load_misses.walk_completed_1g": 0.0,
+      "move_elimination.simd_not_eliminated": 1573.6768708046766,
+      "l2_lines_in.i": 69.48777108386125,
+      "itlb.itlb_flush": 1579.10730674653,
+      "itlb_misses.walk_completed_2m_4m": 2338.2161694309902,
+      "page_walker_loads.itlb_l2": 18760.32003107796,
+      "dtlb_load_misses.walk_completed_2m_4m": 3451.8731919199936,
+      "page_walker_loads.itlb_l3": 29836.118963477627,
+      "fp_arith_inst_retired.128b_packed_double": 7331432.124953421,
+      "uops_executed_port.port_2": 545843684.0737245,
+      "lsd.uops": 1651677846.0694523,
+      "cpu_clk_unhalted.thread": 2697252127.537877,
+      "br_misp_exec.nontaken_conditional": 885247.9977139713,
+      "mem_load_uops_l3_hit_retired.xsnp_miss": 1085207.2710345048,
+      "cycle_activity.cycles_ldm_pending": 2009496833.1980176,
+      "uops_issued.slow_lea": 323671.11475216685,
+      "br_misp_exec.taken_conditional": 390395.0906646432,
+      "ld_blocks.no_sr": 62437.225547389724
+    },
+    "controller": {
+      "eie_bank": {
+        "stall2_per_instruction": {
+          "baseline": {
+            "resource_stalls.any": 1849102127.9545722,
+            "cycle_activity.stalls_l1d_miss": 942894997.4986429
+          },
+          "instruction_anchor": 2057190688.095777,
+          "features": [
+            "resource_stalls.any",
+            "cycle_activity.stalls_l1d_miss"
+          ],
+          "denominator": "instructions"
+        }
+      },
+      "active_iie": {
+        "tau0": 0.10233429184303508,
+        "tau": 0.10233429184303508,
+        "baseline": {
+          "dtlb_store_misses.walk_completed_1g": 0.0,
+          "context-switches": 944.8978476124284,
+          "dtlb_load_misses.walk_completed_1g": 0.0,
+          "move_elimination.simd_not_eliminated": 1573.6768708046766,
+          "l2_lines_in.i": 69.48777108386125,
+          "itlb.itlb_flush": 1579.10730674653,
+          "itlb_misses.walk_completed_2m_4m": 2338.2161694309902,
+          "page_walker_loads.itlb_l2": 18760.32003107796,
+          "dtlb_load_misses.walk_completed_2m_4m": 3451.8731919199936,
+          "page_walker_loads.itlb_l3": 29836.118963477627,
+          "fp_arith_inst_retired.128b_packed_double": 7331432.124953421,
+          "uops_executed_port.port_2": 545843684.0737245,
+          "lsd.uops": 1651677846.0694523,
+          "cpu_clk_unhalted.thread": 2697252127.537877,
+          "br_misp_exec.nontaken_conditional": 885247.9977139713,
+          "mem_load_uops_l3_hit_retired.xsnp_miss": 1085207.2710345048,
+          "cycle_activity.cycles_ldm_pending": 2009496833.1980176,
+          "uops_issued.slow_lea": 323671.11475216685,
+          "br_misp_exec.taken_conditional": 390395.0906646432,
+          "ld_blocks.no_sr": 62437.225547389724
+        },
+        "epochs": []
+      },
+      "pending": null,
+      "rf_history": [],
+      "sequence": 0,
+      "mode": "C"
+    },
+    "next_interval_seconds": 1.0
+  }
+}

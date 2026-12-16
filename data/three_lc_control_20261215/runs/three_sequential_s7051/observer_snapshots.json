@@ -1,0 +1,1143 @@
+{
+  "xapian": {
+    "config_sha256": "11f85cb531761c551e845e045df779f969fde9527368a1b4140cfe8743fb9568",
+    "allocation": {
+      "cores": 2,
+      "ways": 5
+    },
+    "reference": {
+      "cpu-clock": 882.2964237973832,
+      "task-clock": 882.7622139938483,
+      "context-switches": 859.5415234685961,
+      "itlb_misses.walk_completed_2m_4m": 1180.591869268269,
+      "dtlb_load_misses.walk_completed_1g": 638.5215965209076,
+      "itlb_misses.stlb_hit_2m": 11145.082068244077,
+      "page_walker_loads.itlb_l3": 29905.595891950525,
+      "machine_clears.smc": 12535.129156417795,
+      "dtlb_load_misses.walk_completed_2m_4m": 176676.9876143961,
+      "page_walker_loads.dtlb_l3": 161266.90367099745,
+      "int_misc.recovery_cycles_any": 79218485.10569243,
+      "cpu_clk_unhalted.one_thread_active": 84769573.02087191,
+      "topdown-fetch-bubbles": 1293937772.9077477,
+      "uops_executed_port.port_1": 317053538.0542018,
+      "br_inst_exec.all_indirect_near_return": 22100803.063055728,
+      "arith.fpu_div_active": 2653368.3003123766,
+      "resource_stalls.any": 941681278.3769972,
+      "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 17100.006922021676,
+      "cycle_activity.stalls_l1d_miss": 380854052.0430454,
+      "uops_executed.core": 2661623511.0705743
+    },
+    "controller": {
+      "eie_bank": {
+        "stall2_per_instruction": {
+          "baseline": {
+            "resource_stalls.any": 920909805.1253235,
+            "cycle_activity.stalls_l1d_miss": 372515761.0949811
+          },
+          "instruction_anchor": 1879507117.9612327,
+          "features": [
+            "resource_stalls.any",
+            "cycle_activity.stalls_l1d_miss"
+          ],
+          "denominator": "instructions"
+        }
+      },
+      "active_iie": {
+        "tau0": 0.10984397008793648,
+        "tau": 0.13864349397582815,
+        "baseline": {
+          "cpu-clock": 882.2964237973832,
+          "task-clock": 882.7622139938483,
+          "context-switches": 859.5415234685961,
+          "itlb_misses.walk_completed_2m_4m": 1180.591869268269,
+          "dtlb_load_misses.walk_completed_1g": 638.5215965209076,
+          "itlb_misses.stlb_hit_2m": 11145.082068244077,
+          "page_walker_loads.itlb_l3": 29905.595891950525,
+          "machine_clears.smc": 12535.129156417795,
+          "dtlb_load_misses.walk_completed_2m_4m": 176676.9876143961,
+          "page_walker_loads.dtlb_l3": 161266.90367099745,
+          "int_misc.recovery_cycles_any": 79218485.10569243,
+          "cpu_clk_unhalted.one_thread_active": 84769573.02087191,
+          "topdown-fetch-bubbles": 1293937772.9077477,
+          "uops_executed_port.port_1": 317053538.0542018,
+          "br_inst_exec.all_indirect_near_return": 22100803.063055728,
+          "arith.fpu_div_active": 2653368.3003123766,
+          "resource_stalls.any": 941681278.3769972,
+          "offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd": 17100.006922021676,
+          "cycle_activity.stalls_l1d_miss": 380854052.0430454,
+          "uops_executed.core": 2661623511.0705743
+        },
+        "epochs": [
+          {
+            "action_id": 1,
+            "verified_seconds": 308.7166331000626,
+            "from_cores": 2,
+            "to_cores": 2,
+            "from_ways": 4,
+            "to_ways": 5,
+            "tau_before": 0.10984397008793648,
+            "fit": [
+              {
+                "frame_id": 82,
+                "begin": 308.720121730119,
+                "end": 309.220691739119,
+                "value": 0.10298067930925643
+              },
+              {
+                "frame_id": 83,
+                "begin": 309.220691739119,
+                "end": 309.721322503119,
+                "value": 0.06660869836139846
+              },
+              {
+                "frame_id": 84,
+                "begin": 309.721322503119,
+                "end": 310.222421836119,
+                "value": 0.0929734530952981
+              },
+              {
+                "frame_id": 85,
+                "begin": 310.222421836119,
+                "end": 310.723555582119,
+                "value": 0.08505472774875308
+              },
+              {
+                "frame_id": 86,
+                "begin": 310.723555582119,
+                "end": 311.224662967119,
+                "value": 0.10345958757663545
+              },
+              {
+                "frame_id": 87,
+                "begin": 311.224662967119,
+                "end": 311.725950026119,
+                "value": 0.08572399710190542
+              },
+              {
+                "frame_id": 88,
+                "begin": 311.725950026119,
+                "end": 312.226481007119,
+                "value": 0.053914504122624475
+              },
+              {
+                "frame_id": 89,
+                "begin": 312.226481007119,
+                "end": 312.72755091011896,
+                "value": 0.16743032648425904
+              },
+              {
+                "frame_id": 90,
+                "begin": 312.727550910119,
+                "end": 313.228654707119,
+                "value": 0.056934557232202455
+              },
+              {
+                "frame_id": 91,
+                "begin": 313.228654707119,
+                "end": 313.729975909119,
+                "value": 0.06680987486534117
+              }
+            ],
+            "candidate_tau": 0.13864349397582837,
+            "fit_end": 313.729975909119,
+            "fit_observed": 314.0230699554086,
+            "tau_updates": [
+              {
+                "frame_id": 91,
+                "before": 0.10984397008793648,
+                "candidate": 0.13864349397582837,
+                "after": 0.12424373203188242,
+                "kind": "fit_initial_smooth"
+              },
+              {
+                "frame_id": 92,
+                "before": 0.12424373203188242,
+                "candidate": 0.13864349397582837,
+                "after": 0.1314436130038554,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 93,
+                "before": 0.1314436130038554,
+                "candidate": 0.13864349397582837,
+                "after": 0.13504355348984187,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 94,
+                "before": 0.13504355348984187,
+                "candidate": 0.13864349397582837,
+                "after": 0.13684352373283512,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 96,
+                "before": 0.13684352373283512,
+                "candidate": 0.13864349397582837,
+                "after": 0.13774350885433173,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 97,
+                "before": 0.13774350885433173,
+                "candidate": 0.13864349397582837,
+                "after": 0.13819350141508005,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 98,
+                "before": 0.13819350141508005,
+                "candidate": 0.13864349397582837,
+                "after": 0.13841849769545422,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 99,
+                "before": 0.13841849769545422,
+                "candidate": 0.13864349397582837,
+                "after": 0.1385309958356413,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 100,
+                "before": 0.1385309958356413,
+                "candidate": 0.13864349397582837,
+                "after": 0.13858724490573482,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 101,
+                "before": 0.13858724490573482,
+                "candidate": 0.13864349397582837,
+                "after": 0.1386153694407816,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 102,
+                "before": 0.1386153694407816,
+                "candidate": 0.13864349397582837,
+                "after": 0.138629431708305,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 103,
+                "before": 0.138629431708305,
+                "candidate": 0.13864349397582837,
+                "after": 0.13863646284206668,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 104,
+                "before": 0.13863646284206668,
+                "candidate": 0.13864349397582837,
+                "after": 0.13863997840894754,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 105,
+                "before": 0.13863997840894754,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864173619238795,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 106,
+                "before": 0.13864173619238795,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864261508410816,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 107,
+                "before": 0.13864261508410816,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864305452996828,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 108,
+                "before": 0.13864305452996828,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864327425289832,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 109,
+                "before": 0.13864327425289832,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864338411436333,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 110,
+                "before": 0.13864338411436333,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864343904509585,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 111,
+                "before": 0.13864343904509585,
+                "candidate": 0.13864349397582837,
+                "after": 0.1386434665104621,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 112,
+                "before": 0.1386434665104621,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864348024314524,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 113,
+                "before": 0.13864348024314524,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864348710948682,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 114,
+                "before": 0.13864348710948682,
+                "candidate": 0.13864349397582837,
+                "after": 0.1386434905426576,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 115,
+                "before": 0.1386434905426576,
+                "candidate": 0.13864349397582837,
+                "after": 0.138643492259243,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 116,
+                "before": 0.138643492259243,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349311753568,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 117,
+                "before": 0.13864349311753568,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349354668204,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 118,
+                "before": 0.13864349354668204,
+                "candidate": 0.13864349397582837,
+                "after": 0.1386434937612552,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 119,
+                "before": 0.1386434937612552,
+                "candidate": 0.13864349397582837,
+                "after": 0.1386434938685418,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 120,
+                "before": 0.1386434938685418,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349392218508,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 121,
+                "before": 0.13864349392218508,
+                "candidate": 0.13864349397582837,
+                "after": 0.1386434939490067,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 122,
+                "before": 0.1386434939490067,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349396241754,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 123,
+                "before": 0.13864349396241754,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349396912296,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 125,
+                "before": 0.13864349396912296,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349397247566,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 126,
+                "before": 0.13864349397247566,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349397415202,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 127,
+                "before": 0.13864349397415202,
+                "candidate": 0.13864349397582837,
+                "after": 0.1386434939749902,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 128,
+                "before": 0.1386434939749902,
+                "candidate": 0.13864349397582837,
+                "after": 0.1386434939754093,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 129,
+                "before": 0.1386434939754093,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349397561881,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 130,
+                "before": 0.13864349397561881,
+                "candidate": 0.13864349397582837,
+                "after": 0.1386434939757236,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 131,
+                "before": 0.1386434939757236,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349397577597,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 132,
+                "before": 0.13864349397577597,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349397580217,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 133,
+                "before": 0.13864349397580217,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349397581527,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 134,
+                "before": 0.13864349397581527,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349397582182,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 135,
+                "before": 0.13864349397582182,
+                "candidate": 0.13864349397582837,
+                "after": 0.1386434939758251,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 136,
+                "before": 0.1386434939758251,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349397582673,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 137,
+                "before": 0.13864349397582673,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349397582754,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 138,
+                "before": 0.13864349397582754,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349397582795,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 139,
+                "before": 0.13864349397582795,
+                "candidate": 0.13864349397582837,
+                "after": 0.13864349397582815,
+                "kind": "future_smooth"
+              }
+            ],
+            "cause": "counter_triggered"
+          }
+        ]
+      },
+      "pending": null,
+      "rf_history": [],
+      "sequence": 3,
+      "mode": "C"
+    },
+    "next_interval_seconds": 1.0
+  },
+  "moses": {
+    "config_sha256": "244a06940152e23ba8333cdd177622744dfd753175d1c97b84ac9a88bda92646",
+    "allocation": {
+      "cores": 2,
+      "ways": 4
+    },
+    "reference": {
+      "cpu-clock": 468.2376663115424,
+      "task-clock": 468.3864423668448,
+      "offcore_response.demand_rfo.llc_miss.remote_hitm": 123.16287327122623,
+      "l2_lines_in.i": 16.924868968004496,
+      "bus-cycles": 45608012.64531977,
+      "icache.ifdata_stall": 16397581.538048286,
+      "l2_trans.demand_data_rd": 19229213.50621079,
+      "dtlb_load_misses.walk_duration": 31721884.108059436,
+      "cpu_clk_unhalted.one_thread_active": 45697318.1350054,
+      "cpu_clk_unhalted.ref_xclk_any": 45709782.1302788,
+      "int_misc.recovery_cycles": 7397886.4676327435,
+      "uops_executed.core_cycles_ge_1": 264395426.94643122,
+      "cache-references": 22022047.60528813,
+      "fp_arith_inst_retired.scalar_double": 116059.40782445607,
+      "br_inst_exec.taken_conditional": 88984738.50092019,
+      "cpu_clk_unhalted.thread_p": 696742887.5752956,
+      "dtlb_load_misses.stlb_hit_2m": 58163.95564839061,
+      "cycle_activity.cycles_mem_any": 574230216.2045105,
+      "move_elimination.int_eliminated": 25172487.909620367
+    },
+    "controller": {
+      "eie_bank": {
+        "stall2_per_instruction": {
+          "baseline": {
+            "resource_stalls.any": 375907735.2494001,
+            "cycle_activity.stalls_l1d_miss": 253429103.3272776
+          },
+          "instruction_anchor": 531900129.5730661,
+          "features": [
+            "resource_stalls.any",
+            "cycle_activity.stalls_l1d_miss"
+          ],
+          "denominator": "instructions"
+        }
+      },
+      "active_iie": {
+        "tau0": 0.21168680508827903,
+        "tau": 0.21168680508827903,
+        "baseline": {
+          "cpu-clock": 468.2376663115424,
+          "task-clock": 468.3864423668448,
+          "offcore_response.demand_rfo.llc_miss.remote_hitm": 123.16287327122623,
+          "l2_lines_in.i": 16.924868968004496,
+          "bus-cycles": 45608012.64531977,
+          "icache.ifdata_stall": 16397581.538048286,
+          "l2_trans.demand_data_rd": 19229213.50621079,
+          "dtlb_load_misses.walk_duration": 31721884.108059436,
+          "cpu_clk_unhalted.one_thread_active": 45697318.1350054,
+          "cpu_clk_unhalted.ref_xclk_any": 45709782.1302788,
+          "int_misc.recovery_cycles": 7397886.4676327435,
+          "uops_executed.core_cycles_ge_1": 264395426.94643122,
+          "cache-references": 22022047.60528813,
+          "fp_arith_inst_retired.scalar_double": 116059.40782445607,
+          "br_inst_exec.taken_conditional": 88984738.50092019,
+          "cpu_clk_unhalted.thread_p": 696742887.5752956,
+          "dtlb_load_misses.stlb_hit_2m": 58163.95564839061,
+          "cycle_activity.cycles_mem_any": 574230216.2045105,
+          "move_elimination.int_eliminated": 25172487.909620367
+        },
+        "epochs": []
+      },
+      "pending": null,
+      "rf_history": [],
+      "sequence": 0,
+      "mode": "C"
+    },
+    "next_interval_seconds": 1.0
+  },
+  "img-dnn": {
+    "config_sha256": "246bf175182bafa77fe9bfc7c81f47089c6b8ed360cb552e1fc44337623b1c58",
+    "allocation": {
+      "cores": 3,
+      "ways": 5
+    },
+    "reference": {
+      "dtlb_store_misses.walk_completed_1g": 0.0,
+      "context-switches": 912.6521895914811,
+      "dtlb_load_misses.walk_completed_1g": 0.0,
+      "move_elimination.simd_not_eliminated": 2288.1329171292127,
+      "l2_lines_in.i": 44.173668123325335,
+      "itlb.itlb_flush": 1114.1580526047806,
+      "itlb_misses.walk_completed_2m_4m": 1650.697623185495,
+      "page_walker_loads.itlb_l2": 22328.771997442935,
+      "dtlb_load_misses.walk_completed_2m_4m": 3414.0232647540824,
+      "page_walker_loads.itlb_l3": 42217.31959192168,
+      "fp_arith_inst_retired.128b_packed_double": 7280293.743421281,
+      "uops_executed_port.port_2": 542257449.4211488,
+      "lsd.uops": 1634032589.676377,
+      "cpu_clk_unhalted.thread": 1924324170.7103982,
+      "br_misp_exec.nontaken_conditional": 911865.1819386303,
+      "mem_load_uops_l3_hit_retired.xsnp_miss": 993338.0260271227,
+      "cycle_activity.cycles_ldm_pending": 1452238903.0855632,
+      "uops_issued.slow_lea": 367730.08380330156,
+      "br_misp_exec.taken_conditional": 526476.9130454131,
+      "ld_blocks.no_sr": 43114.91691726012
+    },
+    "controller": {
+      "eie_bank": {
+        "stall2_per_instruction": {
+          "baseline": {
+            "resource_stalls.any": 1418450329.8148053,
+            "cycle_activity.stalls_l1d_miss": 582614170.522236
+          },
+          "instruction_anchor": 2081231211.7773006,
+          "features": [
+            "resource_stalls.any",
+            "cycle_activity.stalls_l1d_miss"
+          ],
+          "denominator": "instructions"
+        }
+      },
+      "active_iie": {
+        "tau0": 0.10233429184303508,
+        "tau": 0.7114699773236739,
+        "baseline": {
+          "dtlb_store_misses.walk_completed_1g": 0.0,
+          "context-switches": 912.6521895914811,
+          "dtlb_load_misses.walk_completed_1g": 0.0,
+          "move_elimination.simd_not_eliminated": 2288.1329171292127,
+          "l2_lines_in.i": 44.173668123325335,
+          "itlb.itlb_flush": 1114.1580526047806,
+          "itlb_misses.walk_completed_2m_4m": 1650.697623185495,
+          "page_walker_loads.itlb_l2": 22328.771997442935,
+          "dtlb_load_misses.walk_completed_2m_4m": 3414.0232647540824,
+          "page_walker_loads.itlb_l3": 42217.31959192168,
+          "fp_arith_inst_retired.128b_packed_double": 7280293.743421281,
+          "uops_executed_port.port_2": 542257449.4211488,
+          "lsd.uops": 1634032589.676377,
+          "cpu_clk_unhalted.thread": 1924324170.7103982,
+          "br_misp_exec.nontaken_conditional": 911865.1819386303,
+          "mem_load_uops_l3_hit_retired.xsnp_miss": 993338.0260271227,
+          "cycle_activity.cycles_ldm_pending": 1452238903.0855632,
+          "uops_issued.slow_lea": 367730.08380330156,
+          "br_misp_exec.taken_conditional": 526476.9130454131,
+          "ld_blocks.no_sr": 43114.91691726012
+        },
+        "epochs": [
+          {
+            "action_id": 1,
+            "verified_seconds": 303.945486523211,
+            "from_cores": 2,
+            "to_cores": 3,
+            "from_ways": 4,
+            "to_ways": 4,
+            "tau_before": 0.10233429184303508,
+            "fit": [
+              {
+                "frame_id": 78,
+                "begin": 303.9532038606703,
+                "end": 304.4534742056703,
+                "value": 1.6352181906414878
+              },
+              {
+                "frame_id": 79,
+                "begin": 304.4534742056703,
+                "end": 304.9546672496703,
+                "value": 1.4307408306297307
+              },
+              {
+                "frame_id": 80,
+                "begin": 304.9546672496703,
+                "end": 305.4557852196703,
+                "value": 1.331432489901155
+              },
+              {
+                "frame_id": 81,
+                "begin": 305.45578521967036,
+                "end": 305.95696405867034,
+                "value": 1.3476762685507029
+              },
+              {
+                "frame_id": 82,
+                "begin": 305.95696405867034,
+                "end": 306.4582811436703,
+                "value": 1.2341828606734815
+              },
+              {
+                "frame_id": 83,
+                "begin": 306.4582811436704,
+                "end": 306.95940549567035,
+                "value": 1.044997870579655
+              },
+              {
+                "frame_id": 84,
+                "begin": 306.95940549567035,
+                "end": 307.46085404967033,
+                "value": 1.0620484982308926
+              },
+              {
+                "frame_id": 85,
+                "begin": 307.46085404967033,
+                "end": 307.9622300136703,
+                "value": 0.9101814352811163
+              },
+              {
+                "frame_id": 86,
+                "begin": 307.96223001367036,
+                "end": 308.46371157467036,
+                "value": 0.9301611011943718
+              },
+              {
+                "frame_id": 87,
+                "begin": 308.46371157467036,
+                "end": 308.96493383767034,
+                "value": 0.8531585791911365
+              }
+            ],
+            "candidate_tau": 1.543203378636197,
+            "fit_end": 308.96493383767034,
+            "fit_observed": 309.06567918136716,
+            "tau_updates": [
+              {
+                "frame_id": 87,
+                "before": 0.10233429184303508,
+                "candidate": 1.543203378636197,
+                "after": 0.822768835239616,
+                "kind": "fit_initial_smooth"
+              },
+              {
+                "frame_id": 88,
+                "before": 0.822768835239616,
+                "candidate": 1.543203378636197,
+                "after": 1.1829861069379064,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 89,
+                "before": 1.1829861069379064,
+                "candidate": 1.543203378636197,
+                "after": 1.3630947427870517,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 90,
+                "before": 1.3630947427870517,
+                "candidate": 1.543203378636197,
+                "after": 1.4531490607116244,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 91,
+                "before": 1.4531490607116244,
+                "candidate": 1.543203378636197,
+                "after": 1.4981762196739106,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 92,
+                "before": 1.4981762196739106,
+                "candidate": 1.543203378636197,
+                "after": 1.5206897991550536,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 93,
+                "before": 1.5206897991550536,
+                "candidate": 1.543203378636197,
+                "after": 1.5319465888956252,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 94,
+                "before": 1.5319465888956252,
+                "candidate": 1.543203378636197,
+                "after": 1.5375749837659112,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 95,
+                "before": 1.5375749837659112,
+                "candidate": 1.543203378636197,
+                "after": 1.540389181201054,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 96,
+                "before": 1.540389181201054,
+                "candidate": 1.543203378636197,
+                "after": 1.5417962799186253,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 97,
+                "before": 1.5417962799186253,
+                "candidate": 1.543203378636197,
+                "after": 1.542499829277411,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 98,
+                "before": 1.542499829277411,
+                "candidate": 1.543203378636197,
+                "after": 1.5428516039568039,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 99,
+                "before": 1.5428516039568039,
+                "candidate": 1.543203378636197,
+                "after": 1.5430274912965003,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 100,
+                "before": 1.5430274912965003,
+                "candidate": 1.543203378636197,
+                "after": 1.5431154349663485,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 101,
+                "before": 1.5431154349663485,
+                "candidate": 1.543203378636197,
+                "after": 1.5431594068012728,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 102,
+                "before": 1.5431594068012728,
+                "candidate": 1.543203378636197,
+                "after": 1.543181392718735,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 103,
+                "before": 1.543181392718735,
+                "candidate": 1.543203378636197,
+                "after": 1.5431923856774659,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 104,
+                "before": 1.5431923856774659,
+                "candidate": 1.543203378636197,
+                "after": 1.5431978821568313,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 105,
+                "before": 1.5431978821568313,
+                "candidate": 1.543203378636197,
+                "after": 1.5432006303965142,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 106,
+                "before": 1.5432006303965142,
+                "candidate": 1.543203378636197,
+                "after": 1.5432020045163557,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 107,
+                "before": 1.5432020045163557,
+                "candidate": 1.543203378636197,
+                "after": 1.5432026915762762,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 108,
+                "before": 1.5432026915762762,
+                "candidate": 1.543203378636197,
+                "after": 1.5432030351062367,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 109,
+                "before": 1.5432030351062367,
+                "candidate": 1.543203378636197,
+                "after": 1.5432032068712167,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 110,
+                "before": 1.5432032068712167,
+                "candidate": 1.543203378636197,
+                "after": 1.5432032927537067,
+                "kind": "future_smooth"
+              }
+            ],
+            "cause": "counter_triggered"
+          },
+          {
+            "action_id": 2,
+            "verified_seconds": 334.4299726113677,
+            "from_cores": 3,
+            "to_cores": 3,
+            "from_ways": 4,
+            "to_ways": 5,
+            "tau_before": 1.5432032927537067,
+            "fit": [
+              {
+                "frame_id": 112,
+                "begin": 334.43356980383396,
+                "end": 334.93411357283395,
+                "value": 0.7151957412620539
+              },
+              {
+                "frame_id": 113,
+                "begin": 334.93411357283395,
+                "end": 335.43501830983394,
+                "value": 0.6912810177485265
+              },
+              {
+                "frame_id": 114,
+                "begin": 335.43501830983394,
+                "end": 335.93611925683393,
+                "value": 0.7069162383016707
+              },
+              {
+                "frame_id": 115,
+                "begin": 335.936119256834,
+                "end": 336.437236436834,
+                "value": 0.6589793609645935
+              },
+              {
+                "frame_id": 116,
+                "begin": 336.437236436834,
+                "end": 336.93845480883397,
+                "value": 0.6158990521451088
+              },
+              {
+                "frame_id": 117,
+                "begin": 336.93845480883397,
+                "end": 337.439720106834,
+                "value": 0.673948879489579
+              },
+              {
+                "frame_id": 118,
+                "begin": 337.43972010683393,
+                "end": 337.94077679983394,
+                "value": 0.5659391875368617
+              },
+              {
+                "frame_id": 119,
+                "begin": 337.94077679983394,
+                "end": 338.44207625283394,
+                "value": 0.6207351511729797
+              },
+              {
+                "frame_id": 120,
+                "begin": 338.442076252834,
+                "end": 338.943306449834,
+                "value": 0.5820668441859449
+              },
+              {
+                "frame_id": 121,
+                "begin": 338.943306449834,
+                "end": 339.444370480834,
+                "value": 0.5370935925919055
+              }
+            ],
+            "candidate_tau": 0.7114699649298815,
+            "fit_end": 339.444370480834,
+            "fit_observed": 339.5122979171574,
+            "tau_updates": [
+              {
+                "frame_id": 121,
+                "before": 1.5432032927537067,
+                "candidate": 0.7114699649298815,
+                "after": 1.127336628841794,
+                "kind": "fit_initial_smooth"
+              },
+              {
+                "frame_id": 122,
+                "before": 1.127336628841794,
+                "candidate": 0.7114699649298815,
+                "after": 0.9194032968858378,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 123,
+                "before": 0.9194032968858378,
+                "candidate": 0.7114699649298815,
+                "after": 0.8154366309078596,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 124,
+                "before": 0.8154366309078596,
+                "candidate": 0.7114699649298815,
+                "after": 0.7634532979188705,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 125,
+                "before": 0.7634532979188705,
+                "candidate": 0.7114699649298815,
+                "after": 0.737461631424376,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 126,
+                "before": 0.737461631424376,
+                "candidate": 0.7114699649298815,
+                "after": 0.7244657981771288,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 127,
+                "before": 0.7244657981771288,
+                "candidate": 0.7114699649298815,
+                "after": 0.7179678815535051,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 128,
+                "before": 0.7179678815535051,
+                "candidate": 0.7114699649298815,
+                "after": 0.7147189232416933,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 129,
+                "before": 0.7147189232416933,
+                "candidate": 0.7114699649298815,
+                "after": 0.7130944440857874,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 130,
+                "before": 0.7130944440857874,
+                "candidate": 0.7114699649298815,
+                "after": 0.7122822045078344,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 131,
+                "before": 0.7122822045078344,
+                "candidate": 0.7114699649298815,
+                "after": 0.7118760847188579,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 132,
+                "before": 0.7118760847188579,
+                "candidate": 0.7114699649298815,
+                "after": 0.7116730248243697,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 133,
+                "before": 0.7116730248243697,
+                "candidate": 0.7114699649298815,
+                "after": 0.7115714948771256,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 134,
+                "before": 0.7115714948771256,
+                "candidate": 0.7114699649298815,
+                "after": 0.7115207299035036,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 135,
+                "before": 0.7115207299035036,
+                "candidate": 0.7114699649298815,
+                "after": 0.7114953474166925,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 136,
+                "before": 0.7114953474166925,
+                "candidate": 0.7114699649298815,
+                "after": 0.711482656173287,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 137,
+                "before": 0.711482656173287,
+                "candidate": 0.7114699649298815,
+                "after": 0.7114763105515842,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 138,
+                "before": 0.7114763105515842,
+                "candidate": 0.7114699649298815,
+                "after": 0.7114731377407328,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 139,
+                "before": 0.7114731377407328,
+                "candidate": 0.7114699649298815,
+                "after": 0.7114715513353072,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 140,
+                "before": 0.7114715513353072,
+                "candidate": 0.7114699649298815,
+                "after": 0.7114707581325943,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 141,
+                "before": 0.7114707581325943,
+                "candidate": 0.7114699649298815,
+                "after": 0.7114703615312379,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 142,
+                "before": 0.7114703615312379,
+                "candidate": 0.7114699649298815,
+                "after": 0.7114701632305597,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 143,
+                "before": 0.7114701632305597,
+                "candidate": 0.7114699649298815,
+                "after": 0.7114700640802205,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 144,
+                "before": 0.7114700640802205,
+                "candidate": 0.7114699649298815,
+                "after": 0.711470014505051,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 145,
+                "before": 0.711470014505051,
+                "candidate": 0.7114699649298815,
+                "after": 0.7114699897174662,
+                "kind": "future_smooth"
+              },
+              {
+                "frame_id": 146,
+                "before": 0.7114699897174662,
+                "candidate": 0.7114699649298815,
+                "after": 0.7114699773236739,
+                "kind": "future_smooth"
+              }
+            ],
+            "cause": "counter_triggered"
+          }
+        ]
+      },
+      "pending": null,
+      "rf_history": [],
+      "sequence": 2,
+      "mode": "C"
+    },
+    "next_interval_seconds": 1.0
+  }
+}

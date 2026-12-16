@@ -1,0 +1,289 @@
+{
+  "phases": {
+    "joint_up": {
+      "xapian": {
+        "reports": 40,
+        "violations": 40,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 6827.226618000001
+      },
+      "moses": {
+        "reports": 40,
+        "violations": 40,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 4778.569272
+      },
+      "img-dnn": {
+        "reports": 41,
+        "violations": 41,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 14825.783208
+      }
+    }
+  },
+  "actions": [
+    {
+      "kind": "action",
+      "app": "moses",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 61,
+        "trigger_end_seconds": 62.105549876147876,
+        "trigger_observed_seconds": 62.42952824383974,
+        "eie_branch": false,
+        "iie_branch": true,
+        "needs_rf": false,
+        "reason": "original_deferred_internal_priority",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.21168680508827903,
+        "iie": 2.734919373440236,
+        "growth": 0.6204237653305859,
+        "trigger_channel": "original10",
+        "triggering_value": 1.6381451219241947,
+        "growth_source": "original10",
+        "growth_value": 1.6381451219241947,
+        "action_role": "counter_triggered",
+        "to_cores": 3,
+        "to_ways": 4,
+        "requested_cpu_step": 1,
+        "requested_way_step": 0,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 62.61037138476968
+      }
+    },
+    {
+      "kind": "action",
+      "app": "img-dnn",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 62,
+        "trigger_end_seconds": 63.111372961596906,
+        "trigger_observed_seconds": 63.530804708600044,
+        "eie_branch": false,
+        "iie_branch": true,
+        "needs_rf": false,
+        "reason": "internal_only",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.10233429184303508,
+        "iie": 0.3298921005843102,
+        "growth": 0.24545929797400887,
+        "trigger_channel": "stall2_per_instruction",
+        "triggering_value": 0.9419360009763531,
+        "growth_source": "original10",
+        "growth_value": 0.2831969578997925,
+        "action_role": "counter_triggered",
+        "to_cores": 3,
+        "to_ways": 4,
+        "requested_cpu_step": 1,
+        "requested_way_step": 0,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 63.69626824185252
+      }
+    },
+    {
+      "kind": "action",
+      "app": "xapian",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 62,
+        "trigger_end_seconds": 63.10459572093102,
+        "trigger_observed_seconds": 63.530804708600044,
+        "eie_branch": false,
+        "iie_branch": true,
+        "needs_rf": false,
+        "reason": "original_deferred_internal_priority",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.10984397008793648,
+        "iie": 0.9926029682638136,
+        "growth": 0.2888066497567161,
+        "trigger_channel": "original10",
+        "triggering_value": 0.3362747871301852,
+        "growth_source": "original10",
+        "growth_value": 0.3362747871301852,
+        "action_role": "counter_triggered",
+        "to_cores": 3,
+        "to_ways": 4,
+        "requested_cpu_step": 1,
+        "requested_way_step": 0,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 63.8790212161839
+      }
+    },
+    {
+      "kind": "action",
+      "app": "moses",
+      "action": {
+        "id": 2,
+        "trigger_frame_id": 67,
+        "trigger_end_seconds": 65.62310958089702,
+        "trigger_observed_seconds": 65.67025090381503,
+        "eie_branch": true,
+        "iie_branch": false,
+        "needs_rf": true,
+        "reason": "aux_confirmed",
+        "from_cores": 3,
+        "from_ways": 4,
+        "threshold": 0.21168680508827903,
+        "iie": 1.7005599085141045,
+        "growth": -0.02440761160515382,
+        "trigger_channel": "original10",
+        "triggering_value": 2.5790028944406798,
+        "growth_source": "original10",
+        "growth_value": 2.5790028944406798,
+        "action_role": "counter_triggered",
+        "raw_rf": 3,
+        "resolved_rf": 3,
+        "rf0_fallback_used": false,
+        "to_cores": 3,
+        "to_ways": 5,
+        "requested_cpu_step": 0,
+        "requested_way_step": 2,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 66.92800538614392
+      }
+    },
+    {
+      "kind": "action",
+      "app": "xapian",
+      "action": {
+        "id": 2,
+        "trigger_frame_id": 68,
+        "trigger_end_seconds": 66.89281769495905,
+        "trigger_observed_seconds": 66.9824499450624,
+        "eie_branch": true,
+        "iie_branch": false,
+        "needs_rf": true,
+        "reason": "aux_confirmed",
+        "from_cores": 3,
+        "from_ways": 4,
+        "threshold": 0.10984397008793648,
+        "iie": 1.316538868337099,
+        "growth": 0.05155357665221996,
+        "trigger_channel": "original10",
+        "triggering_value": 0.678280805678704,
+        "growth_source": "original10",
+        "growth_value": 0.678280805678704,
+        "action_role": "counter_triggered",
+        "raw_rf": 3,
+        "resolved_rf": 3,
+        "rf0_fallback_used": false,
+        "to_cores": 3,
+        "to_ways": 5,
+        "requested_cpu_step": 0,
+        "requested_way_step": 2,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 68.193976290524
+      }
+    },
+    {
+      "kind": "action",
+      "app": "img-dnn",
+      "action": {
+        "id": 2,
+        "trigger_frame_id": 110,
+        "trigger_end_seconds": 109.09522184678568,
+        "trigger_observed_seconds": 109.14927101880312,
+        "eie_branch": true,
+        "iie_branch": false,
+        "needs_rf": true,
+        "reason": "original_without_confirmed_internal",
+        "from_cores": 3,
+        "from_ways": 4,
+        "threshold": 0.5293234663540458,
+        "iie": 0.5211956974187567,
+        "growth": -0.22753083169556823,
+        "trigger_channel": "original10",
+        "triggering_value": 6.235337200275677,
+        "growth_source": "original10",
+        "growth_value": 6.235337200275677,
+        "action_role": "counter_triggered",
+        "raw_rf": 3,
+        "resolved_rf": 3,
+        "rf0_fallback_used": false,
+        "to_cores": 3,
+        "to_ways": 5,
+        "requested_cpu_step": 0,
+        "requested_way_step": 2,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 110.39926826953888
+      }
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "xapian",
+        "kind": "qps",
+        "value": 1800,
+        "role": "joint_up"
+      },
+      "acknowledged": 60.270657774060965
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "moses",
+        "kind": "qps",
+        "value": 400,
+        "role": "joint_up"
+      },
+      "acknowledged": 60.49707009643316
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "img-dnn",
+        "kind": "qps",
+        "value": 1800,
+        "role": "joint_up"
+      },
+      "acknowledged": 60.817903593182564
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "target": "xapian",
+        "kind": "qps",
+        "value": 600,
+        "role": "joint_down"
+      },
+      "acknowledged": 105.45349632203579
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "target": "moses",
+        "kind": "qps",
+        "value": 100,
+        "role": "joint_down"
+      },
+      "acknowledged": 105.95049162581563
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "target": "img-dnn",
+        "kind": "qps",
+        "value": 600,
+        "role": "joint_down"
+      },
+      "acknowledged": 106.40053207799792
+    }
+  ]
+}

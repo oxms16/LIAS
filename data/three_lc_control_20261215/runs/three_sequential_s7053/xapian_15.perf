@@ -1,0 +1,1283 @@
+# started on Wed Dec 16 07:56:30 2026
+
+     1.001074444;956.06;msec;cpu-clock;956581783;100.00;0.956;CPUs utilized
+     1.001074444;956.59;msec;task-clock;956591321;100.00;0.957;CPUs utilized
+     1.001074444;901;;context-switches;956608790;100.00;942.146;/sec
+     1.001074444;1345;;itlb_misses.walk_completed_2m_4m;256870572;26.61;1.406;K/sec
+     1.001074444;644;;dtlb_load_misses.walk_completed_1g;266682266;27.63;673.410;/sec
+     1.001074444;9481;;itlb_misses.stlb_hit_2m;276106538;28.60;9.914;K/sec
+     1.001074444;29068;;page_walker_loads.itlb_l3;282285739;29.24;30.395;K/sec
+     1.001074444;14491;;machine_clears.smc;231919975;24.03;15.153;K/sec
+     1.001074444;182011;;dtlb_load_misses.walk_completed_2m_4m;227063071;23.52;190.323;K/sec
+     1.001074444;159277;;page_walker_loads.dtlb_l3;219687119;22.76;166.551;K/sec
+     1.001074444;85367551;;int_misc.recovery_cycles_any;213803633;22.15;89.266;M/sec
+     1.001074444;92698856;;cpu_clk_unhalted.one_thread_active;214672351;22.24;96.932;M/sec
+     1.001074444;1398479727;;topdown-fetch-bubbles;215960172;22.38;0.0;frontend bound
+     1.001074444;338427670;;uops_executed_port.port_1;216963001;22.48;353.883;M/sec
+     1.001074444;23362685;;br_inst_exec.all_indirect_near_return;217715497;22.56;24.430;M/sec
+     1.001074444;2852913;;arith.fpu_div_active;215397353;22.32;2.983;M/sec
+     1.001074444;1018590510;;resource_stalls.any;205719215;21.32;1.065;G/sec
+     1.001074444;17082;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;202225525;20.96;17.862;K/sec
+     1.001074444;460323005;;cycle_activity.stalls_l1d_miss;202867882;21.02;481.345;M/sec
+     1.001074444;2790947058;;uops_executed.core;196446451;20.36;2.918;G/sec
+     1.001074444;1947204490;;instructions;247842605;25.69;;
+     2.002679116;921.00;msec;cpu-clock;921513076;100.00;0.921;CPUs utilized
+     2.002679116;921.45;msec;task-clock;921451452;100.00;0.921;CPUs utilized
+     2.002679116;923;;context-switches;921385109;100.00;1.002;K/sec
+     2.002679116;1232;;itlb_misses.walk_completed_2m_4m;247524013;26.62;1.337;K/sec
+     2.002679116;655;;dtlb_load_misses.walk_completed_1g;246828923;26.55;711.008;/sec
+     2.002679116;11467;;itlb_misses.stlb_hit_2m;247791030;26.65;12.448;K/sec
+     2.002679116;30732;;page_walker_loads.itlb_l3;247130685;26.58;33.360;K/sec
+     2.002679116;12292;;machine_clears.smc;198542534;21.36;13.343;K/sec
+     2.002679116;175265;;dtlb_load_misses.walk_completed_2m_4m;200921009;21.61;190.252;K/sec
+     2.002679116;158967;;page_walker_loads.dtlb_l3;208379699;22.42;172.560;K/sec
+     2.002679116;82499911;;int_misc.recovery_cycles_any;210444926;22.64;89.554;M/sec
+     2.002679116;89331309;;cpu_clk_unhalted.one_thread_active;218025080;23.46;96.970;M/sec
+     2.002679116;1390477678;;topdown-fetch-bubbles;221520909;23.83;0.0;frontend bound
+     2.002679116;315790538;;uops_executed_port.port_1;216648667;23.31;342.793;M/sec
+     2.002679116;22293857;;br_inst_exec.all_indirect_near_return;221056908;23.78;24.200;M/sec
+     2.002679116;2746972;;arith.fpu_div_active;211800366;22.79;2.982;M/sec
+     2.002679116;1109058917;;resource_stalls.any;209990437;22.59;1.204;G/sec
+     2.002679116;19643;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;209016741;22.49;21.323;K/sec
+     2.002679116;511819563;;cycle_activity.stalls_l1d_miss;200591183;21.58;555.584;M/sec
+     2.002679116;2757445112;;uops_executed.core;201761351;21.71;2.993;G/sec
+     2.002679116;1927835231;;instructions;255181330;27.46;;
+     3.004132506;930.44;msec;cpu-clock;930960244;100.00;0.930;CPUs utilized
+     3.004132506;930.99;msec;task-clock;930984971;100.00;0.931;CPUs utilized
+     3.004132506;877;;context-switches;931007361;100.00;942.289;/sec
+     3.004132506;1018;;itlb_misses.walk_completed_2m_4m;260953017;27.78;1.094;K/sec
+     3.004132506;538;;dtlb_load_misses.walk_completed_1g;259841270;27.66;578.052;/sec
+     3.004132506;9737;;itlb_misses.stlb_hit_2m;264858929;28.19;10.462;K/sec
+     3.004132506;28283;;page_walker_loads.itlb_l3;264028078;28.10;30.389;K/sec
+     3.004132506;14360;;machine_clears.smc;214464199;22.83;15.429;K/sec
+     3.004132506;183131;;dtlb_load_misses.walk_completed_2m_4m;213445585;22.72;196.764;K/sec
+     3.004132506;156446;;page_walker_loads.dtlb_l3;208290221;22.17;168.093;K/sec
+     3.004132506;79076153;;int_misc.recovery_cycles_any;208463566;22.19;84.963;M/sec
+     3.004132506;90214685;;cpu_clk_unhalted.one_thread_active;207360774;22.07;96.931;M/sec
+     3.004132506;1362355184;;topdown-fetch-bubbles;211187206;22.47;0.0;frontend bound
+     3.004132506;328179168;;uops_executed_port.port_1;215878124;22.97;352.611;M/sec
+     3.004132506;22522860;;br_inst_exec.all_indirect_near_return;212178849;22.58;24.200;M/sec
+     3.004132506;2683885;;arith.fpu_div_active;207459163;22.08;2.884;M/sec
+     3.004132506;1069550955;;resource_stalls.any;201217307;21.41;1.149;G/sec
+     3.004132506;19127;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;200279028;21.31;20.551;K/sec
+     3.004132506;474617772;;cycle_activity.stalls_l1d_miss;201686428;21.46;509.951;M/sec
+     3.004132506;2778587525;;uops_executed.core;206603394;21.98;2.985;G/sec
+     3.004132506;1902512202;;instructions;258155744;27.47;;
+     4.005795762;893.08;msec;cpu-clock;893635461;100.00;0.893;CPUs utilized
+     4.005795762;893.65;msec;task-clock;893647777;100.00;0.894;CPUs utilized
+     4.005795762;829;;context-switches;893649548;100.00;927.952;/sec
+     4.005795762;1183;;itlb_misses.walk_completed_2m_4m;253102800;28.06;1.324;K/sec
+     4.005795762;623;;dtlb_load_misses.walk_completed_1g;250476841;27.77;697.363;/sec
+     4.005795762;8936;;itlb_misses.stlb_hit_2m;253338714;28.09;10.003;K/sec
+     4.005795762;29925;;page_walker_loads.itlb_l3;249908249;27.71;33.497;K/sec
+     4.005795762;12765;;machine_clears.smc;199263537;22.09;14.289;K/sec
+     4.005795762;174259;;dtlb_load_misses.walk_completed_2m_4m;201539773;22.34;195.059;K/sec
+     4.005795762;155325;;page_walker_loads.dtlb_l3;203254596;22.53;173.865;K/sec
+     4.005795762;81370131;;int_misc.recovery_cycles_any;206068141;22.84;91.083;M/sec
+     4.005795762;86591037;;cpu_clk_unhalted.one_thread_active;205673588;22.80;96.927;M/sec
+     4.005795762;1329516310;;topdown-fetch-bubbles;202350804;22.43;0.0;frontend bound
+     4.005795762;294686549;;uops_executed_port.port_1;195922601;21.72;329.861;M/sec
+     4.005795762;20943780;;br_inst_exec.all_indirect_near_return;196237050;21.76;23.444;M/sec
+     4.005795762;2570005;;arith.fpu_div_active;193499812;21.45;2.877;M/sec
+     4.005795762;1016665653;;resource_stalls.any;194743341;21.59;1.138;G/sec
+     4.005795762;15330;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;202513188;22.45;17.160;K/sec
+     4.005795762;455765119;;cycle_activity.stalls_l1d_miss;198130997;21.97;510.167;M/sec
+     4.005795762;2565690305;;uops_executed.core;202058934;22.40;2.872;G/sec
+     4.005795762;1812249043;;instructions;253848905;28.15;;
+     5.007557160;915.79;msec;cpu-clock;916329817;100.00;0.916;CPUs utilized
+     5.007557160;916.32;msec;task-clock;916318215;100.00;0.916;CPUs utilized
+     5.007557160;818;;context-switches;916316826;100.00;892.960;/sec
+     5.007557160;1161;;itlb_misses.walk_completed_2m_4m;265780290;28.74;1.267;K/sec
+     5.007557160;625;;dtlb_load_misses.walk_completed_1g;269121710;29.11;682.274;/sec
+     5.007557160;8820;;itlb_misses.stlb_hit_2m;264361300;28.59;9.628;K/sec
+     5.007557160;30136;;page_walker_loads.itlb_l3;262327989;28.37;32.898;K/sec
+     5.007557160;11784;;machine_clears.smc;206983307;22.39;12.864;K/sec
+     5.007557160;170629;;dtlb_load_misses.walk_completed_2m_4m;204331060;22.10;186.265;K/sec
+     5.007557160;151923;;page_walker_loads.dtlb_l3;199891381;21.62;165.845;K/sec
+     5.007557160;75659681;;int_misc.recovery_cycles_any;196613240;21.26;82.593;M/sec
+     5.007557160;89220736;;cpu_clk_unhalted.one_thread_active;197833115;21.40;97.397;M/sec
+     5.007557160;1281539202;;topdown-fetch-bubbles;194277552;21.01;0.0;frontend bound
+     5.007557160;306128729;;uops_executed_port.port_1;197580513;21.37;334.182;M/sec
+     5.007557160;21089212;;br_inst_exec.all_indirect_near_return;200430689;21.68;23.022;M/sec
+     5.007557160;2542073;;arith.fpu_div_active;199414343;21.57;2.775;M/sec
+     5.007557160;956711597;;resource_stalls.any;207107217;22.40;1.044;G/sec
+     5.007557160;14165;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;203912868;22.05;15.463;K/sec
+     5.007557160;421257484;;cycle_activity.stalls_l1d_miss;212605172;22.99;459.861;M/sec
+     5.007557160;2575749019;;uops_executed.core;216137747;23.38;2.812;G/sec
+     5.007557160;1800884265;;instructions;266448971;28.82;;
+     6.009294824;915.11;msec;cpu-clock;915637537;100.00;0.915;CPUs utilized
+     6.009294824;915.67;msec;task-clock;915672030;100.00;0.916;CPUs utilized
+     6.009294824;908;;context-switches;915706323;100.00;991.928;/sec
+     6.009294824;1226;;itlb_misses.walk_completed_2m_4m;263675769;28.53;1.339;K/sec
+     6.009294824;658;;dtlb_load_misses.walk_completed_1g;266628980;28.84;718.820;/sec
+     6.009294824;11899;;itlb_misses.stlb_hit_2m;269028333;29.10;12.999;K/sec
+     6.009294824;31683;;page_walker_loads.itlb_l3;268463691;29.04;34.612;K/sec
+     6.009294824;13307;;machine_clears.smc;215780520;23.34;14.537;K/sec
+     6.009294824;182673;;dtlb_load_misses.walk_completed_2m_4m;213395522;23.08;199.558;K/sec
+     6.009294824;163680;;page_walker_loads.dtlb_l3;210012407;22.72;178.809;K/sec
+     6.009294824;81945929;;int_misc.recovery_cycles_any;208673830;22.57;89.520;M/sec
+     6.009294824;88279994;;cpu_clk_unhalted.one_thread_active;208270794;22.52;96.440;M/sec
+     6.009294824;1410496361;;topdown-fetch-bubbles;199521293;21.58;0.0;frontend bound
+     6.009294824;330286835;;uops_executed_port.port_1;200066187;21.63;360.816;M/sec
+     6.009294824;22894850;;br_inst_exec.all_indirect_near_return;192214750;20.79;25.011;M/sec
+     6.009294824;2770668;;arith.fpu_div_active;188125211;20.34;3.027;M/sec
+     6.009294824;1085966133;;resource_stalls.any;190232546;20.57;1.186;G/sec
+     6.009294824;20332;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;195907649;21.18;22.211;K/sec
+     6.009294824;520298505;;cycle_activity.stalls_l1d_miss;200944836;21.73;568.390;M/sec
+     6.009294824;2886687182;;uops_executed.core;206681878;22.35;3.154;G/sec
+     6.009294824;2013545224;;instructions;257645271;27.86;;
+     7.011173566;918.46;msec;cpu-clock;919000249;100.00;0.918;CPUs utilized
+     7.011173566;918.97;msec;task-clock;918967630;100.00;0.919;CPUs utilized
+     7.011173566;915;;context-switches;918935868;100.00;995.957;/sec
+     7.011173566;1397;;itlb_misses.walk_completed_2m_4m;257459744;27.76;1.521;K/sec
+     7.011173566;615;;dtlb_load_misses.walk_completed_1g;260796679;28.12;669.414;/sec
+     7.011173566;11514;;itlb_misses.stlb_hit_2m;246130128;26.54;12.533;K/sec
+     7.011173566;31832;;page_walker_loads.itlb_l3;247237498;26.66;34.648;K/sec
+     7.011173566;16356;;machine_clears.smc;191226770;20.62;17.803;K/sec
+     7.011173566;190150;;dtlb_load_misses.walk_completed_2m_4m;195211579;21.05;206.974;K/sec
+     7.011173566;168087;;page_walker_loads.dtlb_l3;207682642;22.40;182.959;K/sec
+     7.011173566;84518033;;int_misc.recovery_cycles_any;208132767;22.45;91.996;M/sec
+     7.011173566;88734712;;cpu_clk_unhalted.one_thread_active;212282677;22.90;96.586;M/sec
+     7.011173566;1448230801;;topdown-fetch-bubbles;212176782;22.89;0.0;frontend bound
+     7.011173566;339913157;;uops_executed_port.port_1;209921370;22.65;369.988;M/sec
+     7.011173566;23293492;;br_inst_exec.all_indirect_near_return;211079717;22.77;25.354;M/sec
+     7.011173566;2714120;;arith.fpu_div_active;212580647;22.94;2.954;M/sec
+     7.011173566;1195410024;;resource_stalls.any;210066259;22.66;1.301;G/sec
+     7.011173566;17781;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;208584505;22.51;19.354;K/sec
+     7.011173566;523372292;;cycle_activity.stalls_l1d_miss;212851396;22.97;569.679;M/sec
+     7.011173566;2918955853;;uops_executed.core;205748521;22.20;3.177;G/sec
+     7.011173566;1999157522;;instructions;260433944;28.10;;
+     8.012928724;901.17;msec;cpu-clock;901678584;100.00;0.901;CPUs utilized
+     8.012928724;901.65;msec;task-clock;901651269;100.00;0.902;CPUs utilized
+     8.012928724;944;;context-switches;901625966;100.00;1.047;K/sec
+     8.012928724;1245;;itlb_misses.walk_completed_2m_4m;243380379;26.73;1.381;K/sec
+     8.012928724;719;;dtlb_load_misses.walk_completed_1g;244108278;26.81;797.639;/sec
+     8.012928724;13548;;itlb_misses.stlb_hit_2m;253546328;27.85;15.030;K/sec
+     8.012928724;32904;;page_walker_loads.itlb_l3;258102494;28.35;36.503;K/sec
+     8.012928724;12661;;machine_clears.smc;214068157;23.51;14.046;K/sec
+     8.012928724;184362;;dtlb_load_misses.walk_completed_2m_4m;217996538;23.95;204.526;K/sec
+     8.012928724;167454;;page_walker_loads.dtlb_l3;211035287;23.18;185.769;K/sec
+     8.012928724;79424718;;int_misc.recovery_cycles_any;206600064;22.69;88.112;M/sec
+     8.012928724;87162935;;cpu_clk_unhalted.one_thread_active;198424563;21.80;96.696;M/sec
+     8.012928724;1411228838;;topdown-fetch-bubbles;200490118;22.02;0.0;frontend bound
+     8.012928724;332915148;;uops_executed_port.port_1;204384856;22.45;369.327;M/sec
+     8.012928724;22958839;;br_inst_exec.all_indirect_near_return;200956262;22.07;25.470;M/sec
+     8.012928724;2749468;;arith.fpu_div_active;202052170;22.19;3.050;M/sec
+     8.012928724;1178130819;;resource_stalls.any;200645210;22.04;1.307;G/sec
+     8.012928724;19877;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;192767550;21.17;22.051;K/sec
+     8.012928724;507198736;;cycle_activity.stalls_l1d_miss;195773140;21.51;562.673;M/sec
+     8.012928724;2700449804;;uops_executed.core;197503368;21.70;2.996;G/sec
+     8.012928724;1874582796;;instructions;246898908;27.12;;
+     9.013658527;877.37;msec;cpu-clock;877864682;100.00;0.877;CPUs utilized
+     9.013658527;877.86;msec;task-clock;877864682;100.00;0.878;CPUs utilized
+     9.013658527;856;;context-switches;877864682;100.00;975.369;/sec
+     9.013658527;1134;;itlb_misses.walk_completed_2m_4m;239761562;27.06;1.292;K/sec
+     9.013658527;643;;dtlb_load_misses.walk_completed_1g;247990095;27.99;732.666;/sec
+     9.013658527;13236;;itlb_misses.stlb_hit_2m;244197045;27.56;15.082;K/sec
+     9.013658527;29948;;page_walker_loads.itlb_l3;243157339;27.44;34.124;K/sec
+     9.013658527;10878;;machine_clears.smc;197668773;22.31;12.395;K/sec
+     9.013658527;175984;;dtlb_load_misses.walk_completed_2m_4m;200796385;22.66;200.525;K/sec
+     9.013658527;154615;;page_walker_loads.dtlb_l3;203769065;23.00;176.176;K/sec
+     9.013658527;78996034;;int_misc.recovery_cycles_any;202661262;22.87;90.012;M/sec
+     9.013658527;84533320;;cpu_clk_unhalted.one_thread_active;203163317;22.93;96.321;M/sec
+     9.013658527;1325897887;;topdown-fetch-bubbles;196983626;22.23;0.0;frontend bound
+     9.013658527;315508232;;uops_executed_port.port_1;195399906;22.05;359.506;M/sec
+     9.013658527;21875695;;br_inst_exec.all_indirect_near_return;193696135;21.86;24.926;M/sec
+     9.013658527;2618656;;arith.fpu_div_active;193104792;21.79;2.984;M/sec
+     9.013658527;1059002135;;resource_stalls.any;196908665;22.22;1.207;G/sec
+     9.013658527;18822;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;190738818;21.53;21.447;K/sec
+     9.013658527;490975284;;cycle_activity.stalls_l1d_miss;196369972;22.16;559.441;M/sec
+     9.013658527;2533327544;;uops_executed.core;197703815;22.31;2.887;G/sec
+     9.013658527;1775481034;;instructions;243433991;27.48;;
+    10.015229301;977.32;msec;cpu-clock;977868429;100.00;0.977;CPUs utilized
+    10.015229301;977.88;msec;task-clock;977884865;100.00;0.978;CPUs utilized
+    10.015229301;911;;context-switches;977900833;100.00;931.872;/sec
+    10.015229301;1025;;itlb_misses.walk_completed_2m_4m;278008356;28.17;1.048;K/sec
+    10.015229301;588;;dtlb_load_misses.walk_completed_1g;273204143;27.69;601.472;/sec
+    10.015229301;9194;;itlb_misses.stlb_hit_2m;274220093;27.79;9.405;K/sec
+    10.015229301;31024;;page_walker_loads.itlb_l3;281490053;28.53;31.735;K/sec
+    10.015229301;14244;;machine_clears.smc;229723417;23.28;14.570;K/sec
+    10.015229301;184145;;dtlb_load_misses.walk_completed_2m_4m;226657887;22.97;188.364;K/sec
+    10.015229301;164650;;page_walker_loads.dtlb_l3;228169699;23.12;168.422;K/sec
+    10.015229301;86717070;;int_misc.recovery_cycles_any;224949410;22.79;88.704;M/sec
+    10.015229301;95546293;;cpu_clk_unhalted.one_thread_active;219315063;22.22;97.735;M/sec
+    10.015229301;1437552505;;topdown-fetch-bubbles;213793464;21.66;0.0;frontend bound
+    10.015229301;330599082;;uops_executed_port.port_1;206053338;20.88;338.174;M/sec
+    10.015229301;22852798;;br_inst_exec.all_indirect_near_return;205067285;20.78;23.376;M/sec
+    10.015229301;2796152;;arith.fpu_div_active;205573513;20.83;2.860;M/sec
+    10.015229301;978522317;;resource_stalls.any;209415170;21.22;1.001;G/sec
+    10.015229301;20661;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;224556348;22.75;21.134;K/sec
+    10.015229301;442135966;;cycle_activity.stalls_l1d_miss;226074064;22.91;452.266;M/sec
+    10.015229301;2816599657;;uops_executed.core;221139276;22.41;2.881;G/sec
+    10.015229301;1931080787;;instructions;279310588;28.30;;
+    11.016706231;854.07;msec;cpu-clock;854540459;100.00;0.854;CPUs utilized
+    11.016706231;854.52;msec;task-clock;854524023;100.00;0.855;CPUs utilized
+    11.016706231;787;;context-switches;854508055;100.00;921.227;/sec
+    11.016706231;1103;;itlb_misses.walk_completed_2m_4m;235125454;27.27;1.291;K/sec
+    11.016706231;623;;dtlb_load_misses.walk_completed_1g;237688695;27.57;729.256;/sec
+    11.016706231;7853;;itlb_misses.stlb_hit_2m;241429890;28.00;9.192;K/sec
+    11.016706231;26870;;page_walker_loads.itlb_l3;241505672;28.01;31.453;K/sec
+    11.016706231;11187;;machine_clears.smc;196074600;22.74;13.095;K/sec
+    11.016706231;164901;;dtlb_load_misses.walk_completed_2m_4m;192098106;22.28;193.026;K/sec
+    11.016706231;146081;;page_walker_loads.dtlb_l3;190654218;22.11;170.996;K/sec
+    11.016706231;74905003;;int_misc.recovery_cycles_any;186091736;21.58;87.680;M/sec
+    11.016706231;83215392;;cpu_clk_unhalted.one_thread_active;183839138;21.32;97.408;M/sec
+    11.016706231;1248171251;;topdown-fetch-bubbles;184150683;21.36;0.0;frontend bound
+    11.016706231;284940115;;uops_executed_port.port_1;184106932;21.35;333.538;M/sec
+    11.016706231;19991803;;br_inst_exec.all_indirect_near_return;189677960;22.00;23.402;M/sec
+    11.016706231;2487237;;arith.fpu_div_active;192831952;22.37;2.911;M/sec
+    11.016706231;1008500285;;resource_stalls.any;201581730;23.38;1.181;G/sec
+    11.016706231;19540;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;198716463;23.05;22.873;K/sec
+    11.016706231;441334562;;cycle_activity.stalls_l1d_miss;197697344;22.93;516.607;M/sec
+    11.016706231;2415898381;;uops_executed.core;195537932;22.68;2.828;G/sec
+    11.016706231;1668704716;;instructions;243924687;28.30;;
+    12.017357496;914.23;msec;cpu-clock;914707031;100.00;0.914;CPUs utilized
+    12.017357496;914.72;msec;task-clock;914723737;100.00;0.915;CPUs utilized
+    12.017357496;847;;context-switches;914739593;100.00;926.214;/sec
+    12.017357496;1139;;itlb_misses.walk_completed_2m_4m;259186844;28.08;1.246;K/sec
+    12.017357496;609;;dtlb_load_misses.walk_completed_1g;262213340;28.40;665.956;/sec
+    12.017357496;9105;;itlb_misses.stlb_hit_2m;262498903;28.43;9.957;K/sec
+    12.017357496;27894;;page_walker_loads.itlb_l3;254804096;27.60;30.503;K/sec
+    12.017357496;12795;;machine_clears.smc;204548503;22.16;13.992;K/sec
+    12.017357496;164998;;dtlb_load_misses.walk_completed_2m_4m;206575042;22.38;180.429;K/sec
+    12.017357496;147902;;page_walker_loads.dtlb_l3;210406302;22.79;161.734;K/sec
+    12.017357496;79204619;;int_misc.recovery_cycles_any;212721919;23.04;86.612;M/sec
+    12.017357496;88538101;;cpu_clk_unhalted.one_thread_active;209274601;22.67;96.818;M/sec
+    12.017357496;1328634165;;topdown-fetch-bubbles;206665809;22.38;0.0;frontend bound
+    12.017357496;298751694;;uops_executed_port.port_1;197840364;21.43;326.692;M/sec
+    12.017357496;21718007;;br_inst_exec.all_indirect_near_return;198757257;21.53;23.749;M/sec
+    12.017357496;2560411;;arith.fpu_div_active;197586527;21.40;2.800;M/sec
+    12.017357496;1005601825;;resource_stalls.any;201636476;21.84;1.100;G/sec
+    12.017357496;16606;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;200508250;21.71;18.159;K/sec
+    12.017357496;429502852;;cycle_activity.stalls_l1d_miss;201496565;21.82;469.671;M/sec
+    12.017357496;2521958813;;uops_executed.core;206591084;22.37;2.758;G/sec
+    12.017357496;1765587348;;instructions;259010755;28.05;;
+    13.018878886;950.88;msec;cpu-clock;951398713;100.00;0.951;CPUs utilized
+    13.018878886;951.41;msec;task-clock;951408757;100.00;0.951;CPUs utilized
+    13.018878886;889;;context-switches;951421696;100.00;934.662;/sec
+    13.018878886;1180;;itlb_misses.walk_completed_2m_4m;268368850;27.96;1.241;K/sec
+    13.018878886;516;;dtlb_load_misses.walk_completed_1g;263992670;27.50;542.503;/sec
+    13.018878886;8910;;itlb_misses.stlb_hit_2m;256810886;26.75;9.368;K/sec
+    13.018878886;27615;;page_walker_loads.itlb_l3;258001731;26.88;29.033;K/sec
+    13.018878886;12968;;machine_clears.smc;203307360;21.18;13.634;K/sec
+    13.018878886;172089;;dtlb_load_misses.walk_completed_2m_4m;204983243;21.36;180.928;K/sec
+    13.018878886;147644;;page_walker_loads.dtlb_l3;209567456;21.83;155.227;K/sec
+    13.018878886;81045533;;int_misc.recovery_cycles_any;217741295;22.69;85.208;M/sec
+    13.018878886;92552183;;cpu_clk_unhalted.one_thread_active;215809891;22.49;97.306;M/sec
+    13.018878886;1331894060;;topdown-fetch-bubbles;214562248;22.36;0.0;frontend bound
+    13.018878886;304148284;;uops_executed_port.port_1;217367303;22.65;319.770;M/sec
+    13.018878886;20740412;;br_inst_exec.all_indirect_near_return;216379963;22.55;21.806;M/sec
+    13.018878886;2524768;;arith.fpu_div_active;221489989;23.08;2.654;M/sec
+    13.018878886;992575868;;resource_stalls.any;219008590;22.82;1.044;G/sec
+    13.018878886;18252;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;221405838;23.07;19.189;K/sec
+    13.018878886;413398271;;cycle_activity.stalls_l1d_miss;218357856;22.75;434.632;M/sec
+    13.018878886;2631976857;;uops_executed.core;211632017;22.05;2.767;G/sec
+    13.018878886;1864827273;;instructions;261699772;27.27;;
+    14.020446186;962.40;msec;cpu-clock;962903527;100.00;0.962;CPUs utilized
+    14.020446186;962.88;msec;task-clock;962876777;100.00;0.963;CPUs utilized
+    14.020446186;857;;context-switches;962847982;100.00;890.259;/sec
+    14.020446186;1175;;itlb_misses.walk_completed_2m_4m;275055221;28.32;1.221;K/sec
+    14.020446186;637;;dtlb_load_misses.walk_completed_1g;271112376;27.92;661.721;/sec
+    14.020446186;11916;;itlb_misses.stlb_hit_2m;266162764;27.41;12.378;K/sec
+    14.020446186;29934;;page_walker_loads.itlb_l3;263652203;27.15;31.096;K/sec
+    14.020446186;12831;;machine_clears.smc;209119467;21.53;13.329;K/sec
+    14.020446186;173672;;dtlb_load_misses.walk_completed_2m_4m;213811920;22.02;180.412;K/sec
+    14.020446186;159029;;page_walker_loads.dtlb_l3;217725605;22.42;165.201;K/sec
+    14.020446186;85176355;;int_misc.recovery_cycles_any;210822502;21.71;88.482;M/sec
+    14.020446186;94032435;;cpu_clk_unhalted.one_thread_active;211912179;21.82;97.682;M/sec
+    14.020446186;1386467807;;topdown-fetch-bubbles;209140768;21.54;0.0;frontend bound
+    14.020446186;330132292;;uops_executed_port.port_1;214953812;22.13;342.944;M/sec
+    14.020446186;22998140;;br_inst_exec.all_indirect_near_return;218310912;22.48;23.891;M/sec
+    14.020446186;2766792;;arith.fpu_div_active;219913302;22.64;2.874;M/sec
+    14.020446186;942753337;;resource_stalls.any;222544172;22.92;979.341;M/sec
+    14.020446186;20821;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;218468744;22.50;21.629;K/sec
+    14.020446186;425893065;;cycle_activity.stalls_l1d_miss;218894904;22.54;442.422;M/sec
+    14.020446186;2682668222;;uops_executed.core;222935609;22.96;2.787;G/sec
+    14.020446186;1899584535;;instructions;274097764;28.22;;
+    15.021639394;928.00;msec;cpu-clock;928514223;100.00;0.928;CPUs utilized
+    15.021639394;928.53;msec;task-clock;928529596;100.00;0.929;CPUs utilized
+    15.021639394;875;;context-switches;928543519;100.00;942.618;/sec
+    15.021639394;1116;;itlb_misses.walk_completed_2m_4m;260152939;27.76;1.202;K/sec
+    15.021639394;621;;dtlb_load_misses.walk_completed_1g;265308204;28.31;668.989;/sec
+    15.021639394;11649;;itlb_misses.stlb_hit_2m;263222704;28.09;12.549;K/sec
+    15.021639394;30153;;page_walker_loads.itlb_l3;264499002;28.22;32.483;K/sec
+    15.021639394;14615;;machine_clears.smc;216803267;23.13;15.744;K/sec
+    15.021639394;189364;;dtlb_load_misses.walk_completed_2m_4m;215160698;22.96;203.998;K/sec
+    15.021639394;164732;;page_walker_loads.dtlb_l3;210992055;22.51;177.462;K/sec
+    15.021639394;82906164;;int_misc.recovery_cycles_any;210560326;22.47;89.313;M/sec
+    15.021639394;89629796;;cpu_clk_unhalted.one_thread_active;204833640;21.85;96.556;M/sec
+    15.021639394;1380541293;;topdown-fetch-bubbles;204377327;21.81;0.0;frontend bound
+    15.021639394;305174363;;uops_executed_port.port_1;204958138;21.87;328.757;M/sec
+    15.021639394;21710751;;br_inst_exec.all_indirect_near_return;201392921;21.49;23.389;M/sec
+    15.021639394;2697399;;arith.fpu_div_active;203370527;21.70;2.906;M/sec
+    15.021639394;1111749410;;resource_stalls.any;203005930;21.66;1.198;G/sec
+    15.021639394;19140;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;200687912;21.41;20.619;K/sec
+    15.021639394;496492603;;cycle_activity.stalls_l1d_miss;210868680;22.49;534.860;M/sec
+    15.021639394;2818542572;;uops_executed.core;209030979;22.30;3.036;G/sec
+    15.021639394;1958838157;;instructions;260804648;27.82;;
+    16.023137141;945.17;msec;cpu-clock;945689996;100.00;0.945;CPUs utilized
+    16.023137141;945.69;msec;task-clock;945689596;100.00;0.946;CPUs utilized
+    16.023137141;903;;context-switches;945689195;100.00;955.120;/sec
+    16.023137141;1233;;itlb_misses.walk_completed_2m_4m;271626353;28.46;1.304;K/sec
+    16.023137141;653;;dtlb_load_misses.walk_completed_1g;267133293;27.99;690.690;/sec
+    16.023137141;11750;;itlb_misses.stlb_hit_2m;264791121;27.74;12.428;K/sec
+    16.023137141;31697;;page_walker_loads.itlb_l3;267010450;27.98;33.526;K/sec
+    16.023137141;14838;;machine_clears.smc;200483540;21.01;15.694;K/sec
+    16.023137141;179684;;dtlb_load_misses.walk_completed_2m_4m;200376861;21.00;190.055;K/sec
+    16.023137141;160307;;page_walker_loads.dtlb_l3;202194037;21.19;169.560;K/sec
+    16.023137141;83484680;;int_misc.recovery_cycles_any;200071741;20.96;88.303;M/sec
+    16.023137141;91520260;;cpu_clk_unhalted.one_thread_active;208172528;21.81;96.803;M/sec
+    16.023137141;1413851312;;topdown-fetch-bubbles;209595735;21.96;0.0;frontend bound
+    16.023137141;333091615;;uops_executed_port.port_1;212520444;22.27;352.317;M/sec
+    16.023137141;22891120;;br_inst_exec.all_indirect_near_return;217970995;22.84;24.212;M/sec
+    16.023137141;2724626;;arith.fpu_div_active;220124702;23.06;2.882;M/sec
+    16.023137141;1109934899;;resource_stalls.any;218460113;22.89;1.174;G/sec
+    16.023137141;17380;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;222110144;23.27;18.383;K/sec
+    16.023137141;514568480;;cycle_activity.stalls_l1d_miss;219306817;22.98;544.269;M/sec
+    16.023137141;2782021026;;uops_executed.core;215122082;22.54;2.943;G/sec
+    16.023137141;1932602214;;instructions;276710757;29.00;;
+    17.024507456;918.56;msec;cpu-clock;919098314;100.00;0.919;CPUs utilized
+    17.024507456;919.15;msec;task-clock;919147295;100.00;0.919;CPUs utilized
+    17.024507456;886;;context-switches;919164480;100.00;964.243;/sec
+    17.024507456;1126;;itlb_misses.walk_completed_2m_4m;266879772;28.77;1.225;K/sec
+    17.024507456;655;;dtlb_load_misses.walk_completed_1g;271795686;29.30;712.844;/sec
+    17.024507456;12322;;itlb_misses.stlb_hit_2m;280297576;30.21;13.410;K/sec
+    17.024507456;30612;;page_walker_loads.itlb_l3;272769624;29.40;33.315;K/sec
+    17.024507456;12533;;machine_clears.smc;206383713;22.24;13.640;K/sec
+    17.024507456;178015;;dtlb_load_misses.walk_completed_2m_4m;200024575;21.56;193.736;K/sec
+    17.024507456;158233;;page_walker_loads.dtlb_l3;192954641;20.80;172.207;K/sec
+    17.024507456;80060261;;int_misc.recovery_cycles_any;193753341;20.88;87.130;M/sec
+    17.024507456;88797359;;cpu_clk_unhalted.one_thread_active;193417125;20.85;96.639;M/sec
+    17.024507456;1290421534;;topdown-fetch-bubbles;197425161;21.28;0.0;frontend bound
+    17.024507456;291524129;;uops_executed_port.port_1;199678454;21.52;317.269;M/sec
+    17.024507456;20807462;;br_inst_exec.all_indirect_near_return;204205876;22.01;22.645;M/sec
+    17.024507456;2600621;;arith.fpu_div_active;205574906;22.15;2.830;M/sec
+    17.024507456;1024605912;;resource_stalls.any;209085188;22.53;1.115;G/sec
+    17.024507456;13874;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;207935805;22.41;15.099;K/sec
+    17.024507456;467020456;;cycle_activity.stalls_l1d_miss;201578507;21.72;508.263;M/sec
+    17.024507456;2715412365;;uops_executed.core;207550891;22.37;2.955;G/sec
+    17.024507456;1895967189;;instructions;265545287;28.62;;
+    18.025703020;919.43;msec;cpu-clock;919910501;100.00;0.919;CPUs utilized
+    18.025703020;919.86;msec;task-clock;919864248;100.00;0.920;CPUs utilized
+    18.025703020;871;;context-switches;919848683;100.00;947.104;/sec
+    18.025703020;1212;;itlb_misses.walk_completed_2m_4m;251158776;27.06;1.318;K/sec
+    18.025703020;642;;dtlb_load_misses.walk_completed_1g;250117031;26.94;698.095;/sec
+    18.025703020;12012;;itlb_misses.stlb_hit_2m;248983847;26.82;13.062;K/sec
+    18.025703020;32064;;page_walker_loads.itlb_l3;251631520;27.11;34.866;K/sec
+    18.025703020;14054;;machine_clears.smc;202234552;21.79;15.282;K/sec
+    18.025703020;191464;;dtlb_load_misses.walk_completed_2m_4m;202896590;21.86;208.193;K/sec
+    18.025703020;167429;;page_walker_loads.dtlb_l3;205447567;22.13;182.058;K/sec
+    18.025703020;80098352;;int_misc.recovery_cycles_any;208049250;22.41;87.097;M/sec
+    18.025703020;88649722;;cpu_clk_unhalted.one_thread_active;211524589;22.79;96.396;M/sec
+    18.025703020;1387598171;;topdown-fetch-bubbles;215657210;23.23;0.0;frontend bound
+    18.025703020;324576619;;uops_executed_port.port_1;217103481;23.39;352.937;M/sec
+    18.025703020;22229135;;br_inst_exec.all_indirect_near_return;216493325;23.32;24.171;M/sec
+    18.025703020;2633852;;arith.fpu_div_active;212215643;22.86;2.864;M/sec
+    18.025703020;1093022804;;resource_stalls.any;210702934;22.70;1.189;G/sec
+    18.025703020;16683;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;206241512;22.22;18.141;K/sec
+    18.025703020;489275707;;cycle_activity.stalls_l1d_miss;201790797;21.74;532.026;M/sec
+    18.025703020;2719947002;;uops_executed.core;200906607;21.65;2.958;G/sec
+    18.025703020;1896292942;;instructions;253749734;27.34;;
+    19.026139807;934.22;msec;cpu-clock;934681218;100.00;0.934;CPUs utilized
+    19.026139807;934.70;msec;task-clock;934702265;100.00;0.935;CPUs utilized
+    19.026139807;806;;context-switches;934720920;100.00;862.530;/sec
+    19.026139807;952;;itlb_misses.walk_completed_2m_4m;271178356;28.76;1.019;K/sec
+    19.026139807;588;;dtlb_load_misses.walk_completed_1g;270922996;28.73;629.240;/sec
+    19.026139807;8464;;itlb_misses.stlb_hit_2m;263666638;27.96;9.058;K/sec
+    19.026139807;26980;;page_walker_loads.itlb_l3;268982253;28.53;28.872;K/sec
+    19.026139807;11111;;machine_clears.smc;210865091;22.36;11.890;K/sec
+    19.026139807;174860;;dtlb_load_misses.walk_completed_2m_4m;211531083;22.43;187.124;K/sec
+    19.026139807;150969;;page_walker_loads.dtlb_l3;225154267;23.88;161.557;K/sec
+    19.026139807;79767516;;int_misc.recovery_cycles_any;216318490;22.94;85.362;M/sec
+    19.026139807;90943152;;cpu_clk_unhalted.one_thread_active;214660543;22.76;97.322;M/sec
+    19.026139807;1299025537;;topdown-fetch-bubbles;208254319;22.09;0.0;frontend bound
+    19.026139807;296027033;;uops_executed_port.port_1;196390951;20.83;316.789;M/sec
+    19.026139807;21226846;;br_inst_exec.all_indirect_near_return;198720787;21.07;22.716;M/sec
+    19.026139807;2587317;;arith.fpu_div_active;196792710;20.87;2.769;M/sec
+    19.026139807;907825662;;resource_stalls.any;199731485;21.18;971.497;M/sec
+    19.026139807;15836;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;203531768;21.58;16.947;K/sec
+    19.026139807;404623193;;cycle_activity.stalls_l1d_miss;205853954;21.83;433.002;M/sec
+    19.026139807;2719199615;;uops_executed.core;209731536;22.24;2.910;G/sec
+    19.026139807;1888753528;;instructions;264597413;28.06;;
+    20.027578855;890.63;msec;cpu-clock;891160815;100.00;0.891;CPUs utilized
+    20.027578855;891.14;msec;task-clock;891138837;100.00;0.891;CPUs utilized
+    20.027578855;832;;context-switches;891120969;100.00;933.905;/sec
+    20.027578855;1219;;itlb_misses.walk_completed_2m_4m;250766273;27.88;1.368;K/sec
+    20.027578855;603;;dtlb_load_misses.walk_completed_1g;247323521;27.50;676.857;/sec
+    20.027578855;10249;;itlb_misses.stlb_hit_2m;243511063;27.07;11.504;K/sec
+    20.027578855;29821;;page_walker_loads.itlb_l3;245233535;27.27;33.474;K/sec
+    20.027578855;10607;;machine_clears.smc;196805625;21.88;11.906;K/sec
+    20.027578855;169517;;dtlb_load_misses.walk_completed_2m_4m;195962804;21.79;190.280;K/sec
+    20.027578855;149543;;page_walker_loads.dtlb_l3;198404685;22.06;167.859;K/sec
+    20.027578855;76142971;;int_misc.recovery_cycles_any;197002247;21.90;85.469;M/sec
+    20.027578855;86488716;;cpu_clk_unhalted.one_thread_active;193724389;21.54;97.082;M/sec
+    20.027578855;1294141951;;topdown-fetch-bubbles;200366615;22.28;0.0;frontend bound
+    20.027578855;299909784;;uops_executed_port.port_1;201978356;22.46;336.643;M/sec
+    20.027578855;21050122;;br_inst_exec.all_indirect_near_return;205660909;22.87;23.628;M/sec
+    20.027578855;2594164;;arith.fpu_div_active;206706498;22.98;2.912;M/sec
+    20.027578855;933725256;;resource_stalls.any;204389848;22.72;1.048;G/sec
+    20.027578855;20217;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;204747836;22.76;22.693;K/sec
+    20.027578855;427089412;;cycle_activity.stalls_l1d_miss;201625956;22.42;479.400;M/sec
+    20.027578855;2564093870;;uops_executed.core;202757920;22.54;2.878;G/sec
+    20.027578855;1795014813;;instructions;254588392;28.30;;
+    21.029122569;927.19;msec;cpu-clock;927682945;100.00;0.927;CPUs utilized
+    21.029122569;927.67;msec;task-clock;927666175;100.00;0.928;CPUs utilized
+    21.029122569;864;;context-switches;927650246;100.00;931.610;/sec
+    21.029122569;1095;;itlb_misses.walk_completed_2m_4m;254590792;27.20;1.181;K/sec
+    21.029122569;603;;dtlb_load_misses.walk_completed_1g;259065358;27.68;650.186;/sec
+    21.029122569;10815;;itlb_misses.stlb_hit_2m;257705563;27.53;11.661;K/sec
+    21.029122569;28990;;page_walker_loads.itlb_l3;264301342;28.24;31.259;K/sec
+    21.029122569;13137;;machine_clears.smc;212283922;22.68;14.165;K/sec
+    21.029122569;179048;;dtlb_load_misses.walk_completed_2m_4m;206961340;22.11;193.059;K/sec
+    21.029122569;155746;;page_walker_loads.dtlb_l3;208338299;22.26;167.933;K/sec
+    21.029122569;79365490;;int_misc.recovery_cycles_any;207124898;22.13;85.576;M/sec
+    21.029122569;89962413;;cpu_clk_unhalted.one_thread_active;215491593;23.03;97.002;M/sec
+    21.029122569;1394207495;;topdown-fetch-bubbles;216463241;23.13;0.0;frontend bound
+    21.029122569;331030788;;uops_executed_port.port_1;210917920;22.54;356.935;M/sec
+    21.029122569;23336405;;br_inst_exec.all_indirect_near_return;207505586;22.18;25.163;M/sec
+    21.029122569;2789243;;arith.fpu_div_active;199854281;21.36;3.008;M/sec
+    21.029122569;1024464952;;resource_stalls.any;202188282;21.61;1.105;G/sec
+    21.029122569;17233;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;206936218;22.12;18.582;K/sec
+    21.029122569;469921788;;cycle_activity.stalls_l1d_miss;208514210;22.29;506.694;M/sec
+    21.029122569;2706233344;;uops_executed.core;205224711;21.94;2.918;G/sec
+    21.029122569;1870714167;;instructions;254091229;27.16;;
+    22.030569776;953.55;msec;cpu-clock;954031077;100.00;0.954;CPUs utilized
+    22.030569776;954.07;msec;task-clock;954074615;100.00;0.954;CPUs utilized
+    22.030569776;831;;context-switches;954110062;100.00;871.241;/sec
+    22.030569776;1029;;itlb_misses.walk_completed_2m_4m;273801414;28.45;1.079;K/sec
+    22.030569776;579;;dtlb_load_misses.walk_completed_1g;267295700;27.78;607.038;/sec
+    22.030569776;11555;;itlb_misses.stlb_hit_2m;266760103;27.72;12.115;K/sec
+    22.030569776;29274;;page_walker_loads.itlb_l3;266030632;27.64;30.692;K/sec
+    22.030569776;14177;;machine_clears.smc;208201131;21.63;14.864;K/sec
+    22.030569776;173899;;dtlb_load_misses.walk_completed_2m_4m;209538412;21.77;182.320;K/sec
+    22.030569776;148927;;page_walker_loads.dtlb_l3;206672377;21.47;156.139;K/sec
+    22.030569776;79436896;;int_misc.recovery_cycles_any;205717429;21.37;83.284;M/sec
+    22.030569776;92470617;;cpu_clk_unhalted.one_thread_active;205150790;21.31;96.949;M/sec
+    22.030569776;1381006542;;topdown-fetch-bubbles;208995947;21.71;0.0;frontend bound
+    22.030569776;321581219;;uops_executed_port.port_1;214476233;22.28;337.154;M/sec
+    22.030569776;22443242;;br_inst_exec.all_indirect_near_return;211871532;22.01;23.530;M/sec
+    22.030569776;2610357;;arith.fpu_div_active;222215857;23.08;2.737;M/sec
+    22.030569776;969830967;;resource_stalls.any;220074808;22.86;1.017;G/sec
+    22.030569776;19629;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;220416942;22.89;20.580;K/sec
+    22.030569776;409199929;;cycle_activity.stalls_l1d_miss;224985356;23.37;429.016;M/sec
+    22.030569776;2658255054;;uops_executed.core;217684029;22.61;2.787;G/sec
+    22.030569776;1877124647;;instructions;276242284;28.69;;
+    23.032118823;968.40;msec;cpu-clock;968923684;100.00;0.968;CPUs utilized
+    23.032118823;968.94;msec;task-clock;968939024;100.00;0.969;CPUs utilized
+    23.032118823;861;;context-switches;968958349;100.00;888.846;/sec
+    23.032118823;1000;;itlb_misses.walk_completed_2m_4m;275544553;28.19;1.032;K/sec
+    23.032118823;568;;dtlb_load_misses.walk_completed_1g;273368254;27.96;586.370;/sec
+    23.032118823;8046;;itlb_misses.stlb_hit_2m;273244598;27.95;8.306;K/sec
+    23.032118823;27392;;page_walker_loads.itlb_l3;280871996;28.73;28.278;K/sec
+    23.032118823;10738;;machine_clears.smc;217490609;22.25;11.085;K/sec
+    23.032118823;177911;;dtlb_load_misses.walk_completed_2m_4m;218467205;22.35;183.665;K/sec
+    23.032118823;162076;;page_walker_loads.dtlb_l3;215855412;22.08;167.318;K/sec
+    23.032118823;78723686;;int_misc.recovery_cycles_any;213292857;21.82;81.270;M/sec
+    23.032118823;94576600;;cpu_clk_unhalted.one_thread_active;216397513;22.13;97.635;M/sec
+    23.032118823;1327562186;;topdown-fetch-bubbles;215679079;22.06;0.0;frontend bound
+    23.032118823;307863917;;uops_executed_port.port_1;218041647;22.30;317.821;M/sec
+    23.032118823;21541734;;br_inst_exec.all_indirect_near_return;217363777;22.23;22.238;M/sec
+    23.032118823;2535955;;arith.fpu_div_active;211549056;21.64;2.618;M/sec
+    23.032118823;849138672;;resource_stalls.any;216431007;22.14;876.601;M/sec
+    23.032118823;18391;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;215583256;22.05;18.986;K/sec
+    23.032118823;384122188;;cycle_activity.stalls_l1d_miss;216303531;22.12;396.545;M/sec
+    23.032118823;2542051277;;uops_executed.core;216295216;22.12;2.624;G/sec
+    23.032118823;1770712620;;instructions;270846198;27.70;;
+    24.033643138;934.53;msec;cpu-clock;935045700;100.00;0.935;CPUs utilized
+    24.033643138;935.03;msec;task-clock;935031192;100.00;0.935;CPUs utilized
+    24.033643138;876;;context-switches;935013524;100.00;937.117;/sec
+    24.033643138;1272;;itlb_misses.walk_completed_2m_4m;272022562;28.83;1.361;K/sec
+    24.033643138;700;;dtlb_load_misses.walk_completed_1g;265228103;28.11;748.838;/sec
+    24.033643138;14952;;itlb_misses.stlb_hit_2m;256673150;27.21;15.995;K/sec
+    24.033643138;29871;;page_walker_loads.itlb_l3;254742236;27.00;31.955;K/sec
+    24.033643138;14759;;machine_clears.smc;204544365;21.68;15.789;K/sec
+    24.033643138;185641;;dtlb_load_misses.walk_completed_2m_4m;204253812;21.65;198.593;K/sec
+    24.033643138;162710;;page_walker_loads.dtlb_l3;206918083;21.93;174.062;K/sec
+    24.033643138;84173569;;int_misc.recovery_cycles_any;209065503;22.16;90.046;M/sec
+    24.033643138;90930568;;cpu_clk_unhalted.one_thread_active;211834314;22.45;97.275;M/sec
+    24.033643138;1411795123;;topdown-fetch-bubbles;212255605;22.50;0.0;frontend bound
+    24.033643138;321547610;;uops_executed_port.port_1;210936031;22.36;343.982;M/sec
+    24.033643138;22504272;;br_inst_exec.all_indirect_near_return;207012681;21.94;24.074;M/sec
+    24.033643138;2710079;;arith.fpu_div_active;197750139;20.96;2.899;M/sec
+    24.033643138;1147754518;;resource_stalls.any;204681509;21.70;1.228;G/sec
+    24.033643138;15235;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;210419054;22.30;16.298;K/sec
+    24.033643138;507798758;;cycle_activity.stalls_l1d_miss;218243428;23.13;543.227;M/sec
+    24.033643138;2753576976;;uops_executed.core;226167750;23.97;2.946;G/sec
+    24.033643138;1958479320;;instructions;279040912;29.58;;
+    25.035381117;920.83;msec;cpu-clock;921363153;100.00;0.921;CPUs utilized
+    25.035381117;921.34;msec;task-clock;921342976;100.00;0.921;CPUs utilized
+    25.035381117;879;;context-switches;921329129;100.00;954.307;/sec
+    25.035381117;1246;;itlb_misses.walk_completed_2m_4m;262649404;28.24;1.353;K/sec
+    25.035381117;638;;dtlb_load_misses.walk_completed_1g;262277482;28.20;692.660;/sec
+    25.035381117;9741;;itlb_misses.stlb_hit_2m;258705267;27.82;10.576;K/sec
+    25.035381117;31942;;page_walker_loads.itlb_l3;261079039;28.08;34.679;K/sec
+    25.035381117;13142;;machine_clears.smc;209363344;22.51;14.268;K/sec
+    25.035381117;183892;;dtlb_load_misses.walk_completed_2m_4m;209919411;22.57;199.647;K/sec
+    25.035381117;160553;;page_walker_loads.dtlb_l3;210300778;22.62;174.308;K/sec
+    25.035381117;79020966;;int_misc.recovery_cycles_any;210061221;22.59;85.791;M/sec
+    25.035381117;89392449;;cpu_clk_unhalted.one_thread_active;205069573;22.05;97.051;M/sec
+    25.035381117;1391820922;;topdown-fetch-bubbles;209413906;22.52;0.0;frontend bound
+    25.035381117;335183629;;uops_executed_port.port_1;208302949;22.40;363.900;M/sec
+    25.035381117;23029624;;br_inst_exec.all_indirect_near_return;208251765;22.40;25.003;M/sec
+    25.035381117;2608365;;arith.fpu_div_active;205782127;22.13;2.832;M/sec
+    25.035381117;1053616718;;resource_stalls.any;196721610;21.16;1.144;G/sec
+    25.035381117;17347;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;197852773;21.28;18.833;K/sec
+    25.035381117;452516132;;cycle_activity.stalls_l1d_miss;203393657;21.88;491.285;M/sec
+    25.035381117;2659001814;;uops_executed.core;200607403;21.58;2.887;G/sec
+    25.035381117;1839744865;;instructions;255138537;27.45;;
+    26.037112571;858.07;msec;cpu-clock;858575802;100.00;0.858;CPUs utilized
+    26.037112571;858.61;msec;task-clock;858609108;100.00;0.859;CPUs utilized
+    26.037112571;813;;context-switches;858637809;100.00;947.177;/sec
+    26.037112571;1131;;itlb_misses.walk_completed_2m_4m;245882070;28.36;1.318;K/sec
+    26.037112571;628;;dtlb_load_misses.walk_completed_1g;242797054;28.00;731.645;/sec
+    26.037112571;12074;;itlb_misses.stlb_hit_2m;235683264;27.18;14.067;K/sec
+    26.037112571;29130;;page_walker_loads.itlb_l3;232766518;26.84;33.938;K/sec
+    26.037112571;11980;;machine_clears.smc;189338908;21.84;13.957;K/sec
+    26.037112571;178745;;dtlb_load_misses.walk_completed_2m_4m;185641802;21.41;208.245;K/sec
+    26.037112571;158568;;page_walker_loads.dtlb_l3;188637975;21.75;184.738;K/sec
+    26.037112571;74709215;;int_misc.recovery_cycles_any;187603427;21.64;87.039;M/sec
+    26.037112571;82928910;;cpu_clk_unhalted.one_thread_active;184674366;21.30;96.615;M/sec
+    26.037112571;1271643286;;topdown-fetch-bubbles;188708060;21.76;0.0;frontend bound
+    26.037112571;294214730;;uops_executed_port.port_1;189199747;21.82;342.772;M/sec
+    26.037112571;20710605;;br_inst_exec.all_indirect_near_return;195002879;22.49;24.129;M/sec
+    26.037112571;2431680;;arith.fpu_div_active;199752425;23.04;2.833;M/sec
+    26.037112571;1001291368;;resource_stalls.any;198579973;22.90;1.167;G/sec
+    26.037112571;15811;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;200327906;23.10;18.420;K/sec
+    26.037112571;435217628;;cycle_activity.stalls_l1d_miss;201955760;23.29;507.046;M/sec
+    26.037112571;2550030674;;uops_executed.core;201174759;23.20;2.971;G/sec
+    26.037112571;1780762431;;instructions;249144019;28.73;;
+    27.038897119;894.39;msec;cpu-clock;894900599;100.00;0.894;CPUs utilized
+    27.038897119;894.90;msec;task-clock;894903488;100.00;0.895;CPUs utilized
+    27.038897119;889;;context-switches;894906598;100.00;993.688;/sec
+    27.038897119;1196;;itlb_misses.walk_completed_2m_4m;249189166;27.58;1.337;K/sec
+    27.038897119;562;;dtlb_load_misses.walk_completed_1g;253933192;28.10;628.181;/sec
+    27.038897119;12508;;itlb_misses.stlb_hit_2m;252331176;27.93;13.981;K/sec
+    27.038897119;30036;;page_walker_loads.itlb_l3;250956580;27.77;33.573;K/sec
+    27.038897119;15036;;machine_clears.smc;195183682;21.60;16.807;K/sec
+    27.038897119;181382;;dtlb_load_misses.walk_completed_2m_4m;197826152;21.89;202.741;K/sec
+    27.038897119;151289;;page_walker_loads.dtlb_l3;203316043;22.50;169.105;K/sec
+    27.038897119;82514631;;int_misc.recovery_cycles_any;209045486;23.13;92.231;M/sec
+    27.038897119;85862174;;cpu_clk_unhalted.one_thread_active;209393109;23.17;95.973;M/sec
+    27.038897119;1387273960;;topdown-fetch-bubbles;209255752;23.15;0.0;frontend bound
+    27.038897119;322693429;;uops_executed_port.port_1;206114238;22.81;360.693;M/sec
+    27.038897119;22493660;;br_inst_exec.all_indirect_near_return;209353821;23.16;25.142;M/sec
+    27.038897119;2670107;;arith.fpu_div_active;202898977;22.45;2.985;M/sec
+    27.038897119;937331688;;resource_stalls.any;198733657;21.99;1.048;G/sec
+    27.038897119;21037;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;190978278;21.13;23.514;K/sec
+    27.038897119;384636795;;cycle_activity.stalls_l1d_miss;187439739;20.74;429.931;M/sec
+    27.038897119;2614898930;;uops_executed.core;189142419;20.92;2.923;G/sec
+    27.038897119;1837333738;;instructions;245728316;27.19;;
+    28.040718784;866.65;msec;cpu-clock;867201211;100.00;0.867;CPUs utilized
+    28.040718784;867.14;msec;task-clock;867140823;100.00;0.867;CPUs utilized
+    28.040718784;855;;context-switches;867085755;100.00;986.276;/sec
+    28.040718784;1171;;itlb_misses.walk_completed_2m_4m;245127867;28.00;1.351;K/sec
+    28.040718784;637;;dtlb_load_misses.walk_completed_1g;243085280;27.77;734.805;/sec
+    28.040718784;12229;;itlb_misses.stlb_hit_2m;242556690;27.71;14.107;K/sec
+    28.040718784;27754;;page_walker_loads.itlb_l3;236541160;27.03;32.015;K/sec
+    28.040718784;12141;;machine_clears.smc;190006689;21.71;14.005;K/sec
+    28.040718784;172029;;dtlb_load_misses.walk_completed_2m_4m;188815379;21.58;198.442;K/sec
+    28.040718784;148923;;page_walker_loads.dtlb_l3;193375998;22.10;171.789;K/sec
+    28.040718784;76240115;;int_misc.recovery_cycles_any;197752027;22.60;87.946;M/sec
+    28.040718784;83404165;;cpu_clk_unhalted.one_thread_active;196307590;22.43;96.210;M/sec
+    28.040718784;1313334023;;topdown-fetch-bubbles;198762145;22.72;0.0;frontend bound
+    28.040718784;311776490;;uops_executed_port.port_1;195227905;22.31;359.646;M/sec
+    28.040718784;22175983;;br_inst_exec.all_indirect_near_return;194716315;22.25;25.581;M/sec
+    28.040718784;2625108;;arith.fpu_div_active;195503305;22.34;3.028;M/sec
+    28.040718784;855940386;;resource_stalls.any;195478999;22.34;987.361;M/sec
+    28.040718784;14127;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;197420472;22.57;16.296;K/sec
+    28.040718784;360110090;;cycle_activity.stalls_l1d_miss;192352804;21.99;415.401;M/sec
+    28.040718784;2640008341;;uops_executed.core;197709162;22.60;3.045;G/sec
+    28.040718784;1838264373;;instructions;248689054;28.43;;
+    29.041611991;942.95;msec;cpu-clock;943508298;100.00;0.943;CPUs utilized
+    29.041611991;943.56;msec;task-clock;943563746;100.00;0.944;CPUs utilized
+    29.041611991;932;;context-switches;943614313;100.00;988.067;/sec
+    29.041611991;1064;;itlb_misses.walk_completed_2m_4m;277616038;29.13;1.128;K/sec
+    29.041611991;575;;dtlb_load_misses.walk_completed_1g;268203562;28.14;609.591;/sec
+    29.041611991;9681;;itlb_misses.stlb_hit_2m;265687984;27.88;10.263;K/sec
+    29.041611991;27756;;page_walker_loads.itlb_l3;258430236;27.11;29.426;K/sec
+    29.041611991;12866;;machine_clears.smc;210387434;22.07;13.640;K/sec
+    29.041611991;173830;;dtlb_load_misses.walk_completed_2m_4m;207995316;21.82;184.287;K/sec
+    29.041611991;151298;;page_walker_loads.dtlb_l3;204014888;21.40;160.400;K/sec
+    29.041611991;73185112;;int_misc.recovery_cycles_any;199299311;20.91;77.588;M/sec
+    29.041611991;91154276;;cpu_clk_unhalted.one_thread_active;198181074;20.79;96.638;M/sec
+    29.041611991;1309846183;;topdown-fetch-bubbles;204221655;21.42;0.0;frontend bound
+    29.041611991;314147981;;uops_executed_port.port_1;206776886;21.69;333.046;M/sec
+    29.041611991;21933847;;br_inst_exec.all_indirect_near_return;214716608;22.52;23.253;M/sec
+    29.041611991;2547253;;arith.fpu_div_active;214828543;22.53;2.700;M/sec
+    29.041611991;855347734;;resource_stalls.any;212690969;22.31;906.804;M/sec
+    29.041611991;21266;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;219067855;22.98;22.545;K/sec
+    29.041611991;329794789;;cycle_activity.stalls_l1d_miss;224422884;23.54;349.635;M/sec
+    29.041611991;2686484961;;uops_executed.core;226904246;23.80;2.848;G/sec
+    29.041611991;1888579894;;instructions;277247165;29.08;;
+    30.043381348;909.82;msec;cpu-clock;910335852;100.00;0.910;CPUs utilized
+    30.043381348;910.28;msec;task-clock;910280404;100.00;0.910;CPUs utilized
+    30.043381348;926;;context-switches;910229837;100.00;1.018;K/sec
+    30.043381348;1306;;itlb_misses.walk_completed_2m_4m;258945312;28.16;1.435;K/sec
+    30.043381348;708;;dtlb_load_misses.walk_completed_1g;260804047;28.37;777.978;/sec
+    30.043381348;14553;;itlb_misses.stlb_hit_2m;263168377;28.63;15.991;K/sec
+    30.043381348;34836;;page_walker_loads.itlb_l3;262747333;28.58;38.279;K/sec
+    30.043381348;15459;;machine_clears.smc;206689579;22.48;16.987;K/sec
+    30.043381348;195111;;dtlb_load_misses.walk_completed_2m_4m;206150156;22.43;214.396;K/sec
+    30.043381348;169613;;page_walker_loads.dtlb_l3;203969474;22.19;186.377;K/sec
+    30.043381348;85183091;;int_misc.recovery_cycles_any;203002840;22.09;93.602;M/sec
+    30.043381348;87417284;;cpu_clk_unhalted.one_thread_active;197649720;21.51;96.057;M/sec
+    30.043381348;1460712543;;topdown-fetch-bubbles;197463452;21.49;0.0;frontend bound
+    30.043381348;341292842;;uops_executed_port.port_1;200946273;21.87;375.026;M/sec
+    30.043381348;24275952;;br_inst_exec.all_indirect_near_return;203147663;22.11;26.675;M/sec
+    30.043381348;2830479;;arith.fpu_div_active;203661690;22.17;3.110;M/sec
+    30.043381348;1008512807;;resource_stalls.any;205906256;22.41;1.108;G/sec
+    30.043381348;18042;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;203128405;22.11;19.825;K/sec
+    30.043381348;415010619;;cycle_activity.stalls_l1d_miss;198682298;21.63;456.030;M/sec
+    30.043381348;2945946901;;uops_executed.core;199595141;21.73;3.237;G/sec
+    30.043381348;2010512726;;instructions;251158423;27.34;;
+    31.045059988;874.77;msec;cpu-clock;875300784;100.00;0.875;CPUs utilized
+    31.045059988;875.33;msec;task-clock;875325504;100.00;0.875;CPUs utilized
+    31.045059988;886;;context-switches;875348736;100.00;1.013;K/sec
+    31.045059988;1215;;itlb_misses.walk_completed_2m_4m;239286677;27.06;1.388;K/sec
+    31.045059988;626;;dtlb_load_misses.walk_completed_1g;242940669;27.48;715.387;/sec
+    31.045059988;13035;;itlb_misses.stlb_hit_2m;246429786;27.87;14.896;K/sec
+    31.045059988;27684;;page_walker_loads.itlb_l3;245337392;27.75;31.637;K/sec
+    31.045059988;14009;;machine_clears.smc;189353269;21.41;16.009;K/sec
+    31.045059988;177704;;dtlb_load_misses.walk_completed_2m_4m;191355836;21.64;203.079;K/sec
+    31.045059988;152526;;page_walker_loads.dtlb_l3;194098421;21.95;174.305;K/sec
+    31.045059988;80991827;;int_misc.recovery_cycles_any;199118844;22.52;92.557;M/sec
+    31.045059988;84714129;;cpu_clk_unhalted.one_thread_active;207847663;23.50;96.811;M/sec
+    31.045059988;1395222655;;topdown-fetch-bubbles;209195264;23.65;0.0;frontend bound
+    31.045059988;337871198;;uops_executed_port.port_1;208665186;23.59;386.116;M/sec
+    31.045059988;23338073;;br_inst_exec.all_indirect_near_return;205204176;23.20;26.671;M/sec
+    31.045059988;2762828;;arith.fpu_div_active;199085041;22.51;3.157;M/sec
+    31.045059988;922642759;;resource_stalls.any;195038747;22.05;1.054;G/sec
+    31.045059988;19786;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;190740445;21.57;22.611;K/sec
+    31.045059988;376044836;;cycle_activity.stalls_l1d_miss;187353906;21.18;429.741;M/sec
+    31.045059988;2746257144;;uops_executed.core;186364998;21.07;3.138;G/sec
+    31.045059988;1882300639;;instructions;237718522;26.87;;
+    32.046813553;926.37;msec;cpu-clock;927032280;100.00;0.926;CPUs utilized
+    32.046813553;927.07;msec;task-clock;927065526;100.00;0.927;CPUs utilized
+    32.046813553;843;;context-switches;927095574;100.00;909.660;/sec
+    32.046813553;1068;;itlb_misses.walk_completed_2m_4m;260127024;27.81;1.152;K/sec
+    32.046813553;593;;dtlb_load_misses.walk_completed_1g;253935488;27.15;639.891;/sec
+    32.046813553;10256;;itlb_misses.stlb_hit_2m;258940024;27.68;11.067;K/sec
+    32.046813553;27706;;page_walker_loads.itlb_l3;255963157;27.36;29.897;K/sec
+    32.046813553;14475;;machine_clears.smc;212555609;22.72;15.620;K/sec
+    32.046813553;177708;;dtlb_load_misses.walk_completed_2m_4m;215526175;23.04;191.760;K/sec
+    32.046813553;158966;;page_walker_loads.dtlb_l3;214105858;22.89;171.536;K/sec
+    32.046813553;79672087;;int_misc.recovery_cycles_any;214913764;22.97;85.972;M/sec
+    32.046813553;89388112;;cpu_clk_unhalted.one_thread_active;209359162;22.38;96.456;M/sec
+    32.046813553;1369969549;;topdown-fetch-bubbles;206425662;22.06;0.0;frontend bound
+    32.046813553;336868326;;uops_executed_port.port_1;204351573;21.84;363.506;M/sec
+    32.046813553;23671816;;br_inst_exec.all_indirect_near_return;201816698;21.57;25.544;M/sec
+    32.046813553;2853090;;arith.fpu_div_active;199162501;21.28;3.079;M/sec
+    32.046813553;872292318;;resource_stalls.any;205218494;21.93;941.269;M/sec
+    32.046813553;15977;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;208854940;22.32;17.240;K/sec
+    32.046813553;381987422;;cycle_activity.stalls_l1d_miss;208599721;22.29;412.193;M/sec
+    32.046813553;2904133048;;uops_executed.core;212369379;22.69;3.134;G/sec
+    32.046813553;1995430807;;instructions;262266642;28.03;;
+    33.048558757;883.16;msec;cpu-clock;883689479;100.00;0.883;CPUs utilized
+    33.048558757;883.66;msec;task-clock;883656043;100.00;0.884;CPUs utilized
+    33.048558757;822;;context-switches;883626465;100.00;930.486;/sec
+    33.048558757;1105;;itlb_misses.walk_completed_2m_4m;247630079;27.76;1.251;K/sec
+    33.048558757;687;;dtlb_load_misses.walk_completed_1g;246675053;27.65;777.669;/sec
+    33.048558757;11404;;itlb_misses.stlb_hit_2m;243957120;27.35;12.909;K/sec
+    33.048558757;29615;;page_walker_loads.itlb_l3;246135103;27.59;33.524;K/sec
+    33.048558757;13063;;machine_clears.smc;198484695;22.25;14.787;K/sec
+    33.048558757;173008;;dtlb_load_misses.walk_completed_2m_4m;199156037;22.33;195.841;K/sec
+    33.048558757;142442;;page_walker_loads.dtlb_l3;198686583;22.28;161.241;K/sec
+    33.048558757;78937207;;int_misc.recovery_cycles_any;201008448;22.54;89.355;M/sec
+    33.048558757;84909195;;cpu_clk_unhalted.one_thread_active;201471657;22.59;96.115;M/sec
+    33.048558757;1278773335;;topdown-fetch-bubbles;198582875;22.27;0.0;frontend bound
+    33.048558757;306774849;;uops_executed_port.port_1;198016021;22.20;347.262;M/sec
+    33.048558757;21326808;;br_inst_exec.all_indirect_near_return;193356409;21.68;24.141;M/sec
+    33.048558757;2710297;;arith.fpu_div_active;194153125;21.77;3.068;M/sec
+    33.048558757;846534920;;resource_stalls.any;196847561;22.08;958.259;M/sec
+    33.048558757;14918;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;198924133;22.31;16.887;K/sec
+    33.048558757;345138390;;cycle_activity.stalls_l1d_miss;203261467;22.80;390.689;M/sec
+    33.048558757;2565855851;;uops_executed.core;200971461;22.54;2.904;G/sec
+    33.048558757;1780669883;;instructions;247288393;27.74;;
+    34.049649308;893.67;msec;cpu-clock;894199306;100.00;0.894;CPUs utilized
+    34.049649308;894.17;msec;task-clock;894174776;100.00;0.894;CPUs utilized
+    34.049649308;858;;context-switches;894151074;100.00;959.816;/sec
+    34.049649308;1147;;itlb_misses.walk_completed_2m_4m;242264728;26.85;1.283;K/sec
+    34.049649308;571;;dtlb_load_misses.walk_completed_1g;244761233;27.12;638.759;/sec
+    34.049649308;14041;;itlb_misses.stlb_hit_2m;253294650;28.07;15.707;K/sec
+    34.049649308;30306;;page_walker_loads.itlb_l3;253823346;28.13;33.902;K/sec
+    34.049649308;13873;;machine_clears.smc;204312442;22.64;15.519;K/sec
+    34.049649308;179689;;dtlb_load_misses.walk_completed_2m_4m;200328549;22.20;201.012;K/sec
+    34.049649308;157930;;page_walker_loads.dtlb_l3;201941851;22.38;176.671;K/sec
+    34.049649308;85927261;;int_misc.recovery_cycles_any;204895397;22.70;96.124;M/sec
+    34.049649308;86043607;;cpu_clk_unhalted.one_thread_active;205345032;22.75;96.254;M/sec
+    34.049649308;1406222673;;topdown-fetch-bubbles;214012597;23.71;0.0;frontend bound
+    34.049649308;339863381;;uops_executed_port.port_1;205881653;22.81;380.194;M/sec
+    34.049649308;23958574;;br_inst_exec.all_indirect_near_return;201181010;22.29;26.802;M/sec
+    34.049649308;2804610;;arith.fpu_div_active;200188309;22.18;3.137;M/sec
+    34.049649308;998675837;;resource_stalls.any;193344700;21.42;1.117;G/sec
+    34.049649308;20439;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;194974710;21.60;22.864;K/sec
+    34.049649308;368336370;;cycle_activity.stalls_l1d_miss;194228901;21.52;412.046;M/sec
+    34.049649308;2689664262;;uops_executed.core;195092243;21.62;3.009;G/sec
+    34.049649308;1922340963;;instructions;244992952;27.15;;
+    35.051387174;833.49;msec;cpu-clock;834021421;100.00;0.833;CPUs utilized
+    35.051387174;834.02;msec;task-clock;834021421;100.00;0.834;CPUs utilized
+    35.051387174;892;;context-switches;834021421;100.00;1.070;K/sec
+    35.051387174;1298;;itlb_misses.walk_completed_2m_4m;239563513;28.42;1.557;K/sec
+    35.051387174;723;;dtlb_load_misses.walk_completed_1g;227121059;26.95;867.163;/sec
+    35.051387174;16255;;itlb_misses.stlb_hit_2m;225946707;26.81;19.496;K/sec
+    35.051387174;34101;;page_walker_loads.itlb_l3;219677594;26.07;40.901;K/sec
+    35.051387174;15152;;machine_clears.smc;175250294;20.80;18.173;K/sec
+    35.051387174;197788;;dtlb_load_misses.walk_completed_2m_4m;182970256;21.71;237.226;K/sec
+    35.051387174;166598;;page_walker_loads.dtlb_l3;187143029;22.21;199.817;K/sec
+    35.051387174;82996940;;int_misc.recovery_cycles_any;188717492;22.40;99.546;M/sec
+    35.051387174;79170410;;cpu_clk_unhalted.one_thread_active;191647706;22.74;94.957;M/sec
+    35.051387174;1400324797;;topdown-fetch-bubbles;189960568;22.54;0.0;frontend bound
+    35.051387174;329114567;;uops_executed_port.port_1;185723870;22.04;394.738;M/sec
+    35.051387174;22965833;;br_inst_exec.all_indirect_near_return;188839995;22.41;27.545;M/sec
+    35.051387174;2801417;;arith.fpu_div_active;187499399;22.25;3.360;M/sec
+    35.051387174;1029334346;;resource_stalls.any;187353419;22.24;1.235;G/sec
+    35.051387174;15920;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;199409876;23.67;19.094;K/sec
+    35.051387174;385320842;;cycle_activity.stalls_l1d_miss;195335368;23.19;462.152;M/sec
+    35.051387174;2761153794;;uops_executed.core;198743596;23.59;3.312;G/sec
+    35.051387174;1888819755;;instructions;242820087;28.82;;
+    36.053095638;866.11;msec;cpu-clock;866623543;100.00;0.866;CPUs utilized
+    36.053095638;866.65;msec;task-clock;866648762;100.00;0.867;CPUs utilized
+    36.053095638;833;;context-switches;866671759;100.00;961.472;/sec
+    36.053095638;990;;itlb_misses.walk_completed_2m_4m;240171735;27.45;1.143;K/sec
+    36.053095638;636;;dtlb_load_misses.walk_completed_1g;241820642;27.64;734.089;/sec
+    36.053095638;11730;;itlb_misses.stlb_hit_2m;245179665;28.02;13.539;K/sec
+    36.053095638;28901;;page_walker_loads.itlb_l3;254864449;29.13;33.358;K/sec
+    36.053095638;14936;;machine_clears.smc;206213830;23.57;17.240;K/sec
+    36.053095638;170147;;dtlb_load_misses.walk_completed_2m_4m;209324120;23.92;196.388;K/sec
+    36.053095638;150854;;page_walker_loads.dtlb_l3;207264059;23.69;174.120;K/sec
+    36.053095638;79325777;;int_misc.recovery_cycles_any;199427509;22.79;91.560;M/sec
+    36.053095638;83008943;;cpu_clk_unhalted.one_thread_active;195616430;22.35;95.811;M/sec
+    36.053095638;1396194890;;topdown-fetch-bubbles;193464107;22.11;0.0;frontend bound
+    36.053095638;336374760;;uops_executed_port.port_1;194715810;22.25;388.253;M/sec
+    36.053095638;23647506;;br_inst_exec.all_indirect_near_return;188528980;21.54;27.295;M/sec
+    36.053095638;2742529;;arith.fpu_div_active;186168017;21.27;3.166;M/sec
+    36.053095638;894520786;;resource_stalls.any;184433056;21.07;1.032;G/sec
+    36.053095638;16789;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;180894568;20.67;19.378;K/sec
+    36.053095638;345221534;;cycle_activity.stalls_l1d_miss;187355348;21.41;398.464;M/sec
+    36.053095638;2633998121;;uops_executed.core;185360432;21.18;3.040;G/sec
+    36.053095638;1860790023;;instructions;236052011;26.97;;
+    37.054933962;899.89;msec;cpu-clock;900401632;100.00;0.900;CPUs utilized
+    37.054933962;900.40;msec;task-clock;900404508;100.00;0.900;CPUs utilized
+    37.054933962;882;;context-switches;900396857;100.00;979.839;/sec
+    37.054933962;1119;;itlb_misses.walk_completed_2m_4m;257476968;28.32;1.243;K/sec
+    37.054933962;644;;dtlb_load_misses.walk_completed_1g;252506610;27.77;715.438;/sec
+    37.054933962;8924;;itlb_misses.stlb_hit_2m;251548628;27.66;9.914;K/sec
+    37.054933962;30905;;page_walker_loads.itlb_l3;247584410;27.23;34.333;K/sec
+    37.054933962;14429;;machine_clears.smc;191698695;21.08;16.030;K/sec
+    37.054933962;185675;;dtlb_load_misses.walk_completed_2m_4m;198305370;21.81;206.272;K/sec
+    37.054933962;156009;;page_walker_loads.dtlb_l3;198555177;21.84;173.315;K/sec
+    37.054933962;79916965;;int_misc.recovery_cycles_any;204057695;22.44;88.782;M/sec
+    37.054933962;86670978;;cpu_clk_unhalted.one_thread_active;210764917;23.18;96.285;M/sec
+    37.054933962;1346133207;;topdown-fetch-bubbles;208194659;22.90;0.0;frontend bound
+    37.054933962;319946881;;uops_executed_port.port_1;208690642;22.95;355.438;M/sec
+    37.054933962;22650469;;br_inst_exec.all_indirect_near_return;206836987;22.75;25.163;M/sec
+    37.054933962;2732174;;arith.fpu_div_active;196918298;21.65;3.035;M/sec
+    37.054933962;886752523;;resource_stalls.any;199363401;21.92;985.119;M/sec
+    37.054933962;22389;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;197483250;21.72;24.873;K/sec
+    37.054933962;331465278;;cycle_activity.stalls_l1d_miss;199808252;21.97;368.234;M/sec
+    37.054933962;2755176649;;uops_executed.core;207461711;22.81;3.061;G/sec
+    37.054933962;1904727072;;instructions;261086345;28.71;;
+    38.056581300;833.14;msec;cpu-clock;833628402;100.00;0.833;CPUs utilized
+    38.056581300;833.60;msec;task-clock;833600307;100.00;0.834;CPUs utilized
+    38.056581300;844;;context-switches;833584961;100.00;1.013;K/sec
+    38.056581300;1267;;itlb_misses.walk_completed_2m_4m;237839034;28.25;1.520;K/sec
+    38.056581300;671;;dtlb_load_misses.walk_completed_1g;229303709;27.23;805.163;/sec
+    38.056581300;15392;;itlb_misses.stlb_hit_2m;232203902;27.58;18.470;K/sec
+    38.056581300;33092;;page_walker_loads.itlb_l3;230554290;27.38;39.709;K/sec
+    38.056581300;15020;;machine_clears.smc;178862541;21.24;18.023;K/sec
+    38.056581300;187159;;dtlb_load_misses.walk_completed_2m_4m;187305352;22.25;224.580;K/sec
+    38.056581300;162340;;page_walker_loads.dtlb_l3;182858910;21.72;194.799;K/sec
+    38.056581300;75234726;;int_misc.recovery_cycles_any;185577221;22.04;90.278;M/sec
+    38.056581300;78914926;;cpu_clk_unhalted.one_thread_active;187310628;22.25;94.694;M/sec
+    38.056581300;1362773840;;topdown-fetch-bubbles;187016474;22.22;0.0;frontend bound
+    38.056581300;316074410;;uops_executed_port.port_1;195558141;23.23;379.272;M/sec
+    38.056581300;21966912;;br_inst_exec.all_indirect_near_return;193497336;22.99;26.359;M/sec
+    38.056581300;2617332;;arith.fpu_div_active;193221279;22.96;3.141;M/sec
+    38.056581300;1060168056;;resource_stalls.any;189521147;22.52;1.272;G/sec
+    38.056581300;20869;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;186141005;22.12;25.042;K/sec
+    38.056581300;423342238;;cycle_activity.stalls_l1d_miss;186910769;22.21;507.987;M/sec
+    38.056581300;2823437642;;uops_executed.core;183241887;21.78;3.388;G/sec
+    38.056581300;1964867242;;instructions;232826565;27.67;;
+    39.057637815;981.25;msec;cpu-clock;981894687;100.00;0.981;CPUs utilized
+    39.057637815;981.89;msec;task-clock;981894687;100.00;0.982;CPUs utilized
+    39.057637815;940;;context-switches;981894687;100.00;957.646;/sec
+    39.057637815;1327;;itlb_misses.walk_completed_2m_4m;278593862;28.10;1.352;K/sec
+    39.057637815;669;;dtlb_load_misses.walk_completed_1g;278498121;28.10;681.559;/sec
+    39.057637815;14058;;itlb_misses.stlb_hit_2m;273852645;27.63;14.322;K/sec
+    39.057637815;30904;;page_walker_loads.itlb_l3;275910890;27.83;31.484;K/sec
+    39.057637815;15544;;machine_clears.smc;222174625;22.41;15.836;K/sec
+    39.057637815;183486;;dtlb_load_misses.walk_completed_2m_4m;221070432;22.30;186.931;K/sec
+    39.057637815;161584;;page_walker_loads.dtlb_l3;219467123;22.14;164.617;K/sec
+    39.057637815;86850493;;int_misc.recovery_cycles_any;215911761;21.78;88.481;M/sec
+    39.057637815;94694413;;cpu_clk_unhalted.one_thread_active;215755361;21.77;96.472;M/sec
+    39.057637815;1391039615;;topdown-fetch-bubbles;215850638;21.78;0.0;frontend bound
+    39.057637815;318944654;;uops_executed_port.port_1;218503524;22.04;324.932;M/sec
+    39.057637815;22686756;;br_inst_exec.all_indirect_near_return;213495777;21.54;23.113;M/sec
+    39.057637815;2770990;;arith.fpu_div_active;216849896;21.88;2.823;M/sec
+    39.057637815;933262611;;resource_stalls.any;219178353;22.11;950.783;M/sec
+    39.057637815;21646;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;221820592;22.38;22.052;K/sec
+    39.057637815;392765096;;cycle_activity.stalls_l1d_miss;228192844;23.02;400.138;M/sec
+    39.057637815;2869303451;;uops_executed.core;229921096;23.19;2.923;G/sec
+    39.057637815;1976104482;;instructions;282209617;28.47;;
+    40.059025208;924.74;msec;cpu-clock;925265373;100.00;0.925;CPUs utilized
+    40.059025208;925.30;msec;task-clock;925303735;100.00;0.925;CPUs utilized
+    40.059025208;887;;context-switches;925337796;100.00;958.895;/sec
+    40.059025208;1318;;itlb_misses.walk_completed_2m_4m;246670249;26.40;1.425;K/sec
+    40.059025208;594;;dtlb_load_misses.walk_completed_1g;251536735;26.92;642.146;/sec
+    40.059025208;11049;;itlb_misses.stlb_hit_2m;255665131;27.36;11.945;K/sec
+    40.059025208;30929;;page_walker_loads.itlb_l3;256846890;27.48;33.436;K/sec
+    40.059025208;14485;;machine_clears.smc;212315987;22.72;15.659;K/sec
+    40.059025208;183372;;dtlb_load_misses.walk_completed_2m_4m;207290966;22.18;198.235;K/sec
+    40.059025208;162445;;page_walker_loads.dtlb_l3;207881331;22.24;175.612;K/sec
+    40.059025208;83774596;;int_misc.recovery_cycles_any;211871224;22.67;90.565;M/sec
+    40.059025208;88803759;;cpu_clk_unhalted.one_thread_active;213487091;22.84;96.002;M/sec
+    40.059025208;1409717259;;topdown-fetch-bubbles;215095231;23.01;0.0;frontend bound
+    40.059025208;335097972;;uops_executed_port.port_1;215101848;23.01;362.259;M/sec
+    40.059025208;23247150;;br_inst_exec.all_indirect_near_return;209554033;22.42;25.131;M/sec
+    40.059025208;2906425;;arith.fpu_div_active;210348315;22.50;3.142;M/sec
+    40.059025208;929701426;;resource_stalls.any;209551057;22.42;1.005;G/sec
+    40.059025208;18142;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;208670831;22.32;19.612;K/sec
+    40.059025208;380040492;;cycle_activity.stalls_l1d_miss;206103452;22.05;410.844;M/sec
+    40.059025208;2686827949;;uops_executed.core;200345751;21.43;2.905;G/sec
+    40.059025208;1879840525;;instructions;246233791;26.34;;
+    41.060510368;803.92;msec;cpu-clock;804485342;100.00;0.804;CPUs utilized
+    41.060510368;804.45;msec;task-clock;804446980;100.00;0.804;CPUs utilized
+    41.060510368;882;;context-switches;804412919;100.00;1.097;K/sec
+    41.060510368;1193;;itlb_misses.walk_completed_2m_4m;226892287;27.91;1.483;K/sec
+    41.060510368;689;;dtlb_load_misses.walk_completed_1g;223894545;27.54;856.768;/sec
+    41.060510368;14608;;itlb_misses.stlb_hit_2m;224125615;27.57;18.165;K/sec
+    41.060510368;31776;;page_walker_loads.itlb_l3;222512462;27.38;39.513;K/sec
+    41.060510368;14917;;machine_clears.smc;176308918;21.69;18.549;K/sec
+    41.060510368;178418;;dtlb_load_misses.walk_completed_2m_4m;176891500;21.76;221.862;K/sec
+    41.060510368;156669;;page_walker_loads.dtlb_l3;179305841;22.06;194.817;K/sec
+    41.060510368;80603716;;int_misc.recovery_cycles_any;184162717;22.66;100.230;M/sec
+    41.060510368;76236176;;cpu_clk_unhalted.one_thread_active;193609296;23.82;94.799;M/sec
+    41.060510368;1343056925;;topdown-fetch-bubbles;194052348;23.88;0.0;frontend bound
+    41.060510368;315988205;;uops_executed_port.port_1;188841343;23.24;392.930;M/sec
+    41.060510368;22143486;;br_inst_exec.all_indirect_near_return;183835792;22.62;27.535;M/sec
+    41.060510368;2635701;;arith.fpu_div_active;171009814;21.05;3.277;M/sec
+    41.060510368;983980611;;resource_stalls.any;172747626;21.26;1.224;G/sec
+    41.060510368;20200;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;175256556;21.57;25.119;K/sec
+    41.060510368;395613581;;cycle_activity.stalls_l1d_miss;176268834;21.69;491.943;M/sec
+    41.060510368;2561358889;;uops_executed.core;181192516;22.30;3.185;G/sec
+    41.060510368;1777790349;;instructions;227889538;28.05;;
+    42.061613995;873.06;msec;cpu-clock;873535339;100.00;0.873;CPUs utilized
+    42.061613995;873.54;msec;task-clock;873535339;100.00;0.874;CPUs utilized
+    42.061613995;885;;context-switches;873548444;100.00;1.013;K/sec
+    42.061613995;1374;;itlb_misses.walk_completed_2m_4m;241964857;27.42;1.573;K/sec
+    42.061613995;753;;dtlb_load_misses.walk_completed_1g;242294635;27.46;862.248;/sec
+    42.061613995;14325;;itlb_misses.stlb_hit_2m;244811471;27.74;16.403;K/sec
+    42.061613995;35000;;page_walker_loads.itlb_l3;252774679;28.64;40.078;K/sec
+    42.061613995;14133;;machine_clears.smc;196576768;22.27;16.183;K/sec
+    42.061613995;182520;;dtlb_load_misses.walk_completed_2m_4m;198479842;22.49;209.001;K/sec
+    42.061613995;154246;;page_walker_loads.dtlb_l3;198705524;22.51;176.625;K/sec
+    42.061613995;83722919;;int_misc.recovery_cycles_any;193265560;21.90;95.870;M/sec
+    42.061613995;82686726;;cpu_clk_unhalted.one_thread_active;199195006;22.57;94.683;M/sec
+    42.061613995;1390151398;;topdown-fetch-bubbles;196855045;22.30;0.0;frontend bound
+    42.061613995;329482738;;uops_executed_port.port_1;197236727;22.34;377.285;M/sec
+    42.061613995;22613879;;br_inst_exec.all_indirect_near_return;199425598;22.59;25.895;M/sec
+    42.061613995;2716563;;arith.fpu_div_active;197856441;22.41;3.111;M/sec
+    42.061613995;1008017428;;resource_stalls.any;195748260;22.17;1.154;G/sec
+    42.061613995;17353;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;194842524;22.07;19.871;K/sec
+    42.061613995;409803040;;cycle_activity.stalls_l1d_miss;192385582;21.79;469.259;M/sec
+    42.061613995;2899670393;;uops_executed.core;187852820;21.28;3.320;G/sec
+    42.061613995;1967321299;;instructions;239728199;27.15;;
+    43.062165394;824.56;msec;cpu-clock;825060917;100.00;0.825;CPUs utilized
+    43.062165394;825.06;msec;task-clock;825060917;100.00;0.825;CPUs utilized
+    43.062165394;826;;context-switches;825047812;100.00;1.001;K/sec
+    43.062165394;1397;;itlb_misses.walk_completed_2m_4m;224845081;26.98;1.694;K/sec
+    43.062165394;685;;dtlb_load_misses.walk_completed_1g;227156769;27.26;830.495;/sec
+    43.062165394;15936;;itlb_misses.stlb_hit_2m;225230382;27.03;19.321;K/sec
+    43.062165394;31353;;page_walker_loads.itlb_l3;227755344;27.34;38.012;K/sec
+    43.062165394;12562;;machine_clears.smc;187817756;22.54;15.230;K/sec
+    43.062165394;185077;;dtlb_load_misses.walk_completed_2m_4m;190420238;22.86;224.388;K/sec
+    43.062165394;155794;;page_walker_loads.dtlb_l3;184999023;22.21;188.885;K/sec
+    43.062165394;78320152;;int_misc.recovery_cycles_any;188572895;22.64;94.955;M/sec
+    43.062165394;78435604;;cpu_clk_unhalted.one_thread_active;188324734;22.61;95.095;M/sec
+    43.062165394;1380536126;;topdown-fetch-bubbles;184070815;22.10;0.0;frontend bound
+    43.062165394;326279450;;uops_executed_port.port_1;187477325;22.51;395.582;M/sec
+    43.062165394;22456759;;br_inst_exec.all_indirect_near_return;181316213;21.77;27.227;M/sec
+    43.062165394;2658912;;arith.fpu_div_active;186802325;22.43;3.224;M/sec
+    43.062165394;949659064;;resource_stalls.any;187828835;22.55;1.151;G/sec
+    43.062165394;20724;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;185662276;22.29;25.126;K/sec
+    43.062165394;382586748;;cycle_activity.stalls_l1d_miss;192312380;23.09;463.849;M/sec
+    43.062165394;2659746927;;uops_executed.core;181791570;21.83;3.225;G/sec
+    43.062165394;1856731673;;instructions;224930942;27.01;;
+    44.063543571;880.13;msec;cpu-clock;880695762;100.00;0.880;CPUs utilized
+    44.063543571;880.73;msec;task-clock;880729895;100.00;0.881;CPUs utilized
+    44.063543571;882;;context-switches;880769279;100.00;1.002;K/sec
+    44.063543571;1155;;itlb_misses.walk_completed_2m_4m;249572163;28.05;1.312;K/sec
+    44.063543571;650;;dtlb_load_misses.walk_completed_1g;250518109;28.15;738.277;/sec
+    44.063543571;11876;;itlb_misses.stlb_hit_2m;244716478;27.50;13.489;K/sec
+    44.063543571;31125;;page_walker_loads.itlb_l3;244651313;27.49;35.352;K/sec
+    44.063543571;14057;;machine_clears.smc;193780844;21.77;15.966;K/sec
+    44.063543571;189216;;dtlb_load_misses.walk_completed_2m_4m;200075484;22.48;214.914;K/sec
+    44.063543571;157701;;page_walker_loads.dtlb_l3;205475891;23.09;179.118;K/sec
+    44.063543571;80911206;;int_misc.recovery_cycles_any;201370200;22.63;91.900;M/sec
+    44.063543571;84675316;;cpu_clk_unhalted.one_thread_active;201402719;22.63;96.175;M/sec
+    44.063543571;1380028985;;topdown-fetch-bubbles;197339795;22.17;0.0;frontend bound
+    44.063543571;321045441;;uops_executed_port.port_1;196823431;22.11;364.647;M/sec
+    44.063543571;22236825;;br_inst_exec.all_indirect_near_return;198675107;22.32;25.257;M/sec
+    44.063543571;2590755;;arith.fpu_div_active;200238932;22.50;2.943;M/sec
+    44.063543571;1067380726;;resource_stalls.any;195741977;21.99;1.212;G/sec
+    44.063543571;16805;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;193122478;21.70;19.087;K/sec
+    44.063543571;386427154;;cycle_activity.stalls_l1d_miss;192616404;21.64;438.908;M/sec
+    44.063543571;2684315528;;uops_executed.core;194061813;21.80;3.049;G/sec
+    44.063543571;1891790639;;instructions;242462525;27.24;;
+    45.064466803;834.33;msec;cpu-clock;834822781;100.00;0.834;CPUs utilized
+    45.064466803;834.87;msec;task-clock;834867535;100.00;0.835;CPUs utilized
+    45.064466803;842;;context-switches;834888503;100.00;1.009;K/sec
+    45.064466803;1121;;itlb_misses.walk_completed_2m_4m;230847386;27.38;1.343;K/sec
+    45.064466803;680;;dtlb_load_misses.walk_completed_1g;234055434;27.76;814.765;/sec
+    45.064466803;12846;;itlb_misses.stlb_hit_2m;232817177;27.61;15.392;K/sec
+    45.064466803;33136;;page_walker_loads.itlb_l3;233348677;27.67;39.703;K/sec
+    45.064466803;14718;;machine_clears.smc;185968837;22.05;17.635;K/sec
+    45.064466803;179694;;dtlb_load_misses.walk_completed_2m_4m;187781055;22.27;215.306;K/sec
+    45.064466803;156175;;page_walker_loads.dtlb_l3;191650188;22.73;187.126;K/sec
+    45.064466803;79651996;;int_misc.recovery_cycles_any;190980093;22.65;95.438;M/sec
+    45.064466803;79640646;;cpu_clk_unhalted.one_thread_active;195579621;23.19;95.424;M/sec
+    45.064466803;1345993569;;topdown-fetch-bubbles;196397825;23.29;0.0;frontend bound
+    45.064466803;320891266;;uops_executed_port.port_1;190696307;22.61;384.487;M/sec
+    45.064466803;22173886;;br_inst_exec.all_indirect_near_return;190546610;22.59;26.568;M/sec
+    45.064466803;2598920;;arith.fpu_div_active;184235759;21.85;3.114;M/sec
+    45.064466803;905081027;;resource_stalls.any;182080318;21.59;1.084;G/sec
+    45.064466803;15443;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;180806828;21.44;18.504;K/sec
+    45.064466803;366176472;;cycle_activity.stalls_l1d_miss;181973956;21.58;438.746;M/sec
+    45.064466803;2585840776;;uops_executed.core;183749727;21.79;3.098;G/sec
+    45.064466803;1821378075;;instructions;232929915;27.62;;
+    46.065611098;801.91;msec;cpu-clock;802411981;100.00;0.802;CPUs utilized
+    46.065611098;802.37;msec;task-clock;802365570;100.00;0.802;CPUs utilized
+    46.065611098;824;;context-switches;802338240;100.00;1.027;K/sec
+    46.065611098;1175;;itlb_misses.walk_completed_2m_4m;230998489;28.50;1.465;K/sec
+    46.065611098;614;;dtlb_load_misses.walk_completed_1g;229307713;28.29;765.453;/sec
+    46.065611098;13418;;itlb_misses.stlb_hit_2m;229267762;28.29;16.728;K/sec
+    46.065611098;28493;;page_walker_loads.itlb_l3;226852360;27.99;35.521;K/sec
+    46.065611098;13012;;machine_clears.smc;174384717;21.52;16.222;K/sec
+    46.065611098;179673;;dtlb_load_misses.walk_completed_2m_4m;174453835;21.53;223.992;K/sec
+    46.065611098;153027;;page_walker_loads.dtlb_l3;170709400;21.06;190.774;K/sec
+    46.065611098;77202024;;int_misc.recovery_cycles_any;172833580;21.33;96.245;M/sec
+    46.065611098;76248696;;cpu_clk_unhalted.one_thread_active;173850460;21.45;95.057;M/sec
+    46.065611098;1308083368;;topdown-fetch-bubbles;173191530;21.37;0.0;frontend bound
+    46.065611098;305212048;;uops_executed_port.port_1;173613114;21.42;380.498;M/sec
+    46.065611098;21145357;;br_inst_exec.all_indirect_near_return;174846931;21.58;26.361;M/sec
+    46.065611098;2621810;;arith.fpu_div_active;180908693;22.32;3.269;M/sec
+    46.065611098;914362846;;resource_stalls.any;186350517;23.00;1.140;G/sec
+    46.065611098;15614;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;191142896;23.59;19.465;K/sec
+    46.065611098;360244111;;cycle_activity.stalls_l1d_miss;189867359;23.43;449.104;M/sec
+    46.065611098;2578941456;;uops_executed.core;188542295;23.27;3.215;G/sec
+    46.065611098;1792738032;;instructions;234532463;28.94;;
+    47.067116689;906.07;msec;cpu-clock;906614212;100.00;0.906;CPUs utilized
+    47.067116689;906.58;msec;task-clock;906581736;100.00;0.907;CPUs utilized
+    47.067116689;871;;context-switches;906548714;100.00;961.022;/sec
+    47.067116689;1019;;itlb_misses.walk_completed_2m_4m;257597948;28.14;1.124;K/sec
+    47.067116689;586;;dtlb_load_misses.walk_completed_1g;256101683;27.98;646.566;/sec
+    47.067116689;8559;;itlb_misses.stlb_hit_2m;258053631;28.19;9.444;K/sec
+    47.067116689;26088;;page_walker_loads.itlb_l3;253576072;27.70;28.784;K/sec
+    47.067116689;12340;;machine_clears.smc;200339888;21.89;13.615;K/sec
+    47.067116689;162147;;dtlb_load_misses.walk_completed_2m_4m;200595561;21.92;178.906;K/sec
+    47.067116689;148703;;page_walker_loads.dtlb_l3;201088769;21.97;164.072;K/sec
+    47.067116689;73731713;;int_misc.recovery_cycles_any;207912532;22.72;81.352;M/sec
+    47.067116689;87731739;;cpu_clk_unhalted.one_thread_active;207120160;22.63;96.799;M/sec
+    47.067116689;1279633744;;topdown-fetch-bubbles;206423067;22.55;0.0;frontend bound
+    47.067116689;309263286;;uops_executed_port.port_1;204500852;22.35;341.227;M/sec
+    47.067116689;21505890;;br_inst_exec.all_indirect_near_return;197789760;21.61;23.729;M/sec
+    47.067116689;2565246;;arith.fpu_div_active;198926323;21.74;2.830;M/sec
+    47.067116689;819905995;;resource_stalls.any;199919745;21.85;904.647;M/sec
+    47.067116689;16698;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;201169180;21.98;18.424;K/sec
+    47.067116689;343573946;;cycle_activity.stalls_l1d_miss;204491265;22.35;379.084;M/sec
+    47.067116689;2557333023;;uops_executed.core;205333433;22.44;2.822;G/sec
+    47.067116689;1792195632;;instructions;258466002;28.25;;
+    48.068439984;811.98;msec;cpu-clock;812515880;100.00;0.812;CPUs utilized
+    48.068439984;812.52;msec;task-clock;812515880;100.00;0.813;CPUs utilized
+    48.068439984;866;;context-switches;812515880;100.00;1.066;K/sec
+    48.068439984;1299;;itlb_misses.walk_completed_2m_4m;222476643;27.09;1.599;K/sec
+    48.068439984;701;;dtlb_load_misses.walk_completed_1g;225793092;27.50;863.037;/sec
+    48.068439984;17140;;itlb_misses.stlb_hit_2m;229228967;27.92;21.102;K/sec
+    48.068439984;32057;;page_walker_loads.itlb_l3;231062529;28.14;39.467;K/sec
+    48.068439984;14371;;machine_clears.smc;188771092;22.99;17.693;K/sec
+    48.068439984;192895;;dtlb_load_misses.walk_completed_2m_4m;186685623;22.74;237.483;K/sec
+    48.068439984;161140;;page_walker_loads.dtlb_l3;185073511;22.54;198.388;K/sec
+    48.068439984;73264128;;int_misc.recovery_cycles_any;191309495;23.30;90.199;M/sec
+    48.068439984;77027334;;cpu_clk_unhalted.one_thread_active;188837318;23.00;94.832;M/sec
+    48.068439984;1338114410;;topdown-fetch-bubbles;192619444;23.46;0.0;frontend bound
+    48.068439984;314384633;;uops_executed_port.port_1;190405738;23.19;387.055;M/sec
+    48.068439984;22272247;;br_inst_exec.all_indirect_near_return;185084268;22.54;27.420;M/sec
+    48.068439984;2651377;;arith.fpu_div_active;180355443;21.96;3.264;M/sec
+    48.068439984;1052363295;;resource_stalls.any;172730951;21.04;1.296;G/sec
+    48.068439984;20896;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;170891769;20.81;25.726;K/sec
+    48.068439984;394566688;;cycle_activity.stalls_l1d_miss;171492684;20.89;485.771;M/sec
+    48.068439984;2755227867;;uops_executed.core;171642593;20.90;3.392;G/sec
+    48.068439984;1928142748;;instructions;219158311;26.69;;
+    49.069618308;920.73;msec;cpu-clock;921264884;100.00;0.921;CPUs utilized
+    49.069618308;921.30;msec;task-clock;921301446;100.00;0.921;CPUs utilized
+    49.069618308;865;;context-switches;921337272;100.00;939.178;/sec
+    49.069618308;1124;;itlb_misses.walk_completed_2m_4m;263844856;28.37;1.220;K/sec
+    49.069618308;636;;dtlb_load_misses.walk_completed_1g;257087037;27.64;690.540;/sec
+    49.069618308;13550;;itlb_misses.stlb_hit_2m;262601797;28.23;14.712;K/sec
+    49.069618308;29677;;page_walker_loads.itlb_l3;254387392;27.35;32.222;K/sec
+    49.069618308;14325;;machine_clears.smc;201660314;21.68;15.553;K/sec
+    49.069618308;182957;;dtlb_load_misses.walk_completed_2m_4m;205034302;22.04;198.646;K/sec
+    49.069618308;158348;;page_walker_loads.dtlb_l3;196747131;21.15;171.927;K/sec
+    49.069618308;82156449;;int_misc.recovery_cycles_any;195541082;21.02;89.202;M/sec
+    49.069618308;88566229;;cpu_clk_unhalted.one_thread_active;202897153;21.81;96.161;M/sec
+    49.069618308;1398540063;;topdown-fetch-bubbles;210455714;22.63;0.0;frontend bound
+    49.069618308;336975317;;uops_executed_port.port_1;213629577;22.97;365.873;M/sec
+    49.069618308;23617551;;br_inst_exec.all_indirect_near_return;218410491;23.48;25.643;M/sec
+    49.069618308;2713109;;arith.fpu_div_active;212698571;22.87;2.946;M/sec
+    49.069618308;914715587;;resource_stalls.any;204841439;22.02;993.157;M/sec
+    49.069618308;16619;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;205498412;22.09;18.044;K/sec
+    49.069618308;378995959;;cycle_activity.stalls_l1d_miss;204689322;22.00;411.497;M/sec
+    49.069618308;2911686871;;uops_executed.core;210990292;22.68;3.161;G/sec
+    49.069618308;2098108238;;instructions;263992644;28.37;;
+    50.071134365;925.70;msec;cpu-clock;926170296;100.00;0.926;CPUs utilized
+    50.071134365;926.13;msec;task-clock;926133734;100.00;0.926;CPUs utilized
+    50.071134365;859;;context-switches;926097908;100.00;927.727;/sec
+    50.071134365;1061;;itlb_misses.walk_completed_2m_4m;258134058;27.61;1.146;K/sec
+    50.071134365;613;;dtlb_load_misses.walk_completed_1g;262085556;28.04;662.045;/sec
+    50.071134365;11514;;itlb_misses.stlb_hit_2m;260906906;27.91;12.435;K/sec
+    50.071134365;27824;;page_walker_loads.itlb_l3;260083856;27.82;30.050;K/sec
+    50.071134365;13745;;machine_clears.smc;208699773;22.33;14.845;K/sec
+    50.071134365;177410;;dtlb_load_misses.walk_completed_2m_4m;210859322;22.56;191.604;K/sec
+    50.071134365;151890;;page_walker_loads.dtlb_l3;207504675;22.20;164.042;K/sec
+    50.071134365;79966584;;int_misc.recovery_cycles_any;203051808;21.72;86.365;M/sec
+    50.071134365;89443435;;cpu_clk_unhalted.one_thread_active;207244038;22.17;96.600;M/sec
+    50.071134365;1325851930;;topdown-fetch-bubbles;203964028;21.82;0.0;frontend bound
+    50.071134365;318077377;;uops_executed_port.port_1;204645275;21.90;343.526;M/sec
+    50.071134365;22356560;;br_inst_exec.all_indirect_near_return;207122201;22.16;24.145;M/sec
+    50.071134365;2706036;;arith.fpu_div_active;207472177;22.20;2.923;M/sec
+    50.071134365;816140773;;resource_stalls.any;207645808;22.22;881.438;M/sec
+    50.071134365;17027;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;206138643;22.06;18.389;K/sec
+    50.071134365;325135596;;cycle_activity.stalls_l1d_miss;211088726;22.59;351.149;M/sec
+    50.071134365;2685085649;;uops_executed.core;211625912;22.65;2.900;G/sec
+    50.071134365;1909781901;;instructions;263732999;28.22;;
+    51.072633858;970.21;msec;cpu-clock;970740752;100.00;0.970;CPUs utilized
+    51.072633858;970.76;msec;task-clock;970757446;100.00;0.971;CPUs utilized
+    51.072633858;881;;context-switches;970773633;100.00;907.795;/sec
+    51.072633858;1016;;itlb_misses.walk_completed_2m_4m;280400268;28.62;1.047;K/sec
+    51.072633858;678;;dtlb_load_misses.walk_completed_1g;277226270;28.30;698.621;/sec
+    51.072633858;10209;;itlb_misses.stlb_hit_2m;276275159;28.20;10.519;K/sec
+    51.072633858;29286;;page_walker_loads.itlb_l3;269029343;27.46;30.177;K/sec
+    51.072633858;14294;;machine_clears.smc;215831358;22.03;14.729;K/sec
+    51.072633858;174794;;dtlb_load_misses.walk_completed_2m_4m;212096229;21.65;180.110;K/sec
+    51.072633858;153099;;page_walker_loads.dtlb_l3;211481958;21.58;157.755;K/sec
+    51.072633858;82382316;;int_misc.recovery_cycles_any;213490945;21.79;84.888;M/sec
+    51.072633858;94087504;;cpu_clk_unhalted.one_thread_active;205279172;20.95;96.949;M/sec
+    51.072633858;1347242024;;topdown-fetch-bubbles;208468045;21.28;0.0;frontend bound
+    51.072633858;319053908;;uops_executed_port.port_1;211853012;21.62;328.758;M/sec
+    51.072633858;21968273;;br_inst_exec.all_indirect_near_return;218596505;22.31;22.636;M/sec
+    51.072633858;2626014;;arith.fpu_div_active;223435114;22.80;2.706;M/sec
+    51.072633858;843236039;;resource_stalls.any;223276924;22.79;868.882;M/sec
+    51.072633858;17559;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;226022752;23.07;18.093;K/sec
+    51.072633858;340022043;;cycle_activity.stalls_l1d_miss;222383768;22.69;350.364;M/sec
+    51.072633858;2842819623;;uops_executed.core;224448778;22.90;2.929;G/sec
+    51.072633858;1982462534;;instructions;277504392;28.32;;
+    52.073638490;793.27;msec;cpu-clock;793724889;100.00;0.793;CPUs utilized
+    52.073638490;793.75;msec;task-clock;793748945;100.00;0.794;CPUs utilized
+    52.073638490;823;;context-switches;793768407;100.00;1.037;K/sec
+    52.073638490;1366;;itlb_misses.walk_completed_2m_4m;227603381;28.38;1.721;K/sec
+    52.073638490;661;;dtlb_load_misses.walk_completed_1g;223045604;27.82;833.007;/sec
+    52.073638490;13300;;itlb_misses.stlb_hit_2m;221087414;27.57;16.761;K/sec
+    52.073638490;31305;;page_walker_loads.itlb_l3;220885987;27.54;39.451;K/sec
+    52.073638490;13075;;machine_clears.smc;175220699;21.85;16.477;K/sec
+    52.073638490;177887;;dtlb_load_misses.walk_completed_2m_4m;175314243;21.86;224.177;K/sec
+    52.073638490;156358;;page_walker_loads.dtlb_l3;171314660;21.36;197.046;K/sec
+    52.073638490;77831869;;int_misc.recovery_cycles_any;174084433;21.71;98.085;M/sec
+    52.073638490;75521258;;cpu_clk_unhalted.one_thread_active;177448947;22.13;95.174;M/sec
+    52.073638490;1315753885;;topdown-fetch-bubbles;170026797;21.20;0.0;frontend bound
+    52.073638490;297716496;;uops_executed_port.port_1;177698355;22.16;375.189;M/sec
+    52.073638490;20623897;;br_inst_exec.all_indirect_near_return;173220411;21.60;25.991;M/sec
+    52.073638490;2511134;;arith.fpu_div_active;173685621;21.66;3.165;M/sec
+    52.073638490;958980295;;resource_stalls.any;182787258;22.79;1.209;G/sec
+    52.073638490;14811;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;183747845;22.91;18.665;K/sec
+    52.073638490;386680077;;cycle_activity.stalls_l1d_miss;190563066;23.76;487.303;M/sec
+    52.073638490;2612859666;;uops_executed.core;190423287;23.74;3.293;G/sec
+    52.073638490;1814759106;;instructions;231326515;28.84;;
+    53.075322091;840.89;msec;cpu-clock;841468602;100.00;0.841;CPUs utilized
+    53.075322091;841.49;msec;task-clock;841487951;100.00;0.841;CPUs utilized
+    53.075322091;868;;context-switches;841504001;100.00;1.032;K/sec
+    53.075322091;1226;;itlb_misses.walk_completed_2m_4m;229495112;26.99;1.457;K/sec
+    53.075322091;679;;dtlb_load_misses.walk_completed_1g;228871331;26.92;807.191;/sec
+    53.075322091;14293;;itlb_misses.stlb_hit_2m;227540095;26.76;16.991;K/sec
+    53.075322091;29136;;page_walker_loads.itlb_l3;228906495;26.92;34.637;K/sec
+    53.075322091;14549;;machine_clears.smc;190988232;22.46;17.296;K/sec
+    53.075322091;181086;;dtlb_load_misses.walk_completed_2m_4m;191883356;22.57;215.274;K/sec
+    53.075322091;155340;;page_walker_loads.dtlb_l3;195838046;23.03;184.667;K/sec
+    53.075322091;75913947;;int_misc.recovery_cycles_any;199933436;23.51;90.246;M/sec
+    53.075322091;80198275;;cpu_clk_unhalted.one_thread_active;196377476;23.09;95.339;M/sec
+    53.075322091;1369470578;;topdown-fetch-bubbles;193563190;22.76;0.0;frontend bound
+    53.075322091;333608306;;uops_executed_port.port_1;192665314;22.66;396.591;M/sec
+    53.075322091;23747474;;br_inst_exec.all_indirect_near_return;189984700;22.34;28.231;M/sec
+    53.075322091;2829233;;arith.fpu_div_active;190761496;22.43;3.363;M/sec
+    53.075322091;1010373428;;resource_stalls.any;187907000;22.10;1.201;G/sec
+    53.075322091;21939;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;188536154;22.17;26.081;K/sec
+    53.075322091;410236016;;cycle_activity.stalls_l1d_miss;186068266;21.88;487.686;M/sec
+    53.075322091;2585944523;;uops_executed.core;182009268;21.40;3.074;G/sec
+    53.075322091;1809819247;;instructions;227512649;26.75;;
+    54.077115665;859.93;msec;cpu-clock;860474786;100.00;0.860;CPUs utilized
+    54.077115665;860.44;msec;task-clock;860439189;100.00;0.860;CPUs utilized
+    54.077115665;906;;context-switches;860410549;100.00;1.053;K/sec
+    54.077115665;1238;;itlb_misses.walk_completed_2m_4m;256100885;29.47;1.439;K/sec
+    54.077115665;603;;dtlb_load_misses.walk_completed_1g;259281045;29.83;701.011;/sec
+    54.077115665;13617;;itlb_misses.stlb_hit_2m;260514128;29.98;15.830;K/sec
+    54.077115665;31221;;page_walker_loads.itlb_l3;251845393;28.98;36.296;K/sec
+    54.077115665;14911;;machine_clears.smc;197507491;22.73;17.335;K/sec
+    54.077115665;183142;;dtlb_load_misses.walk_completed_2m_4m;192853983;22.19;212.910;K/sec
+    54.077115665;161854;;page_walker_loads.dtlb_l3;187674958;21.60;188.162;K/sec
+    54.077115665;83704162;;int_misc.recovery_cycles_any;187388370;21.57;97.309;M/sec
+    54.077115665;82047431;;cpu_clk_unhalted.one_thread_active;182201401;20.97;95.383;M/sec
+    54.077115665;1402099850;;topdown-fetch-bubbles;180969592;20.83;0.0;frontend bound
+    54.077115665;341420385;;uops_executed_port.port_1;179689261;20.68;396.914;M/sec
+    54.077115665;23492519;;br_inst_exec.all_indirect_near_return;183159347;21.08;27.311;M/sec
+    54.077115665;2753672;;arith.fpu_div_active;187007556;21.52;3.201;M/sec
+    54.077115665;1002139601;;resource_stalls.any;188042958;21.64;1.165;G/sec
+    54.077115665;18366;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;192191597;22.12;21.351;K/sec
+    54.077115665;396264886;;cycle_activity.stalls_l1d_miss;189368715;21.80;460.673;M/sec
+    54.077115665;2789663130;;uops_executed.core;199124881;22.92;3.243;G/sec
+    54.077115665;1949531306;;instructions;248948737;28.66;;
+    55.078894077;813.59;msec;cpu-clock;814056247;100.00;0.814;CPUs utilized
+    55.078894077;814.07;msec;task-clock;814067729;100.00;0.814;CPUs utilized
+    55.078894077;840;;context-switches;814080716;100.00;1.032;K/sec
+    55.078894077;1351;;itlb_misses.walk_completed_2m_4m;213119278;25.91;1.660;K/sec
+    55.078894077;707;;dtlb_load_misses.walk_completed_1g;215147141;26.15;868.732;/sec
+    55.078894077;15037;;itlb_misses.stlb_hit_2m;219991062;26.74;18.477;K/sec
+    55.078894077;32732;;page_walker_loads.itlb_l3;220695467;26.82;40.220;K/sec
+    55.078894077;13252;;machine_clears.smc;182966966;22.24;16.284;K/sec
+    55.078894077;187932;;dtlb_load_misses.walk_completed_2m_4m;190788009;23.19;230.923;K/sec
+    55.078894077;157211;;page_walker_loads.dtlb_l3;187151941;22.74;193.174;K/sec
+    55.078894077;76482345;;int_misc.recovery_cycles_any;189772949;23.06;93.978;M/sec
+    55.078894077;77681621;;cpu_clk_unhalted.one_thread_active;189813119;23.07;95.452;M/sec
+    55.078894077;1354630946;;topdown-fetch-bubbles;187973180;22.84;0.0;frontend bound
+    55.078894077;323498876;;uops_executed_port.port_1;193696519;23.54;397.502;M/sec
+    55.078894077;22344262;;br_inst_exec.all_indirect_near_return;195160287;23.71;27.456;M/sec
+    55.078894077;2644653;;arith.fpu_div_active;192344719;23.37;3.250;M/sec
+    55.078894077;991350859;;resource_stalls.any;183787719;22.33;1.218;G/sec
+    55.078894077;19781;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;180744212;21.96;24.306;K/sec
+    55.078894077;381322827;;cycle_activity.stalls_l1d_miss;175333253;21.30;468.553;M/sec
+    55.078894077;2572016693;;uops_executed.core;173539099;21.08;3.160;G/sec
+    55.078894077;1820758215;;instructions;214652903;26.08;;
+    56.080700902;931.03;msec;cpu-clock;931550429;100.00;0.931;CPUs utilized
+    56.080700902;931.51;msec;task-clock;931514445;100.00;0.932;CPUs utilized
+    56.080700902;927;;context-switches;931478399;100.00;995.411;/sec
+    56.080700902;1265;;itlb_misses.walk_completed_2m_4m;262405174;27.90;1.358;K/sec
+    56.080700902;661;;dtlb_load_misses.walk_completed_1g;265904228;28.27;709.781;/sec
+    56.080700902;14174;;itlb_misses.stlb_hit_2m;267286712;28.42;15.220;K/sec
+    56.080700902;31229;;page_walker_loads.itlb_l3;271284245;28.84;33.534;K/sec
+    56.080700902;15145;;machine_clears.smc;217264913;23.10;16.263;K/sec
+    56.080700902;190355;;dtlb_load_misses.walk_completed_2m_4m;216597094;23.03;204.403;K/sec
+    56.080700902;162629;;page_walker_loads.dtlb_l3;213128817;22.67;174.631;K/sec
+    56.080700902;89724087;;int_misc.recovery_cycles_any;211958849;22.54;96.346;M/sec
+    56.080700902;89158489;;cpu_clk_unhalted.one_thread_active;209988895;22.33;95.738;M/sec
+    56.080700902;1497931044;;topdown-fetch-bubbles;202568790;21.55;0.0;frontend bound
+    56.080700902;351506639;;uops_executed_port.port_1;201482981;21.43;377.447;M/sec
+    56.080700902;24137216;;br_inst_exec.all_indirect_near_return;198565005;21.12;25.919;M/sec
+    56.080700902;2869711;;arith.fpu_div_active;197244919;20.98;3.081;M/sec
+    56.080700902;999795889;;resource_stalls.any;203313978;21.63;1.074;G/sec
+    56.080700902;22404;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;205836201;21.90;24.057;K/sec
+    56.080700902;402134745;;cycle_activity.stalls_l1d_miss;209072281;22.24;431.812;M/sec
+    56.080700902;2843135640;;uops_executed.core;207051954;22.03;3.053;G/sec
+    56.080700902;1968477323;;instructions;262541588;27.93;;
+    57.082396200;873.28;msec;cpu-clock;873807536;100.00;0.873;CPUs utilized
+    57.082396200;873.85;msec;task-clock;873847663;100.00;0.874;CPUs utilized
+    57.082396200;849;;context-switches;873884199;100.00;971.883;/sec
+    57.082396200;1104;;itlb_misses.walk_completed_2m_4m;244386708;27.70;1.264;K/sec
+    57.082396200;520;;dtlb_load_misses.walk_completed_1g;239176826;27.11;595.264;/sec
+    57.082396200;10415;;itlb_misses.stlb_hit_2m;237776248;26.95;11.922;K/sec
+    57.082396200;27346;;page_walker_loads.itlb_l3;237917319;26.96;31.304;K/sec
+    57.082396200;13974;;machine_clears.smc;192257500;21.79;15.997;K/sec
+    57.082396200;172252;;dtlb_load_misses.walk_completed_2m_4m;194192927;22.01;197.184;K/sec
+    57.082396200;152766;;page_walker_loads.dtlb_l3;193260241;21.90;174.877;K/sec
+    57.082396200;77443819;;int_misc.recovery_cycles_any;191164002;21.66;88.653;M/sec
+    57.082396200;84284621;;cpu_clk_unhalted.one_thread_active;194977812;22.09;96.484;M/sec
+    57.082396200;1291697170;;topdown-fetch-bubbles;196885202;22.31;0.0;frontend bound
+    57.082396200;304094799;;uops_executed_port.port_1;199003178;22.55;348.109;M/sec
+    57.082396200;21633594;;br_inst_exec.all_indirect_near_return;202499885;22.94;24.765;M/sec
+    57.082396200;2522442;;arith.fpu_div_active;199052087;22.55;2.888;M/sec
+    57.082396200;895029606;;resource_stalls.any;201285539;22.81;1.025;G/sec
+    57.082396200;18546;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;202823210;22.98;21.230;K/sec
+    57.082396200;325463537;;cycle_activity.stalls_l1d_miss;200710093;22.74;372.571;M/sec
+    57.082396200;2571310588;;uops_executed.core;202276614;22.92;2.943;G/sec
+    57.082396200;1789755135;;instructions;250601477;28.39;;
+    58.083931386;879.28;msec;cpu-clock;879860870;100.00;0.879;CPUs utilized
+    58.083931386;879.84;msec;task-clock;879841064;100.00;0.880;CPUs utilized
+    58.083931386;851;;context-switches;879844491;100.00;967.527;/sec
+    58.083931386;1335;;itlb_misses.walk_completed_2m_4m;254672217;28.68;1.518;K/sec
+    58.083931386;664;;dtlb_load_misses.walk_completed_1g;253828806;28.58;754.921;/sec
+    58.083931386;12550;;itlb_misses.stlb_hit_2m;252765652;28.46;14.268;K/sec
+    58.083931386;31998;;page_walker_loads.itlb_l3;246685683;27.78;36.379;K/sec
+    58.083931386;13341;;machine_clears.smc;193645356;21.80;15.168;K/sec
+    58.083931386;190752;;dtlb_load_misses.walk_completed_2m_4m;192968174;21.73;216.872;K/sec
+    58.083931386;165969;;page_walker_loads.dtlb_l3;194471300;21.90;188.695;K/sec
+    58.083931386;87634460;;int_misc.recovery_cycles_any;200558357;22.58;99.634;M/sec
+    58.083931386;84455126;;cpu_clk_unhalted.one_thread_active;204176582;22.99;96.020;M/sec
+    58.083931386;1430287964;;topdown-fetch-bubbles;199460516;22.46;0.0;frontend bound
+    58.083931386;344115224;;uops_executed_port.port_1;198255665;22.32;391.235;M/sec
+    58.083931386;24126218;;br_inst_exec.all_indirect_near_return;192037954;21.62;27.430;M/sec
+    58.083931386;2845534;;arith.fpu_div_active;185600731;20.90;3.235;M/sec
+    58.083931386;980294561;;resource_stalls.any;190346791;21.43;1.115;G/sec
+    58.083931386;17409;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;193222658;21.75;19.793;K/sec
+    58.083931386;406584110;;cycle_activity.stalls_l1d_miss;195980054;22.06;462.258;M/sec
+    58.083931386;2965395305;;uops_executed.core;204240733;22.99;3.371;G/sec
+    58.083931386;2062679956;;instructions;252887642;28.47;;
+    59.085652783;899.15;msec;cpu-clock;899708033;100.00;0.899;CPUs utilized
+    59.085652783;899.69;msec;task-clock;899687712;100.00;0.900;CPUs utilized
+    59.085652783;885;;context-switches;899647749;100.00;983.967;/sec
+    59.085652783;1031;;itlb_misses.walk_completed_2m_4m;242172383;26.66;1.146;K/sec
+    59.085652783;620;;dtlb_load_misses.walk_completed_1g;241593882;26.60;689.333;/sec
+    59.085652783;12023;;itlb_misses.stlb_hit_2m;244994615;26.97;13.367;K/sec
+    59.085652783;29564;;page_walker_loads.itlb_l3;246659135;27.16;32.870;K/sec
+    59.085652783;14198;;machine_clears.smc;196190231;21.60;15.786;K/sec
+    59.085652783;176924;;dtlb_load_misses.walk_completed_2m_4m;201594358;22.20;196.709;K/sec
+    59.085652783;154764;;page_walker_loads.dtlb_l3;199948038;22.02;172.071;K/sec
+    59.085652783;77142028;;int_misc.recovery_cycles_any;204422697;22.51;85.769;M/sec
+    59.085652783;86664680;;cpu_clk_unhalted.one_thread_active;211779551;23.32;96.356;M/sec
+    59.085652783;1309932820;;topdown-fetch-bubbles;209894266;23.11;0.0;frontend bound
+    59.085652783;310125793;;uops_executed_port.port_1;206554059;22.74;344.806;M/sec
+    59.085652783;21198550;;br_inst_exec.all_indirect_near_return;209512086;23.07;23.569;M/sec
+    59.085652783;2614300;;arith.fpu_div_active;208460152;22.96;2.907;M/sec
+    59.085652783;813568740;;resource_stalls.any;206710576;22.76;904.547;M/sec
+    59.085652783;17614;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;205428327;22.62;19.584;K/sec
+    59.085652783;334362950;;cycle_activity.stalls_l1d_miss;203220321;22.38;371.754;M/sec
+    59.085652783;2687771909;;uops_executed.core;193792153;21.34;2.988;G/sec
+    59.085652783;1858316510;;instructions;241847102;26.64;;
+    60.087380285;890.55;msec;cpu-clock;891076675;100.00;0.891;CPUs utilized
+    60.087380285;891.15;msec;task-clock;891144929;100.00;0.891;CPUs utilized
+    60.087380285;903;;context-switches;891213831;100.00;1.014;K/sec
+    60.087380285;1114;;itlb_misses.walk_completed_2m_4m;252804331;28.08;1.250;K/sec
+    60.087380285;580;;dtlb_load_misses.walk_completed_1g;245013280;27.21;651.067;/sec
+    60.087380285;10208;;itlb_misses.stlb_hit_2m;240083712;26.66;11.459;K/sec
+    60.087380285;28085;;page_walker_loads.itlb_l3;240841317;26.75;31.526;K/sec
+    60.087380285;13984;;machine_clears.smc;188605170;20.95;15.697;K/sec
+    60.087380285;177868;;dtlb_load_misses.walk_completed_2m_4m;192978471;21.43;199.662;K/sec
+    60.087380285;155303;;page_walker_loads.dtlb_l3;195075919;21.66;174.332;K/sec
+    60.087380285;77195043;;int_misc.recovery_cycles_any;193408462;21.48;86.654;M/sec
+    60.087380285;85896202;;cpu_clk_unhalted.one_thread_active;194915570;21.64;96.421;M/sec
+    60.087380285;1356598000;;topdown-fetch-bubbles;199569431;22.16;0.0;frontend bound
+    60.087380285;316489828;;uops_executed_port.port_1;202264175;22.46;355.269;M/sec
+    60.087380285;22609877;;br_inst_exec.all_indirect_near_return;206323546;22.91;25.380;M/sec
+    60.087380285;2659138;;arith.fpu_div_active;207393913;23.03;2.985;M/sec
+    60.087380285;909543198;;resource_stalls.any;210860874;23.41;1.021;G/sec
+    60.087380285;20951;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;209567518;23.27;23.518;K/sec
+    60.087380285;343086889;;cycle_activity.stalls_l1d_miss;213860581;23.74;385.125;M/sec
+    60.087380285;2631294187;;uops_executed.core;207527547;23.04;2.954;G/sec
+    60.087380285;1866879146;;instructions;262398005;29.13;;
+    60.124224369;38.73;msec;cpu-clock;38747992;100.00;0.039;CPUs utilized
+    60.124224369;38.70;msec;task-clock;38702140;100.00;0.039;CPUs utilized
+    60.124224369;32;;context-switches;38654402;100.00;826.530;/sec
+    60.124224369;44;;itlb_misses.walk_completed_2m_4m;17683667;45.40;1.136;K/sec
+    60.124224369;18;;dtlb_load_misses.walk_completed_1g;19293870;49.57;464.923;/sec
+    60.124224369;298;;itlb_misses.stlb_hit_2m;20211134;51.96;7.697;K/sec
+    60.124224369;657;;page_walker_loads.itlb_l3;20680084;53.20;16.970;K/sec
+    60.124224369;612;;machine_clears.smc;15036036;38.70;15.807;K/sec
+    60.124224369;4496;;dtlb_load_misses.walk_completed_2m_4m;11796404;30.38;116.127;K/sec
+    60.124224369;4311;;page_walker_loads.dtlb_l3;7190061;18.53;111.349;K/sec
+    60.124224369;3149046;;int_misc.recovery_cycles_any;5068345;13.08;81.337;M/sec
+    60.124224369;3736434;;cpu_clk_unhalted.one_thread_active;2810718;7.26;96.509;M/sec
+    60.124224369;61160861;;topdown-fetch-bubbles;2644165;6.84;0.0;frontend bound
+    60.124224369;13881239;;uops_executed_port.port_1;2947851;7.63;358.539;M/sec
+    60.124224369;967333;;br_inst_exec.all_indirect_near_return;1986904;5.15;24.985;M/sec
+    60.124224369;125529;;arith.fpu_div_active;1684902;4.37;3.242;M/sec
+    60.124224369;34785464;;resource_stalls.any;2507439;6.51;898.475;M/sec
+    60.124224369;1003;;offcore_response.all_rfo.llc_hit.hit_other_core_no_fwd;4715358;12.26;25.907;K/sec
+    60.124224369;13044624;;cycle_activity.stalls_l1d_miss;8525704;22.19;336.930;M/sec
+    60.124224369;87613652;;uops_executed.core;10719138;27.94;2.263;G/sec
+    60.124224369;66467794;;instructions;13893656;36.27;;

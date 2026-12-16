@@ -1,0 +1,255 @@
+{
+  "phases": {
+    "joint_up": {
+      "xapian": {
+        "reports": 41,
+        "violations": 41,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 7380.75204
+      },
+      "moses": {
+        "reports": 41,
+        "violations": 41,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 4931.061751
+      },
+      "img-dnn": {
+        "reports": 41,
+        "violations": 41,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 14665.231096
+      }
+    }
+  },
+  "actions": [
+    {
+      "kind": "action",
+      "app": "img-dnn",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 62,
+        "trigger_end_seconds": 63.122923746049366,
+        "trigger_observed_seconds": 63.66572084650397,
+        "eie_branch": false,
+        "iie_branch": true,
+        "needs_rf": false,
+        "reason": "internal_only",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.10233429184303508,
+        "iie": 0.4193285928929223,
+        "growth": 0.18305966037912028,
+        "trigger_channel": "stall2_per_instruction",
+        "triggering_value": 0.8897182895175191,
+        "growth_source": "original10",
+        "growth_value": 0.2568534796110429,
+        "action_role": "counter_triggered",
+        "to_cores": 3,
+        "to_ways": 4,
+        "requested_cpu_step": 1,
+        "requested_way_step": 0,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 63.83322040736675
+      }
+    },
+    {
+      "kind": "action",
+      "app": "moses",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 61,
+        "trigger_end_seconds": 63.28336680205823,
+        "trigger_observed_seconds": 63.66572084650397,
+        "eie_branch": false,
+        "iie_branch": true,
+        "needs_rf": false,
+        "reason": "original_deferred_internal_priority",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.21168680508827903,
+        "iie": 2.1605401002712474,
+        "growth": 0.19097426703923093,
+        "trigger_channel": "original10",
+        "triggering_value": 1.8762126846777853,
+        "growth_source": "original10",
+        "growth_value": 1.8762126846777853,
+        "action_role": "counter_triggered",
+        "to_cores": 3,
+        "to_ways": 4,
+        "requested_cpu_step": 1,
+        "requested_way_step": 0,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 63.996272422373295
+      }
+    },
+    {
+      "kind": "action",
+      "app": "xapian",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 62,
+        "trigger_end_seconds": 63.11798646061443,
+        "trigger_observed_seconds": 63.66572084650397,
+        "eie_branch": false,
+        "iie_branch": true,
+        "needs_rf": false,
+        "reason": "original_deferred_internal_priority",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.10984397008793648,
+        "iie": 1.0991638744619372,
+        "growth": 0.3196965105478733,
+        "trigger_channel": "original10",
+        "triggering_value": 0.3551026090952909,
+        "growth_source": "original10",
+        "growth_value": 0.3551026090952909,
+        "action_role": "counter_triggered",
+        "to_cores": 3,
+        "to_ways": 4,
+        "requested_cpu_step": 1,
+        "requested_way_step": 0,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 64.16168250516057
+      }
+    },
+    {
+      "kind": "action",
+      "app": "moses",
+      "action": {
+        "id": 2,
+        "trigger_frame_id": 67,
+        "trigger_end_seconds": 67.00544983194104,
+        "trigger_observed_seconds": 67.05856443569064,
+        "eie_branch": true,
+        "iie_branch": false,
+        "needs_rf": true,
+        "reason": "aux_confirmed",
+        "from_cores": 3,
+        "from_ways": 4,
+        "threshold": 0.21168680508827903,
+        "iie": 1.3683596708731096,
+        "growth": -0.0373349621779998,
+        "trigger_channel": "original10",
+        "triggering_value": 2.3700988413298663,
+        "growth_source": "original10",
+        "growth_value": 2.3700988413298663,
+        "action_role": "counter_triggered",
+        "raw_rf": 3,
+        "resolved_rf": 3,
+        "rf0_fallback_used": false,
+        "to_cores": 3,
+        "to_ways": 5,
+        "requested_cpu_step": 0,
+        "requested_way_step": 2,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 68.32362973690033
+      }
+    },
+    {
+      "kind": "action",
+      "app": "xapian",
+      "action": {
+        "id": 2,
+        "trigger_frame_id": 68,
+        "trigger_end_seconds": 67.17544746274106,
+        "trigger_observed_seconds": 67.22104997932911,
+        "eie_branch": true,
+        "iie_branch": false,
+        "needs_rf": true,
+        "reason": "aux_confirmed",
+        "from_cores": 3,
+        "from_ways": 4,
+        "threshold": 0.10984397008793648,
+        "iie": 1.2181800264021598,
+        "growth": 0.07221870503796556,
+        "trigger_channel": "original10",
+        "triggering_value": 0.6734866417070824,
+        "growth_source": "original10",
+        "growth_value": 0.6734866417070824,
+        "action_role": "counter_triggered",
+        "raw_rf": 3,
+        "resolved_rf": 3,
+        "rf0_fallback_used": false,
+        "to_cores": 3,
+        "to_ways": 5,
+        "requested_cpu_step": 0,
+        "requested_way_step": 2,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 68.56513911485672
+      }
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "xapian",
+        "kind": "qps",
+        "value": 1800,
+        "role": "joint_up"
+      },
+      "acknowledged": 60.29118391871452
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "moses",
+        "kind": "qps",
+        "value": 400,
+        "role": "joint_up"
+      },
+      "acknowledged": 60.52608381956816
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "img-dnn",
+        "kind": "qps",
+        "value": 1800,
+        "role": "joint_up"
+      },
+      "acknowledged": 60.9888464063406
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "target": "xapian",
+        "kind": "qps",
+        "value": 600,
+        "role": "joint_down"
+      },
+      "acknowledged": 105.60500762611628
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "target": "moses",
+        "kind": "qps",
+        "value": 100,
+        "role": "joint_down"
+      },
+      "acknowledged": 105.96056627854705
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "target": "img-dnn",
+        "kind": "qps",
+        "value": 600,
+        "role": "joint_down"
+      },
+      "acknowledged": 106.56474519893527
+    }
+  ]
+}

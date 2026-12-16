@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "phase": "online",
+  "duration_seconds": 145,
+  "warmup_seconds": 25,
+  "seed": 7053,
+  "cache_domain": 0,
+  "minimum_runtime_percent": 10.0,
+  "pmu_mux_ms": 1,
+  "reference_rule": "counter-only",
+  "readiness_deadline_seconds": 55,
+  "reuse_resctrl_groups": [
+    "COS1",
+    "COS2",
+    "COS3",
+    "COS4"
+  ],
+  "global_lock": "/home/zhaoanbang/lias_revision/xapian_experiment.lock",
+  "purpose": "Three-LC fixed-resource detection; no external pressure or resource adaptation",
+  "evaluation_window_seconds": 15,
+  "lcs": [
+    {
+      "name": "xapian",
+      "container": "xapian",
+      "cpus": "0-1",
+      "mask": "f",
+      "mems": "0",
+      "config": "calibration/configs/xapian.json",
+      "root": "/home/OSML_Artifact/apps/tailbench-v0.9/xapian",
+      "executable": "xapian_integrated",
+      "low_qps": 600,
+      "high_qps": 1800,
+      "threads": 10
+    },
+    {
+      "name": "moses",
+      "container": "moses",
+      "cpus": "2-3",
+      "mask": "3c0",
+      "mems": "0",
+      "config": "calibration/configs/moses.json",
+      "root": "/home/OSML_Artifact/apps/tailbench-v0.9/moses",
+      "executable": "moses_integrated",
+      "low_qps": 100,
+      "high_qps": 400,
+      "threads": 5
+    },
+    {
+      "name": "img-dnn",
+      "container": "img-dnn",
+      "cpus": "4-5",
+      "mask": "f000",
+      "mems": "0",
+      "config": "calibration/configs/img-dnn.json",
+      "root": "/home/OSML_Artifact/apps/tailbench-v0.9/img-dnn",
+      "executable": "img-dnn_integrated",
+      "low_qps": 600,
+      "high_qps": 1800,
+      "threads": 10
+    }
+  ],
+  "workers": [],
+  "events": [
+    {
+      "at": 60,
+      "target": "xapian",
+      "kind": "qps",
+      "value": 1800,
+      "role": "joint_up"
+    },
+    {
+      "at": 60,
+      "target": "moses",
+      "kind": "qps",
+      "value": 400,
+      "role": "joint_up"
+    },
+    {
+      "at": 60,
+      "target": "img-dnn",
+      "kind": "qps",
+      "value": 1800,
+      "role": "joint_up"
+    },
+    {
+      "at": 105,
+      "target": "xapian",
+      "kind": "qps",
+      "value": 600,
+      "role": "joint_down"
+    },
+    {
+      "at": 105,
+      "target": "moses",
+      "kind": "qps",
+      "value": 100,
+      "role": "joint_down"
+    },
+    {
+      "at": 105,
+      "target": "img-dnn",
+      "kind": "qps",
+      "value": 600,
+      "role": "joint_down"
+    }
+  ],
+  "calibration_registry": "calibration/registry.json",
+  "stress_image": "sha256:49ff579f8e5640018a246f2066cacbbf07a6a4389ee4e63bf4bb33cc3ef806f4",
+  "resource_control": "online",
+  "reserved_per_lc": {
+    "xapian": {
+      "cpus": [
+        0,
+        1,
+        6
+      ],
+      "mask": "1f"
+    },
+    "moses": {
+      "cpus": [
+        2,
+        3,
+        7
+      ],
+      "mask": "7c0"
+    },
+    "img-dnn": {
+      "cpus": [
+        4,
+        5,
+        8
+      ],
+      "mask": "f800"
+    }
+  }
+}

@@ -1,0 +1,516 @@
+{
+  "phases": {
+    "xapian_up": {
+      "xapian": {
+        "reports": 27,
+        "violations": 27,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 35.283616
+      },
+      "moses": {
+        "reports": 27,
+        "violations": 0,
+        "violation_pct": 0.0,
+        "median_period_p99_ms": 16.310106
+      },
+      "img-dnn": {
+        "reports": 27,
+        "violations": 3,
+        "violation_pct": 11.11111111111111,
+        "median_period_p99_ms": 10.19466
+      }
+    },
+    "moses_up": {
+      "xapian": {
+        "reports": 27,
+        "violations": 0,
+        "violation_pct": 0.0,
+        "median_period_p99_ms": 9.521065
+      },
+      "moses": {
+        "reports": 27,
+        "violations": 27,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 83.260335
+      },
+      "img-dnn": {
+        "reports": 27,
+        "violations": 15,
+        "violation_pct": 55.55555555555556,
+        "median_period_p99_ms": 21.219094
+      }
+    },
+    "img-dnn_up": {
+      "xapian": {
+        "reports": 26,
+        "violations": 0,
+        "violation_pct": 0.0,
+        "median_period_p99_ms": 8.081847499999999
+      },
+      "moses": {
+        "reports": 26,
+        "violations": 0,
+        "violation_pct": 0.0,
+        "median_period_p99_ms": 12.8116855
+      },
+      "img-dnn": {
+        "reports": 26,
+        "violations": 22,
+        "violation_pct": 84.61538461538461,
+        "median_period_p99_ms": 22.5382
+      }
+    }
+  },
+  "actions": [
+    {
+      "kind": "action",
+      "app": "img-dnn",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 49,
+        "trigger_end_seconds": 50.10733501576197,
+        "trigger_observed_seconds": 50.20571771636605,
+        "eie_branch": true,
+        "iie_branch": false,
+        "needs_rf": true,
+        "reason": "original_without_confirmed_internal",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.10233429184303508,
+        "iie": 0.09377791509453638,
+        "growth": -0.012849097507494717,
+        "trigger_channel": "original10",
+        "triggering_value": 0.22922213439065683,
+        "growth_source": "original10",
+        "growth_value": 0.22922213439065683,
+        "action_role": "counter_triggered",
+        "raw_rf": 3,
+        "resolved_rf": 3,
+        "rf0_fallback_used": false,
+        "to_cores": 2,
+        "to_ways": 5,
+        "requested_cpu_step": 0,
+        "requested_way_step": 2,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 51.43950516730547
+      }
+    },
+    {
+      "kind": "action",
+      "app": "xapian",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 62,
+        "trigger_end_seconds": 63.11678872410881,
+        "trigger_observed_seconds": 63.24547157809138,
+        "eie_branch": false,
+        "iie_branch": true,
+        "needs_rf": false,
+        "reason": "original_deferred_internal_priority",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.10984397008793648,
+        "iie": 1.3132423649298597,
+        "growth": 0.3839939178564091,
+        "trigger_channel": "original10",
+        "triggering_value": 0.4769518765582723,
+        "growth_source": "original10",
+        "growth_value": 0.4769518765582723,
+        "action_role": "counter_triggered",
+        "to_cores": 3,
+        "to_ways": 4,
+        "requested_cpu_step": 1,
+        "requested_way_step": 0,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 63.402979873120785
+      }
+    },
+    {
+      "kind": "action",
+      "app": "img-dnn",
+      "action": {
+        "id": 2,
+        "trigger_frame_id": 70,
+        "trigger_end_seconds": 67.53168168564527,
+        "trigger_observed_seconds": 67.60321862623096,
+        "eie_branch": true,
+        "iie_branch": false,
+        "needs_rf": true,
+        "reason": "aux_confirmed",
+        "from_cores": 2,
+        "from_ways": 5,
+        "threshold": 0.17167538480355157,
+        "iie": 0.06597777747201437,
+        "growth": -0.028582405894615793,
+        "trigger_channel": "stall2_per_instruction",
+        "triggering_value": 0.4164377444848734,
+        "growth_source": "original10",
+        "growth_value": 0.31667979829491777,
+        "action_role": "counter_triggered",
+        "raw_rf": 1,
+        "resolved_rf": 1,
+        "rf0_fallback_used": false,
+        "to_cores": 3,
+        "to_ways": 5,
+        "requested_cpu_step": 1,
+        "requested_way_step": 0,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 68.84361306205392
+      }
+    },
+    {
+      "kind": "action",
+      "app": "xapian",
+      "action": {
+        "id": 2,
+        "trigger_frame_id": 99,
+        "trigger_end_seconds": 95.51172770158065,
+        "trigger_observed_seconds": 95.55194776132703,
+        "eie_branch": true,
+        "iie_branch": false,
+        "needs_rf": true,
+        "reason": "original_without_confirmed_internal",
+        "from_cores": 3,
+        "from_ways": 4,
+        "threshold": 2.3666947884467557,
+        "iie": 0.651052638369754,
+        "growth": 0.050657157734414385,
+        "trigger_channel": "original10",
+        "triggering_value": 0.6301359947397469,
+        "growth_source": "original10",
+        "growth_value": 0.6301359947397469,
+        "action_role": "counter_triggered",
+        "raw_rf": 3,
+        "resolved_rf": 3,
+        "rf0_fallback_used": false,
+        "to_cores": 3,
+        "to_ways": 5,
+        "requested_cpu_step": 0,
+        "requested_way_step": 2,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 96.83082287013531
+      }
+    },
+    {
+      "kind": "action",
+      "app": "img-dnn",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 41,
+        "trigger_end_seconds": 147.6707140658147,
+        "trigger_observed_seconds": 147.73363667726517,
+        "eie_branch": true,
+        "iie_branch": false,
+        "needs_rf": true,
+        "reason": "original_without_confirmed_internal",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.10233429184303508,
+        "iie": 0.04868231145983613,
+        "growth": 0.17252176200996733,
+        "trigger_channel": "original10",
+        "triggering_value": 0.328290250332208,
+        "growth_source": "original10",
+        "growth_value": 0.328290250332208,
+        "action_role": "counter_triggered",
+        "raw_rf": 3,
+        "resolved_rf": 3,
+        "rf0_fallback_used": false,
+        "to_cores": 2,
+        "to_ways": 5,
+        "requested_cpu_step": 0,
+        "requested_way_step": 2,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 149.00716105103493
+      }
+    },
+    {
+      "kind": "action",
+      "app": "moses",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 77,
+        "trigger_end_seconds": 183.54504681194294,
+        "trigger_observed_seconds": 183.62372232228518,
+        "eie_branch": false,
+        "iie_branch": true,
+        "needs_rf": false,
+        "reason": "original_deferred_internal_priority",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.21168680508827903,
+        "iie": 2.4579977316002823,
+        "growth": 0.15597349943598224,
+        "trigger_channel": "original10",
+        "triggering_value": 1.805363375891633,
+        "growth_source": "original10",
+        "growth_value": 1.805363375891633,
+        "action_role": "counter_triggered",
+        "to_cores": 3,
+        "to_ways": 4,
+        "requested_cpu_step": 1,
+        "requested_way_step": 0,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 183.79976339638233
+      }
+    },
+    {
+      "kind": "action",
+      "app": "xapian",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 78,
+        "trigger_end_seconds": 184.4063379420203,
+        "trigger_observed_seconds": 184.46209839358926,
+        "eie_branch": true,
+        "iie_branch": true,
+        "needs_rf": true,
+        "reason": "aux_confirmed",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.10984397008793648,
+        "iie": 0.19719409191771292,
+        "growth": 0.05627877339799627,
+        "trigger_channel": "stall2_per_instruction",
+        "triggering_value": 0.5873725047936598,
+        "growth_source": "original10",
+        "growth_value": 0.08755896256998293,
+        "action_role": "counter_triggered",
+        "raw_rf": 3,
+        "resolved_rf": 3,
+        "rf0_fallback_used": false,
+        "to_cores": 3,
+        "to_ways": 5,
+        "requested_cpu_step": 1,
+        "requested_way_step": 2,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 185.6862500011921
+      }
+    },
+    {
+      "kind": "action",
+      "app": "img-dnn",
+      "action": {
+        "id": 2,
+        "trigger_frame_id": 81,
+        "trigger_end_seconds": 185.409368848945,
+        "trigger_observed_seconds": 185.45647997409105,
+        "eie_branch": false,
+        "iie_branch": true,
+        "needs_rf": false,
+        "reason": "original_deferred_internal_priority",
+        "from_cores": 2,
+        "from_ways": 5,
+        "threshold": 0.10447380111237095,
+        "iie": 0.28702090741593445,
+        "growth": 0.13244545179190265,
+        "trigger_channel": "original10",
+        "triggering_value": 0.37262067882810623,
+        "growth_source": "original10",
+        "growth_value": 0.37262067882810623,
+        "action_role": "counter_triggered",
+        "to_cores": 3,
+        "to_ways": 5,
+        "requested_cpu_step": 1,
+        "requested_way_step": 0,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 185.84803030639887
+      }
+    },
+    {
+      "kind": "action",
+      "app": "moses",
+      "action": {
+        "id": 2,
+        "trigger_frame_id": 83,
+        "trigger_end_seconds": 186.8085499424621,
+        "trigger_observed_seconds": 186.84049186855555,
+        "eie_branch": true,
+        "iie_branch": false,
+        "needs_rf": true,
+        "reason": "aux_confirmed",
+        "from_cores": 3,
+        "from_ways": 4,
+        "threshold": 0.21168680508827903,
+        "iie": 1.7992883522055738,
+        "growth": -0.030816623220191824,
+        "trigger_channel": "original10",
+        "triggering_value": 2.3183066725125476,
+        "growth_source": "original10",
+        "growth_value": 2.3183066725125476,
+        "action_role": "counter_triggered",
+        "raw_rf": 3,
+        "resolved_rf": 3,
+        "rf0_fallback_used": false,
+        "to_cores": 3,
+        "to_ways": 5,
+        "requested_cpu_step": 0,
+        "requested_way_step": 2,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 188.1238851211965
+      }
+    },
+    {
+      "kind": "action",
+      "app": "img-dnn",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 76,
+        "trigger_end_seconds": 302.84943107396134,
+        "trigger_observed_seconds": 302.89448557049036,
+        "eie_branch": false,
+        "iie_branch": true,
+        "needs_rf": false,
+        "reason": "original_deferred_internal_priority",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.10233429184303508,
+        "iie": 1.1825137164315362,
+        "growth": 0.33522475375515304,
+        "trigger_channel": "original10",
+        "triggering_value": 0.7188978629778837,
+        "growth_source": "original10",
+        "growth_value": 0.7188978629778837,
+        "action_role": "counter_triggered",
+        "to_cores": 3,
+        "to_ways": 4,
+        "requested_cpu_step": 1,
+        "requested_way_step": 0,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 303.0758827701211
+      }
+    },
+    {
+      "kind": "action",
+      "app": "xapian",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 100,
+        "trigger_end_seconds": 326.52033076061383,
+        "trigger_observed_seconds": 326.59893506392837,
+        "eie_branch": true,
+        "iie_branch": false,
+        "needs_rf": true,
+        "reason": "original_without_confirmed_internal",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.10984397008793648,
+        "iie": 0.07133785778449145,
+        "growth": 0.04574544827807764,
+        "trigger_channel": "original10",
+        "triggering_value": 0.09095915851990247,
+        "growth_source": "original10",
+        "growth_value": 0.09095915851990247,
+        "action_role": "counter_triggered",
+        "raw_rf": 2,
+        "resolved_rf": 2,
+        "rf0_fallback_used": false,
+        "to_cores": 2,
+        "to_ways": 5,
+        "requested_cpu_step": 0,
+        "requested_way_step": 2,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 327.86293203383684
+      }
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "xapian",
+        "kind": "qps",
+        "value": 1800,
+        "role": "individual_up"
+      },
+      "acknowledged": 60.32065204158425
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 90,
+        "target": "xapian",
+        "kind": "qps",
+        "value": 600,
+        "role": "individual_down"
+      },
+      "acknowledged": 90.47289876267314
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "kind": "reset",
+        "target": "all",
+        "role": "baseline_reset"
+      },
+      "acknowledged": 105.60381533205509
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 180,
+        "target": "moses",
+        "kind": "qps",
+        "value": 400,
+        "role": "individual_up"
+      },
+      "acknowledged": 180.38115227222443
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 210,
+        "target": "moses",
+        "kind": "qps",
+        "value": 100,
+        "role": "individual_down"
+      },
+      "acknowledged": 210.36807319894433
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 225,
+        "kind": "reset",
+        "target": "all",
+        "role": "baseline_reset"
+      },
+      "acknowledged": 225.72621943056583
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 300,
+        "target": "img-dnn",
+        "kind": "qps",
+        "value": 1800,
+        "role": "individual_up"
+      },
+      "acknowledged": 300.6381319053471
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 330,
+        "target": "img-dnn",
+        "kind": "qps",
+        "value": 600,
+        "role": "individual_down"
+      },
+      "acknowledged": 330.6436501443386
+    }
+  ]
+}

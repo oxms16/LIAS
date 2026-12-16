@@ -1,0 +1,224 @@
+{
+  "phases": {
+    "joint_up": {
+      "xapian": {
+        "reports": 41,
+        "violations": 41,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 7185.168347
+      },
+      "moses": {
+        "reports": 41,
+        "violations": 41,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 5126.200073
+      },
+      "img-dnn": {
+        "reports": 40,
+        "violations": 40,
+        "violation_pct": 100.0,
+        "median_period_p99_ms": 13882.9476605
+      }
+    }
+  },
+  "actions": [
+    {
+      "kind": "action",
+      "app": "xapian",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 62,
+        "trigger_end_seconds": 63.12290901671006,
+        "trigger_observed_seconds": 63.71710126101971,
+        "eie_branch": false,
+        "iie_branch": true,
+        "needs_rf": false,
+        "reason": "original_deferred_internal_priority",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.10984397008793648,
+        "iie": 0.9414444916918822,
+        "growth": 0.08740145792643175,
+        "trigger_channel": "original10",
+        "triggering_value": 0.4717655216488936,
+        "growth_source": "original10",
+        "growth_value": 0.4717655216488936,
+        "action_role": "counter_triggered",
+        "to_cores": 3,
+        "to_ways": 4,
+        "requested_cpu_step": 1,
+        "requested_way_step": 0,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 63.92054472863674
+      }
+    },
+    {
+      "kind": "action",
+      "app": "img-dnn",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 63,
+        "trigger_end_seconds": 64.12606352182443,
+        "trigger_observed_seconds": 64.6272545978427,
+        "eie_branch": false,
+        "iie_branch": true,
+        "needs_rf": false,
+        "reason": "original_deferred_internal_priority",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.10233429184303508,
+        "iie": 0.3059573740725731,
+        "growth": 0.07528551017329067,
+        "trigger_channel": "original10",
+        "triggering_value": 0.3803202641398018,
+        "growth_source": "original10",
+        "growth_value": 0.3803202641398018,
+        "action_role": "counter_triggered",
+        "to_cores": 3,
+        "to_ways": 4,
+        "requested_cpu_step": 1,
+        "requested_way_step": 0,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 64.84789152443409
+      }
+    },
+    {
+      "kind": "action",
+      "app": "moses",
+      "action": {
+        "id": 1,
+        "trigger_frame_id": 63,
+        "trigger_end_seconds": 64.1133330774472,
+        "trigger_observed_seconds": 64.6272545978427,
+        "eie_branch": true,
+        "iie_branch": true,
+        "needs_rf": true,
+        "reason": "aux_confirmed",
+        "from_cores": 2,
+        "from_ways": 4,
+        "threshold": 0.21168680508827903,
+        "iie": 2.108058603041495,
+        "growth": 0.12306663286643883,
+        "trigger_channel": "original10",
+        "triggering_value": 1.9123273095427762,
+        "growth_source": "original10",
+        "growth_value": 1.9123273095427762,
+        "action_role": "counter_triggered",
+        "raw_rf": 2,
+        "resolved_rf": 2,
+        "rf0_fallback_used": false,
+        "to_cores": 3,
+        "to_ways": 5,
+        "requested_cpu_step": 1,
+        "requested_way_step": 2,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 65.90973326563835
+      }
+    },
+    {
+      "kind": "action",
+      "app": "xapian",
+      "action": {
+        "id": 2,
+        "trigger_frame_id": 68,
+        "trigger_end_seconds": 66.93566086234304,
+        "trigger_observed_seconds": 66.99625607952476,
+        "eie_branch": true,
+        "iie_branch": false,
+        "needs_rf": true,
+        "reason": "aux_confirmed",
+        "from_cores": 3,
+        "from_ways": 4,
+        "threshold": 0.10984397008793648,
+        "iie": 1.0411779254985096,
+        "growth": 0.017227463743463053,
+        "trigger_channel": "original10",
+        "triggering_value": 0.7298366375149252,
+        "growth_source": "original10",
+        "growth_value": 0.7298366375149252,
+        "action_role": "counter_triggered",
+        "raw_rf": 3,
+        "resolved_rf": 3,
+        "rf0_fallback_used": false,
+        "to_cores": 3,
+        "to_ways": 5,
+        "requested_cpu_step": 0,
+        "requested_way_step": 2,
+        "changes_resources": true,
+        "verified": true,
+        "verified_seconds": 68.31916571781039
+      }
+    }
+  ],
+  "events": [
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "xapian",
+        "kind": "qps",
+        "value": 1800,
+        "role": "joint_up"
+      },
+      "acknowledged": 60.376451194286346
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "moses",
+        "kind": "qps",
+        "value": 400,
+        "role": "joint_up"
+      },
+      "acknowledged": 60.579801458865404
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 60,
+        "target": "img-dnn",
+        "kind": "qps",
+        "value": 1800,
+        "role": "joint_up"
+      },
+      "acknowledged": 60.884196635335684
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "target": "xapian",
+        "kind": "qps",
+        "value": 600,
+        "role": "joint_down"
+      },
+      "acknowledged": 105.60013430565596
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "target": "moses",
+        "kind": "qps",
+        "value": 100,
+        "role": "joint_down"
+      },
+      "acknowledged": 106.01944615319371
+    },
+    {
+      "kind": "event",
+      "event": {
+        "at": 105,
+        "target": "img-dnn",
+        "kind": "qps",
+        "value": 600,
+        "role": "joint_down"
+      },
+      "acknowledged": 106.4194178879261
+    }
+  ]
+}
